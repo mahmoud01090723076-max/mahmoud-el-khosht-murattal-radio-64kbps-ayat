@@ -1073,5 +1073,12 @@
    ]
   },
   "provenance": "derived 8 Dec 2026 from the published 000 file and the master head: the split is the file's own duration, it equals the run midpoint to 0.0000 s, and 000 + 001 equals the published cut 30.770 s to 0.0000 s"
+ },
+ "editions": "128 kbps cut from the master; 64 kbps re-encoded from the 128 kbps file (measured 8 Dec 2026: re-encoding 064010 from its 128k file to 64k reproduces the published 64k byte for byte)",
+ "editions_route_measured": {
+  "date": "8 Dec 2026",
+  "file": "064010",
+  "test": "re-encode the published 128k to 64k and compare bytes",
+  "result": "128->64 confirmed"
  }
 }

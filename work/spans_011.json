@@ -1,6 +1,6 @@
 {
  "surahs": "011 (124 files)",
- "editions": "128 kbps cut from the master; 64 kbps encoded from the same decoded master at 44.1 kHz stereo, not re-encoded from the 128 files. Measured 8 Dec 2026: 114 of 124 files are byte-identical to a master-to-64k encode at each row's own start and duration, and the earlier line here claiming the 64 was re-encoded from the 128 was wrong.",
+ "editions": "128 kbps cut from the master; 64 kbps encoded from the same decoded master at 44.1 kHz stereo, not re-encoded from the 128 files. Measured 8 Dec 2026: 114 of 124 files are byte-identical to a master-to-64k encode at each row's own start and duration, and the earlier line here claiming the 64 was re-encoded from the 128 was wrong. Master to 64k is one lossy generation fewer than master to 128k to 64k, so 011's 64k edition is very slightly better than the corpus route, not worse; do not \"fix\" it by conforming it.",
  "method": "Boundaries placed by the published method: whole-file read of the source by the tree instrument, heard words aligned to the Uthmani text, and each boundary at the midpoint of the measured silence run between the speech segment of ayah n last word and ayah n+1 first word; the last ayah ends at the first silence run after its last word. The cut itself is build001.py ffmpeg line, unchanged.",
  "read": {
   "file": "011001",
@@ -7601,5 +7601,11 @@
   "was": "128 kbps cut from the master; 64 kbps re-encoded from the 128 files; identical to the sample in 124 of 124 files",
   "why": "decoded-PCM test: the published 64k file 011051 matches a master-to-64k encode at correlation 1.00000 and 161 dB, while a 128-to-64 re-encode matches at 0.99157 and 17 dB; rebuilding all 124 64k files from the master leaves 114 byte-identical and moves exactly the ten whose boundaries moved",
   "effect": "documentation only"
+ },
+ "open_question": {
+  "date": "8 Dec 2026",
+  "question": "If master to 64k is one lossy generation fewer than the corpus route (master to 128k to 64k), should the corpus standard change?",
+  "status": "open, the owner's decision, not urgent",
+  "reasoning": "the 64k edition exists only to serve a smaller file; encoding it from the decoded master costs nothing and removes one lossy generation, but it changes 92 surahs of already published audio for a difference nobody can hear, so it is a decision about the whole corpus and not a repair."
  }
 }
