@@ -389,7 +389,8 @@
     "heard_last": "قاف 27.04-28.44",
     "heard_first": "كذلك (stretched, starts 28.44)",
     "run_rms": "0.0",
-    "read": "work/mainread_src/042001.json"
+    "read": "work/mainread_src/042001.json",
+    "holes_audit": "find_holes on work/mainread_src/042001.json: 18.844-27.040, 8.20 s, peak rms 0.545, no heard word inside it; re-read at beam 5 over a 16 s window (14.242-30.242) returned 0 words. 042002 is the muqatta'at عسق, held madd with no word to hear: 8.20 s of voiced audio for 3 letter names = 2.73 s/letter, inside the owner-cleared band 1.4-3.3. Not a repair; the cut is unchanged."
    },
    "owner_cleared": {
     "date": "7 Dec 2026",
@@ -1476,5 +1477,403 @@
    "grade": "the highest-grade evidence in the tree for this class: a human ear on the audio, not the instrument",
    "consequence": "the muqatta'at COVER exemption and its rate band (1.4-3.3 s per letter name) are cleared for every surah that opens with letters"
   }
- ]
+ ],
+ "read_record": {
+  "spliced": [
+   {
+    "gap": [
+     173.402,
+     192.575
+    ],
+    "window": [
+     170.402,
+     195.575
+    ],
+    "words": 15,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     240.777,
+     244.801
+    ],
+    "window": [
+     237.777,
+     247.801
+    ],
+    "words": 3,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     245.613,
+     248.303
+    ],
+    "window": [
+     242.613,
+     251.303
+    ],
+    "words": 2,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     232.303,
+     234.807
+    ],
+    "window": [
+     229.303,
+     237.807
+    ],
+    "words": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     235.827,
+     239.8
+    ],
+    "window": [
+     232.827,
+     242.8
+    ],
+    "words": 0,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     266.298,
+     279.75
+    ],
+    "window": [
+     263.298,
+     282.75
+    ],
+    "words": 10,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     481.533,
+     487.549
+    ],
+    "window": [
+     478.533,
+     490.549
+    ],
+    "words": 6,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     721.424,
+     728.391
+    ],
+    "window": [
+     718.424,
+     731.391
+    ],
+    "words": 4,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     713.021,
+     720.595
+    ],
+    "window": [
+     710.021,
+     723.595
+    ],
+    "words": 3,
+    "chunk": 3
+   },
+   {
+    "gap": [
+     960.556,
+     968.077
+    ],
+    "window": [
+     957.556,
+     971.077
+    ],
+    "words": 4,
+    "chunk": 3
+   },
+   {
+    "gap": [
+     952.077,
+     959.6
+    ],
+    "window": [
+     949.077,
+     962.6
+    ],
+    "words": 3,
+    "chunk": 4
+   },
+   {
+    "gap": [
+     1200.732,
+     1208.133
+    ],
+    "window": [
+     1197.732,
+     1211.133
+    ],
+    "words": 5,
+    "chunk": 4
+   },
+   {
+    "gap": [
+     13.918,
+     16.34
+    ],
+    "window": [
+     7.129,
+     23.129
+    ],
+    "words": 0,
+    "audio": "src/042.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 5,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 5, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     18.844,
+     25.64
+    ],
+    "window": [
+     14.242,
+     30.242
+    ],
+    "words": 0,
+    "audio": "src/042.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 5,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 5, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     280.954,
+     291.2
+    ],
+    "window": [
+     277.954,
+     294.2
+    ],
+    "words": 9,
+    "audio": "src/042.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   }
+  ],
+  "restored": [
+   {
+    "word": "حاميم",
+    "s": 16.34,
+    "e": 17.74,
+    "why": "deleted by an empty or short repair pass; restored from the pre-repair read (read_diff.py)"
+   },
+   {
+    "word": "عيسين",
+    "s": 25.64,
+    "e": 27.04,
+    "why": "deleted by an empty or short repair pass; restored from the pre-repair read (read_diff.py)"
+   },
+   {
+    "word": "وموزا",
+    "s": 291.2,
+    "e": 292.6,
+    "why": "deleted by an empty or short repair pass; restored from the pre-repair read (read_diff.py)"
+   }
+  ],
+  "seam_stripped": [
+   {
+    "word": " فيه",
+    "s": 233.12,
+    "e": 234.82,
+    "kept": 233.06
+   },
+   {
+    "word": " السميع",
+    "s": 241.34,
+    "e": 242.58,
+    "kept": 241.24
+   },
+   {
+    "word": " البصير",
+    "s": 242.62,
+    "e": 244.72,
+    "kept": 242.58
+   },
+   {
+    "word": " مقاليد",
+    "s": 245.89,
+    "e": 247.65,
+    "kept": 245.88
+   },
+   {
+    "word": " السماوات",
+    "s": 247.65,
+    "e": 249.41,
+    "kept": 247.62
+   },
+   {
+    "word": " يستعدل",
+    "s": 481.53,
+    "e": 482.79,
+    "kept": 480.38
+   },
+   {
+    "word": " بها",
+    "s": 482.79,
+    "e": 483.39,
+    "kept": 482.78
+   },
+   {
+    "word": " الذين",
+    "s": 483.39,
+    "e": 484.47,
+    "kept": 483.38
+   },
+   {
+    "word": " لا",
+    "s": 484.47,
+    "e": 484.97,
+    "kept": 484.46
+   },
+   {
+    "word": " يؤمنون",
+    "s": 484.97,
+    "e": 486.23,
+    "kept": 484.94
+   },
+   {
+    "word": " بها",
+    "s": 486.26,
+    "e": 487.32,
+    "kept": 486.23
+   },
+   {
+    "word": " ويزيدهم",
+    "s": 716.02,
+    "e": 717.42,
+    "kept": 715.64
+   },
+   {
+    "word": " من",
+    "s": 717.42,
+    "e": 718.56,
+    "kept": 717.42
+   },
+   {
+    "word": " فضله",
+    "s": 718.56,
+    "e": 720.48,
+    "kept": 718.56
+   },
+   {
+    "word": " والكافرون",
+    "s": 721.88,
+    "e": 723.28,
+    "kept": 721.86
+   },
+   {
+    "word": " لهم",
+    "s": 723.28,
+    "e": 723.96,
+    "kept": 723.26
+   },
+   {
+    "word": " عذاب",
+    "s": 723.96,
+    "e": 725.18,
+    "kept": 723.94
+   },
+   {
+    "word": " شديد",
+    "s": 725.22,
+    "e": 728.46,
+    "kept": 725.18
+   },
+   {
+    "word": " أصعبهم",
+    "s": 952.2,
+    "e": 954.22,
+    "kept": 951.92
+   },
+   {
+    "word": " البغيهم",
+    "s": 954.22,
+    "e": 955.84,
+    "kept": 954.2
+   },
+   {
+    "word": " ينتصرون",
+    "s": 955.84,
+    "e": 959.54,
+    "kept": 955.8
+   },
+   {
+    "word": " سيئة",
+    "s": 963.44,
+    "e": 964.84,
+    "kept": 963.16
+   },
+   {
+    "word": " رحمة",
+    "s": 1195.45,
+    "e": 1196.73,
+    "kept": 1194.54
+   },
+   {
+    "word": " فلح",
+    "s": 1196.73,
+    "e": 1198.23,
+    "kept": 1196.72
+   },
+   {
+    "word": " بها",
+    "s": 1198.24,
+    "e": 1199.16,
+    "kept": 1198.23
+   },
+   {
+    "word": " وإن",
+    "s": 1200.61,
+    "e": 1202.01,
+    "kept": 1200.61
+   },
+   {
+    "word": " تصبهم",
+    "s": 1202.01,
+    "e": 1203.35,
+    "kept": 1202.01
+   },
+   {
+    "word": " سيئة",
+    "s": 1203.35,
+    "e": 1204.93,
+    "kept": 1203.33
+   },
+   {
+    "word": " بما",
+    "s": 1204.97,
+    "e": 1206.65,
+    "kept": 1204.93
+   },
+   {
+    "word": " قدمت",
+    "s": 1206.67,
+    "e": 1208.07,
+    "kept": 1206.65
+   }
+  ],
+  "seam_restored": [],
+  "read": "work/mainread_src/042001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
+ }
 }
