@@ -1,6 +1,6 @@
 SOURCE surah_080.mp3 bytes 4180053 declared 4180053 range-total 4180053 -> True | decoded 261.186 s vs 261.186 -> True | frames 10001 leftover 0 -> True
 READ work/mainread_src/080001.json | read mode not stated in spans
-COUNT 080 files 128 42, 64 42, in the table 42, reference 42 ayahs -> pass
+COUNT 080 files 128 43, 64 43, in the table 42, reference 42 ayahs, basmala 000 present -> pass
 SEAM 080001|080002 delta 0 samples
 SEAM 080002|080003 delta 0 samples
 SEAM 080003|080004 delta 0 samples
@@ -78,14 +78,14 @@ CLOSURE 080032 tail silence 0.349 s, last-200ms rms 0.00000 -> pass
 CLOSURE 080033 tail silence 0.384 s, last-200ms rms 0.00000 -> pass
 CLOSURE 080034 tail silence 0.312 s, last-200ms rms 0.00000 -> pass
 CLOSURE 080035 tail silence 0.267 s, last-200ms rms 0.00026 -> pass
-CLOSURE 080036 tail silence 0.000 s, last-200ms rms 0.32384 -> FAIL
+CLOSURE 080036 tail silence 0.351 s, last-200ms rms 0.00000 -> pass
 CLOSURE 080037 tail silence 0.402 s, last-200ms rms 0.00000 -> pass
 CLOSURE 080038 tail silence 0.342 s, last-200ms rms 0.00000 -> pass
 CLOSURE 080039 tail silence 0.424 s, last-200ms rms 0.00000 -> pass
 CLOSURE 080040 tail silence 0.465 s, last-200ms rms 0.00000 -> pass
 CLOSURE 080041 tail silence 0.367 s, last-200ms rms 0.00000 -> pass
 CLOSURE 080042 tail silence 0.591 s, last-200ms rms 0.00000 -> pass
-EDITIONS 080001 128 642 frames (739584 samples, header 16.7140 s) 64 642 frames (739584 samples, header 16.7140 s) leftover 0/0 -> pass
+EDITIONS 080001 128 152 frames (175104 samples, header 3.9060 s) 64 152 frames (175104 samples, header 3.9060 s) leftover 0/0 -> pass
 EDITIONS 080002 128 214 frames (246528 samples, header 5.5160 s) 64 214 frames (246528 samples, header 5.5160 s) leftover 0/0 -> pass
 EDITIONS 080003 128 244 frames (281088 samples, header 6.3160 s) 64 244 frames (281088 samples, header 6.3160 s) leftover 0/0 -> pass
 EDITIONS 080004 128 254 frames (292608 samples, header 6.5820 s) 64 254 frames (292608 samples, header 6.5820 s) leftover 0/0 -> pass
@@ -120,12 +120,12 @@ EDITIONS 080032 128 216 frames (248832 samples, header 5.5850 s) 64 216 frames (
 EDITIONS 080033 128 295 frames (339840 samples, header 7.6440 s) 64 295 frames (339840 samples, header 7.6440 s) leftover 0/0 -> pass
 EDITIONS 080034 128 225 frames (259200 samples, header 5.8190 s) 64 225 frames (259200 samples, header 5.8190 s) leftover 0/0 -> pass
 EDITIONS 080035 128 188 frames (216576 samples, header 4.8430 s) 64 188 frames (216576 samples, header 4.8430 s) leftover 0/0 -> pass
-EDITIONS 080036 128 141 frames (162432 samples, header 3.6200 s) 64 141 frames (162432 samples, header 3.6200 s) leftover 0/0 -> pass
-EDITIONS 080037 128 444 frames (511488 samples, header 11.5340 s) 64 444 frames (511488 samples, header 11.5340 s) leftover 0/0 -> pass
+EDITIONS 080036 128 189 frames (217728 samples, header 4.8800 s) 64 189 frames (217728 samples, header 4.8800 s) leftover 0/0 -> pass
+EDITIONS 080037 128 396 frames (456192 samples, header 10.2740 s) 64 396 frames (456192 samples, header 10.2740 s) leftover 0/0 -> pass
 EDITIONS 080038 128 242 frames (278784 samples, header 6.2600 s) 64 242 frames (278784 samples, header 6.2600 s) leftover 0/0 -> pass
 EDITIONS 080039 128 197 frames (226944 samples, header 5.0760 s) 64 197 frames (226944 samples, header 5.0760 s) leftover 0/0 -> pass
 EDITIONS 080040 128 294 frames (338688 samples, header 7.6110 s) 64 294 frames (338688 samples, header 7.6110 s) leftover 0/0 -> pass
 EDITIONS 080041 128 145 frames (167040 samples, header 3.7230 s) 64 145 frames (167040 samples, header 3.7230 s) leftover 0/0 -> pass
 EDITIONS 080042 128 276 frames (317952 samples, header 7.1380 s) 64 276 frames (317952 samples, header 7.1380 s) leftover 0/0 -> pass
 COVER-UNVERIFIED no coverage fact in bounds_080.json (package predates the check)
-GATE FAIL [30]
+GATE PASS 0
