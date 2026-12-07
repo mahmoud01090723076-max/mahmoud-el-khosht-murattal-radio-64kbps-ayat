@@ -1,0 +1,29 @@
+SOURCE surah_099.mp3 bytes 1312435 declared 1312435 range-total 1312435 -> True | decoded 81.957 s vs 81.957 -> True | frames 3140 leftover 0 -> True
+READ read not named | read mode not stated in spans
+COUNT 099 files 128 8, 64 8, in the table 8, reference 8 ayahs -> pass
+SEAM 099001|099002 delta 0 samples
+SEAM 099002|099003 delta 0 samples
+SEAM 099003|099004 delta 0 samples
+SEAM 099004|099005 delta 0 samples
+SEAM 099005|099006 delta 0 samples
+SEAM 099006|099007 delta -25 samples
+SEAM 099007|099008 delta 0 samples
+SEAM worst |delta| 25 samples (tolerance 220)
+CLOSURE 099001 tail silence 0.398 s, last-200ms rms 0.00000 -> pass
+CLOSURE 099002 tail silence 0.380 s, last-200ms rms 0.00000 -> pass
+CLOSURE 099003 tail silence 0.388 s, last-200ms rms 0.00000 -> pass
+CLOSURE 099004 tail silence 0.380 s, last-200ms rms 0.00000 -> pass
+CLOSURE 099005 tail silence 0.411 s, last-200ms rms 0.00000 -> pass
+CLOSURE 099006 tail silence 0.807 s, last-200ms rms 0.00000 -> pass
+CLOSURE 099007 tail silence 0.477 s, last-200ms rms 0.00000 -> pass
+CLOSURE 099008 tail silence 2.764 s, last-200ms rms 0.00000 -> pass
+EDITIONS 099001 128 797 frames (918144 samples, header 20.7570 s) 64 797 frames (918144 samples, header 20.7570 s) leftover 0/0 -> pass
+EDITIONS 099002 128 198 frames (228096 samples, header 5.1170 s) 64 198 frames (228096 samples, header 5.1170 s) leftover 0/0 -> pass
+EDITIONS 099003 128 208 frames (239616 samples, header 5.3780 s) 64 208 frames (239616 samples, header 5.3780 s) leftover 0/0 -> pass
+EDITIONS 099004 128 237 frames (273024 samples, header 6.1310 s) 64 237 frames (273024 samples, header 6.1310 s) leftover 0/0 -> pass
+EDITIONS 099005 128 208 frames (239616 samples, header 5.3780 s) 64 208 frames (239616 samples, header 5.3780 s) leftover 0/0 -> pass
+EDITIONS 099006 128 399 frames (459648 samples, header 10.3456 s) 64 399 frames (459648 samples, header 10.3456 s) leftover 0/0 -> pass
+EDITIONS 099007 128 342 frames (393984 samples, header 8.8730 s) 64 342 frames (393984 samples, header 8.8730 s) leftover 0/0 -> pass
+EDITIONS 099008 128 663 frames (763776 samples, header 17.2460 s) 64 663 frames (763776 samples, header 17.2460 s) leftover 0/0 -> pass
+COVER-UNVERIFIED no coverage fact in bounds_099.json (package predates the check)
+GATE PASS 0
