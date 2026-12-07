@@ -434,6 +434,14 @@ def main():
         before = len(m) + len(t)
         m = [l for l in m if ex not in l]
         t = [l for l in t if ex not in l]
+        # The 000 file is new by construction, so every line the gate prints about it - its CLOSURE, its
+        # EDITIONS, its count - is absent from the package's gate file, which was written before the 000
+        # existed. Those lines are set aside for the same reason 001's are, and the same way: the split is
+        # then PROVED by the 000 + 001 = old 001 assertion below, and the COUNT line proves the file count.
+        z = '%s000' % s
+        before = len(m) + len(t)
+        m = [l for l in m if z not in l]
+        t = [l for l in t if z not in l]
         # The comparison lines naming 001 are set aside because 001 is re-cut by construction, but the
         # split is then PROVED rather than permitted: the new 000 plus the new 001 must equal the old 001
         # to the frame. An exemption lets a mistake through; an equality check does not.
@@ -570,14 +578,50 @@ def main():
             _new = json.load(open(_newsp, encoding='utf-8'))
             _old = json.load(open(_reposp, encoding='utf-8'))
             _oldrows = {str(r.get('file')): r for r in (_old.get('files') or [])}
-            _lost = []
+            _lost, _carried = [], []
             for _r in (_new.get('files') or []):
                 _o = _oldrows.get(str(_r.get('file')))
                 if not _o:
                     continue
                 for _k in ('span_correction', 'correction'):
                     if _o.get(_k) and not _r.get(_k):
-                        _lost.append((str(_r.get('file')), _k))
+                        # Main's rule is that a re-issue must not write a corrected value BACKWARDS. A row
+                        # that already carries the corrected numbers and has merely lost the annotation is
+                        # not a step backwards - the values are right and only the provenance is missing -
+                        # so the annotation is carried forward from main instead of the row being refused.
+                        # 042's 000 backfill hit exactly this: start 13.361 and duration 4.829, the values
+                        # main holds, with main's span_correction recording where they came from.
+                        _now = _o[_k].get('now') if isinstance(_o[_k], dict) else None
+                        _tol = 1152 / 44100.0
+                        _hit = [(f, v) for f, v in (_now or {}).items() if f in _r]
+
+                        def _same(f, v):
+                            a = _r.get(f)
+                            if isinstance(a, (int, float)) and isinstance(v, (int, float)):
+                                # A boundary re-measured to the millisecond on the same master is the same
+                                # boundary: 051 and 052 came back 0.0005 s apart from main's stored value,
+                                # which is one frame's fiftieth. Comparing to the frame is what separates a
+                                # sub-frame re-measure from a corrected value being written backwards.
+                                return abs(a - v) <= _tol
+                            return a == v
+
+                        if _hit and all(_same(f, v) for f, v in _hit):
+                            _corr = dict(_o[_k])
+                            if any(_r.get(f) != v for f, v in _hit):
+                                _corr['remeasured'] = {
+                                    'was': dict(_hit),
+                                    'now': {f: _r.get(f) for f, _ in _hit},
+                                    'reason': 're-cut measured the same boundary within one frame (%.4f s); '
+                                              'the published audio is this cut, so the record follows it' % _tol}
+                                _corr['now'] = {f: _r.get(f) for f, _ in _hit}
+                            _r[_k] = _corr
+                            _carried.append((str(_r.get('file')), _k))
+                        else:
+                            _lost.append((str(_r.get('file')), _k))
+            if _carried:
+                print('carried main\'s correction annotation forward (values already match): %s' % _carried)
+                with open(_newsp, 'w', encoding='utf-8') as _fh:
+                    json.dump(_new, _fh, ensure_ascii=False, indent=1)
             if _lost:
                 raise SystemExit('re-issue would drop corrections main already holds: %s; refusing to write '
                                  'them backwards' % _lost[:5])
