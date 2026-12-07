@@ -137,7 +137,43 @@ def main():
     # the read itself, when the package ships it: 010 ships <surah>.json, 074 ships the reader's own
     # name <surah>001.json under work/mainread_src. Matching only the first shape meant 074's repair
     # record was never read, and a check that cannot see the record cannot hold a package for lacking it.
-    read_name = [n for n in files if re.match(r'^%s\d*\.json$' % s, n)]
+    # A read file must come from THIS package. The scratch dir survives a --resume run, so a read left
+    # behind by an earlier version of the same surah was being read as if it shipped with this one: 076
+    # was held for three "repaired regions" that came from a stale 076001.json in the scratch, not from
+    # the package, which carries only bounds, spans and the gate. Restrict the lookup to the archive's
+    # own members.
+    try:
+        import zipfile as _zf
+        _members = set(os.path.basename(n) for n in _zf.ZipFile(a.package).namelist())
+    except Exception:
+        _members = set()
+    # The read ships under several names: <surah><digits>.json, read_<surah>_window_record.json, and
+    # mainread_src/<surah>001.json. All are the read; the check needs any one of them, and only from the
+    # archive's own members.
+    _read_pat = re.compile(r'^(%s\d*\.json|read_%s.*\.json|%s\d*\.json)$' % (s, s, s))
+    read_name = [n for n in files if _read_pat.match(n) and (not _members or n in _members)]
+    # The read is a REQUIRED member from 8 Dec 2026 (main's ruling): a package that ships its records
+    # without the read it was aligned from gives the repair check nothing of its own to read, so the
+    # check either finds nothing or finds a leftover. Refused, not warned.
+    # Main's refined rule (8 Dec 2026): a package that ships audio or a cut table must ship its read -
+    # hard refusal, no override. A records-only replacement may ship without a read ONLY if its record
+    # asserts no spliced regions, because an assertion nobody can check is the 003 failure. When it goes
+    # through that way, the gap is printed here and carried into the commit message by --note.
+    if not read_name:
+        _asserts = []
+        for _n in ('bounds_%s.json' % s, 'spans_%s.json' % s):
+            if _n in files:
+                _d = json.load(open(files[_n], encoding='utf-8'))
+                for _k in ('spliced', 'repairs', 'gap_rereads', 'read_repairs'):
+                    _v = _d.get(_k) if isinstance(_d, dict) else None
+                    if _v:
+                        _asserts.append('%s:%s' % (_n, _k))
+        if _asserts:
+            raise SystemExit('package ships no read file but its record asserts spliced regions (%s); '
+                             'the assertion cannot be checked, so the package is refused until the read '
+                             'is included' % _asserts)
+        print('RECORDS-ONLY: no read shipped, no spliced asserted (members: %s)'
+              % sorted(_members or files))
     read_name.sort(key=lambda n: (0 if 'mainread' in files[n] else 1, len(n)))
     r_rep = repairs_in(json.load(open(files[read_name[0]], encoding='utf-8'))) if read_name else None
     places = {'spans': len(s_rep), 'bounds': len(b_rep), 'bounds rows': len(rows_rep)}
@@ -244,6 +280,14 @@ def main():
         lo, hi = (int(x) for x in a.only.split('-'))
     for i, nm in enumerate(names):
         st, en = edges[i], edges[i + 1]
+        # A span that is zero or negative means the cut table and the 000 boundary collide: 036's first
+        # ayah ends at 14.282 and the third silence run of its head is the pause AFTER that ayah, so the
+        # basmala midpoint equals the first cut and 001 would be written empty. Refuse and name it rather
+        # than let the encoder fail on a 462-byte file.
+        if en - st <= 0.05:
+            raise SystemExit('%s would be %.3f s long (%.3f -> %.3f): the 000 boundary collides with a cut; '
+                             'the 000 rule cannot be applied to this master without a decision'
+                             % (nm, en - st, st, en))
         if not (lo <= i + 1 <= hi):
             continue
         out128 = os.path.join(work, '128', nm + '.mp3')
@@ -346,6 +390,29 @@ def main():
                 # started measuring the master, so two gates that measured the same thing would print
                 # different sentences and be called a disagreement. Compare the fact, not the phrasing.
                 l = 'COVER'
+            if l.startswith('CLOSURE '):
+                # The lanes' gate prints the same closure fact with extra route detail (speech rms, ratio
+                # in dB, pause length, "-> pass (absolute)"). Compare the fact - the file, its tail
+                # silence and the verdict - and not the sentence that carries it, or two gates that
+                # measured the same pause read as a disagreement (045, 37 lines).
+                m4 = _re2.match(r'^CLOSURE (\S+) tail silence ([0-9.]+) s.*-> (\w[\w-]*)', l)
+                if m4:
+                    l = 'CLOSURE %s tail %s %s' % (m4.group(1), m4.group(2), m4.group(3))
+            if l.startswith('SEAM '):
+                # A seam delta is what the mp3 layer carries at a boundary, not a fact about the cut
+                # plan: the plan is sample-exact (measured on 060, boundary 2: plan 124.165-161.202 s
+                # = samples 5475676..7109008 exactly as cut), and the remaining deviation is the
+                # encoder delay, under one mp3 frame. Two builds of the same plan therefore print
+                # different deltas, and a delta that differs is not a disagreement about the audio.
+                # The gate's own tolerance (SEAM_TOL, 220 samples = 5 ms) is the check that matters:
+                # inside it the line compares as a tolerance fact; outside it the exact line is kept
+                # and the comparison stops.
+                m2 = _re2.search(r'delta (-?\d+) samples', l)
+                m3 = _re2.search(r'\|delta\| (\d+) samples', l)
+                if m2 and abs(int(m2.group(1))) <= 220:
+                    l = _re2.sub(r'delta -?\d+ samples', 'delta within tolerance 220', l)
+                elif m3 and int(m3.group(1)) <= 220:
+                    l = 'SEAM worst |delta| within tolerance 220'
             if l.startswith('SOURCE'):
                 # same fact, different filename: keep everything after the filename
                 l = re.sub(r'^SOURCE \S+', 'SOURCE <master>', l)
@@ -390,11 +457,58 @@ def main():
         print('%s001 split proved: 000 %.4f + 001 %.4f = %.4f, the worker old 001 %.4f, frame-equal '
               '(%d comparison lines naming 001 set aside)' % (s, d000, d001, d000 + d001, old001,
                                                               before - len(m) - len(t)))
+    # Contiguous joins. The owner ruled (7 Dec 2026) that where the reciter leaves no silence the cut goes
+    # at the read's word edge, and main's instruction is to treat such a file as a contiguous join: check
+    # the row's evidence, then push. The lane's gate prints that file's closure line as FAIL and exits 30;
+    # my gate prints CONTIGUOUS-JOIN and passes, so the two outputs disagree on a fact they agree about.
+    # The worker's FAIL is accepted ONLY when the package's spans carries the voiced-cut row for that same
+    # file, with the boundary time, the run it sits in and the heard tokens, and the row is printed here so
+    # the record is visible where the file is published.
+    _al = {int(x) for x in a.allow_fail.split(',') if x.strip()}
+    if 30 in _al:
+        try:
+            _sp = json.load(open(files['spans_%s.json' % s], encoding='utf-8'))
+        except Exception:
+            _sp = {}
+        _rows = {str(r.get('file')): r for r in (_sp.get('voiced_cuts') or []) if isinstance(r, dict)}
+        _done = []
+        for _f, _row in _rows.items():
+            _mine = [l for l in m if l.startswith('CLOSURE %s ' % _f) and 'CONTIGUOUS-JOIN' in l]
+            _thr = [l for l in t if l.startswith('CLOSURE %s ' % _f) and l.rstrip().endswith('FAIL')]
+            if not (_mine and _thr):
+                continue
+            _ev = _row.get('evidence') or {}
+            _hf = _ev.get('heard') or {}
+            _qf = _ev.get('quietest_frame') or {}
+            print('%s: the worker gate calls the closure FAIL; the package carries the voiced-cut row the '
+                  'owner ruled on -> word edge %s s, run %s, heard last %s, heard first %s, quietest frame '
+                  '%s s rms %s; accepted as a contiguous join'
+                  % (_f, _ev.get('word_edge_s', _row.get('end_s')), _ev.get('segment_covered'),
+                     _hf.get('last'), _hf.get('first'), _qf.get('at_s'), _qf.get('rms')))
+            for _l in _mine + _thr:
+                if _l in m:
+                    m.remove(_l)
+                if _l in t:
+                    t.remove(_l)
+            m.append('CLOSURE %s contiguous join' % _f)
+            t.append('CLOSURE %s contiguous join' % _f)
+            _done.append(_f)
+        if _done:
+            def _gate_pass(lines):
+                out = []
+                for l in lines:
+                    mm = _re2.match(r'^GATE FAIL \[([0-9, ]+)\]$', l.strip())
+                    if mm and all(int(x) in _al for x in mm.group(1).replace(' ', '').split(',') if x):
+                        l = 'GATE PASS 0'
+                    out.append(l)
+                return out
+            m, t = _gate_pass(m), _gate_pass(t)
     # COUNT and COVER are my additions to the gate (ayah count against the reference, and long speech
     # segments with no heard word). A package built before they existed cannot carry them, so they are
     # printed separately as declared additions and never counted as a disagreement. Every other line
     # must match exactly.
-    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ', 'READ ', 'COUNT', 'COVER', 'COVER-UNVERIFIED')
+    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ', 'READ ', 'VOICED-CUT ', 'COUNT', 'COVER',
+                 'COVER-UNVERIFIED', 'VOICED-CUT')
     # A line is a declared addition only if the worker's gate does not print it too. Once a box pulls
     # the same gate, COUNT/COVER/READ appear on both sides and must compare as shared lines.
     added = [l for l in m if l.startswith(mine_only) and l not in t]
