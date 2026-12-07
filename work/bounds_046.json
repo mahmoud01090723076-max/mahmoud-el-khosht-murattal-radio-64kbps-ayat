@@ -802,5 +802,178 @@
    "cut_s": 1048.142,
    "cut_kind": "silence"
   }
- ]
+ ],
+ "read_record": {
+  "spliced": [
+   {
+    "gap": [
+     136.392,
+     152.1
+    ],
+    "window": [
+     133.392,
+     155.1
+    ],
+    "words": 11,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     168.962,
+     172.761
+    ],
+    "window": [
+     162.861,
+     178.861
+    ],
+    "words": 3,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     243.938,
+     251.236
+    ],
+    "window": [
+     239.587,
+     255.587
+    ],
+    "words": 3,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     235.236,
+     242.507
+    ],
+    "window": [
+     230.871,
+     246.871
+    ],
+    "words": 5,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     484.918,
+     492.232
+    ],
+    "window": [
+     480.575,
+     496.575
+    ],
+    "words": 7,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     476.232,
+     483.504
+    ],
+    "window": [
+     471.868,
+     487.868
+    ],
+    "words": 5,
+    "beam": 1,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     720.573,
+     728.006
+    ],
+    "window": [
+     716.29,
+     732.29
+    ],
+    "words": 6,
+    "beam": 1,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     173.933,
+     180.52
+    ],
+    "window": [
+     169.226,
+     185.226
+    ],
+    "words": 7,
+    "audio": "src/046.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     440.276,
+     449.26
+    ],
+    "window": [
+     436.768,
+     452.768
+    ],
+    "words": 7,
+    "audio": "src/046.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     673.118,
+     682.49
+    ],
+    "window": [
+     669.804,
+     685.804
+    ],
+    "words": 9,
+    "audio": "src/046.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     799.15,
+     801.442
+    ],
+    "window": [
+     792.296,
+     808.296
+    ],
+    "words": 1,
+    "audio": "src/046.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   }
+  ],
+  "restored": [
+   {
+    "word": " ونتجاوز",
+    "s": 449.26,
+    "e": 450.66,
+    "why": "deleted at the edge of the successful repair pass on 440.276-449.260 (started exactly at the hole end); restored from the pre-repair read"
+   },
+   {
+    "word": " شيئا",
+    "s": 180.61,
+    "e": 182.45,
+    "why": "real dropped word inside a 1.81 s gap at the 1.0 s floor; recovered at beam 1 from a 16 s window"
+   }
+  ],
+  "seam_stripped": [],
+  "seam_restored": [],
+  "read": "work/mainread_src/046001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
+ }
 }

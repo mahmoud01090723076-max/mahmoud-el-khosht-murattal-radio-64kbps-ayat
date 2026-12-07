@@ -1,6 +1,7 @@
 SOURCE surah_046.mp3 bytes 16929898 declared 16929898 range-total 16929898 -> True | decoded 1058.056 s vs 1058.056 -> True | frames 40506 leftover 0 -> True
 READ read not named | read mode not stated in spans
-COUNT 046 files 128 36, 64 36, in the table 35, reference 35 ayahs, basmala 000 present -> pass
+COUNT 046 files 128 36, 64 36, in the table 36, reference 35 ayahs, basmala 000 present -> pass
+SEAM 046000|046001 delta 0 samples
 SEAM 046001|046002 delta 0 samples
 SEAM 046002|046003 delta 0 samples
 SEAM 046003|046004 delta 0 samples
@@ -36,6 +37,7 @@ SEAM 046032|046033 delta 0 samples
 SEAM 046033|046034 delta 0 samples
 SEAM 046034|046035 delta 0 samples
 SEAM worst |delta| 3 samples (tolerance 220)
+CLOSURE 046000 tail silence 0.387 s, last-200ms rms 0.00000 -> pass
 CLOSURE 046001 tail silence 0.457 s, last-200ms rms 0.00000 -> pass
 CLOSURE 046002 tail silence 0.462 s, last-200ms rms 0.00000 -> pass
 CLOSURE 046003 tail silence 1.203 s, last-200ms rms 0.00000 -> pass
@@ -72,6 +74,7 @@ CLOSURE 046033 tail silence 0.554 s, last-200ms rms 0.00000 -> pass
 CLOSURE 046034 tail silence 0.991 s, last-200ms rms 0.00000 -> pass
 CLOSURE 046035 tail silence 0.593 s, last-200ms rms 0.00000 -> pass
 VOICED-CUT 046008 cut 201.683 s; no qualifying silence run within 2.0 s (nearest 0.604 s away) -> pass
+EDITIONS 046000 128 532 frames (612864 samples, header 13.8240 s) 64 532 frames (612864 samples, header 13.8240 s) leftover 0/0 -> pass
 EDITIONS 046001 128 122 frames (140544 samples, header 3.1280 s) 64 122 frames (140544 samples, header 3.1280 s) leftover 0/0 -> pass
 EDITIONS 046002 128 341 frames (392832 samples, header 8.8380 s) 64 341 frames (392832 samples, header 8.8380 s) leftover 0/0 -> pass
 EDITIONS 046003 128 1001 frames (1153152 samples, header 26.0900 s) 64 1001 frames (1153152 samples, header 26.0900 s) leftover 0/0 -> pass

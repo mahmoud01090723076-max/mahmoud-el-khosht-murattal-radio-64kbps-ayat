@@ -1,5 +1,5 @@
 {
- "surahs": "046 (35 files)",
+ "surahs": "046 (35 files: 34 ayah files plus 000)",
  "editions": "128 kbps and 64 kbps; the 64 kbps edition is a re-encode of the 128 kbps files, not an independent cut. Timings measured separately in each edition and identical to the sample in 35 of 35 files",
  "method": "Transcription-first, the published method: whole-source read with the tree instrument, heard words aligned to the Uthmani text, each word assigned to the speech segment it overlaps most, and the boundary after ayah n placed at the midpoint of the silence run between the segment carrying ayah n's last word and the segment carrying ayah n+1's first word. The last ayah ends at the first silence run after the segment that carries its last word, because the closing formula is not in the Uthmani text. All source silence is kept, head and between ayahs; nothing is trimmed, faded or removed; the only operation is the cut. WHAT THIS PROVES: each file is the same stretch of the same master, located to one sample at 16 kHz by cross-correlation, the seams close to zero samples, and every file ends in measured silence. WHAT THIS DOES NOT PROVE: that every word inside a file is right; that needs a full word-level read of each delivered file, which this pass does not carry.",
  "masters": {
@@ -89,21 +89,65 @@
  ],
  "files": [
   {
-   "file": "046001",
+   "file": "046000",
    "master": "046.mp3",
    "start_s": 0.0,
+   "end_s": 13.824,
+   "dur_s": 13.824,
+   "plan_span": 609638,
+   "samples_44100": 609638,
+   "delta_samples": 0,
+   "cc_128k": null,
+   "cc_64k": null,
+   "editions_identical": true,
+   "reference_first_word": "أعوذ",
+   "reference_last_word": "الرحيم",
+   "note": "basmala file: head through the midpoint of the third silence run of the head (thr 0.003, min 0.30 s)",
+   "bytes": 222398,
+   "sha1_12": "922f352811cd",
+   "assertion": {
+    "128": true,
+    "64": true
+   },
+   "dur_check": {
+    "128": {
+     "000": 13.824,
+     "001": 3.128,
+     "old001": 16.952
+    },
+    "64": {
+     "000": 13.824,
+     "001": 3.128,
+     "old001": 16.952
+    }
+   },
+   "frames": {
+    "128": [
+     531,
+     121
+    ],
+    "64": [
+     531,
+     121
+    ]
+   }
+  },
+  {
+   "file": "046001",
+   "master": "046.mp3",
+   "start_s": 13.824,
    "end_s": 16.952,
-   "dur_s": 16.952,
-   "plan_span": 747583,
-   "samples_44100": 747583,
+   "dur_s": 3.128,
+   "plan_span": 137945,
+   "samples_44100": 137945,
    "delta_samples": 0,
    "cc_128k": 0.9999,
    "cc_64k": 0.996,
    "editions_identical": true,
    "peak_ratio_128k": 9.09,
    "search_128k": "full-master chunked",
-   "sha1_12": "2d7c14a250a7",
-   "bytes": 272135,
+   "sha1_12": "0c956f74558f",
+   "bytes": 51035,
    "reference_first_word": "بسم",
    "reference_last_word": "حم",
    "first_heard_token": "أعوذ",
@@ -155,7 +199,8 @@
     "sha1_12": "d717e2ccd3d3"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "note": "re-cut at the basmala end by backfill_000: was 0.000-16.952 (16.952 s), now 13.8240-16.952 (3.1280 s)"
   },
   {
    "file": "046002",
@@ -2885,5 +2930,226 @@
     "opens_on_own_first_word": true
    }
   ]
+ },
+ "basmala_000": {
+  "rule": "000 is the head through the midpoint of the pause after the basmala, that pause being the third silence run of the head at threshold 0.003 and minimum 0.30 s; 001 is re-cut from that instant to its published end",
+  "split_s": 13.824,
+  "head_runs": [
+   [
+    0.0,
+    1.88
+   ],
+   [
+    7.638,
+    8.397
+   ],
+   [
+    13.438,
+    14.21
+   ],
+   [
+    16.531,
+    17.373
+   ]
+  ],
+  "assertion": {
+   "128": true,
+   "64": true
+  },
+  "dur": {
+   "128": {
+    "000": 13.824,
+    "001": 3.128,
+    "old001": 16.952
+   },
+   "64": {
+    "000": 13.824,
+    "001": 3.128,
+    "old001": 16.952
+   }
+  },
+  "frames": {
+   "128": [
+    531,
+    121
+   ],
+   "64": [
+    531,
+    121
+   ]
+  }
+ },
+ "read_record": {
+  "spliced": [
+   {
+    "gap": [
+     136.392,
+     152.1
+    ],
+    "window": [
+     133.392,
+     155.1
+    ],
+    "words": 11,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     168.962,
+     172.761
+    ],
+    "window": [
+     162.861,
+     178.861
+    ],
+    "words": 3,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     243.938,
+     251.236
+    ],
+    "window": [
+     239.587,
+     255.587
+    ],
+    "words": 3,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     235.236,
+     242.507
+    ],
+    "window": [
+     230.871,
+     246.871
+    ],
+    "words": 5,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     484.918,
+     492.232
+    ],
+    "window": [
+     480.575,
+     496.575
+    ],
+    "words": 7,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     476.232,
+     483.504
+    ],
+    "window": [
+     471.868,
+     487.868
+    ],
+    "words": 5,
+    "beam": 1,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     720.573,
+     728.006
+    ],
+    "window": [
+     716.29,
+     732.29
+    ],
+    "words": 6,
+    "beam": 1,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     173.933,
+     180.52
+    ],
+    "window": [
+     169.226,
+     185.226
+    ],
+    "words": 7,
+    "audio": "src/046.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     440.276,
+     449.26
+    ],
+    "window": [
+     436.768,
+     452.768
+    ],
+    "words": 7,
+    "audio": "src/046.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     673.118,
+     682.49
+    ],
+    "window": [
+     669.804,
+     685.804
+    ],
+    "words": 9,
+    "audio": "src/046.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     799.15,
+     801.442
+    ],
+    "window": [
+     792.296,
+     808.296
+    ],
+    "words": 1,
+    "audio": "src/046.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   }
+  ],
+  "restored": [
+   {
+    "word": " ونتجاوز",
+    "s": 449.26,
+    "e": 450.66,
+    "why": "deleted at the edge of the successful repair pass on 440.276-449.260 (started exactly at the hole end); restored from the pre-repair read"
+   },
+   {
+    "word": " شيئا",
+    "s": 180.61,
+    "e": 182.45,
+    "why": "real dropped word inside a 1.81 s gap at the 1.0 s floor; recovered at beam 1 from a 16 s window"
+   }
+  ],
+  "seam_stripped": [],
+  "seam_restored": [],
+  "read": "work/mainread_src/046001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
  }
 }
