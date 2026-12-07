@@ -1,0 +1,174 @@
+{
+ "surah": "109",
+ "ayahs": 6,
+ "audio_s": 63.485,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/109001.json",
+ "audio": "src/Surah-1193.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 10,
+  "segments": 10
+ },
+ "tokens": {
+  "expected": 35,
+  "heard": 38,
+  "paired": 35
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "109001",
+   "before_ayah": "109002",
+   "last_word": "ٱلْكَٰفِرُونَ",
+   "first_word": "لَآ",
+   "last_word_heard": "الكافرون",
+   "first_word_heard": "لا",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    19.602,
+    20.385
+   ],
+   "cut_s": 19.994,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "109002",
+   "before_ayah": "109003",
+   "last_word": "تَعْبُدُونَ",
+   "first_word": "وَلَآ",
+   "last_word_heard": "تعبدون",
+   "first_word_heard": "ولا",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    25.288,
+    26.11
+   ],
+   "cut_s": 25.699,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "109003",
+   "before_ayah": "109004",
+   "last_word": "أَعْبُدُ",
+   "first_word": "وَلَآ",
+   "last_word_heard": "أعبد",
+   "first_word_heard": "ولا",
+   "segments": [
+    4,
+    4
+   ],
+   "status": "cut",
+   "segment": [
+    26.11,
+    32.942
+   ],
+   "cut_kind": "voiced_word_edge",
+   "cut_s": 32.62,
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "أَعْبُدُ",
+     "first": "وَلَآ"
+    },
+    "heard": {
+     "last": [
+      "أعبد",
+      30.94,
+      32.62
+     ],
+     "first": [
+      "ولا",
+      32.62,
+      33.98
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 32.62,
+    "segment_covered": [
+     30.94,
+     33.98
+    ],
+    "quietest_frame": {
+     "at_s": 33.084,
+     "rms": 0.0,
+     "from_edge_ms": 464.0
+    }
+   }
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "109004",
+   "before_ayah": "109005",
+   "last_word": "عَبَدتُّمْ",
+   "first_word": "وَلَآ",
+   "last_word_heard": "عبدتم",
+   "first_word_heard": "ولا",
+   "segments": [
+    5,
+    6
+   ],
+   "status": "cut",
+   "run": [
+    39.375,
+    40.225
+   ],
+   "cut_s": 39.8,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "109005",
+   "before_ayah": "109006",
+   "last_word": "أَعْبُدُ",
+   "first_word": "لَكُمْ",
+   "last_word_heard": "أعبد",
+   "first_word_heard": "لكم",
+   "segments": [
+    6,
+    7
+   ],
+   "status": "cut",
+   "run": [
+    47.177,
+    47.891
+   ],
+   "cut_s": 47.534,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 6,
+   "after_ayah": "109006",
+   "before_ayah": null,
+   "last_word": "دِينِ",
+   "closing": true,
+   "last_word_heard": "صدق",
+   "segment": [
+    53.489,
+    58.017
+   ],
+   "status": "cut",
+   "run": [
+    58.017,
+    63.485
+   ],
+   "cut_s": 60.751,
+   "cut_kind": "silence"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+SOURCE surah_109.mp3 bytes 1016938 declared 1016938 range-total 1016938 -> True | decoded 63.485 s vs 63.485 -> True | frames 2433 leftover 0 -> True
+READ read not named | read mode not stated in spans
+COUNT 109 files 128 6, 64 6, in the table 6, reference 6 ayahs -> pass
+SEAM 109001|109002 delta 0 samples
+SEAM 109002|109003 delta 0 samples
+SEAM 109003|109004 delta 0 samples
+SEAM 109004|109005 delta 0 samples
+SEAM 109005|109006 delta 0 samples
+SEAM worst |delta| 0 samples (tolerance 220)
+CLOSURE 109001 tail silence 0.411 s, last-200ms rms 0.00000 -> pass
+CLOSURE 109002 tail silence 0.435 s, last-200ms rms 0.00000 -> pass
+CLOSURE 109003 tail silence 0.000 s, last-200ms rms 0.29259 -> FAIL
+CLOSURE 109004 tail silence 0.459 s, last-200ms rms 0.00000 -> pass
+CLOSURE 109005 tail silence 0.362 s, last-200ms rms 0.00000 -> pass
+CLOSURE 109006 tail silence 2.761 s, last-200ms rms 0.00000 -> pass
+EDITIONS 109001 128 768 frames (884736 samples, header 19.9940 s) 64 768 frames (884736 samples, header 19.9940 s) leftover 0/0 -> pass
+EDITIONS 109002 128 221 frames (254592 samples, header 5.7050 s) 64 221 frames (254592 samples, header 5.7050 s) leftover 0/0 -> pass
+EDITIONS 109003 128 267 frames (307584 samples, header 6.9210 s) 64 267 frames (307584 samples, header 6.9210 s) leftover 0/0 -> pass
+EDITIONS 109004 128 277 frames (319104 samples, header 7.1800 s) 64 277 frames (319104 samples, header 7.1800 s) leftover 0/0 -> pass
+EDITIONS 109005 128 299 frames (344448 samples, header 7.7340 s) 64 299 frames (344448 samples, header 7.7340 s) leftover 0/0 -> pass
+EDITIONS 109006 128 508 frames (585216 samples, header 13.2170 s) 64 508 frames (585216 samples, header 13.2170 s) leftover 0/0 -> pass
+COVER-UNVERIFIED no coverage fact in bounds_109.json (package predates the check)
+GATE FAIL [30]
