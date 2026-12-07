@@ -210,5 +210,18 @@
    "cut_s": 69.81,
    "cut_kind": "silence"
   }
- ]
+ ],
+ "coverage": {
+  "check": "strict interior-hole",
+  "script": "work/coverage_strict.py",
+  "rule": "every speech segment of 2.0 s or more (envelope, 1 ms frames, rms <= 0.003, run >= 0.30 s) must contain the MIDPOINT of a heard word; no tolerance, no near-miss allowance",
+  "min_seg_s": 2.0,
+  "tolerance_s": 0,
+  "segments_ge_2s": 11,
+  "holes": [],
+  "result": "0 holes in 11 segment(s) of 2.0 s or more",
+  "checked": "2026-12-07",
+  "falsified": "the check was shown to fail: removing every heard word whose midpoint falls inside the longest segment of 082 (40.560-49.349 s, 8.789 s) made it report exactly that segment as a hole; restoring the read returned 0. Script work/falsify_coverage.py, commit ab58eb5.",
+  "limit": "a token stretched over a pause hides a hole from this check, because the token covers the gap (094: one token 36.62-43.44 s for two utterances). The pairing count in tokens.paired vs tokens.expected is the first check for that class, and a token of 2.8 s or more holding a pause with speech on both sides gets a second decode."
+ }
 }
