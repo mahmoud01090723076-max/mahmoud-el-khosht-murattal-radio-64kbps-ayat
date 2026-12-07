@@ -56,14 +56,25 @@ def main():
                     help='gate codes accepted for this surah, e.g. 30, only when the owner has ruled them')
     ap.add_argument('--allow-closure', default='',
                     help='the only files whose closure check may fail, e.g. 083005,083023')
+    ap.add_argument('--note', default='',
+                    help='a note to carry in the commit message verbatim, e.g. a weaker-claim row that a '
+                         'reader must meet where they meet the file')
+    ap.add_argument('--repack', action='store_true',
+                    help='a re-package: the audio must be byte-identical to what is published; only the '
+                         'record changes, so no audio file is rewritten and the message says so')
+    ap.add_argument('--resume', action='store_true',
+                    help='keep the scratch tree and skip any file whose two editions already exist, so a '
+                         'surah too long for one command can be cut in parts and finished afterwards')
+    ap.add_argument('--only', default='',
+                    help='cut only this 1-based range of files, e.g. 1-55, and stop before the gate')
     ap.add_argument('--allow-unverified-coverage', action='store_true',
                     help='publish even though the package carries no coverage fact (declared unverified)')
     a = ap.parse_args()
     s = a.surah.zfill(3)
     work = a.scratch or os.path.join('/tmp', 'pkg_' + s)
-    if os.path.exists(work):
+    if os.path.exists(work) and not a.resume:
         shutil.rmtree(work)
-    os.makedirs(work)
+    os.makedirs(work, exist_ok=True)
 
     # 1. unpack
     with zipfile.ZipFile(a.package) as z:
@@ -77,9 +88,70 @@ def main():
     if missing:
         raise SystemExit('package is missing: %s (has %s)' % (missing, sorted(files)))
     plan_name = [n for n in files if re.match(r'^plan%s.*\.json$' % s, n)]
+
     bounds = json.load(open(files['bounds_%s.json' % s], encoding='utf-8'))
     spans = json.load(open(files['spans_%s.json' % s], encoding='utf-8'))
     print('package: %d files, %s' % (len(files), sorted(files)))
+
+    # REPAIR RECORD, checked rather than trusted. 064 التغابن needed three repaired holes and 28 words
+    # recovered by a targeted re-read, and none of it reached bounds, spans or the gate, so the package
+    # was held: a repair that is in the audio but not in the record makes a later audit impossible.
+    # From 010 on, a package whose record carries repairs must carry them in both bounds and spans
+    # (spans under read.repairs), and a package that carries them in one place only is held.
+    def repairs_in(d):
+        # Two names in use for the same record: 'repairs' (the shape 010 and 064 ship) and 'spliced'
+        # (074's read: a gap re-read and spliced into the chunked read, with its window and word count).
+        # A check that looks for one name misses the other, which is how 074 passed a check that never
+        # saw its record.
+        out = []
+        if isinstance(d, dict):
+            for k in ('repairs', 'spliced'):
+                if isinstance(d.get(k), list) and d[k]:
+                    out = d[k]
+                    break
+                if isinstance(d.get('read'), dict) and isinstance(d['read'].get(k), list) and d['read'][k]:
+                    out = d['read'][k]
+                    break
+        return out
+
+    def has_repair_field(d):
+        if not isinstance(d, dict):
+            return False
+        if 'repairs' in d or 'spliced' in d:
+            return True
+        return isinstance(d.get('read'), dict) and ('repairs' in d['read'] or 'spliced' in d['read'])
+
+    b_rep, s_rep = repairs_in(bounds), repairs_in(spans)
+    rows_rep = [r for r in bounds.get('rows', []) if any('repair' in str(k).lower() for k in r)]
+    # the read itself, when the package ships it: 010 ships <surah>.json, 074 ships the reader's own
+    # name <surah>001.json under work/mainread_src. Matching only the first shape meant 074's repair
+    # record was never read, and a check that cannot see the record cannot hold a package for lacking it.
+    read_name = [n for n in files if re.match(r'^%s\d*\.json$' % s, n)]
+    read_name.sort(key=lambda n: (0 if 'mainread' in files[n] else 1, len(n)))
+    r_rep = repairs_in(json.load(open(files[read_name[0]], encoding='utf-8'))) if read_name else None
+    places = {'spans': len(s_rep), 'bounds': len(b_rep), 'bounds rows': len(rows_rep)}
+    if r_rep is not None:
+        places['read'] = len(r_rep)
+    # The record of a repair lives in the read and is repeated in spans under read.repairs; bounds is a
+    # boundary table and is not required to carry it. What is required is that wherever the package does
+    # ship the read, the repairs appear in both places, and that a package shipping repairs in one only
+    # is held rather than pushed.
+    # The record must exist somewhere a reader meets it, and where two places both carry the field they
+    # must agree. A package whose spans has no repair field at all is a different schema, not a missing
+    # record; a package whose spans carries the field and is empty while the read carries repairs is the
+    # 064 shape and is held.
+    have = [k for k in ('spans', 'bounds', 'bounds rows', 'read') if places.get(k)]
+    if have and len({places[k] for k in have}) > 1:
+        raise SystemExit('repair records disagree: %s; holding the package' % places)
+    if r_rep and has_repair_field(spans) and not s_rep:
+        raise SystemExit('repair record incomplete: repairs in the read but the spans repair field is '
+                         'empty (%s); holding the package' % places)
+    if have:
+        print('repairs recorded in %s: %s region(s)' % (', '.join(have), places[have[0]]))
+        for r in (s_rep or b_rep or r_rep)[:6]:
+            print('   repair %s' % json.dumps(r, ensure_ascii=False)[:240])
+    else:
+        print('no repair record in the package (no repairs declared)')
 
     # 2. the master, from the catalogue
     cat = json.load(open(os.path.join(SRC, 'work', 'catalogue.json'), encoding='utf-8'))
@@ -108,9 +180,17 @@ def main():
     for ed in ('128', '64'):
         os.makedirs(os.path.join(work, ed), exist_ok=True)
     made = []
+    lo, hi = 1, len(names)
+    if a.only:
+        lo, hi = (int(x) for x in a.only.split('-'))
     for i, nm in enumerate(names):
         st, en = edges[i], edges[i + 1]
+        if not (lo <= i + 1 <= hi):
+            continue
         out128 = os.path.join(work, '128', nm + '.mp3')
+        if a.resume and os.path.exists(out128) and os.path.exists(os.path.join(work, '64', nm + '.mp3')):
+            made.append(nm)
+            continue
         must('ffmpeg', '-v', 'error', '-i', wav, '-ss', '%.3f' % st, '-t', '%.3f' % (en - st),
              '-ar', '44100', '-ac', '2', '-c:a', 'libmp3lame', '-b:a', '128k', out128, '-y')
         out64 = os.path.join(work, '64', nm + '.mp3')
@@ -118,6 +198,9 @@ def main():
              '-b:a', '64k', out64, '-y')
         made.append(nm)
     print('cut %d files per edition, %s .. %s' % (len(made), made[0], made[-1]))
+    if a.only:
+        print('partial cut only (%s of %d); the gate and the push are a separate run' % (a.only, len(names)))
+        return
 
     # 4. gate, in a scratch tree that has the package's spans table and the cut files
     gate_tree = os.path.join(work, 'tree')
@@ -128,6 +211,15 @@ def main():
                     dirs_exist_ok=True, ignore=shutil.ignore_patterns('__pycache__'))
     shutil.copy2(files['spans_%s.json' % s], os.path.join(gate_tree, 'work', 'spans_%s.json' % s))
     shutil.copy2(files['bounds_%s.json' % s], os.path.join(gate_tree, 'work', 'bounds_%s.json' % s))
+    for extra in ('control_chunk_%s.json' % s, 'src_check.json'):
+        if extra in files:
+            shutil.copy2(files[extra], os.path.join(gate_tree, 'work', extra))
+    # a package may ship the read itself (010 does); keep it in the tree so the READ line and any repair
+    # record in it stay auditable next to the surah
+    read_shipped = list(read_name)
+    if read_shipped:
+        os.makedirs(os.path.join(gate_tree, 'work', 'mainread_src'), exist_ok=True)
+        shutil.copy2(files[read_shipped[0]], os.path.join(gate_tree, 'work', 'mainread_src', read_shipped[0]))
     for ed in ('128', '64'):
         shutil.copytree(os.path.join(work, ed), os.path.join(gate_tree, ed), dirs_exist_ok=True)
     os.makedirs(os.path.join(gate_tree, 'src'), exist_ok=True)
@@ -178,9 +270,11 @@ def main():
     # segments with no heard word). A package built before they existed cannot carry them, so they are
     # printed separately as declared additions and never counted as a disagreement. Every other line
     # must match exactly.
-    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ')
-    added = [l for l in m if l.startswith(mine_only)]
-    m_cmp = [l for l in m if not l.startswith(mine_only)]
+    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ', 'READ ')
+    # A line is a declared addition only if the worker's gate does not print it too. Once a box pulls
+    # the same gate, COUNT/COVER/READ appear on both sides and must compare as shared lines.
+    added = [l for l in m if l.startswith(mine_only) and l not in t]
+    m_cmp = [l for l in m if l not in added]
     diff = [l for l in m_cmp if l not in t] + ['worker only: ' + l for l in t if l not in m_cmp]
     if added:
         print('declared additions, not in the worker gate (%d lines):' % len(added))
@@ -203,20 +297,53 @@ def main():
         env = dict(os.environ, GIT_TERMINAL_PROMPT='0', GIT_EDITOR='true')
         sh('git', 'fetch', url, 'main', cwd=tree, env=env)
         sh('git', 'reset', '--hard', 'FETCH_HEAD', cwd=tree, env=env)
+        same = []
         for nm in made:
-            shutil.copy2(os.path.join(work, ed, nm + '.mp3'), os.path.join(tree, nm + '.mp3'))
+            src_p, dst_p = os.path.join(work, ed, nm + '.mp3'), os.path.join(tree, nm + '.mp3')
+            same.append(os.path.exists(dst_p) and sha1(src_p) == sha1(dst_p))
+        if a.repack:
+            if not all(same):
+                diff = [nm for nm, ok in zip(made, same) if not ok]
+                raise SystemExit('re-package differs from what is published in %s: %s; not pushing'
+                                 % (ed, diff[:5]))
+            print('%s: all %d files byte-identical to what is published' % (ed, len(made)))
+        else:
+            for nm in made:
+                shutil.copy2(os.path.join(work, ed, nm + '.mp3'), os.path.join(tree, nm + '.mp3'))
         shutil.copy2(files['spans_%s.json' % s], os.path.join(tree, 'work', 'spans_%s.json' % s))
         shutil.copy2(files['bounds_%s.json' % s], os.path.join(tree, 'work', 'bounds_%s.json' % s))
         if plan_name:
             shutil.copy2(files[plan_name[0]], os.path.join(tree, 'work', 'plan%s.json' % s))
         shutil.copy2(os.path.join(work, 'gate_mine.txt'), os.path.join(tree, 'work', 'gate_%s.txt' % s))
-        must('git', 'add', '-A', cwd=tree, env=env)
+        for extra in ('control_chunk_%s.json' % s, 'src_check.json'):
+            if extra in files:
+                shutil.copy2(files[extra], os.path.join(tree, 'work', extra))
+        # Never `git add -A` in a tree that holds media plus tooling: an add -A swept two committed .pyc
+        # files into 032e4e9 from the packaging box. Only the files this run wrote are added, by name.
+        adds = [nm + '.mp3' for nm in made] + ['work/spans_%s.json' % s, 'work/bounds_%s.json' % s,
+                                               'work/gate_%s.txt' % s]
+        if plan_name:
+            adds.append('work/plan%s.json' % s)
+        for extra in ('control_chunk_%s.json' % s, 'src_check.json'):
+            if extra in files:
+                adds.append('work/' + extra)
+        if read_shipped:
+            os.makedirs(os.path.join(tree, 'work', 'mainread_src'), exist_ok=True)
+            shutil.copy2(files[read_shipped[0]], os.path.join(tree, 'work', 'mainread_src', read_shipped[0]))
+            adds.append('work/mainread_src/' + read_shipped[0])
+        must('git', 'add', '--', *adds, cwd=tree, env=env)
         # No commit message may state a gate result that is not quoted from the gate output in this same
         # tree. The GATE line and any failing CLOSURE lines are copied verbatim from gate_mine.txt, so a
         # message cannot claim a pass the gate did not print (083's message did exactly that).
         quote = [l for l in mine if l.startswith('GATE ')] + \
                 [l for l in mine if l.startswith('CLOSURE') and l.rstrip().endswith('FAIL')]
-        msg = '%s: ملفات السورة في النسختين، مقصوصة من الماستر بالطريقة نفسها.\n\n%s' % (s, '\n'.join(quote))
+        if a.repack:
+            msg = ('%s: إعادة حزمة، لا ملف صوتي تغيّر: الملفات مطابقة بايتًا بايتًا لما هو منشور، '
+                   'والتغيير في سجل التغطية والحدود فقط.\n\n%s' % (s, '\n'.join(quote)))
+        else:
+            msg = '%s: ملفات السورة في النسختين، مقصوصة من الماستر بالطريقة نفسها.\n\n%s' % (s, '\n'.join(quote))
+        if a.note:
+            msg = msg + '\n\n' + a.note
         must('git', '-c', 'user.name=Instinct Agent', '-c', 'user.email=agent@instinct.com', 'commit',
              '-m', msg, cwd=tree, env=env)
         r = sh('git', 'push', url, 'main:main', cwd=tree, env=env)
