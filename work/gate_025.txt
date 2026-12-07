@@ -124,7 +124,7 @@ CLOSURE 025043 tail silence 0.641 s, last-200ms rms 0.00000 -> pass
 CLOSURE 025044 tail silence 0.548 s, last-200ms rms 0.00000 -> pass
 CLOSURE 025045 tail silence 1.012 s, last-200ms rms 0.00000 -> pass
 CLOSURE 025046 tail silence 0.610 s, last-200ms rms 0.00000 -> pass
-CLOSURE 025047 tail silence 0.000 s, last-200ms rms 0.29471 -> CONTIGUOUS-JOIN (owner ruling, seam 0 samples), not a defect
+CLOSURE 025047 tail silence 0.684 s, last-200ms rms 0.00000 -> pass
 CLOSURE 025048 tail silence 0.667 s, last-200ms rms 0.00000 -> pass
 CLOSURE 025049 tail silence 0.543 s, last-200ms rms 0.00000 -> pass
 CLOSURE 025050 tail silence 0.656 s, last-200ms rms 0.00000 -> pass
@@ -155,6 +155,12 @@ CLOSURE 025074 tail silence 0.711 s, last-200ms rms 0.00000 -> pass
 CLOSURE 025075 tail silence 0.751 s, last-200ms rms 0.00000 -> pass
 CLOSURE 025076 tail silence 0.534 s, last-200ms rms 0.00000 -> pass
 CLOSURE 025077 tail silence 0.548 s, last-200ms rms 0.00000 -> pass
+VOICED-CUT 025008 cut 192.635 s; no qualifying silence run within 2.0 s (nearest 0.569 s away) -> pass
+VOICED-CUT 025038 cut 731.108 s; no qualifying silence run within 2.0 s (nearest 0.653 s away) -> pass
+VOICED-CUT 025042 cut 807.312 s; no qualifying silence run within 2.0 s (nearest 0.572 s away) -> pass
+VOICED-CUT 025047 cut 894.063 s; no qualifying silence run within 2.0 s (nearest 0.668 s away) -> pass
+VOICED-CUT 025062 cut 1164.200 s; no qualifying silence run within 2.0 s (nearest 0.679 s away) -> pass
+VOICED-CUT 025074 cut 1368.048 s; no qualifying silence run within 2.0 s (nearest 0.711 s away) -> pass
 EDITIONS 025001 128 438 frames (504576 samples, header 11.3880 s) 64 438 frames (504576 samples, header 11.3880 s) leftover 0/0 -> pass
 EDITIONS 025002 128 1077 frames (1240704 samples, header 28.0680 s) 64 1077 frames (1240704 samples, header 28.0680 s) leftover 0/0 -> pass
 EDITIONS 025003 128 1216 frames (1400832 samples, header 31.7030 s) 64 1216 frames (1400832 samples, header 31.7030 s) leftover 0/0 -> pass
@@ -201,8 +207,8 @@ EDITIONS 025043 128 494 frames (569088 samples, header 12.8480 s) 64 494 frames 
 EDITIONS 025044 128 744 frames (857088 samples, header 19.3770 s) 64 744 frames (857088 samples, header 19.3770 s) leftover 0/0 -> pass
 EDITIONS 025045 128 1081 frames (1245312 samples, header 28.1611 s) 64 1081 frames (1245312 samples, header 28.1611 s) leftover 0/0 -> pass
 EDITIONS 025046 128 384 frames (442368 samples, header 9.9700 s) 64 384 frames (442368 samples, header 9.9700 s) leftover 0/0 -> pass
-EDITIONS 025047 128 598 frames (688896 samples, header 15.5520 s) 64 598 frames (688896 samples, header 15.5520 s) leftover 0/0 -> pass
-EDITIONS 025048 128 877 frames (1010304 samples, header 22.8500 s) 64 877 frames (1010304 samples, header 22.8500 s) leftover 0/0 -> pass
+EDITIONS 025047 128 630 frames (725760 samples, header 16.3950 s) 64 630 frames (725760 samples, header 16.3950 s) leftover 0/0 -> pass
+EDITIONS 025048 128 845 frames (973440 samples, header 22.0070 s) 64 845 frames (973440 samples, header 22.0070 s) leftover 0/0 -> pass
 EDITIONS 025049 128 701 frames (807552 samples, header 18.2430 s) 64 701 frames (807552 samples, header 18.2430 s) leftover 0/0 -> pass
 EDITIONS 025050 128 588 frames (677376 samples, header 15.2970 s) 64 588 frames (677376 samples, header 15.2970 s) leftover 0/0 -> pass
 EDITIONS 025051 128 390 frames (449280 samples, header 10.1110 s) 64 390 frames (449280 samples, header 10.1110 s) leftover 0/0 -> pass

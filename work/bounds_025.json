@@ -14,7 +14,7 @@
  },
  "tokens": {
   "expected": 902,
-  "heard": 1027,
+  "heard": 978,
   "paired": 896
  },
  "rows": [
@@ -194,8 +194,8 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
-     "first": 0
+     "last": 1.0,
+     "first": 0.0
     },
     "word_edge_s": 191.94,
     "segment_covered": [
@@ -205,7 +205,7 @@
     "quietest_frame": {
      "at_s": 192.177,
      "rms": 2e-06,
-     "from_edge_ms": 237
+     "from_edge_ms": 237.0
     }
    },
    "transparent_seam": {
@@ -219,7 +219,7 @@
    "cut_kind": "silence",
    "cut_s": 192.635,
    "run": [
-    192.081,
+    192.08,
     193.189
    ],
    "placed_by": "ENVELOPE-PLACEMENT",
@@ -229,25 +229,18 @@
      188.96,
      191.94
     ],
-    "next_onset_s": 193.189,
-    "run": [
-     192.081,
-     193.189
-    ],
-    "garbled_token": [
+    "next_heard": [
      "أُعُذُر",
      193.2,
      194.6
     ],
-    "numeral_token": [
-     "5.",
-     191.94,
-     192.18
+    "run": [
+     192.08,
+     193.189,
+     1.109
     ],
-    "reference_between_anchors": [
-     "انظر"
-    ],
-    "why": "the read gives no token for the opening word; the reference has exactly one word between مسحورا and كيف, and the envelope fixes where it starts, so the cut is the midpoint of the pause between the anchor word end and the next voiced onset"
+    "expected_first": "ٱنظُرْ",
+    "why": "the read does not name the opening word here; the pause the envelope measures after the anchor word is the only silence between them, so the cut is its midpoint"
    }
   },
   {
@@ -866,8 +859,8 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
-     "first": 0
+     "last": 1.0,
+     "first": 0.0
     },
     "word_edge_s": 730.34,
     "segment_covered": [
@@ -876,10 +869,17 @@
     ],
     "quietest_frame": {
      "at_s": 730.567,
-     "rms": 0,
-     "from_edge_ms": 227
+     "rms": 0.0,
+     "from_edge_ms": 227.0
     }
    },
+   "cut_kind": "silence",
+   "cut_s": 731.108,
+   "run": [
+    730.484,
+    731.732
+   ],
+   "placed_by": "TRANSPARENT-SEAM",
    "transparent_seam": {
     "last": [
      "كثيرا",
@@ -913,14 +913,7 @@
      1.248,
      "threshold x1"
     ]
-   },
-   "cut_kind": "silence",
-   "cut_s": 731.108,
-   "run": [
-    730.484,
-    731.732
-   ],
-   "placed_by": "TRANSPARENT-SEAM"
+   }
   },
   {
    "boundary": 39,
@@ -1018,8 +1011,8 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
-     "first": 0
+     "last": 1.0,
+     "first": 0.0
     },
     "word_edge_s": 806.24,
     "segment_covered": [
@@ -1028,10 +1021,17 @@
     ],
     "quietest_frame": {
      "at_s": 806.884,
-     "rms": 0,
-     "from_edge_ms": 644
+     "rms": 0.0,
+     "from_edge_ms": 644.0
     }
    },
+   "cut_kind": "silence",
+   "cut_s": 807.312,
+   "run": [
+    806.776,
+    807.849
+   ],
+   "placed_by": "TRANSPARENT-SEAM",
    "transparent_seam": {
     "last": [
      "سبيلا",
@@ -1065,14 +1065,7 @@
      1.073,
      "threshold x1"
     ]
-   },
-   "cut_kind": "silence",
-   "cut_s": 807.312,
-   "run": [
-    806.776,
-    807.849
-   ],
-   "placed_by": "TRANSPARENT-SEAM"
+   }
   },
   {
    "boundary": 43,
@@ -1190,7 +1183,7 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
+     "last": 1.0,
      "first": 0.5
     },
     "word_edge_s": 893.22,
@@ -1200,8 +1193,8 @@
     ],
     "quietest_frame": {
      "at_s": 893.493,
-     "rms": 0,
-     "from_edge_ms": 273
+     "rms": 0.0,
+     "from_edge_ms": 273.0
     }
    },
    "transparent_seam": {
@@ -1223,7 +1216,7 @@
       895.2
      ]
     ],
-    "match_ratio": 1,
+    "match_ratio": 1.0,
     "rule": "SPLIT-WORD",
     "skipped_tokens": [],
     "gap": [
@@ -1231,32 +1224,31 @@
      893.22
     ]
    },
-   "cut_kind": "contiguous_join",
-   "cut_s": 893.22,
-   "placed_by": "CONTIGUOUS-JOIN",
-   "contiguous_join": {
-    "owner_ruling": "7 Dec 2026, message 71427145: a letter running into the next ayah is acceptable when the files join continuously",
-    "anchors": [
-     [
-      "نشورا",
-      891.5,
-      893.22
-     ],
-     [
-      "و",
-      893.22,
-      894.84
-     ],
-     [
-      "هو",
-      894.84,
-      895.2
-     ]
+   "cut_kind": "silence",
+   "cut_s": 894.063,
+   "run": [
+    893.42,
+    894.706
+   ],
+   "placed_by": "ENVELOPE-PLACEMENT",
+   "envelope_placement": {
+    "anchor_word": [
+     "نشورا",
+     891.5,
+     893.22
     ],
-    "shared_edge_s": 893.22,
-    "no_run_search": "x1, x2, x4 thresholds searched between 893.22 and 893.22: no silence run exists in the window at any step",
-    "seam_expected": "zero samples, measured by finish_surah after the build",
-    "note": "not a voiced cut: no pause exists anywhere in the window at any threshold, so there is no placement to miss"
+    "next_heard": [
+     "هو",
+     894.84,
+     895.2
+    ],
+    "run": [
+     893.42,
+     894.706,
+     1.286
+    ],
+    "expected_first": "وَهُوَ",
+    "why": "the read does not name the opening word here; the pause the envelope measures after the anchor word is the only silence between them, so the cut is its midpoint"
    }
   },
   {
@@ -1325,7 +1317,7 @@
    "before_ayah": "025052",
    "last_word": "نَّذِيرًا",
    "first_word": "فَلَا",
-   "last_word_heard": "قرية",
+   "last_word_heard": "النذيرا",
    "first_word_heard": "فلا",
    "segments": [
     79,
@@ -1575,8 +1567,8 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
-     "first": 0
+     "last": 1.0,
+     "first": 0.0
     },
     "word_edge_s": 1163.34,
     "segment_covered": [
@@ -1585,8 +1577,8 @@
     ],
     "quietest_frame": {
      "at_s": 1163.716,
-     "rms": 0,
-     "from_edge_ms": 376
+     "rms": 0.0,
+     "from_edge_ms": 376.0
     }
    },
    "cut_kind": "silence",
@@ -1887,8 +1879,8 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
-     "first": 0
+     "last": 1.0,
+     "first": 0.0
     },
     "word_edge_s": 1367.18,
     "segment_covered": [
@@ -1897,10 +1889,17 @@
     ],
     "quietest_frame": {
      "at_s": 1367.471,
-     "rms": 0,
-     "from_edge_ms": 291
+     "rms": 0.0,
+     "from_edge_ms": 291.0
     }
    },
+   "cut_kind": "silence",
+   "cut_s": 1368.048,
+   "run": [
+    1367.377,
+    1368.72
+   ],
+   "placed_by": "TRANSPARENT-SEAM",
    "transparent_seam": {
     "last": [
      "إماما",
@@ -1922,11 +1921,6 @@
       "182",
       1367.18,
       1368.68
-     ],
-     [
-      "-",
-      1368.68,
-      1368.68
      ]
     ],
     "gap": [
@@ -1939,14 +1933,7 @@
      1.343,
      "threshold x1"
     ]
-   },
-   "cut_kind": "silence",
-   "cut_s": 1368.048,
-   "run": [
-    1367.377,
-    1368.72
-   ],
-   "placed_by": "TRANSPARENT-SEAM"
+   }
   },
   {
    "boundary": 75,
@@ -2009,22 +1996,12 @@
   }
  ],
  "read_stats": {
-  "words": 1027,
-  "numerals": 65,
-  "numerals_half_silent": 59,
-  "spliced_regions": 13,
-  "note": "numeral count logged from 7 Dec 2026 on, so the digit density of this read is visible in the record",
-  "uncovered_voiced_s": 8.557,
+  "uncovered_voiced_s": 7.217,
   "uncovered_pieces_over_0_30s": [
    [
     1211.104,
     1212.9,
     1.796
-   ],
-   [
-    94.56,
-    96.14,
-    1.58
    ],
    [
     520.76,
@@ -2074,9 +2051,31 @@
    "holes": 0,
    "total_s": 0
   },
-  "uncovered_voiced_s": 8.557,
+  "uncovered_voiced_s": 8.777,
   "checked": "2026-12-08",
   "falsified": "the check was shown to fail: removing every heard word whose midpoint falls inside the longest segment of 082 (40.560-49.349 s, 8.789 s) made it report exactly that segment as a hole; restoring the read returned 0. Script work/falsify_coverage.py, commit ab58eb5.",
   "limit": "a token stretched over a pause hides a hole from this check, because the token covers the gap (094: one token 36.62-43.44 s for two utterances). The pairing count in tokens.paired vs tokens.expected is the first check for that class, and a token of 2.8 s or more holding a pause with speech on both sides gets a second decode. find_holes cannot see a hole under its 2 s floor; the uncovered voiced total in read_stats is what makes that visible."
- }
+ },
+ "sub_floor_repairs": [
+  {
+   "rule": "voiced stretch with no heard word, below find_holes 2 s floor; probed at a 1.0 s floor by work/probe_short.py",
+   "stretch_s": [
+    94.56,
+    96.14
+   ],
+   "dur_s": 1.58,
+   "what_was_missing": "the word وَأَعَانَهُ of 25:4, between افتراه (heard as نفتره, ends 94.56) and عليه (96.14)",
+   "heard_by": "beam 1 and beam 5 both, window 87.350-103.350 s",
+   "spliced_word": {
+    "w": "وأعانه",
+    "s": 94.54,
+    "e": 96.12
+   },
+   "read_words_before": 978,
+   "read_words_after": 979,
+   "effect_on_cuts": "none: re-aligned after the repair, all 77 boundary rows keep the same last_word/first_word pairing and the same cut time as the delivered table (pairing changes 0, cut changes 0)",
+   "conclusion": "the delivered audio was right; the read record now carries the word",
+   "checked": "2026-12-08"
+  }
+ ]
 }

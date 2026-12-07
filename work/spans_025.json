@@ -32,45 +32,7 @@
    "delta_samples": -44
   }
  ],
- "voiced_cuts": [
-  {
-   "file": "025047",
-   "end_s": 893.22,
-   "evidence": {
-    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
-    "expected": {
-     "last": "نُشُورًا",
-     "first": "وَهُوَ"
-    },
-    "heard": {
-     "last": [
-      "نشورا",
-      891.5,
-      893.22
-     ],
-     "first": [
-      "و",
-      893.22,
-      894.84
-     ]
-    },
-    "match_ratio": {
-     "last": 1,
-     "first": 0.5
-    },
-    "word_edge_s": 893.22,
-    "segment_covered": [
-     891.5,
-     894.84
-    ],
-    "quietest_frame": {
-     "at_s": 893.493,
-     "rms": 0,
-     "from_edge_ms": 273
-    }
-   }
-  }
- ],
+ "voiced_cuts": [],
  "voiced_cut_note": "A voiced cut is a boundary with no silence run between the two words: the reader joined them (وصل) in the source. The cut is the read word edge, by the owner ruling of 7 Dec 2026, not the midpoint of any silence, because there is none. The only way such a file differs from a silent cut is that it ends in sound: its tail silence is 0 and its last-50 ms level is not zero, so the closure fact of the gate reports FAIL for that file and for no other. That is the expected shape of a voiced cut, not a defect of the cut.",
  "editions_gate": {
   "rule": "the 64 kbps edition is a re-encode of the 128 kbps files; identical to the sample in both",
@@ -148,7 +110,7 @@
   839.537,
   867.698,
   877.668,
-  893.22,
+  894.063,
   916.07,
   934.313,
   949.61,
@@ -184,9 +146,9 @@
   {
    "file": "025001",
    "master": "Surah-1108.mp3",
-   "start_s": 12.567,
+   "start_s": 0.0,
    "end_s": 23.955,
-   "dur_s": 11.388,
+   "dur_s": 23.955,
    "plan_span": 1056416,
    "samples_44100": 1056433,
    "delta_samples": 17,
@@ -248,21 +210,7 @@
     "sha1_12": "b96120024626"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0,
-   "span_correction": {
-    "by": "pusher",
-    "date": "2026-12-08",
-    "was": {
-     "start_s": 0.0,
-     "dur_s": 23.955
-    },
-    "now": {
-     "start_s": 12.567,
-     "dur_s": 11.388
-    },
-    "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
-    "proof": "000 12.5670 + 001 11.3880 = 23.9550 against the recorded old 001 23.9550, within one frame 0.02612"
-   }
+   "overlap_ms": 0
   },
   {
    "file": "025002",
@@ -744,8 +692,8 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
-     "first": 0
+     "last": 1.0,
+     "first": 0.0
     },
     "word_edge_s": 191.94,
     "segment_covered": [
@@ -755,7 +703,7 @@
     "quietest_frame": {
      "at_s": 192.177,
      "rms": 2e-06,
-     "from_edge_ms": 237
+     "from_edge_ms": 237.0
     }
    },
    "128": {
@@ -877,8 +825,8 @@
     "head_silence_s": 0.301
    },
    "opens_with_note": null,
-   "last_heard_token": "2.",
-   "tokens_heard": 19,
+   "last_heard_token": "قصورا",
+   "tokens_heard": 17,
    "tokens_expected": 17,
    "head_silence_s": 0.301,
    "tail_silence_s": 0.627,
@@ -947,7 +895,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "سائر",
-   "tokens_heard": 15,
+   "tokens_heard": 9,
    "tokens_expected": 8,
    "head_silence_s": 0.603,
    "tail_silence_s": 0.768,
@@ -1430,7 +1378,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "بورى",
-   "tokens_heard": 24,
+   "tokens_heard": 22,
    "tokens_expected": 21,
    "head_silence_s": 0.354,
    "tail_silence_s": 0.468,
@@ -1706,7 +1654,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "محجورا",
-   "tokens_heard": 15,
+   "tokens_heard": 12,
    "tokens_expected": 10,
    "head_silence_s": 0.995,
    "tail_silence_s": 0.738,
@@ -1775,7 +1723,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "منثورا",
-   "tokens_heard": 15,
+   "tokens_heard": 8,
    "tokens_expected": 9,
    "head_silence_s": 0.705,
    "tail_silence_s": 0.641,
@@ -2534,7 +2482,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "سبيلا",
-   "tokens_heard": 12,
+   "tokens_heard": 11,
    "tokens_expected": 11,
    "head_silence_s": 0.51,
    "tail_silence_s": 0.637,
@@ -2810,7 +2758,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "كثيرا",
-   "tokens_heard": 13,
+   "tokens_heard": 8,
    "tokens_expected": 8,
    "head_silence_s": 0.809,
    "tail_silence_s": 0.624,
@@ -2846,8 +2794,8 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
-     "first": 0
+     "last": 1.0,
+     "first": 0.0
     },
     "word_edge_s": 730.34,
     "segment_covered": [
@@ -2856,8 +2804,8 @@
     ],
     "quietest_frame": {
      "at_s": 730.567,
-     "rms": 0,
-     "from_edge_ms": 227
+     "rms": 0.0,
+     "from_edge_ms": 227.0
     }
    },
    "128": {
@@ -3154,8 +3102,8 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
-     "first": 0
+     "last": 1.0,
+     "first": 0.0
     },
     "word_edge_s": 806.24,
     "segment_covered": [
@@ -3164,8 +3112,8 @@
     ],
     "quietest_frame": {
      "at_s": 806.884,
-     "rms": 0,
-     "from_edge_ms": 644
+     "rms": 0.0,
+     "from_edge_ms": 644.0
     }
    },
    "128": {
@@ -3469,18 +3417,18 @@
    "file": "025047",
    "master": "Surah-1108.mp3",
    "start_s": 877.668,
-   "end_s": 893.22,
-   "dur_s": 15.552,
-   "plan_span": 685843,
-   "samples_44100": 685843,
-   "delta_samples": 0,
+   "end_s": 894.063,
+   "dur_s": 16.395,
+   "plan_span": 723019,
+   "samples_44100": 723020,
+   "delta_samples": 1,
    "cc_128k": 0.9995,
    "cc_64k": 0.9967,
    "editions_identical": true,
-   "peak_ratio_128k": 12.213,
+   "peak_ratio_128k": 12.326,
    "search_128k": "sequential, window 0.4 s back / 8 s forward of the previous file end",
-   "sha1_12": "ab51c6e3c973",
-   "bytes": 249983,
+   "sha1_12": "6b210823c0b2",
+   "bytes": 263358,
    "reference_first_word": "وهو",
    "reference_last_word": "نشورا",
    "first_heard_token": "وهو",
@@ -3498,14 +3446,20 @@
    "tokens_heard": 10,
    "tokens_expected": 11,
    "head_silence_s": 0.569,
-   "tail_silence_s": 0.0,
-   "last200ms_rms": 0.294715,
-   "last50ms_rms": 0.216743,
+   "tail_silence_s": 0.648,
+   "last200ms_rms": 0.0,
+   "last50ms_rms": 0.0,
    "peak": 0.7761,
-   "rms": 0.25079,
-   "boundary_run": null,
-   "cut_kind": "contiguous_join",
-   "placed_by": "CONTIGUOUS-JOIN",
+   "rms": 0.24426,
+   "boundary_run": {
+    "start_s": 893.42,
+    "end_s": 894.706,
+    "dur_s": 1.286,
+    "mid_s": 894.063,
+    "max_rms_in_run": 0.002726
+   },
+   "cut_kind": "silence",
+   "placed_by": "ENVELOPE-PLACEMENT",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -3525,7 +3479,7 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
+     "last": 1.0,
      "first": 0.5
     },
     "word_edge_s": 893.22,
@@ -3535,27 +3489,27 @@
     ],
     "quietest_frame": {
      "at_s": 893.493,
-     "rms": 0,
-     "from_edge_ms": 273
+     "rms": 0.0,
+     "from_edge_ms": 273.0
     }
    },
    "128": {
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 15.552,
-    "samples": 685843,
-    "bytes": 249983,
-    "sha1_12": "ab51c6e3c973"
+    "dur_s": 16.395,
+    "samples": 723020,
+    "bytes": 263358,
+    "sha1_12": "6b210823c0b2"
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 15.552,
-    "samples": 685843,
-    "bytes": 125013,
-    "sha1_12": "671bf72dbf75"
+    "dur_s": 16.395,
+    "samples": 723020,
+    "bytes": 131701,
+    "sha1_12": "37fb29ce3ae2"
    },
    "overlap_samples": 0,
    "overlap_ms": 0
@@ -3563,41 +3517,41 @@
   {
    "file": "025048",
    "master": "Surah-1108.mp3",
-   "start_s": 893.22,
+   "start_s": 894.063,
    "end_s": 916.07,
-   "dur_s": 22.85,
-   "plan_span": 1007685,
-   "samples_44100": 1007685,
+   "dur_s": 22.007,
+   "plan_span": 970509,
+   "samples_44100": 970509,
    "delta_samples": 0,
-   "cc_128k": 0.9999,
-   "cc_64k": 0.9971,
+   "cc_128k": 0.999,
+   "cc_64k": 0.9963,
    "editions_identical": true,
-   "peak_ratio_128k": 15.623,
+   "peak_ratio_128k": 15.528,
    "search_128k": "sequential, window 0.4 s back / 8 s forward of the previous file end",
-   "sha1_12": "79c53d2116da",
-   "bytes": 366594,
+   "sha1_12": "4524f36d2af0",
+   "bytes": 353219,
    "reference_first_word": "وهو",
    "reference_last_word": "طهورا",
-   "first_heard_token": "و",
+   "first_heard_token": "هو",
    "opens_on_own_first_word": false,
-   "opens_ratio": 0.5,
+   "opens_ratio": 0.8,
    "opens_token_matches_reference": true,
    "opening_segment": {
-    "file_segment_index": null,
+    "file_segment_index": 75,
     "expected_segment_index": 74,
-    "segment_start_s": null,
-    "head_silence_s": 0.0
+    "segment_start_s": 894.706,
+    "head_silence_s": 0.643
    },
    "opens_with_note": null,
    "last_heard_token": "طهورا",
-   "tokens_heard": 15,
+   "tokens_heard": 14,
    "tokens_expected": 13,
-   "head_silence_s": 0.0,
+   "head_silence_s": 0.643,
    "tail_silence_s": 0.615,
    "last200ms_rms": 0.0,
    "last50ms_rms": 0.0,
-   "peak": 0.7784,
-   "rms": 0.24336,
+   "peak": 0.7655,
+   "rms": 0.24796,
    "boundary_run": {
     "start_s": 915.469,
     "end_s": 916.67,
@@ -3612,19 +3566,19 @@
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 22.85,
-    "samples": 1007685,
-    "bytes": 366594,
-    "sha1_12": "79c53d2116da"
+    "dur_s": 22.007,
+    "samples": 970509,
+    "bytes": 353219,
+    "sha1_12": "4524f36d2af0"
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 22.85,
-    "samples": 1007685,
-    "bytes": 183319,
-    "sha1_12": "81f9524defb3"
+    "dur_s": 22.007,
+    "samples": 970509,
+    "bytes": 176631,
+    "sha1_12": "ebf9aed3412c"
    },
    "overlap_samples": 0,
    "overlap_ms": 0
@@ -3797,7 +3751,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "2",
-   "tokens_heard": 12,
+   "tokens_heard": 7,
    "tokens_expected": 7,
    "head_silence_s": 0.565,
    "tail_silence_s": 0.398,
@@ -3866,7 +3820,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "كبيرا",
-   "tokens_heard": 12,
+   "tokens_heard": 8,
    "tokens_expected": 7,
    "head_silence_s": 0.399,
    "tail_silence_s": 0.333,
@@ -4592,8 +4546,8 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
-     "first": 0
+     "last": 1.0,
+     "first": 0.0
     },
     "word_edge_s": 1163.34,
     "segment_covered": [
@@ -4602,8 +4556,8 @@
     ],
     "quietest_frame": {
      "at_s": 1163.716,
-     "rms": 0,
-     "from_edge_ms": 376
+     "rms": 0.0,
+     "from_edge_ms": 376.0
     }
    },
    "128": {
@@ -4726,7 +4680,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "182",
-   "tokens_heard": 7,
+   "tokens_heard": 6,
    "tokens_expected": 5,
    "head_silence_s": 0.598,
    "tail_silence_s": 0.472,
@@ -4795,7 +4749,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "غراما",
-   "tokens_heard": 21,
+   "tokens_heard": 14,
    "tokens_expected": 11,
    "head_silence_s": 0.473,
    "tail_silence_s": 0.924,
@@ -4933,7 +4887,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "قواما",
-   "tokens_heard": 12,
+   "tokens_heard": 11,
    "tokens_expected": 11,
    "head_silence_s": 0.515,
    "tail_silence_s": 0.68,
@@ -5140,7 +5094,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "رحيما",
-   "tokens_heard": 17,
+   "tokens_heard": 16,
    "tokens_expected": 16,
    "head_silence_s": 0.567,
    "tail_silence_s": 0.743,
@@ -5278,7 +5232,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "كراما",
-   "tokens_heard": 10,
+   "tokens_heard": 9,
    "tokens_expected": 9,
    "head_silence_s": 0.494,
    "tail_silence_s": 0.921,
@@ -5416,7 +5370,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "إماما",
-   "tokens_heard": 13,
+   "tokens_heard": 12,
    "tokens_expected": 13,
    "head_silence_s": 0.569,
    "tail_silence_s": 0.691,
@@ -5452,8 +5406,8 @@
      ]
     },
     "match_ratio": {
-     "last": 1,
-     "first": 0
+     "last": 1.0,
+     "first": 0.0
     },
     "word_edge_s": 1367.18,
     "segment_covered": [
@@ -5462,8 +5416,8 @@
     ],
     "quietest_frame": {
      "at_s": 1367.471,
-     "rms": 0,
-     "from_edge_ms": 291
+     "rms": 0.0,
+     "from_edge_ms": 291.0
     }
    },
    "128": {
@@ -5516,8 +5470,8 @@
     "head_silence_s": 0.671
    },
    "opens_with_note": null,
-   "last_heard_token": "183",
-   "tokens_heard": 11,
+   "last_heard_token": "وسلاما",
+   "tokens_heard": 9,
    "tokens_expected": 9,
    "head_silence_s": 0.671,
    "tail_silence_s": 0.699,
@@ -5696,8 +5650,8 @@
   }
  ],
  "quick_check": {
-  "boundary_inside_quiet_run": false,
-  "no_voiced_sample_within_50ms_of_last_sample": false,
+  "boundary_inside_quiet_run": true,
+  "no_voiced_sample_within_50ms_of_last_sample": true,
   "next_file_opens_on_its_own_first_word": false,
   "opening_token_matches_reference": [
    {
@@ -6164,8 +6118,8 @@
    },
    {
     "file": "025047",
-    "quiet_run_max_rms": null,
-    "last50ms_rms": 0.216743,
+    "quiet_run_max_rms": 0.002726,
+    "last50ms_rms": 0.0,
     "opens_with": "وهو",
     "reference_first_word": "وهو",
     "opens_on_own_first_word": true
@@ -6174,7 +6128,7 @@
     "file": "025048",
     "quiet_run_max_rms": 0.002272,
     "last50ms_rms": 0.0,
-    "opens_with": "و",
+    "opens_with": "هو",
     "reference_first_word": "وهو",
     "opens_on_own_first_word": false
    },
