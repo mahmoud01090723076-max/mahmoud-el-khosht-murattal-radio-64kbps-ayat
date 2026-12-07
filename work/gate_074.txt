@@ -1,5 +1,5 @@
 SOURCE surah_074.mp3 bytes 7455599 declared 7455599 range-total 7455599 -> True | decoded 465.907 s vs 465.907 -> True | frames 17838 leftover 0 -> True
-READ work/mainread_src/074001.json | read mode not stated in spans
+READ read not named | chunked whole-file read: 2 chunks at 240 s, 8 s overlap, seams at silence midpoints; same instrument and settings as read_source.py, split only because one command here is capped at 120 s
 COUNT 074 files 128 57, 64 57, in the table 56, reference 56 ayahs, basmala 000 present -> pass
 SEAM 074001|074002 delta 0 samples
 SEAM 074002|074003 delta 0 samples
