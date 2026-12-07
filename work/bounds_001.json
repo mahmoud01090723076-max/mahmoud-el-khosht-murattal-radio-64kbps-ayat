@@ -8,6 +8,14 @@
  "read": "work/mainread_src/001001.json",
  "audio": "src/fatiha_full.mp3",
  "dropped_heard_words": 0,
+ "dropped_heard_mid": [],
+ "coverage": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "uncovered_min_s": 2.0,
+  "segments_ge_min": 9,
+  "uncovered": []
+ },
  "silence": {
   "thr_rms": 0.003,
   "minlen_s": 0.3,
@@ -20,6 +28,7 @@
   "paired": 34
  },
  "merges": [],
+ "digits_stripped": [],
  "rows": [
   {
    "boundary": 1,

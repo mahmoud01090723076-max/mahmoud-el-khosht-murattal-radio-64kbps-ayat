@@ -162,3 +162,17 @@ read_source 811 MB, read_source_mem 993 MB, read_source_windows 807 MB (66.8 s f
 -- with the digit guard: boundaries 19.874, 23.762, 27.392, 34.241, 41.315, 47.278, deltas all 0.0 ms, pass True
 -- the audio at that seam: runs at 0.003 are 19.576-20.173, 23.473-24.052 (0.579 s), 27.062-27.721; at 0.010 they are 19.556-20.175, 23.445-24.054, 27.033-27.722. Midpoint of 23.473-24.052 is 23.7625.
 -- الفاتحة control after the guard: seven boundaries, all 0.0 ms, pass True
+
+=== 2026-12-07 empty-normalized tokens, resolved-by-segment fallback, count and coverage gates ===
+-- 114 with the empty-norm filter (align_boundaries, on the existing read that carries 5 digit tokens): 6 boundaries 19.874, 23.762, 27.392, 34.241, 41.315, 47.278, deltas all 0.0 ms, pass True; digits_stripped records 10. (0.00), 11. (7.96), 12. (13.58), 13. (19.54), 14. (23.50)
+-- 114 --keep-digits (raw mode): boundary 2 'no silence run between the two words: seam inside voiced audio', deltas [0,None,0,0,0,0], pass False
+-- 001 with the filter: 7 boundaries, deltas all 0.0 ms, pass True
+-- 001 --drop-words 15 (one word lost at a boundary): boundary 3 resolved-by-segment at 23.930, deltas all 0.0, pass True
+-- 001 --drop-words 15,16: boundary 3 'unpaired: no heard word for one side', deltas [0,0,None,0,0,0,0], pass False
+-- 001 --drop-words 17,18: boundary 4 unpaired, deltas [0,0,0,None,0,0,0], pass False
+-- 001 --drop-words 13,14: boundaries 2 and 3 unpaired, pass False, and COVER gap 19.567-23.451 s (3.884 s) peak rms 0.803 no heard word
+-- with a wider anchor (nearest paired word in the ayah, not the adjacent one) the same two-word controls 15,16 and 17,18 both came back resolved-by-segment at 0.0 ms: a green gate over two words the read never heard. The adjacent anchor and the one-missing-word limit are what make them red.
+-- gate.py count gate, 128/001004.mp3 removed from a good 001 tree: COUNT 001 files 128 6, 64 7, in the table 7, reference 7 ayahs -> FAIL | COUNT 128 missing ['001004'] | GATE FAIL [15, 20]
+-- gate.py coverage gate, one uncovered segment injected into bounds_001.json (620.300-651.600, 31.3 s, peak 0.31): COVER 9 segments >= 2.0 s, 1 with no heard word -> FAIL | GATE FAIL [50] alone
+-- gate.py coverage gate, fact absent: COVER no coverage fact in bounds_001.json -> FAIL | GATE FAIL [50]
+-- good 001 tree after all of it: COUNT pass, COVER 9 segments >= 2.0 s, 0 with no heard word -> pass, GATE PASS 0

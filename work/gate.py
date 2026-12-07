@@ -111,6 +111,26 @@ def main():
         if not (ok_bytes and ok_dur and ok_frames):
             fails.append(10)
 
+    # ---- 15 count gate: one file per ayah, counted from the reference, not from the table
+    import grade_wf as G
+    ref = G.load_ref(os.path.join(ROOT, 'work', 'tools', 'quran-uthmani.txt'))
+    n_ref = len([k for k in ref if k.startswith(s)])
+    want_names = {'%s%03d' % (s, i) for i in range(1, n_ref + 1)}
+    per_ed = {}
+    for ed in ('128', '64'):
+        d = os.path.join(ROOT, ed)
+        per_ed[ed] = {f[:-4] for f in os.listdir(d) if f.startswith(s) and f.endswith('.mp3')} \
+            if os.path.isdir(d) else set()
+    ok_count = (n_ref > 0 and len(rows) == n_ref
+                and all(len(per_ed[ed]) == n_ref for ed in per_ed))
+    print('COUNT %s files 128 %d, 64 %d, in the table %d, reference %d ayahs -> %s'
+          % (s, len(per_ed['128']), len(per_ed['64']), len(rows), n_ref, 'pass' if ok_count else 'FAIL'))
+    if not ok_count:
+        for ed in ('128', '64'):
+            print('COUNT %s missing %s extra %s' % (ed, sorted(want_names - per_ed[ed])[:5],
+                                                    sorted(per_ed[ed] - want_names)[:5]))
+        fails.append(15)
+
     # ---- 20 seam gate
     meas = {}; cursor = None
     if master_path:
@@ -165,6 +185,29 @@ def main():
               % (r['file'], n128, s128, d128, n64, s64, d64, l128, l64, 'pass' if ok else 'FAIL'))
         if not ok:
             fails.append(40)
+
+    # ---- 50 coverage gate: no long stretch of voiced recitation without a heard word
+    # Case 059: the read lost an entire ayah's opening, no words between 620.3 and 651.6 s while the
+    # source's RMS there was 0.2-0.35. Every boundary in the table was still correct, so no boundary
+    # check can catch this; the coverage fact is carried in bounds_<surah>.json and is required. An
+    # absent fact fails, because an unchecked read is not a passed read.
+    bp = os.path.join(ROOT, 'work', 'bounds_%s.json' % s)
+    cov = None
+    if os.path.exists(bp):
+        cov = json.load(open(bp, encoding='utf-8')).get('coverage')
+    if not cov:
+        print('COVER no coverage fact in bounds_%s.json -> FAIL (the read was never checked for long uncovered speech)' % s)
+        fails.append(50)
+    else:
+        unc = cov.get('uncovered') or []
+        print('COVER %d speech segments >= %.1f s at thr %.3f, %d with no heard word -> %s'
+              % (cov.get('segments_ge_min', 0), cov.get('uncovered_min_s', 2.0), cov.get('thr_rms', 0.003),
+                 len(unc), 'pass' if not unc else 'FAIL'))
+        for u in unc:
+            print('COVER gap %.3f-%.3f s (%.3f s) peak rms %s no heard word -> FAIL'
+                  % (u['start_s'], u['end_s'], u['dur_s'], u['peak_rms']))
+        if unc:
+            fails.append(50)
 
     if fails:
         print('GATE FAIL', sorted(set(fails)))
