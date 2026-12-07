@@ -1,5 +1,5 @@
 {
- "surahs": "055 (78 files)",
+ "surahs": "055 (78 files: 77 ayah files plus 000)",
  "editions": "128 kbps and 64 kbps; the 64 kbps edition is a re-encode of the 128 kbps files, not an independent cut. Timings measured separately in each edition and identical to the sample in 78 of 78 files",
  "method": "Transcription-first, the published method: whole-source read with the tree instrument, heard words aligned to the Uthmani text, each word assigned to the speech segment it overlaps most, and the boundary after ayah n placed at the midpoint of the silence run between the segment carrying ayah n's last word and the segment carrying ayah n+1's first word. The last ayah ends at the first silence run after the segment that carries its last word, because the closing formula is not in the Uthmani text. All source silence is kept, head and between ayahs; nothing is trimmed, faded or removed; the only operation is the cut. WHAT THIS PROVES: each file is the same stretch of the same master, located to one sample at 16 kHz by cross-correlation, the seams close to zero samples, and every file ends in measured silence. WHAT THIS DOES NOT PROVE: that every word inside a file is right; that needs a full word-level read of each delivered file, which this pass does not carry.",
  "masters": {
@@ -132,21 +132,65 @@
  ],
  "files": [
   {
+   "file": "055000",
+   "master": "055.mp3",
+   "start_s": 0.0,
+   "end_s": 13.5825,
+   "dur_s": 13.5825,
+   "plan_span": 598988,
+   "samples_44100": 598988,
+   "delta_samples": 0,
+   "cc_128k": null,
+   "cc_64k": null,
+   "editions_identical": true,
+   "reference_first_word": "أعوذ",
+   "reference_last_word": "الرحيم",
+   "note": "basmala file: head through the midpoint of the third silence run of the head (thr 0.003, min 0.30 s)",
+   "bytes": 218218,
+   "sha1_12": "2a95b30b959b",
+   "assertion": {
+    "128": true,
+    "64": true
+   },
+   "dur_check": {
+    "128": {
+     "000": 13.5825,
+     "001": 3.2725,
+     "old001": 16.855
+    },
+    "64": {
+     "000": 13.5825,
+     "001": 3.2725,
+     "old001": 16.855
+    }
+   },
+   "frames": {
+    "128": [
+     521,
+     127
+    ],
+    "64": [
+     521,
+     127
+    ]
+   }
+  },
+  {
    "file": "055001",
    "master": "055.mp3",
-   "start_s": 13.582,
+   "start_s": 13.5825,
    "end_s": 16.855,
-   "dur_s": 3.273,
-   "plan_span": 743306,
-   "samples_44100": 743306,
+   "dur_s": 3.2725,
+   "plan_span": 144317,
+   "samples_44100": 144317,
    "delta_samples": 0,
    "cc_128k": 0.9999,
    "cc_64k": 0.9966,
    "editions_identical": true,
    "peak_ratio_128k": 13.893,
    "search_128k": "full-master chunked",
-   "sha1_12": "c58c20d3719e",
-   "bytes": 270881,
+   "sha1_12": "0f0861492ea8",
+   "bytes": 53542,
    "reference_first_word": "بسم",
    "reference_last_word": "الرحمن",
    "first_heard_token": "أعوذ",
@@ -199,6 +243,7 @@
    },
    "overlap_samples": 0,
    "overlap_ms": 0,
+   "note": "re-cut at the basmala end by backfill_000: was 0.000-16.855 (16.855 s), now 13.5825-16.855 (3.2725 s)",
    "span_correction": {
     "by": "pusher",
     "date": "2026-12-08",
@@ -207,11 +252,22 @@
      "dur_s": 16.855
     },
     "now": {
-     "start_s": 13.582,
-     "dur_s": 3.273
+     "start_s": 13.5825,
+     "dur_s": 3.2725
     },
     "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
-    "proof": "000 13.5820 + 001 3.2730 = 16.8550 against the recorded old 001 16.8550, within one frame 0.02612"
+    "proof": "000 13.5820 + 001 3.2730 = 16.8550 against the recorded old 001 16.8550, within one frame 0.02612",
+    "remeasured": {
+     "was": {
+      "start_s": 13.582,
+      "dur_s": 3.273
+     },
+     "now": {
+      "start_s": 13.5825,
+      "dur_s": 3.2725
+     },
+     "reason": "re-cut measured the same boundary within one frame (0.0261 s); the published audio is this cut, so the record follows it"
+    }
    }
   },
   {
@@ -6450,5 +6506,98 @@
     "opens_on_own_first_word": true
    }
   ]
+ },
+ "basmala_000": {
+  "rule": "000 is the head through the midpoint of the pause after the basmala, that pause being the third silence run of the head at threshold 0.003 and minimum 0.30 s; 001 is re-cut from that instant to its published end",
+  "split_s": 13.5825,
+  "head_runs": [
+   [
+    0.0,
+    2.01
+   ],
+   [
+    7.596,
+    8.431
+   ],
+   [
+    13.086,
+    14.079
+   ],
+   [
+    16.408,
+    17.301
+   ]
+  ],
+  "assertion": {
+   "128": true,
+   "64": true
+  },
+  "dur": {
+   "128": {
+    "000": 13.5825,
+    "001": 3.2725,
+    "old001": 16.855
+   },
+   "64": {
+    "000": 13.5825,
+    "001": 3.2725,
+    "old001": 16.855
+   }
+  },
+  "frames": {
+   "128": [
+    521,
+    127
+   ],
+   "64": [
+    521,
+    127
+   ]
+  }
+ },
+ "read_record": {
+  "spliced": [
+   {
+    "gap": [
+     569.886,
+     574.58
+    ],
+    "window": [
+     566.886,
+     577.58
+    ],
+    "words": 0,
+    "audio": "src/055.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+   },
+   {
+    "gap": [
+     569.886,
+     576.105
+    ],
+    "window": [
+     564.995,
+     580.995
+    ],
+    "words": 1,
+    "audio": "src/055.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 5,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 5, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   }
+  ],
+  "restored": [],
+  "seam_stripped": [],
+  "seam_restored": [
+   {
+    "word": " صال",
+    "s": 99.58,
+    "e": 100.44,
+    "why": "NOT a duplicate: 1.16 s from the kept token, and the new >=50% overlap rule does not remove it"
+   }
+  ],
+  "read": "work/mainread_src/055001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
  }
 }

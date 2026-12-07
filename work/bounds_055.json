@@ -1865,5 +1865,50 @@
    "cut_s": 702.482,
    "cut_kind": "silence"
   }
- ]
+ ],
+ "read_record": {
+  "spliced": [
+   {
+    "gap": [
+     569.886,
+     574.58
+    ],
+    "window": [
+     566.886,
+     577.58
+    ],
+    "words": 0,
+    "audio": "src/055.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+   },
+   {
+    "gap": [
+     569.886,
+     576.105
+    ],
+    "window": [
+     564.995,
+     580.995
+    ],
+    "words": 1,
+    "audio": "src/055.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 5,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 5, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   }
+  ],
+  "restored": [],
+  "seam_stripped": [],
+  "seam_restored": [
+   {
+    "word": " صال",
+    "s": 99.58,
+    "e": 100.44,
+    "why": "NOT a duplicate: 1.16 s from the kept token, and the new >=50% overlap rule does not remove it"
+   }
+  ],
+  "read": "work/mainread_src/055001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
+ }
 }
