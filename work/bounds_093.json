@@ -1,0 +1,230 @@
+{
+ "surah": "093",
+ "ayahs": 11,
+ "audio_s": 88.342,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/093001.json",
+ "audio": "src/Surah-1177.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 15,
+  "segments": 15
+ },
+ "tokens": {
+  "expected": 49,
+  "heard": 56,
+  "paired": 49
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "093001",
+   "before_ayah": "093002",
+   "last_word": "وَٱلضُّحَىٰ",
+   "first_word": "وَٱلَّيْلِ",
+   "last_word_heard": "12",
+   "first_word_heard": "وضحى",
+   "segments": [
+    1,
+    2
+   ],
+   "status": "cut",
+   "run": [
+    13.705,
+    15.11
+   ],
+   "cut_s": 14.407
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "093002",
+   "before_ayah": "093003",
+   "last_word": "سَجَىٰ",
+   "first_word": "مَا",
+   "last_word_heard": "سجا",
+   "first_word_heard": "ما",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    20.216,
+    20.988
+   ],
+   "cut_s": 20.602
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "093003",
+   "before_ayah": "093004",
+   "last_word": "قَلَىٰ",
+   "first_word": "وَلَلْـَٔاخِرَةُ",
+   "last_word_heard": "قلى",
+   "first_word_heard": "والآخرة",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    25.637,
+    26.303
+   ],
+   "cut_s": 25.97
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "093004",
+   "before_ayah": "093005",
+   "last_word": "ٱلْأُولَىٰ",
+   "first_word": "وَلَسَوْفَ",
+   "last_word_heard": "الأولى",
+   "first_word_heard": "ولسوف",
+   "segments": [
+    5,
+    6
+   ],
+   "status": "cut",
+   "run": [
+    32.126,
+    32.884
+   ],
+   "cut_s": 32.505
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "093005",
+   "before_ayah": "093006",
+   "last_word": "فَتَرْضَىٰٓ",
+   "first_word": "أَلَمْ",
+   "last_word_heard": "فترضى",
+   "first_word_heard": "ألم",
+   "segments": [
+    6,
+    7
+   ],
+   "status": "cut",
+   "run": [
+    38.252,
+    39.206
+   ],
+   "cut_s": 38.729
+  },
+  {
+   "boundary": 6,
+   "after_ayah": "093006",
+   "before_ayah": "093007",
+   "last_word": "فَـَٔاوَىٰ",
+   "first_word": "وَوَجَدَكَ",
+   "last_word_heard": "فآوى",
+   "first_word_heard": "ووجدك",
+   "segments": [
+    7,
+    8
+   ],
+   "status": "cut",
+   "run": [
+    44.578,
+    45.291
+   ],
+   "cut_s": 44.934
+  },
+  {
+   "boundary": 7,
+   "after_ayah": "093007",
+   "before_ayah": "093008",
+   "last_word": "فَهَدَىٰ",
+   "first_word": "وَوَجَدَكَ",
+   "last_word_heard": "فهدا",
+   "first_word_heard": "ووجدك",
+   "segments": [
+    8,
+    9
+   ],
+   "status": "cut",
+   "run": [
+    51.688,
+    52.369
+   ],
+   "cut_s": 52.029
+  },
+  {
+   "boundary": 8,
+   "after_ayah": "093008",
+   "before_ayah": "093009",
+   "last_word": "فَأَغْنَىٰ",
+   "first_word": "فَأَمَّا",
+   "last_word_heard": "فأغنى",
+   "first_word_heard": "فأما",
+   "segments": [
+    9,
+    10
+   ],
+   "status": "cut",
+   "run": [
+    58.047,
+    58.78
+   ],
+   "cut_s": 58.413
+  },
+  {
+   "boundary": 9,
+   "after_ayah": "093009",
+   "before_ayah": "093010",
+   "last_word": "تَقْهَرْ",
+   "first_word": "وَأَمَّا",
+   "last_word_heard": "تقهر",
+   "first_word_heard": "وأما",
+   "segments": [
+    10,
+    11
+   ],
+   "status": "cut",
+   "run": [
+    63.654,
+    64.42
+   ],
+   "cut_s": 64.037
+  },
+  {
+   "boundary": 10,
+   "after_ayah": "093010",
+   "before_ayah": "093011",
+   "last_word": "تَنْهَرْ",
+   "first_word": "وَأَمَّا",
+   "last_word_heard": "تنهر",
+   "first_word_heard": "وأما",
+   "segments": [
+    11,
+    12
+   ],
+   "status": "cut",
+   "run": [
+    70.224,
+    70.955
+   ],
+   "cut_s": 70.59
+  },
+  {
+   "boundary": 11,
+   "after_ayah": "093011",
+   "before_ayah": null,
+   "last_word": "فَحَدِّثْ",
+   "closing": true,
+   "last_word_heard": "فحدث",
+   "segment": [
+    70.955,
+    76.904
+   ],
+   "status": "cut",
+   "run": [
+    76.904,
+    78.346
+   ],
+   "cut_s": 77.625
+  }
+ ]
+}
