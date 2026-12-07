@@ -684,5 +684,56 @@
    "cut_s": 589.352,
    "cut_kind": "silence"
   }
- ]
+ ],
+ "read_record": {
+  "spliced": [
+   {
+    "gap": [
+     180.561,
+     198.265
+    ],
+    "window": [
+     177.561,
+     201.265
+    ],
+    "words": 14,
+    "audio": "src/049.mp3",
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+   },
+   {
+    "gap": [
+     167.86,
+     170.351
+    ],
+    "window": [
+     164.86,
+     173.351
+    ],
+    "words": 0,
+    "audio": "src/049.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+   },
+   {
+    "gap": [
+     167.86,
+     170.351
+    ],
+    "window": [
+     161.106,
+     177.106
+    ],
+    "words": 1,
+    "audio": "src/049.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 5,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 5, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   }
+  ],
+  "restored": [],
+  "seam_stripped": [],
+  "seam_restored": [],
+  "read": "work/mainread_src/049001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
+ }
 }
