@@ -44,45 +44,7 @@
    "delta_samples": -44
   }
  ],
- "voiced_cuts": [
-  {
-   "file": "044010",
-   "end_s": 116.9,
-   "evidence": {
-    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
-    "expected": {
-     "last": "مُّبِينٍ",
-     "first": "يَغْشَى"
-    },
-    "heard": {
-     "last": [
-      "مبين",
-      114.8,
-      116.9
-     ],
-     "first": [
-      "يغشى",
-      116.9,
-      119.7
-     ]
-    },
-    "match_ratio": {
-     "last": 1.0,
-     "first": 1.0
-    },
-    "word_edge_s": 116.9,
-    "segment_covered": [
-     114.8,
-     119.7
-    ],
-    "quietest_frame": {
-     "at_s": 118.1,
-     "rms": 0.0,
-     "from_edge_ms": 1200.0
-    }
-   }
-  }
- ],
+ "voiced_cuts": [],
  "voiced_cut_note": "A voiced cut is a boundary with no silence run between the two words: the reader joined them (وصل) in the source. The cut is the read word edge, by the owner ruling of 7 Dec 2026, not the midpoint of any silence, because there is none. The only way such a file differs from a silent cut is that it ends in sound: its tail silence is 0 and its last-50 ms level is not zero, so the closure fact of the gate reports FAIL for that file and for no other. That is the expected shape of a voiced cut, not a defect of the cut.",
  "editions_gate": {
   "rule": "the 64 kbps edition is a re-encode of the 128 kbps files; identical to the sample in both",
@@ -123,7 +85,7 @@
   83.383,
   101.112,
   107.808,
-  116.9,
+  118.283,
   127.449,
   136.421,
   147.591,
@@ -290,8 +252,45 @@
     "max_rms_in_run": 0.002944
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "ٱلْمُبِينِ",
+     "first": "إِنَّآ"
+    },
+    "heard": {
+     "last": [
+      "المبين",
+      18.48,
+      20.98
+     ],
+     "first": [
+      "إن",
+      20.98,
+      23.14
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 0.8
+    },
+    "word_edge_s": 20.98,
+    "segment_covered": [
+     18.48,
+     23.14
+    ],
+    "quietest_frame": {
+     "at_s": 21.29,
+     "rms": 0.0,
+     "from_edge_ms": 310.0
+    },
+    "run_midpoint_s": 21.822,
+    "run": [
+     21.172,
+     22.473
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -566,8 +565,45 @@
     "max_rms_in_run": 0.002425
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "ٱلْعَلِيمُ",
+     "first": "رَبِّ"
+    },
+    "heard": {
+     "last": [
+      "العليم",
+      66.26,
+      68.42
+     ],
+     "first": [
+      "رب",
+      68.42,
+      70.96
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 68.42,
+    "segment_covered": [
+     66.26,
+     70.96
+    ],
+    "quietest_frame": {
+     "at_s": 68.624,
+     "rms": 0.0,
+     "from_edge_ms": 204.0
+    },
+    "run_midpoint_s": 69.495,
+    "run": [
+     68.529,
+     70.462
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -635,8 +671,45 @@
     "max_rms_in_run": 0.002986
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "مُّوقِنِينَ",
+     "first": "لَآ"
+    },
+    "heard": {
+     "last": [
+      "مقنين",
+      80.48,
+      82.66
+     ],
+     "first": [
+      "لا",
+      82.66,
+      84.5
+     ]
+    },
+    "match_ratio": {
+     "last": 0.909,
+     "first": 1.0
+    },
+    "word_edge_s": 82.66,
+    "segment_covered": [
+     80.48,
+     84.5
+    ],
+    "quietest_frame": {
+     "at_s": 82.913,
+     "rms": 0.0,
+     "from_edge_ms": 253.0
+    },
+    "run_midpoint_s": 83.383,
+    "run": [
+     82.807,
+     83.96
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -704,8 +777,45 @@
     "max_rms_in_run": 0.000767
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "ٱلْأَوَّلِينَ",
+     "first": "بَلْ"
+    },
+    "heard": {
+     "last": [
+      "الأوليد",
+      97.68,
+      100.4
+     ],
+     "first": [
+      "بل",
+      100.4,
+      102.08
+     ]
+    },
+    "match_ratio": {
+     "last": 0.857,
+     "first": 1.0
+    },
+    "word_edge_s": 100.4,
+    "segment_covered": [
+     97.68,
+     102.08
+    ],
+    "quietest_frame": {
+     "at_s": 100.585,
+     "rms": 0.0,
+     "from_edge_ms": 185.0
+    },
+    "run_midpoint_s": 101.112,
+    "run": [
+     100.527,
+     101.696
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -800,22 +910,22 @@
    "file": "044010",
    "master": "044.mp3",
    "start_s": 107.808,
-   "end_s": 116.9,
-   "dur_s": 9.092,
-   "plan_span": 400957,
-   "samples_44100": 400957,
-   "delta_samples": 0,
-   "cc_128k": 0.9991,
-   "cc_64k": 0.9939,
+   "end_s": 118.283,
+   "dur_s": 10.475,
+   "plan_span": 461947,
+   "samples_44100": 461948,
+   "delta_samples": 1,
+   "cc_128k": 0.999,
+   "cc_64k": 0.9938,
    "editions_identical": true,
-   "peak_ratio_128k": 13.29,
+   "peak_ratio_128k": 13.642,
    "search_128k": "sequential, window 0.4 s back / 8 s forward of the previous file end",
-   "sha1_12": "78f45e483104",
-   "bytes": 146747,
+   "sha1_12": "c7594098a4fa",
+   "bytes": 168481,
    "reference_first_word": "فارتقب",
    "reference_last_word": "مبين",
    "first_heard_token": "فارتق",
-   "opens_on_own_first_word": false,
+   "opens_on_own_first_word": true,
    "opens_ratio": 0.909,
    "opens_token_matches_reference": true,
    "opening_segment": {
@@ -829,14 +939,20 @@
    "tokens_heard": 5,
    "tokens_expected": 6,
    "head_silence_s": 0.477,
-   "tail_silence_s": 0.0,
-   "last200ms_rms": 0.161892,
-   "last50ms_rms": 0.175519,
+   "tail_silence_s": 0.308,
+   "last200ms_rms": 0.0,
+   "last50ms_rms": 0.0,
    "peak": 0.8797,
-   "rms": 0.2038,
-   "boundary_run": null,
-   "cut_kind": "voiced_word_edge",
-   "placed_by": null,
+   "rms": 0.1958,
+   "boundary_run": {
+    "start_s": 117.975,
+    "end_s": 118.704,
+    "dur_s": 0.729,
+    "mid_s": 118.339,
+    "max_rms_in_run": 0.002675
+   },
+   "cut_kind": "silence",
+   "placed_by": "stepped threshold (align_boundaries), pause found by raising the threshold",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -874,19 +990,19 @@
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 9.092,
-    "samples": 400957,
-    "bytes": 146747,
-    "sha1_12": "78f45e483104"
+    "dur_s": 10.475,
+    "samples": 461948,
+    "bytes": 168481,
+    "sha1_12": "c7594098a4fa"
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 9.092,
-    "samples": 400957,
-    "bytes": 73395,
-    "sha1_12": "666c580099a5"
+    "dur_s": 10.475,
+    "samples": 461948,
+    "bytes": 84262,
+    "sha1_12": "7920f0027994"
    },
    "overlap_samples": 0,
    "overlap_ms": 0
@@ -894,41 +1010,41 @@
   {
    "file": "044011",
    "master": "044.mp3",
-   "start_s": 116.9,
+   "start_s": 118.283,
    "end_s": 127.449,
-   "dur_s": 10.549,
-   "plan_span": 465211,
-   "samples_44100": 465211,
+   "dur_s": 9.166,
+   "plan_span": 404221,
+   "samples_44100": 404221,
    "delta_samples": 0,
-   "cc_128k": 0.9998,
-   "cc_64k": 0.9946,
+   "cc_128k": 0.9984,
+   "cc_64k": 0.9933,
    "editions_identical": true,
-   "peak_ratio_128k": 10.682,
+   "peak_ratio_128k": 10.318,
    "search_128k": "sequential, window 0.4 s back / 8 s forward of the previous file end",
-   "sha1_12": "5bbfbf4c93d4",
-   "bytes": 169735,
+   "sha1_12": "bb9a99d826dd",
+   "bytes": 147583,
    "reference_first_word": "يغشى",
    "reference_last_word": "أليم",
-   "first_heard_token": "يغشى",
+   "first_heard_token": "الناس",
    "opens_on_own_first_word": false,
-   "opens_ratio": 1.0,
-   "opens_token_matches_reference": true,
+   "opens_ratio": 0.0,
+   "opens_token_matches_reference": false,
    "opening_segment": {
-    "file_segment_index": null,
+    "file_segment_index": 16,
     "expected_segment_index": 15,
-    "segment_start_s": null,
-    "head_silence_s": 0.0
+    "segment_start_s": 118.704,
+    "head_silence_s": 0.421
    },
    "opens_with_note": null,
    "last_heard_token": "أليم",
-   "tokens_heard": 5,
+   "tokens_heard": 4,
    "tokens_expected": 5,
-   "head_silence_s": 0.0,
+   "head_silence_s": 0.421,
    "tail_silence_s": 0.445,
    "last200ms_rms": 0.0,
    "last50ms_rms": 0.0,
-   "peak": 0.9188,
-   "rms": 0.18774,
+   "peak": 0.9303,
+   "rms": 0.1948,
    "boundary_run": {
     "start_s": 127.004,
     "end_s": 127.894,
@@ -943,19 +1059,19 @@
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 10.549,
-    "samples": 465211,
-    "bytes": 169735,
-    "sha1_12": "5bbfbf4c93d4"
+    "dur_s": 9.166,
+    "samples": 404221,
+    "bytes": 147583,
+    "sha1_12": "bb9a99d826dd"
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 10.549,
-    "samples": 465211,
-    "bytes": 84889,
-    "sha1_12": "a6f8704dd99a"
+    "dur_s": 9.166,
+    "samples": 404221,
+    "bytes": 73813,
+    "sha1_12": "c01f1f397755"
    },
    "overlap_samples": 0,
    "overlap_ms": 0
@@ -1075,8 +1191,45 @@
     "max_rms_in_run": 0.001433
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "مُّبِينٌ",
+     "first": "ثُمَّ"
+    },
+    "heard": {
+     "last": [
+      "مبين",
+      144.44,
+      146.96
+     ],
+     "first": [
+      "ثم",
+      146.96,
+      148.86
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 146.96,
+    "segment_covered": [
+     144.44,
+     148.86
+    ],
+    "quietest_frame": {
+     "at_s": 147.161,
+     "rms": 0.0,
+     "from_edge_ms": 201.0
+    },
+    "run_midpoint_s": 147.591,
+    "run": [
+     147.105,
+     148.078
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -1144,8 +1297,45 @@
     "max_rms_in_run": 0.002857
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "مَّجْنُونٌ",
+     "first": "إِنَّا"
+    },
+    "heard": {
+     "last": [
+      "مجنون",
+      153.7,
+      156.78
+     ],
+     "first": [
+      "إن",
+      156.78,
+      158.58
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 0.8
+    },
+    "word_edge_s": 156.78,
+    "segment_covered": [
+     153.7,
+     158.58
+    ],
+    "quietest_frame": {
+     "at_s": 157.062,
+     "rms": 0.0,
+     "from_edge_ms": 282.0
+    },
+    "run_midpoint_s": 157.457,
+    "run": [
+     156.977,
+     157.936
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -1197,7 +1387,7 @@
    },
    "opens_with_note": null,
    "last_heard_token": "عايدون",
-   "tokens_heard": 5,
+   "tokens_heard": 4,
    "tokens_expected": 6,
    "head_silence_s": 0.478,
    "tail_silence_s": 0.46,
@@ -1834,8 +2024,45 @@
     "max_rms_in_run": 0.002977
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "مُّغْرَقُونَ",
+     "first": "كَمْ"
+    },
+    "heard": {
+     "last": [
+      "مغرقون",
+      269.32,
+      272.82
+     ],
+     "first": [
+      "كم",
+      272.82,
+      275.06
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 272.82,
+    "segment_covered": [
+     269.32,
+     275.06
+    ],
+    "quietest_frame": {
+     "at_s": 273.084,
+     "rms": 0.0,
+     "from_edge_ms": 264.0
+    },
+    "run_midpoint_s": 273.806,
+    "run": [
+     272.923,
+     274.689
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -2248,8 +2475,45 @@
     "max_rms_in_run": 0.002842
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "ٱلْمُهِينِ",
+     "first": "مِن"
+    },
+    "heard": {
+     "last": [
+      "المهين",
+      327.4,
+      329.48
+     ],
+     "first": [
+      "من",
+      329.48,
+      330.9
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 329.48,
+    "segment_covered": [
+     327.4,
+     330.9
+    ],
+    "quietest_frame": {
+     "at_s": 329.718,
+     "rms": 0.0,
+     "from_edge_ms": 238.0
+    },
+    "run_midpoint_s": 330.133,
+    "run": [
+     329.65,
+     330.616
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -2455,8 +2719,45 @@
     "max_rms_in_run": 0.002854
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "مُّبِينٌ",
+     "first": "إِنَّ"
+    },
+    "heard": {
+     "last": [
+      "أمبين",
+      358.68,
+      362.08
+     ],
+     "first": [
+      "إن",
+      362.08,
+      363.98
+     ]
+    },
+    "match_ratio": {
+     "last": 0.889,
+     "first": 1.0
+    },
+    "word_edge_s": 362.08,
+    "segment_covered": [
+     358.68,
+     363.98
+    ],
+    "quietest_frame": {
+     "at_s": 362.358,
+     "rms": 0.0,
+     "from_edge_ms": 278.0
+    },
+    "run_midpoint_s": 362.816,
+    "run": [
+     362.242,
+     363.389
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -2524,8 +2825,45 @@
     "max_rms_in_run": 0.002512
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "لَيَقُولُونَ",
+     "first": "إِنْ"
+    },
+    "heard": {
+     "last": [
+      "ليقولون",
+      368.2,
+      371.0
+     ],
+     "first": [
+      "إن",
+      371.0,
+      372.6
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 371.0,
+    "segment_covered": [
+     368.2,
+     372.6
+    ],
+    "quietest_frame": {
+     "at_s": 371.422,
+     "rms": 0.0,
+     "from_edge_ms": 422.0
+    },
+    "run_midpoint_s": 371.732,
+    "run": [
+     371.21,
+     372.254
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -2662,7 +3000,7 @@
     "max_rms_in_run": 0.002902
    },
    "cut_kind": "silence",
-   "placed_by": null,
+   "placed_by": "RUN-INSIDE-MERGED-TOKEN",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -2704,18 +3042,18 @@
    "reference_first_word": "أهم",
    "reference_last_word": "مجرمين",
    "first_heard_token": "2.",
-   "opens_on_own_first_word": true,
+   "opens_on_own_first_word": false,
    "opens_ratio": 0.0,
    "opens_token_matches_reference": true,
    "opening_segment": {
     "file_segment_index": 47,
-    "expected_segment_index": 47,
+    "expected_segment_index": null,
     "segment_start_s": 395.14,
     "head_silence_s": 0.55
    },
    "opens_with_note": null,
    "last_heard_token": "مجرمين",
-   "tokens_heard": 5,
+   "tokens_heard": 11,
    "tokens_expected": 12,
    "head_silence_s": 0.55,
    "tail_silence_s": 0.932,
@@ -2800,8 +3138,45 @@
     "max_rms_in_run": 0.002606
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "لَٰعِبِينَ",
+     "first": "مَا"
+    },
+    "heard": {
+     "last": [
+      "لا",
+      421.38,
+      421.8
+     ],
+     "first": [
+      "ما",
+      423.74,
+      425.38
+     ]
+    },
+    "match_ratio": {
+     "last": 0.5,
+     "first": 1.0
+    },
+    "word_edge_s": 422.77,
+    "segment_covered": [
+     421.38,
+     425.38
+    ],
+    "quietest_frame": {
+     "at_s": 424.046,
+     "rms": 0.0,
+     "from_edge_ms": 1276.0
+    },
+    "run_midpoint_s": 424.49,
+    "run": [
+     423.927,
+     425.054
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -2869,7 +3244,7 @@
     "max_rms_in_run": 0.002797
    },
    "cut_kind": "silence",
-   "placed_by": null,
+   "placed_by": "run midpoint: the repaired read collapsed both words into one segment, but the 2.219 s run 437.753-439.972 lies between them and the fully paired earlier read gave the same 438.862",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -2911,12 +3286,12 @@
    "reference_first_word": "إن",
    "reference_last_word": "أجمعين",
    "first_heard_token": "5",
-   "opens_on_own_first_word": true,
+   "opens_on_own_first_word": false,
    "opens_ratio": 0.0,
    "opens_token_matches_reference": true,
    "opening_segment": {
     "file_segment_index": 51,
-    "expected_segment_index": 51,
+    "expected_segment_index": 50,
     "segment_start_s": 439.972,
     "head_silence_s": 1.11
    },
@@ -3076,8 +3451,45 @@
     "max_rms_in_run": 0.002849
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "ٱلرَّحِيمُ",
+     "first": "إِنَّ"
+    },
+    "heard": {
+     "last": [
+      "الرحيم",
+      470.02,
+      472.06
+     ],
+     "first": [
+      "إن",
+      472.06,
+      473.92
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 472.06,
+    "segment_covered": [
+     470.02,
+     473.92
+    ],
+    "quietest_frame": {
+     "at_s": 472.464,
+     "rms": 0.0,
+     "from_edge_ms": 404.0
+    },
+    "run_midpoint_s": 472.761,
+    "run": [
+     472.249,
+     473.273
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -3421,8 +3833,45 @@
     "max_rms_in_run": 0.00258
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "ٱلْجَحِيمِ",
+     "first": "ثُمَّ"
+    },
+    "heard": {
+     "last": [
+      "الجحيم",
+      497.4,
+      499.38
+     ],
+     "first": [
+      "ثم",
+      499.38,
+      501.44
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 499.38,
+    "segment_covered": [
+     497.4,
+     501.44
+    ],
+    "quietest_frame": {
+     "at_s": 499.671,
+     "rms": 0.0,
+     "from_edge_ms": 291.0
+    },
+    "run_midpoint_s": 500.121,
+    "run": [
+     499.6,
+     500.642
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -3490,8 +3939,45 @@
     "max_rms_in_run": 0.002551
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "ٱلْحَمِيمِ",
+     "first": "ذُقْ"
+    },
+    "heard": {
+     "last": [
+      "الحميم",
+      506.92,
+      509.34
+     ],
+     "first": [
+      "ذق",
+      509.34,
+      510.88
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 509.34,
+    "segment_covered": [
+     506.92,
+     510.88
+    ],
+    "quietest_frame": {
+     "at_s": 509.545,
+     "rms": 0.0,
+     "from_edge_ms": 205.0
+    },
+    "run_midpoint_s": 509.947,
+    "run": [
+     509.471,
+     510.423
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -3559,8 +4045,45 @@
     "max_rms_in_run": 0.002774
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "ٱلْكَرِيمُ",
+     "first": "إِنَّ"
+    },
+    "heard": {
+     "last": [
+      "الكريم",
+      515.4,
+      517.52
+     ],
+     "first": [
+      "إن",
+      517.52,
+      519.44
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 517.52,
+    "segment_covered": [
+     515.4,
+     519.44
+    ],
+    "quietest_frame": {
+     "at_s": 517.826,
+     "rms": 0.0,
+     "from_edge_ms": 306.0
+    },
+    "run_midpoint_s": 518.177,
+    "run": [
+     517.681,
+     518.672
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -3628,8 +4151,45 @@
     "max_rms_in_run": 0.002885
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "تَمْتَرُونَ",
+     "first": "إِنَّ"
+    },
+    "heard": {
+     "last": [
+      "تمترون",
+      524.42,
+      526.96
+     ],
+     "first": [
+      "إن",
+      526.96,
+      528.84
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 526.96,
+    "segment_covered": [
+     524.42,
+     528.84
+    ],
+    "quietest_frame": {
+     "at_s": 527.178,
+     "rms": 0.0,
+     "from_edge_ms": 218.0
+    },
+    "run_midpoint_s": 527.597,
+    "run": [
+     527.054,
+     528.14
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -3697,8 +4257,45 @@
     "max_rms_in_run": 0.002364
    },
    "cut_kind": "silence",
-   "placed_by": null,
-   "voiced_seam": null,
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "أَمِينٍ",
+     "first": "فِى"
+    },
+    "heard": {
+     "last": [
+      "أمين",
+      532.72,
+      535.02
+     ],
+     "first": [
+      "في",
+      535.02,
+      536.14
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 535.02,
+    "segment_covered": [
+     532.72,
+     536.14
+    ],
+    "quietest_frame": {
+     "at_s": 535.276,
+     "rms": 0.0,
+     "from_edge_ms": 256.0
+    },
+    "run_midpoint_s": 535.491,
+    "run": [
+     535.121,
+     535.862
+    ]
+   },
    "128": {
     "sr": 44100,
     "ch": 2,
@@ -4274,14 +4871,20 @@
   }
  ],
  "quick_check": {
-  "boundary_inside_quiet_run": false,
-  "no_voiced_sample_within_50ms_of_last_sample": false,
+  "boundary_inside_quiet_run": true,
+  "no_voiced_sample_within_50ms_of_last_sample": true,
   "next_file_opens_on_its_own_first_word": false,
   "opening_token_matches_reference": [
    {
     "file": "044001",
     "heard": "أعود",
     "reference": "بسم",
+    "ratio": 0.0
+   },
+   {
+    "file": "044011",
+    "heard": "الناس",
+    "reference": "يغشى",
     "ratio": 0.0
    }
   ],
@@ -4422,17 +5025,17 @@
    },
    {
     "file": "044010",
-    "quiet_run_max_rms": null,
-    "last50ms_rms": 0.175519,
+    "quiet_run_max_rms": 0.002675,
+    "last50ms_rms": 0.0,
     "opens_with": "فارتق",
     "reference_first_word": "فارتقب",
-    "opens_on_own_first_word": false
+    "opens_on_own_first_word": true
    },
    {
     "file": "044011",
     "quiet_run_max_rms": 0.002605,
     "last50ms_rms": 0.0,
-    "opens_with": "يغشى",
+    "opens_with": "الناس",
     "reference_first_word": "يغشى",
     "opens_on_own_first_word": false
    },
@@ -4642,7 +5245,7 @@
     "last50ms_rms": 0.0,
     "opens_with": "2.",
     "reference_first_word": "أهم",
-    "opens_on_own_first_word": true
+    "opens_on_own_first_word": false
    },
    {
     "file": "044038",
@@ -4666,7 +5269,7 @@
     "last50ms_rms": 0.0,
     "opens_with": "5",
     "reference_first_word": "إن",
-    "opens_on_own_first_word": true
+    "opens_on_own_first_word": false
    },
    {
     "file": "044041",
