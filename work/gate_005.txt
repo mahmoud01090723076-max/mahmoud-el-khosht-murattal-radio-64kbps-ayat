@@ -1,6 +1,6 @@
 SOURCE surah_005.mp3 bytes 73367719 declared 73367719 range-total 73367719 -> True | decoded 4585.482 s vs 4585.482 -> True | frames 175538 leftover 0 -> True
 READ read not named | read mode not stated in spans
-COUNT 005 files 128 120, 64 120, in the table 120, reference 120 ayahs, basmala 000 absent -> pass
+COUNT 005 files 128 121, 64 121, in the table 120, reference 120 ayahs, basmala 000 present -> pass
 SEAM 005001|005002 delta 0 samples
 SEAM 005002|005003 delta 0 samples
 SEAM 005003|005004 delta 0 samples
@@ -241,7 +241,7 @@ CLOSURE 005117 tail silence 0.896 s, last-200ms rms 0.00000 -> pass
 CLOSURE 005118 tail silence 0.564 s, last-200ms rms 0.00000 -> pass
 CLOSURE 005119 tail silence 0.569 s, last-200ms rms 0.00000 -> pass
 CLOSURE 005120 tail silence 0.673 s, last-200ms rms 0.00000 -> pass
-EDITIONS 005001 128 1658 frames (1910016 samples, header 43.2360 s) 64 1658 frames (1910016 samples, header 43.2360 s) leftover 0/0 -> pass
+EDITIONS 005001 128 1186 frames (1366272 samples, header 30.9090 s) 64 1186 frames (1366272 samples, header 30.9090 s) leftover 0/0 -> pass
 EDITIONS 005002 128 3233 frames (3724416 samples, header 84.3880 s) 64 3233 frames (3724416 samples, header 84.3880 s) leftover 0/0 -> pass
 EDITIONS 005003 128 3681 frames (4240512 samples, header 96.1020 s) 64 3681 frames (4240512 samples, header 96.1020 s) leftover 0/0 -> pass
 EDITIONS 005004 128 1922 frames (2214144 samples, header 50.1440 s) 64 1922 frames (2214144 samples, header 50.1440 s) leftover 0/0 -> pass
