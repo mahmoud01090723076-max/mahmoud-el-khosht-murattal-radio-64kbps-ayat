@@ -42,6 +42,25 @@ def has_arabic_letter(raw):
     return False
 
 
+def classify(heard):
+    """Split heard tokens into kept, no-Arabic-letter, and letters-but-nothing-after-normalization.
+
+    read_source_windows.py carries the same function, and work/test_read_filter.py asserts the two
+    split the same tokens the same way, so a windows read and a chunked read cannot disagree about
+    what a word is.
+    """
+    kept, no_letters, letters_no_norm = [], [], []
+    for w in heard:
+        row = {'w': (w['w'] or '').strip(), 's': w['s'], 'e': w['e']}
+        if not has_arabic_letter(w['w']):
+            no_letters.append(row)
+        elif not G.norm(w['w']):
+            letters_no_norm.append(row)
+        else:
+            kept.append(row)
+    return kept, no_letters, letters_no_norm
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--surah', required=True)
@@ -66,14 +85,7 @@ def main():
     # hidden. A token that does carry Arabic letters but leaves nothing after normalization (the Allah
     # ligature U+FDF2 is the one seen so far) is recorded separately rather than kept, because a kept
     # token with an empty normalized form is exactly the partner-stealing row this filter exists for.
-    kept, dropped, dropped_nonorm = [], [], []
-    for w in words:
-        if not has_arabic_letter(w['w']):
-            dropped.append({'w': w['w'].strip(), 's': w['s'], 'e': w['e']})
-        elif not G.norm(w['w']):
-            dropped_nonorm.append({'w': w['w'].strip(), 's': w['s'], 'e': w['e']})
-        else:
-            kept.append(w)
+    kept, dropped, dropped_nonorm = classify(words)
     # and the coverage check: every speech segment at the build threshold, >= 2 s, that carries no
     # heard word. On 059 the read lost an entire ayah's opening - 31 s of voiced recitation with no
     # words aligned to it - and no boundary check could see it, because every boundary was correct.

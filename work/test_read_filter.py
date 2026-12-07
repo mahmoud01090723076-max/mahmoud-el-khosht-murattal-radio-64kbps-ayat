@@ -9,6 +9,7 @@ import os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import grade_wf as G
+import read_source as R
 from read_source import has_arabic_letter
 
 ROWS = ['13.', '14.', '8', '185', '2.', '3.', '\u0668', '\u0661\u0668\u0665', 'ABC', '-', '.',
@@ -55,4 +56,20 @@ if G.norm('\ufdf2'):
 print('\n%d check(s) failed' % len(fails))
 for f in fails:
     print('  FAIL', f)
-sys.exit(1 if fails else 0)
+if fails:
+    print('\nfilter checks failed: %d' % len(fails))
+    sys.exit(1)
+
+# the two readers must split the same tokens the same way, or a windows read and a chunked read
+# disagree about what a word is and nothing downstream can tell which one it is looking at
+import read_source_windows as RW
+
+CORPUS = [{'w': w, 's': 0.0, 'e': 0.0} for w in ROWS]
+a = R.classify(CORPUS)
+b = RW.classify(CORPUS)
+print('\nread_source.classify   kept %d, no-letter %d, no-norm %d' % tuple(len(x) for x in a))
+print('windows.classify       kept %d, no-letter %d, no-norm %d' % tuple(len(x) for x in b))
+if a != b:
+    print('READERS DISAGREE')
+    sys.exit(1)
+print('the two readers agree element for element')
