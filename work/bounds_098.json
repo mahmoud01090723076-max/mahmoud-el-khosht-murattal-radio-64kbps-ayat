@@ -1,0 +1,173 @@
+{
+ "surah": "098",
+ "ayahs": 8,
+ "audio_s": 152.172,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/098001.json",
+ "audio": "src/Surah-1182.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 17,
+  "segments": 16
+ },
+ "tokens": {
+  "expected": 103,
+  "heard": 110,
+  "paired": 103
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "098001",
+   "before_ayah": "098002",
+   "last_word": "ٱلْبَيِّنَةُ",
+   "first_word": "رَسُولٌ",
+   "last_word_heard": "البينة",
+   "first_word_heard": "رسول",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    27.393,
+    28.484
+   ],
+   "cut_s": 27.939
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "098002",
+   "before_ayah": "098003",
+   "last_word": "مُّطَهَّرَةً",
+   "first_word": "فِيهَا",
+   "last_word_heard": "مطهر",
+   "first_word_heard": "فيها",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    35.36,
+    36.324
+   ],
+   "cut_s": 35.842
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "098003",
+   "before_ayah": "098004",
+   "last_word": "قَيِّمَةٌ",
+   "first_word": "وَمَا",
+   "last_word_heard": "قيمة",
+   "first_word_heard": "وما",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    40.198,
+    41.146
+   ],
+   "cut_s": 40.672
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "098004",
+   "before_ayah": "098005",
+   "last_word": "ٱلْبَيِّنَةُ",
+   "first_word": "وَمَآ",
+   "last_word_heard": "البينة",
+   "first_word_heard": "وما",
+   "segments": [
+    5,
+    6
+   ],
+   "status": "cut",
+   "run": [
+    52.915,
+    54.02
+   ],
+   "cut_s": 53.468
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "098005",
+   "before_ayah": "098006",
+   "last_word": "ٱلْقَيِّمَةِ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "القيمة",
+   "first_word_heard": "إن",
+   "segments": [
+    8,
+    9
+   ],
+   "status": "cut",
+   "run": [
+    79.797,
+    81.55
+   ],
+   "cut_s": 80.673
+  },
+  {
+   "boundary": 6,
+   "after_ayah": "098006",
+   "before_ayah": "098007",
+   "last_word": "ٱلْبَرِيَّةِ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "البرية",
+   "first_word_heard": "إن",
+   "segments": [
+    10,
+    11
+   ],
+   "status": "cut",
+   "run": [
+    100.266,
+    101.372
+   ],
+   "cut_s": 100.819
+  },
+  {
+   "boundary": 7,
+   "after_ayah": "098007",
+   "before_ayah": "098008",
+   "last_word": "ٱلْبَرِيَّةِ",
+   "first_word": "جَزَآؤُهُمْ",
+   "last_word_heard": "البرية",
+   "first_word_heard": "جزاءهم",
+   "segments": [
+    11,
+    12
+   ],
+   "status": "cut",
+   "run": [
+    112.395,
+    113.917
+   ],
+   "cut_s": 113.156
+  },
+  {
+   "boundary": 8,
+   "after_ayah": "098008",
+   "before_ayah": null,
+   "last_word": "رَبَّهُۥ",
+   "closing": true,
+   "last_word_heard": "ربه",
+   "segment": [
+    137.747,
+    141.318
+   ],
+   "status": "cut",
+   "run": [
+    141.318,
+    142.771
+   ],
+   "cut_s": 142.044
+  }
+ ]
+}
