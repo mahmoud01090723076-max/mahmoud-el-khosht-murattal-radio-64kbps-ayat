@@ -1,0 +1,134 @@
+{
+ "surah": "114",
+ "ayahs": 6,
+ "audio_s": 58.04,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/tmp/kh/114/work/mainread_src/114001.json",
+ "audio": "/tmp/kh/114/src/Surah-320245202425960.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 10,
+  "segments": 10
+ },
+ "tokens": {
+  "expected": 29,
+  "heard": 37,
+  "paired": 29
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "114001",
+   "before_ayah": "114002",
+   "last_word": "ٱلنَّاسِ",
+   "first_word": "مَلِكِ",
+   "last_word_heard": "الناس",
+   "first_word_heard": "ملك",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    19.576,
+    20.173
+   ],
+   "cut_s": 19.874
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "114002",
+   "before_ayah": "114003",
+   "last_word": "ٱلنَّاسِ",
+   "first_word": "إِلَٰهِ",
+   "last_word_heard": "الناس",
+   "first_word_heard": "14.",
+   "segments": [
+    3,
+    3
+   ],
+   "status": "no silence run between the two words: seam inside voiced audio",
+   "segment": [
+    20.173,
+    23.473
+   ]
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "114003",
+   "before_ayah": "114004",
+   "last_word": "ٱلنَّاسِ",
+   "first_word": "مِن",
+   "last_word_heard": "الناس",
+   "first_word_heard": "من",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    27.062,
+    27.721
+   ],
+   "cut_s": 27.392
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "114004",
+   "before_ayah": "114005",
+   "last_word": "ٱلْخَنَّاسِ",
+   "first_word": "ٱلَّذِى",
+   "last_word_heard": "الخناس",
+   "first_word_heard": "الذي",
+   "segments": [
+    5,
+    6
+   ],
+   "status": "cut",
+   "run": [
+    33.887,
+    34.595
+   ],
+   "cut_s": 34.241
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "114005",
+   "before_ayah": "114006",
+   "last_word": "ٱلنَّاسِ",
+   "first_word": "مِنَ",
+   "last_word_heard": "الناس",
+   "first_word_heard": "من",
+   "segments": [
+    6,
+    7
+   ],
+   "status": "cut",
+   "run": [
+    40.984,
+    41.646
+   ],
+   "cut_s": 41.315
+  },
+  {
+   "boundary": 6,
+   "after_ayah": "114006",
+   "before_ayah": null,
+   "last_word": "وَٱلنَّاسِ",
+   "closing": true,
+   "last_word_heard": "والناس",
+   "segment": [
+    41.646,
+    46.511
+   ],
+   "status": "cut",
+   "run": [
+    46.511,
+    48.044
+   ],
+   "cut_s": 47.278
+  }
+ ]
+}
