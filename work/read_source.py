@@ -55,7 +55,7 @@ def main():
     # and the coverage check: every speech segment at the build threshold, >= 2 s, that carries no
     # heard word. On 059 the read lost an entire ayah's opening - 31 s of voiced recitation with no
     # words aligned to it - and no boundary check could see it, because every boundary was correct.
-    sg, rn, dur, rms = AB.segments_and_runs(a.audio, stream=True, want_rms=True)
+    sg, rn, dur, rms, rmeta = AB.segments_and_runs(a.audio, stream=True, want_rms=True)
     cov = AB.coverage(sg, rms, kept)
     os.makedirs(os.path.dirname(a.out) or '.', exist_ok=True)
     json.dump({'file': a.surah.zfill(3) + '001', 'instrument': INSTRUMENT, 'words': kept,

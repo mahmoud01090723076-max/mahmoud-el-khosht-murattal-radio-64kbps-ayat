@@ -8,11 +8,21 @@
  "read": "work/mainread_src/114001.json",
  "audio": "src/nas_full.mp3",
  "dropped_heard_words": 0,
+ "dropped_heard_mid": [],
+ "coverage": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "uncovered_min_s": 2.0,
+  "segments_ge_min": 9,
+  "uncovered": []
+ },
  "silence": {
   "thr_rms": 0.003,
   "minlen_s": 0.3,
   "runs": 10,
-  "segments": 10
+  "segments": 10,
+  "gap_merge_s": 0.05,
+  "merged_runs": 0
  },
  "tokens": {
   "expected": 29,
@@ -47,6 +57,7 @@
    "e": 23.6
   }
  ],
+ "empty_stripped": [],
  "rows": [
   {
    "boundary": 1,

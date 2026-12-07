@@ -52,6 +52,12 @@ def main():
     ap.add_argument('--package', required=True)
     ap.add_argument('--no-push', action='store_true')
     ap.add_argument('--scratch', default='')
+    ap.add_argument('--allow-fail', default='',
+                    help='gate codes accepted for this surah, e.g. 30, only when the owner has ruled them')
+    ap.add_argument('--allow-closure', default='',
+                    help='the only files whose closure check may fail, e.g. 083005,083023')
+    ap.add_argument('--allow-unverified-coverage', action='store_true',
+                    help='publish even though the package carries no coverage fact (declared unverified)')
     a = ap.parse_args()
     s = a.surah.zfill(3)
     work = a.scratch or os.path.join('/tmp', 'pkg_' + s)
@@ -131,9 +137,26 @@ def main():
     mine = g.stdout.strip().splitlines()
     print('gate exit %d' % g.returncode)
     open(os.path.join(work, 'gate_mine.txt'), 'w').write(g.stdout + g.stderr)
+    unverified_cov = any(l.startswith('COVER-UNVERIFIED') for l in mine)
+    if unverified_cov and not a.allow_unverified_coverage:
+        print('\n'.join([l for l in mine if l.startswith('COVER')]))
+        raise SystemExit('the package carries no coverage fact (unchecked read); not pushing without '
+                         '--allow-unverified-coverage')
     if g.returncode != 0:
-        print('\n'.join(mine[-12:]))
-        raise SystemExit('gate failed on the cut I made; not pushing')
+        allowed = {int(x) for x in a.allow_fail.split(',') if x.strip()}
+        fail_line = [l for l in mine if l.startswith('GATE FAIL')]
+        codes = set()
+        if fail_line:
+            codes = {int(x) for x in re.findall(r'\d+', fail_line[0])}
+        closure_fail = [l.split()[1] for l in mine if l.startswith('CLOSURE') and l.rstrip().endswith('FAIL')]
+        ok_files = {x.strip() for x in a.allow_closure.split(',') if x.strip()}
+        ok = codes and codes <= allowed and all(f in ok_files for f in closure_fail)
+        if not ok:
+            print('\n'.join(mine[-12:]))
+            raise SystemExit('gate failed on the cut I made (codes %s, closure %s); not pushing'
+                             % (sorted(codes), closure_fail))
+        print('gate failed as declared and accepted: codes %s, closure %s (owner-ruled voiced cuts)'
+              % (sorted(codes), closure_fail))
 
     # 5. compare with the worker's gate output, ignoring the master filename line only
     theirs = open(files['gate_%s.txt' % s], encoding='utf-8').read().strip().splitlines()
@@ -155,7 +178,7 @@ def main():
     # segments with no heard word). A package built before they existed cannot carry them, so they are
     # printed separately as declared additions and never counted as a disagreement. Every other line
     # must match exactly.
-    mine_only = ('COUNT ', 'COVER ')
+    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ')
     added = [l for l in m if l.startswith(mine_only)]
     m_cmp = [l for l in m if not l.startswith(mine_only)]
     diff = [l for l in m_cmp if l not in t] + ['worker only: ' + l for l in t if l not in m_cmp]
@@ -188,9 +211,13 @@ def main():
             shutil.copy2(files[plan_name[0]], os.path.join(tree, 'work', 'plan%s.json' % s))
         shutil.copy2(os.path.join(work, 'gate_mine.txt'), os.path.join(tree, 'work', 'gate_%s.txt' % s))
         must('git', 'add', '-A', cwd=tree, env=env)
+        if g.returncode == 0:
+            msg = '%s: ملفات السورة في النسختين، مقصوصة من الماستر بالطريقة نفسها، والبوابة تمرّ 0' % s
+        else:
+            msg = ('%s: ملفات السورة في النسختين، والبوابة تُعلن %s على %s بقرار صاحب التسجيل: '
+                   'القطع على حافة الكلمة لعدم وجود سكوت في الغلاف' % (s, sorted(codes), ', '.join(closure_fail)))
         must('git', '-c', 'user.name=Instinct Agent', '-c', 'user.email=agent@instinct.com', 'commit',
-             '-m', '%s: ملفات السورة في النسختين، مقصوصة من الماستر بالطريقة نفسها، والبوابة تمرّ 0' % s,
-             cwd=tree, env=env)
+             '-m', msg, cwd=tree, env=env)
         r = sh('git', 'push', url, 'main:main', cwd=tree, env=env)
         if r.returncode:
             print('push failed for %s:\n%s' % (ed, r.stderr[-500:]))

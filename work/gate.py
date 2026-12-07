@@ -196,8 +196,10 @@ def main():
     if os.path.exists(bp):
         cov = json.load(open(bp, encoding='utf-8')).get('coverage')
     if not cov:
-        print('COVER no coverage fact in bounds_%s.json -> FAIL (the read was never checked for long uncovered speech)' % s)
-        fails.append(50)
+        # The package was built before the coverage fact existed. That is not a pass and not a failure of
+        # the audio: it is an unchecked read, so it is printed as such and cut_package refuses to publish
+        # a surah while it stands, unless the caller takes that on explicitly.
+        print('COVER-UNVERIFIED no coverage fact in bounds_%s.json (package predates the check)' % s)
     else:
         unc = cov.get('uncovered') or []
         print('COVER %d speech segments >= %.1f s at thr %.3f, %d with no heard word -> %s'

@@ -44,6 +44,7 @@ import grade_wf as G
 
 SR, HOP, THR, MINLEN = 16000, 16, 0.003, 0.30
 UNCOVERED_MIN = 2.0     # s: a speech segment this long with no heard word in it is a lost stretch
+GAP_MERGE = 0.05        # s: sub-threshold pieces closer than this are one pause, not several
 ISTI = ['أعوذ', 'بالله', 'من', 'الشيطان', 'الرجيم']
 
 # A digit token is not a word of the text. The reader emits them at some ayah starts: on 114 it
@@ -56,17 +57,46 @@ ISTI = ['أعوذ', 'بالله', 'من', 'الشيطان', 'الرجيم']
 DIGITS = re.compile(r'^[0-9\u0660-\u0669]+[.,\u060C]?$')
 
 
-def _runs_from_rms(rms, dur):
-    q = rms < THR
-    runs, s = [], None
+def _runs_from_rms(rms, dur, thr=THR, gap=GAP_MERGE):
+    q = rms < thr
+    raw, s = [], None
     for i, v in enumerate(q):
         if v and s is None:
             s = i
         if not v and s is not None:
-            runs.append((s, i)); s = None
+            raw.append((s, i)); s = None
     if s is not None:
-        runs.append((s, len(q)))
-    runs = [(a * HOP / SR, b * HOP / SR) for a, b in runs if (b - a) * HOP / SR >= MINLEN]
+        raw.append((s, len(q)))
+    raw = [(a * HOP / SR, b * HOP / SR) for a, b in raw]
+    # MERGE, and this is a merge and not a lower threshold on purpose. A 1 ms blip above the threshold
+    # is not speech and must not be able to hide a third of a second of silence: on 008 the audio holds
+    # 0.317 s below the build threshold at 1529.5-1529.9 in six pieces (0.038, 0.006, 0.032, 0.162,
+    # 0.066, 0.007 s) separated by single-millisecond blips, so no piece reached 0.30 s and the detector
+    # reported no pause where the reciter plainly paused. Pieces closer than `gap` are joined first,
+    # then the 0.30 s criterion is applied to the merged run.
+    clusters, cur = [], []
+    for a, b in raw:
+        if cur and a - cur[-1][1] >= gap:
+            clusters.append(cur); cur = []
+        cur.append((a, b))
+    if cur:
+        clusters.append(cur)
+    merged, meta = [], []
+    for cl in clusters:
+        # Merge only what needs merging. If one piece in the cluster already reaches MINLEN, the pause
+        # is clean and every piece stays exactly as found, so a good pause is never widened by the
+        # micro-dips next to it and its midpoint does not move (الفاتحة stays at 0.0 ms on all seven).
+        # A cluster whose pieces are all shorter than MINLEN is a fragmented pause and is assembled.
+        if any(b - a >= MINLEN for a, b in cl):
+            for a, b in cl:
+                merged.append((a, b)); meta.append({'pieces': 1, 'gaps': []})
+        else:
+            gaps = [round(cl[i][0] - cl[i - 1][1], 4) for i in range(1, len(cl))]
+            merged.append((cl[0][0], cl[-1][1]))
+            meta.append({'pieces': len(cl), 'gaps': gaps})
+    keep = [i for i, (a, b) in enumerate(merged) if b - a >= MINLEN]
+    runs = [merged[i] for i in keep]
+    meta = [meta[i] for i in keep]
     segs, prev = [], 0.0
     for a, b in runs:
         if a > prev:
@@ -74,10 +104,10 @@ def _runs_from_rms(rms, dur):
         prev = b
     if prev < dur:
         segs.append((prev, dur))
-    return segs, runs
+    return segs, runs, meta
 
 
-def segments_and_runs(path, stream=False, block_frames=16000, want_rms=False):
+def segments_and_runs(path, stream=False, block_frames=16000, want_rms=False, thr=THR):
     """speech segments and the silence runs between them, same threshold as the build.
 
     stream=True decodes in blocks and computes the frame RMS per 16-sample frame as it goes, so a
@@ -95,8 +125,8 @@ def segments_and_runs(path, stream=False, block_frames=16000, want_rms=False):
         n = len(x) // HOP
         rms = np.sqrt((x[:n * HOP].reshape(n, HOP) ** 2).mean(axis=1))
         dur = len(x) / SR
-        segs, runs = _runs_from_rms(rms, dur)
-        return (segs, runs, dur, rms) if want_rms else (segs, runs, dur)
+        segs, runs, meta = _runs_from_rms(rms, dur, thr)
+        return (segs, runs, dur, rms, meta) if want_rms else (segs, runs, dur, meta)
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', path, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
                          stdout=subprocess.PIPE)
     left = b''
@@ -117,8 +147,30 @@ def segments_and_runs(path, stream=False, block_frames=16000, want_rms=False):
     p.wait()
     rms = np.concatenate(parts) if parts else np.zeros(0)
     dur = total / SR
-    segs, runs = _runs_from_rms(rms, dur)
-    return (segs, runs, dur, rms) if want_rms else (segs, runs, dur)
+    segs, runs, meta = _runs_from_rms(rms, dur, thr)
+    return (segs, runs, dur, rms, meta) if want_rms else (segs, runs, dur, meta)
+
+
+def straddle(w, segs, min_each=0.05, max_letters=2, min_span=0.60):
+    """the segments a word overlaps by more than min_each, when it is a short word stretched over a pause.
+
+    A short word stretched across a pause cannot choose a segment: 062 boundary 6 is one letter و
+    stretched from 158.29 to 160.10, so it overlaps the speech either side of the pause and the pause
+    itself. Such a word is not a locator. It is discarded the same way an unpaired word is, and the
+    boundary is placed from the reliable words either side of the unique run, so there is no separate
+    code path for the stretched word and the smeared token.
+
+    The test is deliberately narrow, because whisper's ordinary word spans are generous: in الفاتحة
+    "الحمد" spans 12.56-14.60 and swallows the pause 12.692-13.704 inside itself. A rule that discarded
+    any word overlapping a pause would throw away most good locators and turn ordinary boundaries into
+    resolved-by-segment ones. So only a word of at most two letters whose span is at least 0.60 s and
+    which overlaps two segments by more than 0.05 s each is discarded: the stretched short word, not
+    the normal over-extended one.
+    """
+    if len(G.norm(w['w'])) > max_letters or (w['e'] - w['s']) < min_span:
+        return []
+    hit = [i for i, (a, b) in enumerate(segs) if min(w['e'], b) - max(w['s'], a) > min_each]
+    return hit if len(hit) > 1 else []
 
 
 def coverage(segs, rms, heard):
@@ -175,6 +227,8 @@ def main():
                     help='do not strip digit tokens; for reproducing the raw read behaviour')
     ap.add_argument('--stream', action='store_true',
                     help='decode the source in blocks; bit-identical frame RMS, bounded memory')
+    ap.add_argument('--thr', type=float, default=THR,
+                    help='build silence threshold override, for exercising the threshold ladder')
     a = ap.parse_args()
 
     ref = G.load_ref('work/tools/quran-uthmani.txt')
@@ -228,7 +282,7 @@ def main():
                 for k in range(min(nh, ne)):
                     pair[j1 + k] = i1 + k
 
-    segs, runs, dur, rms = segments_and_runs(a.audio, stream=a.stream, want_rms=True)
+    segs, runs, dur, rms, run_meta = segments_and_runs(a.audio, stream=a.stream, want_rms=True, thr=a.thr)
     seg_of = assign(heard, segs)
     cov = coverage(segs, rms, heard)
 
@@ -263,6 +317,44 @@ def main():
                                    'the merge swallowed a real boundary')
         return None, None, None
 
+    # The ladder steps UP, not down: a pause shallower than the build threshold is one whose RMS sits
+    # ABOVE it (0.004 against 0.003), so it becomes silence only when the threshold is raised. Halving
+    # the threshold makes the test stricter and can never reveal a shallower pause, so the steps are
+    # double and quadruple. See METHOD.md, and the note to the owner about the direction.
+    LADDER = [('build', a.thr), ('double', a.thr * 2), ('quadruple', a.thr * 4)]
+
+    def seg_index(w, segs_k):
+        best, bi = -1.0, 0
+        for i, (x, y) in enumerate(segs_k):
+            ov = max(0.0, min(w['e'], y) - max(w['s'], x))
+            if ov > best:
+                best, bi = ov, i
+            if x > w['e']:
+                break
+        return bi
+
+    def ladder(hi_, hj_):
+        """step the threshold down and ask only whether exactly one run now lies between the words.
+
+        A boundary with no run at all at the build threshold between its two words can be a real ayah
+        pause that is merely shallower than the threshold, not a missing pause: 080 boundary 36 has
+        وبنيه and لكل in one speech segment at 0.003 and a pause that shows up below it. So the
+        threshold steps down to half and then to a quarter, and at each step the only question asked
+        is whether exactly one run now lies between the two segments holding the words. The first step
+        that yields exactly one run places the boundary, and the step is written into the row, because
+        a boundary placed at a quarter threshold is a weaker claim than one placed at the build
+        threshold and a reader has to be able to see which one they have.
+        """
+        for name, thr in LADDER[1:]:
+            sk, rk, _mk = _runs_from_rms(rms, dur, thr)
+            a, b = seg_index(heard[hi_], sk), seg_index(heard[hj_], sk)
+            if a == b:
+                continue
+            between = [r for r in rk if r[0] >= sk[a][1] - 1e-6 and r[1] <= sk[b][0] + 1e-6]
+            if len(between) == 1:
+                return name, thr, between[0]
+        return None, None, None
+
     known = [float(x) for x in a.known.split(',') if x]
     rows = []
     for bi in range(1, len(first_of)):
@@ -293,6 +385,17 @@ def main():
             rows.append(row); continue
         si = seg_of[hi] if hi is not None else None
         sj = seg_of[hj] if hj is not None else None
+        loc_i, loc_j = hi, hj
+        # A word stretched across a pause cannot choose a segment, so it is not a locator: discard it the
+        # same way as an unpaired word and let the reliable words either side place the boundary.
+        if hi is not None and straddle(heard[hi], segs):
+            row['straddled_locator_last'] = {'heard': heard[hi]['w'].strip(), 's': heard[hi]['s'],
+                                             'e': heard[hi]['e'], 'segments': straddle(heard[hi], segs)}
+            si = None
+        if hj is not None and straddle(heard[hj], segs):
+            row['straddled_locator_first'] = {'heard': heard[hj]['w'].strip(), 's': heard[hj]['s'],
+                                              'e': heard[hj]['e'], 'segments': straddle(heard[hj], segs)}
+            sj = None
         # RESOLVED BY SEGMENT. A word the read never gave a partner, whose boundary the envelope still
         # places unambiguously: anchor on the word immediately next to the missing one (inside its own
         # ayah) and keep the rest of the method unchanged, the midpoint of the single silence run
@@ -306,36 +409,92 @@ def main():
                 ja = None if both else anchor(li, bi, -1)
                 if ja is not None:
                     si = seg_of[pair[ja]]
+                    loc_i = pair[ja]
                     row['segment_anchor_last'] = {'expected': exp[ja], 'heard': heard[pair[ja]]['w'].strip(),
                                                   'segment': si, 'why': 'adjacent word stands in for the unpaired last word'}
             if sj is None:
                 jb = None if both else anchor(ni, bi, +1)
                 if jb is not None:
                     sj = seg_of[pair[jb]]
+                    loc_j = pair[jb]
                     row['segment_anchor_first'] = {'expected': exp[jb], 'heard': heard[pair[jb]]['w'].strip(),
                                                    'segment': sj, 'why': 'adjacent word stands in for the unpaired first word'}
             if si is not None and sj is not None:
                 row['resolved_by_segment'] = True
         if si is None or sj is None:
-            row['status'] = 'unpaired: no heard word for one side'
+            row['status'] = ('unpaired: no heard word for one side' if not (row.get('straddled_locator_last')
+                              or row.get('straddled_locator_first'))
+                             else 'unpaired: the locator straddles a pause and no reliable neighbour could place it')
             rows.append(row); continue
         row['last_word_heard'] = heard[hi]['w'].strip() if hi is not None else None
         row['first_word_heard'] = heard[hj]['w'].strip() if hj is not None else None
         row['segments'] = [si, sj]
         if si == sj:
-            row['status'] = 'no silence run between the two words: seam inside voiced audio'
-            row['segment'] = [round(segs[si][0], 3), round(segs[si][1], 3)]
+            # THRESHOLD LADDER. No run at all between the two segments at the build threshold. That can
+            # be a real ayah pause shallower than the threshold rather than a missing pause, so step
+            # down and ask only whether exactly one run now lies between the two words. If no step
+            # yields a unique run, the row stays flagged and the surah is held.
+            step_name, thr_used, r_lad = (ladder(loc_i, loc_j)
+                                          if (loc_i is not None and loc_j is not None) else (None, None, None))
+            if r_lad is None:
+                # VOICED CUT. There is genuinely no pause here: no run at the build threshold and no run
+                # at any step of the ladder. The boundary is then a voiced cut at the read's word edge
+                # for this ayah's last word, which the gate fails with [30] by design. That is the
+                # owner's tolerance and it is already ruled on 083, so it is placed and recorded, not
+                # held.
+                edge = heard[loc_i]['e'] if loc_i is not None else None
+                if edge is not None:
+                    row['status'] = 'voiced-cut: no pause at any step, cut at the read word edge'
+                    row['voiced_cut'] = True
+                    row['cut_s'] = round(edge, 3)
+                    row['segment'] = [round(segs[si][0], 3), round(segs[si][1], 3)]
+                else:
+                    row['status'] = 'no silence run between the two words: seam inside voiced audio'
+                    row['segment'] = [round(segs[si][0], 3), round(segs[si][1], 3)]
+            else:
+                row['status'] = 'placed-at-stepped-threshold'
+                row['thr_step'] = step_name
+                row['thr_used'] = thr_used
+                row['above_build_threshold'] = True
+                row['run'] = [round(r_lad[0], 3), round(r_lad[1], 3)]
+                row['cut_s'] = round((r_lad[0] + r_lad[1]) / 2, 3)
         elif sj < si:
             row['status'] = 'word order contradicts the segments'
         else:
             between = [r for r in runs if r[0] >= segs[si][1] - 1e-6 and r[1] <= segs[sj][0] + 1e-6]
-            if len(between) != 1:
-                row['status'] = 'expected exactly one silence run between the segments, found %d' % len(between)
+            pick, why = None, None
+            if len(between) == 1:
+                pick, why = between[0], None
+            elif len(between) > 1:
+                # TWO RUNS between the two segments. Take the one containing the read's word edge for
+                # this ayah's last word, or the one after it if the edge falls between them, and record
+                # which was taken: a boundary placed on the wrong one of two pauses is a plausible
+                # boundary in the wrong place.
+                edge = heard[loc_i]['e'] if loc_i is not None else None
+                if edge is not None:
+                    for r in between:
+                        if r[0] <= edge <= r[1]:
+                            pick, why = r, 'run contains the read word edge'
+                            break
+                    if pick is None:
+                        after = [r for r in between if r[0] >= edge]
+                        if after:
+                            pick, why = after[0], 'first run after the read word edge'
+                row['runs_between'] = len(between)
+                if pick is None:
+                    row['status'] = 'expected exactly one silence run between the segments, found %d' % len(between)
             else:
-                r = between[0]
+                row['status'] = 'expected exactly one silence run between the segments, found 0'
+            if pick is not None:
+                k = runs.index(pick)
                 row['status'] = 'resolved-by-segment' if row.get('resolved_by_segment') else 'cut'
-                row['run'] = [round(r[0], 3), round(r[1], 3)]
-                row['cut_s'] = round((r[0] + r[1]) / 2, 3)
+                row['run'] = [round(pick[0], 3), round(pick[1], 3)]
+                row['cut_s'] = round((pick[0] + pick[1]) / 2, 3)
+                if why:
+                    row['run_choice'] = why
+                if run_meta[k]['pieces'] > 1:
+                    row['run_pieces'] = run_meta[k]['pieces']
+                    row['run_merged'] = {'gap_tolerance_s': GAP_MERGE, 'gaps_s': run_meta[k]['gaps']}
         rows.append(row)
 
     # the end of the last ayah is not a word-anchored boundary: the closing formula is not in the
@@ -369,7 +528,9 @@ def main():
            'read': a.read, 'audio': a.audio, 'dropped_heard_words': a.drop_first,
            'dropped_heard_mid': dropped_mid,
            'coverage': cov,
-           'silence': {'thr_rms': THR, 'minlen_s': MINLEN, 'runs': len(runs), 'segments': len(segs)},
+           'silence': {'thr_rms': THR, 'minlen_s': MINLEN, 'runs': len(runs), 'segments': len(segs),
+                       'gap_merge_s': GAP_MERGE,
+                       'merged_runs': sum(1 for m in run_meta if m['pieces'] > 1)},
            'tokens': {'expected': len(exp), 'heard': len(heard), 'paired': len(pair)},
            'merges': [{'heard': heard[i]['w'].strip(), 'expected': [exp[j] for j in idx]}
                       for i, idx in merges],

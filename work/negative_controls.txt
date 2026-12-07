@@ -176,3 +176,15 @@ read_source 811 MB, read_source_mem 993 MB, read_source_windows 807 MB (66.8 s f
 -- gate.py coverage gate, one uncovered segment injected into bounds_001.json (620.300-651.600, 31.3 s, peak 0.31): COVER 9 segments >= 2.0 s, 1 with no heard word -> FAIL | GATE FAIL [50] alone
 -- gate.py coverage gate, fact absent: COVER no coverage fact in bounds_001.json -> FAIL | GATE FAIL [50]
 -- good 001 tree after all of it: COUNT pass, COVER 9 segments >= 2.0 s, 0 with no heard word -> pass, GATE PASS 0
+
+=== 2026-12-07 threshold ladder, stretched locator, fragmented pause, two runs, voiced cut ===
+-- 001 baseline after every change: 7 boundaries, deltas all 0.0 ms, pass True. 114 baseline: 6 boundaries, all 0.0 ms, pass True. The merge does not widen a clean pause: a cluster in which one piece already reaches 0.30 s is left exactly as found.
+-- ladder: the pause 23.451-24.409 of 001 filled with a tone at rms 0.004 (above build 0.003, below 0.006) disappears at the build threshold: boundary 3 placed with thr_step double, thr_used 0.006, above_build_threshold true, run 23.418-24.412, cut 23.915 (-15 ms, the price of the wider run).
+-- ladder direction: halving the threshold cannot reveal a shallower pause (0.004 is silence at 0.006 and is not silence at 0.0015). Steps are double then quadruple; half then quarter would never fire.
+-- stretched locator: 114 word 22 "من" (2 letters) stretched to 26.00-28.24 over the pause: straddled_locator_first segments [4,5], anchored on شر, cut 27.392, deltas all 0.0 ms, pass True.
+-- stretched locator, narrowness: 001 word 15 "مالك" (4 letters) stretched over the pause to 23.20-25.30 is NOT discarded: status cut, 23.930, deltas all 0.0 ms. whisper's ordinary spans swallow pauses (الحمد 12.56-14.60 swallows 12.692-13.704) and must not be discarded.
+-- fragmented pause: 001 pause 23.451-24.409 cut by 1 ms blips every 0.15 s into 12 pieces, none reaching 0.30 s. Merged run 23.418-24.411, run_pieces 12, gaps 0.001 each, cut 23.915 (-15 ms). Before the merge this boundary had no run at all.
+-- two runs: one 60 ms loud blip in the middle of that pause gives runs_between 2, run_choice 'first run after the read word edge', run 23.451-23.870, cut 23.660 (-270 ms on this synthetic geometry). The rule fired and recorded which run it took.
+-- voiced cut: the whole pause filled at speech level 0.05 gives no run at build, double or quadruple: status 'voiced-cut: no pause at any step, cut at the read word edge', cut_s 23.300, the end of the read's word 14.
+-- empty-norm filter on the existing 114 read: 6 boundaries at 0.0 ms with digits_stripped recording 10./11./12./13./14. and their times; with --keep-digits boundary 2 falls back to 'seam inside voiced audio'.
+-- 001 --drop-words 15: resolved-by-segment at 23.930, pass. --drop-words 15,16: unpaired, fail. --drop-words 17,18: unpaired, fail. --drop-words 13,14: two unpaired, fail, plus COVER gap 19.567-23.451 (3.884 s, peak rms 0.803).

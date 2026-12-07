@@ -20,7 +20,9 @@
   "thr_rms": 0.003,
   "minlen_s": 0.3,
   "runs": 10,
-  "segments": 9
+  "segments": 9,
+  "gap_merge_s": 0.05,
+  "merged_runs": 0
  },
  "tokens": {
   "expected": 34,
@@ -29,6 +31,7 @@
  },
  "merges": [],
  "digits_stripped": [],
+ "empty_stripped": [],
  "rows": [
   {
    "boundary": 1,
