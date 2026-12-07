@@ -126,10 +126,14 @@ def main():
         d = os.path.join(ROOT, ed)
         per_ed[ed] = {f[:-4] for f in os.listdir(d) if f.startswith(s) and f.endswith('.mp3')} \
             if os.path.isdir(d) else set()
+    # the corpus rule is one ayah file per ayah plus one basmala file 000, except الفاتحة and التوبة
+    has000 = all(('%s000' % s) in per_ed[ed] for ed in per_ed) if per_ed else False
+    want_n = n_ref + (1 if has000 else 0)
     ok_count = (n_ref > 0 and len(rows) == n_ref
-                and all(len(per_ed[ed]) == n_ref for ed in per_ed))
-    print('COUNT %s files 128 %d, 64 %d, in the table %d, reference %d ayahs -> %s'
-          % (s, len(per_ed['128']), len(per_ed['64']), len(rows), n_ref, 'pass' if ok_count else 'FAIL'))
+                and all(len(per_ed[ed]) == want_n for ed in per_ed))
+    print('COUNT %s files 128 %d, 64 %d, in the table %d, reference %d ayahs, basmala 000 %s -> %s'
+          % (s, len(per_ed['128']), len(per_ed['64']), len(rows), n_ref,
+             'present' if has000 else 'absent', 'pass' if ok_count else 'FAIL'))
     if not ok_count:
         for ed in ('128', '64'):
             print('COUNT %s missing %s extra %s' % (ed, sorted(want_names - per_ed[ed])[:5],

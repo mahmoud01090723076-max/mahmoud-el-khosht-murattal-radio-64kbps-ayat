@@ -62,6 +62,8 @@ def main():
     ap.add_argument('--repack', action='store_true',
                     help='a re-package: the audio must be byte-identical to what is published; only the '
                          'record changes, so no audio file is rewritten and the message says so')
+    ap.add_argument('--no-000', action='store_true',
+                    help='do not emit the basmala file 000 (default is to emit it, per the corpus rule)')
     ap.add_argument('--resume', action='store_true',
                     help='keep the scratch tree and skip any file whose two editions already exist, so a '
                          'surah too long for one command can be cut in parts and finished afterwards')
@@ -183,8 +185,37 @@ def main():
         raise SystemExit('bounds has boundaries without a cut: %s' % bad)
     wav = os.path.join(work, 'master_44100.wav')
     must('ffmpeg', '-v', 'error', '-i', master, '-ar', '44100', '-ac', '2', '-c:a', 'pcm_s16le', wav, '-y')
-    edges = [0.0] + cuts
-    names = ['%s%03d' % (s, i + 1) for i in range(len(edges) - 1)]
+    # 000: the basmala file. The owner's rule for every mushaf (7 Dec 2026) is 6,348 files per edition,
+    # 112 of them basmala files named 000, one per surah except الفاتحة and التوبة. Measured on Mansour's
+    # 112 published 000 files: the file is the head of the master through the MIDPOINT of the pause after
+    # the basmala, the master's own lead silence is kept, and 001 starts at that same instant, so 000 and
+    # 001 share one boundary and 000+001+... still reproduces the master with zero-sample seams. The pause
+    # is the third silence run of the master head (lead silence, isti'adha, basmala); checked on 055,
+    # 063, 072 and 094, where it lands at 13.585, 14.690, 13.580 and 13.870 s.
+    cut000 = None
+    if not a.no_000 and int(s) not in (1, 9):
+        import numpy as np
+        sys.path.insert(0, os.path.join(SRC, 'work'))
+        import align_boundaries as A
+        _segs, _runs, _dur, _meta = A.segments_and_runs(wav, stream=True)
+        head_runs = [r for r in _runs if r[0] < cuts[0]]
+        if len(head_runs) >= 3 and head_runs[0][0] <= 0.06:
+            a0, b0 = head_runs[2][0], head_runs[2][1]
+            cut000 = round((a0 + b0) / 2, 3)
+        elif head_runs:
+            a0, b0 = head_runs[-1][0], head_runs[-1][1]
+            cut000 = round((a0 + b0) / 2, 3)
+            print('000 WARN the head carries %d silence runs before ayah 1, not the expected 3; using the '
+                  'last one (%.3f-%.3f) -> %.3f' % (len(head_runs), a0, b0, cut000))
+        if cut000 is None:
+            raise SystemExit('000: no silence run before ayah 1; refusing to place the basmala file')
+        print('000 basmala file: 0.000 .. %.3f s (%.3f s), 001 starts there; %d files this edition, 6,348 '
+              'expected for the whole mushaf' % (cut000, cut000, len(cuts) + 1))
+        edges = [0.0, cut000] + cuts
+        names = ['%s000' % s] + ['%s%03d' % (s, i + 1) for i in range(len(cuts))]
+    else:
+        edges = [0.0] + cuts
+        names = ['%s%03d' % (s, i + 1) for i in range(len(edges) - 1)]
     for ed in ('128', '64'):
         os.makedirs(os.path.join(work, ed), exist_ok=True)
     made = []
@@ -270,6 +301,9 @@ def main():
             l = l.strip()
             if not l:
                 continue
+            if l.startswith('COUNT'):
+                # the count line gained the basmala fact; compare the check, not the sentence
+                l = 'COUNT'
             if l.startswith('COVER'):
                 # The coverage line's wording changed when the gate stopped echoing the record and
                 # started measuring the master, so two gates that measured the same thing would print
@@ -282,6 +316,15 @@ def main():
         return out
 
     m, t = norm(mine), norm(theirs)
+    if cut000 is not None:
+        # 001 is re-cut by construction: it now starts at the basmala file's end, so its duration and
+        # every seam line naming it differ from the worker's build by design. Compare everything else.
+        ex = '%s001' % s
+        before = len(m) + len(t)
+        m = [l for l in m if ex not in l]
+        t = [l for l in t if ex not in l]
+        print('%s001 re-cut to start at the basmala file (%d comparison lines naming it set aside)'
+              % (s, before - len(m) - len(t)))
     # COUNT and COVER are my additions to the gate (ayah count against the reference, and long speech
     # segments with no heard word). A package built before they existed cannot carry them, so they are
     # printed separately as declared additions and never counted as a disagreement. Every other line
