@@ -84,13 +84,20 @@ BAND = (1.4, 3.3)   # voiced seconds per letter name, measured across 042 (1.81,
 
 
 # ==================== the placement record: routes, states, rules ====================
-# The six routes, defined once, before any lane fills the field. cut_kind answers "which route placed
+# The seven routes, defined once, before any lane fills the field. cut_kind answers "which route placed
 # this cut". The old value "silence" answered a different question (was this a silence cut) and never
 # which rule placed it, so it is refused. A row written before this contract is refused as a VERSION,
 # because no row can be at fault for a field that postdates it - but it is still refused: an unchecked
 # row is not a passed row.
+#
+# The seventh, contiguous_join, was added on the owner's ruling of 8 Dec 2026: a cut placed where no
+# silence run carries the boundary and the read's tokens are contiguous across it, so the boundary is
+# carried by the word edges and not by a pause. It is a genuine placement kind and not a mislabelled
+# silence one, which is why it is in the enum rather than in the null queue. A contiguous_join row MUST
+# name the two tokens whose edges it sits between; a row that says contiguous_join and cannot name them
+# is not derivable and is refused as a record fault (see row_findings).
 CUT_KINDS = ('silence_midpoint', 'voiced_word_edge', 'second_decode_voiced_edge',
-             'segment_route', 'run_in_token', 'stepped_threshold')
+             'segment_route', 'run_in_token', 'stepped_threshold', 'contiguous_join')
 VOICED_KINDS = ('voiced_word_edge', 'second_decode_voiced_edge', 'run_in_token', 'stepped_threshold')
 # A span that was extended carries its evidence: the heard interval, the window it was read in, the
 # pads and the beams. The flag that the interval was INFERRED is required the way placed_by is.
@@ -223,7 +230,20 @@ def row_findings(row, gen, has_read, voiced_cuts=frozenset()):
         # numbers do not say it would be a fabrication that no later audit could see.
         pass
     elif str(row.get('cut_kind')) not in CUT_KINDS:
-        out.append(('cut_kind', code, '%r is outside the six-value set' % (row.get('cut_kind'),)))
+        out.append(('cut_kind', code, '%r is outside the seven-value set' % (row.get('cut_kind'),)))
+    if str(row.get('cut_kind') or '') == 'contiguous_join' or row.get('contiguous_join'):
+        # The owner's condition on the seventh value: it must name the two tokens whose edges it sits
+        # between. A bare flag is a claim with nothing behind it, so a join that cannot name its two
+        # tokens is refused here and belongs in the null queue instead.
+        cj = row.get('contiguous_join')
+        if isinstance(cj, dict):
+            toks = [cj.get('last_token'), cj.get('first_token')]
+        elif isinstance(cj, (list, tuple)):
+            toks = list(cj)
+        else:
+            toks = []
+        if not (len(toks) == 2 and all(isinstance(t, str) and t.strip() for t in toks)):
+            out.append(('contiguous_join', RECORD, 'contiguous join with no two tokens named'))
     if is_voiced(row, voiced_cuts):
         pb = row.get('placed_by')
         if not (isinstance(pb, str) and pb.strip()):
@@ -336,7 +356,17 @@ def stripped_accounting(gap, tokens):
     """Is this gap's audio accounted for by a token the aligner stripped rather than by nothing?
     The test is the audio being accounted for, never the position in the file: a gap with a stripped
     token behind it is excluded, a gap with nothing behind it is a hole like any other. A gap that
-    only a numeral accounts for is not excluded here - the numeral bucket is its own check."""
+    only a numeral accounts for is not excluded here - the numeral bucket is its own check.
+
+    THE ENGLISH BRANCH IS A GUARD, NOT A WORKING CHECK, and this paragraph is part of the record:
+    it has never fired on real audio. On 8 Dec 2026 the head of 067's master was read with the same
+    instrument (faster-whisper small int8, language ar, beam 1) and returned the isti'adha and the
+    basmala in Arabic, 39 words and no Latin word at all, so the English head was a property of 004's
+    read and not of the corpus. It cannot fire on any record shipped today either: all 18 reads in
+    work/mainread_src/ and every digits_stripped list hold digits and punctuation only, and a record
+    that does not ship a read has nothing to strip from. It exists for a read pass this build no
+    longer produces, and it stays because a return to that reader would otherwise look like a hole.
+    Do not read a head gap as English without a non-Arabic token to show for it."""
     a, b = float(gap['start_s']), float(gap['end_s'])
     width = max(b - a, 1e-9)
     inside = [t for t in tokens if t['e'] > a and t['s'] < b]
@@ -357,7 +387,9 @@ def stripped_accounting(gap, tokens):
                                      'is a separate check), counted below'
                                      % (a, b, width, ' '.join(repr(t['w'].strip()) for t in numeral[:6]), cover)}
     return {'ok': False, 'line': 'COVER gap %.3f-%.3f s (%.3f s): %d stripped token(s) inside covering '
-                                 '%.3f s (%.0f%%), none of them non-Arabic -> a hole, checked below'
+                                 '%.3f s (%.0f%%), none of them non-Arabic (the English branch has never '
+                                 'fired on real audio and cannot fire on any record shipped today) '
+                                 '-> a hole, checked below'
                                  % (a, b, width, len(inside), cover, 100 * frac)}
 
 

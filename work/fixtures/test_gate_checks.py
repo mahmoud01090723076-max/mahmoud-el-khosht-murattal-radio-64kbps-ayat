@@ -10,7 +10,8 @@ and it is the only thing that makes the green case mean anything.
   closure-relative    a tail 30 dB below the file's own speech is silence (043056's shape)
   voiced-placed-by    a voiced placement with no rule named is refused
   three-state         number / [] measured-empty / null not-measured; absent is refused
-  cut-kind-enum       the six routes, and nothing outside them
+  cut-kind-enum       the seven routes, and nothing outside them
+  contiguous-join     a contiguous join must name the two tokens whose edges it sits between
   generation          a row older than the field is refused as a VERSION, and the line says which
   inferred-flag       an extended span must say it was inferred, and carry its window, pads and beams
   head-gap            a head gap accounted for by a stripped English token is not a hole
@@ -161,17 +162,37 @@ def t_three_state(gate):
 
 
 def t_cut_kind_enum(gate):
-    good = all('cut_kind' not in [c for c, _, _ in gate.row_findings(
-        {'file': 'x', 'cut_kind': k, 'match_ratio': 1.0, 'digits_stripped': []}, 'B', True)]
-        for k in gate.CUT_KINDS)
-    bad = [gate.row_findings({'file': 'x', 'cut_kind': k, 'match_ratio': 1.0,
-                              'digits_stripped': []}, 'B', True) for k in ('silence', 'contiguous_join',
-                                                                           'least_voiced_instant', '')]
+    base = {'file': 'x', 'match_ratio': 1.0, 'digits_stripped': []}
+    cj = dict(base, cut_kind='contiguous_join',
+              contiguous_join={'last_token': 'العظيم', 'first_token': 'ومن'})
+    good = all('cut_kind' not in [c for c, _, _ in gate.row_findings(dict(base, cut_kind=k), 'B', True)]
+               for k in gate.CUT_KINDS if k != 'contiguous_join')
+    good = good and 'cut_kind' not in [c for c, _, _ in gate.row_findings(cj, 'B', True)]
+    bad = [gate.row_findings(dict(base, cut_kind=k), 'B', True)
+           for k in ('silence', 'least_voiced_instant', '')]
     ok = good and all('cut_kind' in [c for c, _, _ in f] for f in bad)
     old = gate.row_findings({'file': 'x', 'cut_kind': 'silence'}, 'A', True)
     ok = ok and [code for c, code, _ in old if c == 'cut_kind'] == [gate.VERSION]
-    return (ok, 'six routes accepted; %s refused; "silence" on an old row -> VERSION'
-            % ', '.join(repr(k) for k in ('silence', 'contiguous_join', 'least_voiced_instant', '')))
+    return (ok, 'seven routes accepted, contiguous_join only with its two tokens; %s refused; "silence" '
+                'on an old row -> VERSION' % ', '.join(repr(k) for k in ('silence',
+                                                                          'least_voiced_instant', '')))
+
+
+def t_contiguous_join(gate):
+    """The seventh value on the owner's ruling of 8 Dec 2026: it must name its two tokens."""
+    base = {'file': 'x', 'cut_kind': 'contiguous_join', 'match_ratio': 1.0, 'digits_stripped': [],
+            'placed_by': 'published align_boundaries.py: no pause at any ladder step'}
+    bare = [c for c, _, _ in gate.row_findings(dict(base, contiguous_join=True), 'B', True)]
+    flag_only = [c for c, _, _ in gate.row_findings(base, 'B', True)]
+    two = [c for c, _, _ in gate.row_findings(
+        dict(base, contiguous_join={'last_token': 'العظيم', 'first_token': 'ومن'}), 'B', True)]
+    half = [c for c, _, _ in gate.row_findings(
+        dict(base, contiguous_join={'last_token': 'العظيم', 'first_token': '  '}), 'B', True)]
+    ok = (gate.CUT_KINDS[-1] == 'contiguous_join' and 'contiguous_join' in bare
+          and 'contiguous_join' in flag_only and 'contiguous_join' not in two
+          and 'contiguous_join' in half)
+    return (ok, 'bare flag -> contiguous_join; no field -> contiguous_join; two tokens -> clean; '
+                'a blank second token -> contiguous_join')
 
 
 def t_generation(gate):
@@ -287,6 +308,7 @@ def main():
              ('voiced-placed-by', t_voiced_placed_by, (gate,)),
              ('three-state', t_three_state, (gate,)),
              ('cut-kind-enum', t_cut_kind_enum, (gate,)),
+             ('contiguous-join', t_contiguous_join, (gate,)),
              ('generation', t_generation, (gate,)),
              ('inferred-flag', t_inferred_flag, (gate,)),
              ('head-gap', t_head_gap, (gate,)),
