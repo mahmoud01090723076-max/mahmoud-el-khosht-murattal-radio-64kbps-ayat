@@ -6,7 +6,7 @@
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
  "reader": "read_source.py",
  "read": "work/mainread_src/078001.json",
- "audio": "src/078.mp3",
+ "audio": "src/Surah-320245202417870.mp3",
  "dropped_heard_words": 0,
  "dropped_heard_mid": [],
  "coverage": {
@@ -26,7 +26,7 @@
  },
  "tokens": {
   "expected": 182,
-  "heard": 195,
+  "heard": 197,
   "paired": 180
  },
  "merges": [
@@ -40,49 +40,34 @@
  ],
  "digits_stripped": [
   {
-   "w": "10.",
+   "w": "10",
    "s": 0.0,
-   "e": 1.9
+   "e": 2.04
   },
   {
-   "w": "11.",
-   "s": 11.88,
-   "e": 13.1
+   "w": "11",
+   "s": 11.9,
+   "e": 13.28
   },
   {
-   "w": "5",
-   "s": 78.68,
-   "e": 79.14
+   "w": "129.",
+   "s": 78.82,
+   "e": 79.86
   },
   {
-   "w": "5",
-   "s": 100.5,
-   "e": 101.02
+   "w": "2.",
+   "s": 214.0,
+   "e": 214.46
   },
   {
-   "w": "6",
-   "s": 106.36,
-   "e": 106.74
-  },
-  {
-   "w": "7",
-   "s": 114.3,
-   "e": 115.0
-  },
-  {
-   "w": "8",
-   "s": 121.72,
-   "e": 122.42
-  },
-  {
-   "w": "5",
-   "s": 128.62,
-   "e": 130.44
+   "w": "3.",
+   "s": 222.54,
+   "e": 222.76
   },
   {
    "w": "1",
-   "s": 231.88,
-   "e": 232.68
+   "s": 232.0,
+   "e": 232.66
   },
   {
    "w": "5.",
@@ -91,25 +76,25 @@
   },
   {
    "w": "30.",
-   "s": 269.02,
+   "s": 268.96,
    "e": 270.44
   },
   {
    "w": "102",
-   "s": 282.53,
-   "e": 283.85
+   "s": 282.78,
+   "e": 283.94
   }
  ],
  "empty_stripped": [
   {
    "w": "-",
-   "s": 232.68,
-   "e": 232.68
+   "s": 232.66,
+   "e": 232.66
   },
   {
    "w": "-",
-   "s": 283.85,
-   "e": 284.01
+   "s": 283.94,
+   "e": 283.94
   }
  ],
  "rows": [
@@ -153,7 +138,7 @@
       "word": "ٱلْعَظِيمِ",
       "heard": "العظيم",
       "at_s": [
-       21.34,
+       21.32,
        23.48
       ],
       "segment": 3
@@ -211,22 +196,6 @@
    "before_ayah": "078005",
    "last_word": "سَيَعْلَمُونَ",
    "first_word": "ثُمَّ",
-   "straddled_locator_first": {
-    "heard": "ثم",
-    "s": 32.15,
-    "e": 34.95,
-    "segments": [
-     5,
-     6
-    ]
-   },
-   "segment_anchor_first": {
-    "expected": "كَلَّا",
-    "heard": "كلا",
-    "segment": 6,
-    "why": "adjacent word stands in for the unpaired first word"
-   },
-   "resolved_by_segment": true,
    "last_word_heard": "سيعلمون",
    "first_word_heard": "ثم",
    "segments": [
@@ -238,48 +207,7 @@
     32.889,
     33.653
    ],
-   "cut_s": 33.271,
-   "cut_kind": "silence",
-   "placed_by": "SEGMENT-RESOLVE",
-   "segment_resolve": {
-    "rule": "segment-resolve: locate between the segments holding the nearest trusted paired words",
-    "anchors": {
-     "left": {
-      "word": "سَيَعْلَمُونَ",
-      "heard": "سيعلمون",
-      "at_s": [
-       30.28,
-       32.84
-      ],
-      "segment": 5
-     },
-     "right": {
-      "word": "ثُمَّ",
-      "heard": "ثم",
-      "at_s": [
-       32.15,
-       34.95
-      ],
-      "segment": 6
-     }
-    },
-    "segment_bounds": [
-     [
-      29.582,
-      32.889
-     ],
-     [
-      33.653,
-      38.318
-     ]
-    ],
-    "runs_between": [
-     [
-      32.889,
-      33.653
-     ]
-    ]
-   }
+   "cut_s": 33.271
   },
   {
    "boundary": 5,
@@ -344,7 +272,7 @@
    "before_ayah": "078009",
    "last_word": "أَزْوَٰجًا",
    "first_word": "وَجَعَلْنَا",
-   "last_word_heard": "أزواجى",
+   "last_word_heard": "أزواجا",
    "first_word_heard": "وجعلنا",
    "segments": [
     9,
@@ -363,7 +291,7 @@
    "before_ayah": "078010",
    "last_word": "سُبَاتًا",
    "first_word": "وَجَعَلْنَا",
-   "last_word_heard": "سباتى",
+   "last_word_heard": "سباتا",
    "first_word_heard": "وجعلنا",
    "segments": [
     10,
@@ -554,7 +482,7 @@
    "last_word": "أَبْوَٰبًا",
    "first_word": "وَسُيِّرَتِ",
    "last_word_heard": "أبوابا",
-   "first_word_heard": "وسنيرة",
+   "first_word_heard": "وسيرت",
    "segments": [
     20,
     21
@@ -576,60 +504,14 @@
    "first_word_heard": "إن",
    "segments": [
     21,
-    21
+    22
    ],
    "status": "cut",
-   "voiced_cut": true,
-   "cut_s": 129.221,
-   "segment": [
-    122.664,
-    128.646
-   ],
-   "cut_kind": "silence",
    "run": [
     128.646,
     129.796
    ],
-   "placed_by": "SEGMENT-RESOLVE",
-   "segment_resolve": {
-    "rule": "segment-resolve: locate between the segments holding the nearest trusted paired words",
-    "anchors": {
-     "left": {
-      "word": "سَرَابًا",
-      "heard": "سرابا",
-      "at_s": [
-       126.8,
-       128.62
-      ],
-      "segment": 21
-     },
-     "right": {
-      "word": "إِنَّ",
-      "heard": "إن",
-      "at_s": [
-       130.44,
-       130.44
-      ],
-      "segment": 22
-     }
-    },
-    "segment_bounds": [
-     [
-      122.664,
-      128.646
-     ],
-     [
-      129.796,
-      136.036
-     ]
-    ],
-    "runs_between": [
-     [
-      128.646,
-      129.796
-     ]
-    ]
-   }
+   "cut_s": 129.221
   },
   {
    "boundary": 21,
@@ -637,18 +519,64 @@
    "before_ayah": "078022",
    "last_word": "مِرْصَادًا",
    "first_word": "لِّلطَّٰغِينَ",
-   "last_word_heard": "مرصادة",
-   "first_word_heard": "للقاغين",
+   "last_word_heard": "من",
+   "first_word_heard": "صادا",
    "segments": [
     22,
-    23
+    22
    ],
    "status": "cut",
+   "voiced_cut": true,
+   "cut_s": 136.443,
+   "segment": [
+    129.796,
+    136.036
+   ],
+   "cut_kind": "silence",
    "run": [
     136.036,
     136.85
    ],
-   "cut_s": 136.443
+   "placed_by": "SEGMENT-RESOLVE",
+   "segment_resolve": {
+    "rule": "segment-resolve: locate between the segments holding the nearest trusted paired words",
+    "anchors": {
+     "left": {
+      "word": "كَانَتْ",
+      "heard": "مكانت",
+      "at_s": [
+       132.48,
+       134.14
+      ],
+      "segment": 22
+     },
+     "right": {
+      "word": "مَـَٔابًا",
+      "heard": "مابا",
+      "at_s": [
+       138.52,
+       140.3
+      ],
+      "segment": 23
+     }
+    },
+    "segment_bounds": [
+     [
+      129.796,
+      136.036
+     ],
+     [
+      136.85,
+      140.367
+     ]
+    ],
+    "runs_between": [
+     [
+      136.036,
+      136.85
+     ]
+    ]
+   }
   },
   {
    "boundary": 22,
@@ -656,6 +584,22 @@
    "before_ayah": "078023",
    "last_word": "مَـَٔابًا",
    "first_word": "لَّٰبِثِينَ",
+   "straddled_locator_first": {
+    "heard": "لا",
+    "s": 140.3,
+    "e": 141.3,
+    "segments": [
+     23,
+     24
+    ]
+   },
+   "segment_anchor_first": {
+    "expected": "فِيهَآ",
+    "heard": "فيها",
+    "segment": 24,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
    "last_word_heard": "مابا",
    "first_word_heard": "لا",
    "segments": [
@@ -667,7 +611,9 @@
     140.367,
     140.988
    ],
-   "cut_s": 140.678
+   "cut_s": 140.678,
+   "orig_status": "resolved-by-segment",
+   "placed_by": "SEGMENT"
   },
   {
    "boundary": 23,
@@ -808,6 +754,22 @@
    "before_ayah": "078031",
    "last_word": "عَذَابًا",
    "first_word": "إِنَّ",
+   "straddled_locator_first": {
+    "heard": "إن",
+    "s": 193.62,
+    "e": 195.66,
+    "segments": [
+     31,
+     32
+    ]
+   },
+   "segment_anchor_first": {
+    "expected": "لِلْمُتَّقِينَ",
+    "heard": "للمتقين",
+    "segment": 32,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
    "last_word_heard": "عذابا",
    "first_word_heard": "إن",
    "segments": [
@@ -819,7 +781,9 @@
     193.709,
     194.841
    ],
-   "cut_s": 194.275
+   "cut_s": 194.275,
+   "orig_status": "resolved-by-segment",
+   "placed_by": "SEGMENT"
   },
   {
    "boundary": 31,
@@ -827,8 +791,8 @@
    "before_ayah": "078032",
    "last_word": "مَفَازًا",
    "first_word": "حَدَآئِقَ",
-   "last_word_heard": "مفازا",
-   "first_word_heard": "حداق",
+   "last_word_heard": "مفازى",
+   "first_word_heard": "حدائق",
    "segments": [
     32,
     33
@@ -846,7 +810,7 @@
    "before_ayah": "078033",
    "last_word": "وَأَعْنَٰبًا",
    "first_word": "وَكَوَاعِبَ",
-   "last_word_heard": "وأعنابا",
+   "last_word_heard": "وأعنابى",
    "first_word_heard": "وكواعب",
    "segments": [
     33,
@@ -865,8 +829,8 @@
    "before_ayah": "078034",
    "last_word": "أَتْرَابًا",
    "first_word": "وَكَأْسًا",
-   "last_word_heard": "أترابا",
-   "first_word_heard": "وكأسا",
+   "last_word_heard": "أترابى",
+   "first_word_heard": "وكأساً",
    "segments": [
     34,
     35
@@ -884,7 +848,7 @@
    "before_ayah": "078035",
    "last_word": "دِهَاقًا",
    "first_word": "لَّا",
-   "last_word_heard": "دهاقا",
+   "last_word_heard": "دهاقى",
    "first_word_heard": "لا",
    "segments": [
     35,
@@ -903,7 +867,7 @@
    "before_ayah": "078036",
    "last_word": "كِذَّٰبًا",
    "first_word": "جَزَآءً",
-   "last_word_heard": "كذابا",
+   "last_word_heard": "كذبا",
    "first_word_heard": "جزاءا",
    "segments": [
     36,
@@ -922,7 +886,7 @@
    "before_ayah": "078037",
    "last_word": "حِسَابًا",
    "first_word": "رَّبِّ",
-   "last_word_heard": "الحسابا",
+   "last_word_heard": "حسابا",
    "first_word_heard": "رب",
    "segments": [
     37,
@@ -979,8 +943,8 @@
    "before_ayah": "078040",
    "last_word": "مَـَٔابًا",
    "first_word": "إِنَّآ",
-   "last_word_heard": "مأبى",
-   "first_word_heard": "إن",
+   "last_word_heard": "ما",
+   "first_word_heard": "إنا",
    "segments": [
     41,
     42
@@ -1010,5 +974,21 @@
    ],
    "cut_s": 317.361
   }
- ]
+ ],
+ "spliced": [
+  {
+   "gap": [
+    33.0,
+    38.3
+   ],
+   "window": [
+    30.0,
+    41.3
+   ],
+   "words": 3,
+   "by": "my_region.py (missed ayah found by hand; coverage tolerance had counted the next word)",
+   "instrument": "same as the read"
+  }
+ ],
+ "read_mode": "chunked whole-file read: 1 chunks at 240 s, 8 s overlap, seams at silence midpoints; same instrument and settings as read_source.py, split only because one command here is capped at 120 s"
 }
