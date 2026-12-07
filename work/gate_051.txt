@@ -1,6 +1,7 @@
 SOURCE surah_051.mp3 bytes 9821248 declared 9821248 range-total 9821248 -> True | decoded 613.752 s vs 613.752 -> True | frames 23498 leftover 0 -> True
 READ read not named | read mode not stated in spans
-COUNT 051 files 128 60, 64 60, in the table 60, reference 60 ayahs -> pass
+COUNT 051 files 128 61, 64 61, in the table 61, reference 60 ayahs, basmala 000 present -> pass
+SEAM 051000|051001 delta -33 samples
 SEAM 051001|051002 delta 0 samples
 SEAM 051002|051003 delta 0 samples
 SEAM 051003|051004 delta 0 samples
@@ -61,6 +62,7 @@ SEAM 051057|051058 delta 0 samples
 SEAM 051058|051059 delta 0 samples
 SEAM 051059|051060 delta 0 samples
 SEAM worst |delta| 47 samples (tolerance 220)
+CLOSURE 051000 tail silence 0.464 s, last-200ms rms 0.00000 -> pass
 CLOSURE 051001 tail silence 0.522 s, last-200ms rms 0.00000 -> pass
 CLOSURE 051002 tail silence 0.469 s, last-200ms rms 0.00000 -> pass
 CLOSURE 051003 tail silence 0.482 s, last-200ms rms 0.00000 -> pass
@@ -121,7 +123,14 @@ CLOSURE 051057 tail silence 0.645 s, last-200ms rms 0.00000 -> pass
 CLOSURE 051058 tail silence 0.588 s, last-200ms rms 0.00000 -> pass
 CLOSURE 051059 tail silence 0.610 s, last-200ms rms 0.00000 -> pass
 CLOSURE 051060 tail silence 0.636 s, last-200ms rms 0.00000 -> pass
-EDITIONS 051001 128 735 frames (846720 samples, header 19.1390 s) 64 735 frames (846720 samples, header 19.1390 s) leftover 0/0 -> pass
+VOICED-CUT 051012 cut 76.806 s; no qualifying silence run within 2.0 s (nearest 0.340 s away) -> pass
+VOICED-CUT 051014 cut 95.638 s; no qualifying silence run within 2.0 s (nearest 0.515 s away) -> pass
+VOICED-CUT 051033 cut 296.506 s; no qualifying silence run within 2.0 s (nearest 0.527 s away) -> pass
+VOICED-CUT 051041 cut 378.067 s; no qualifying silence run within 2.0 s (nearest 0.507 s away) -> pass
+VOICED-CUT 051056 cut 553.600 s; no qualifying silence run within 2.0 s (nearest 0.575 s away) -> pass
+VOICED-CUT 051057 cut 567.456 s; no qualifying silence run within 2.0 s (nearest 0.645 s away) -> pass
+EDITIONS 051000 128 572 frames (658944 samples, header 14.8647 s) 64 572 frames (658944 samples, header 14.8647 s) leftover 0/0 -> pass
+EDITIONS 051001 128 166 frames (191232 samples, header 4.2750 s) 64 166 frames (191232 samples, header 4.2750 s) leftover 0/0 -> pass
 EDITIONS 051002 128 170 frames (195840 samples, header 4.3780 s) 64 170 frames (195840 samples, header 4.3780 s) leftover 0/0 -> pass
 EDITIONS 051003 128 172 frames (198144 samples, header 4.4390 s) 64 172 frames (198144 samples, header 4.4390 s) leftover 0/0 -> pass
 EDITIONS 051004 128 173 frames (199296 samples, header 4.4520 s) 64 173 frames (199296 samples, header 4.4520 s) leftover 0/0 -> pass
@@ -181,5 +190,5 @@ EDITIONS 051057 128 533 frames (614016 samples, header 13.8560 s) 64 533 frames 
 EDITIONS 051058 128 374 frames (430848 samples, header 9.7160 s) 64 374 frames (430848 samples, header 9.7160 s) leftover 0/0 -> pass
 EDITIONS 051059 128 570 frames (656640 samples, header 14.8220 s) 64 570 frames (656640 samples, header 14.8220 s) leftover 0/0 -> pass
 EDITIONS 051060 128 443 frames (510336 samples, header 11.5110 s) 64 443 frames (510336 samples, header 11.5110 s) leftover 0/0 -> pass
-COVER 70 speech segments >= 2.0 s at thr 0.003, 0 with no heard word -> pass
+COVER master has 70 speech segments >= 2.0 s at thr 0.003 (70 in all); record says 70 (not stated in all); 0 with no heard word -> pass
 GATE PASS 0
