@@ -146,6 +146,23 @@ def closure_tail(x):
             'ok': (t >= MIN_TAIL and floor <= thr), 'abs_tail': tabs, 'db_below_speech': db}
 
 
+def count_ok(rows_len, n_ref, has000, per_ed):
+    """One file per ayah, plus one basmala file 000 where the surah has one, in every edition. The row
+    count is not enough on its own: a surah with 000 and a missing ayah row has the right number of rows
+    and the wrong ones."""
+    want_n = n_ref + (1 if has000 else 0)
+    ok = bool(n_ref > 0 and rows_len == want_n
+              and all(len(per_ed[ed]) == want_n for ed in per_ed))
+    return ok, want_n
+
+
+def basmala_ok(s, has000):
+    """The basmala file is mandatory for every surah except الفاتحة and التوبة, and it is not allowed
+    on those two. A surah that has no 000 has not passed its own gate; it has walked through it."""
+    expect000 = s not in ('001', '009')
+    return (not (expect000 and not has000)) and (not (has000 and not expect000)), expect000
+
+
 def surah_has_read(ROOT, rec, s):
     """Does this surah ship a read? A field that claims work must be checked against the work existing."""
     rp = (rec or {}).get('read')
@@ -200,6 +217,11 @@ def row_findings(row, gen, has_read, voiced_cuts=frozenset()):
                                        'nothing could have been stripped'))
     if 'cut_kind' not in row:
         out.append(('cut_kind', code, 'absent' + old))
+    elif row.get('cut_kind') is None:
+        # the third state, the same shape as match_ratio: null says nobody determined the route. It is
+        # counted as a work queue and it is never a value - writing silence_midpoint on a row whose
+        # numbers do not say it would be a fabrication that no later audit could see.
+        pass
     elif str(row.get('cut_kind')) not in CUT_KINDS:
         out.append(('cut_kind', code, '%r is outside the six-value set' % (row.get('cut_kind'),)))
     if is_voiced(row, voiced_cuts):
@@ -250,9 +272,10 @@ def placement_report(ROOT, s, spans_rows, voiced_cuts=frozenset()):
                         'digits_stripped, a cut_kind from the six-value set, placed_by where voiced)'))
         nm = sum(1 for r in rws if r.get('match_ratio', 'absent') is None)
         nd = sum(1 for r in rws if r.get('digits_stripped', 'absent') is None)
-        if nm or nd:
-            lines.append('PLACE %s %s not measured: match_ratio null x%d, digits_stripped null x%d '
-                         '(a work queue, not a red wall)' % (s, family, nm, nd))
+        nk = sum(1 for r in rws if 'cut_kind' in r and r['cut_kind'] is None)
+        if nm or nd or nk:
+            lines.append('PLACE %s %s not measured: match_ratio null x%d, digits_stripped null x%d, '
+                         'cut_kind null x%d (a work queue, not a red wall)' % (s, family, nm, nd, nk))
         if not groups:
             lines.append('PLACE %s %s every row carries the current generation and the current values -> pass'
                          % (s, family))
@@ -499,7 +522,10 @@ def main():
     rm = table.get('read_mode')
     print('READ %s | %s' % (table.get('read', 'read not named'), rm if rm else 'read mode not stated in spans'))
 
-    # ---- 15 count gate: one file per ayah, counted from the reference, not from the table
+    # ---- 15 count gate: one file per ayah, counted from the reference, not from the table.
+    # The predicate lives in count_ok() and basmala_ok() so work/fixtures/test_gate_count.py can call the
+    # shipped function instead of restating it: a fixture that re-defines the rule keeps passing after the
+    # rule it names has broken.
     import grade_wf as G
     ref = G.load_ref(os.path.join(ROOT, 'work', 'tools', 'quran-uthmani.txt'))
     n_ref = len([k for k in ref if k.startswith(s)])
@@ -511,9 +537,7 @@ def main():
             if os.path.isdir(d) else set()
     # the corpus rule is one ayah file per ayah plus one basmala file 000, except الفاتحة and التوبة
     has000 = all(('%s000' % s) in per_ed[ed] for ed in per_ed) if per_ed else False
-    want_n = n_ref + (1 if has000 else 0)
-    ok_count = (n_ref > 0 and len(rows) == want_n
-                and all(len(per_ed[ed]) == want_n for ed in per_ed))
+    ok_count, want_n = count_ok(len(rows), n_ref, has000, per_ed)
     print('COUNT %s files 128 %d, 64 %d, in the table %d, reference %d ayahs, basmala 000 %s -> %s'
           % (s, len(per_ed['128']), len(per_ed['64']), len(rows), n_ref,
              'present' if has000 else 'absent', 'pass' if ok_count else 'FAIL'))
@@ -526,11 +550,11 @@ def main():
     # ---- basmala 000 is mandatory: 112 files, every surah except الفاتحة (001) and التوبة (009).
     # The count line above printed the basmala state and passed either way, so a surah with no 000
     # walked through its own gate. It is not a surah that passed.
-    expect000 = s not in ('001', '009')
-    if expect000 and not has000:
+    basmala_ok_now, expect000 = basmala_ok(s, has000)
+    if not basmala_ok_now and not has000:
         print('COUNT %s basmala 000 absent -> FAIL (mandatory for this surah)' % s)
         fails.append(16)
-    elif has000 and not expect000:
+    elif not basmala_ok_now and has000:
         print('COUNT %s basmala 000 present -> FAIL (not allowed for this surah)' % s)
         fails.append(16)
 
