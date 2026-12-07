@@ -1,0 +1,78 @@
+{
+ "surah": "103",
+ "ayahs": 3,
+ "audio_s": 44.631,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/103001.json",
+ "audio": "src/Surah-1187.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 7,
+  "segments": 7
+ },
+ "tokens": {
+  "expected": 23,
+  "heard": 26,
+  "paired": 23
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "103001",
+   "before_ayah": "103002",
+   "last_word": "وَٱلْعَصْرِ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "والعصر",
+   "first_word_heard": "إن",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    15.821,
+    16.414
+   ],
+   "cut_s": 16.117
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "103002",
+   "before_ayah": "103003",
+   "last_word": "خُسْرٍ",
+   "first_word": "إِلَّا",
+   "last_word_heard": "خسر",
+   "first_word_heard": "إلا",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    21.207,
+    22.087
+   ],
+   "cut_s": 21.647
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "103003",
+   "before_ayah": null,
+   "last_word": "بِٱلصَّبْرِ",
+   "closing": true,
+   "last_word_heard": "بالصبر",
+   "segment": [
+    22.087,
+    33.179
+   ],
+   "status": "cut",
+   "run": [
+    33.179,
+    34.634
+   ],
+   "cut_s": 33.907
+  }
+ ]
+}
