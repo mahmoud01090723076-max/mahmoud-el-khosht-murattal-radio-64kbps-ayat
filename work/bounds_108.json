@@ -1,0 +1,78 @@
+{
+ "surah": "108",
+ "ayahs": 3,
+ "audio_s": 39.755,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/tmp/kh/108/work/mainread_src/108001.json",
+ "audio": "/tmp/kh/108/src/Surah-320245202821789.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 7,
+  "segments": 7
+ },
+ "tokens": {
+  "expected": 19,
+  "heard": 22,
+  "paired": 19
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "108001",
+   "before_ayah": "108002",
+   "last_word": "ٱلْكَوْثَرَ",
+   "first_word": "فَصَلِّ",
+   "last_word_heard": "الكوثر",
+   "first_word_heard": "فصل",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    19.388,
+    20.213
+   ],
+   "cut_s": 19.8
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "108002",
+   "before_ayah": "108003",
+   "last_word": "وَٱنْحَرْ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "وانحر",
+   "first_word_heard": "إن",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    23.368,
+    24.092
+   ],
+   "cut_s": 23.73
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "108003",
+   "before_ayah": null,
+   "last_word": "ٱلْأَبْتَرُ",
+   "closing": true,
+   "last_word_heard": "الأبتر",
+   "segment": [
+    24.092,
+    28.315
+   ],
+   "status": "cut",
+   "run": [
+    28.315,
+    29.758
+   ],
+   "cut_s": 29.037
+  }
+ ]
+}
