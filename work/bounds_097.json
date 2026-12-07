@@ -1,0 +1,116 @@
+{
+ "surah": "097",
+ "ayahs": 5,
+ "audio_s": 65.958,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/097001.json",
+ "audio": "src/Surah-1181.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 9,
+  "segments": 9
+ },
+ "tokens": {
+  "expected": 39,
+  "heard": 46,
+  "paired": 39
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "097001",
+   "before_ayah": "097002",
+   "last_word": "ٱلْقَدْرِ",
+   "first_word": "وَمَآ",
+   "last_word_heard": "القدر",
+   "first_word_heard": "وما",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    22.16,
+    23.099
+   ],
+   "cut_s": 22.63
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "097002",
+   "before_ayah": "097003",
+   "last_word": "ٱلْقَدْرِ",
+   "first_word": "لَيْلَةُ",
+   "last_word_heard": "القدر",
+   "first_word_heard": "ليلة",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    28.611,
+    29.44
+   ],
+   "cut_s": 29.026
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "097003",
+   "before_ayah": "097004",
+   "last_word": "شَهْرٍ",
+   "first_word": "تَنَزَّلُ",
+   "last_word_heard": "شهر",
+   "first_word_heard": "تنزل",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    35.005,
+    36.02
+   ],
+   "cut_s": 35.513
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "097004",
+   "before_ayah": "097005",
+   "last_word": "أَمْرٍ",
+   "first_word": "سَلَٰمٌ",
+   "last_word_heard": "أمر",
+   "first_word_heard": "سلام",
+   "segments": [
+    5,
+    6
+   ],
+   "status": "cut",
+   "run": [
+    48.073,
+    49.109
+   ],
+   "cut_s": 48.591
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "097005",
+   "before_ayah": null,
+   "last_word": "ٱلْفَجْرِ",
+   "closing": true,
+   "last_word_heard": "الفجر",
+   "segment": [
+    49.109,
+    54.511
+   ],
+   "status": "cut",
+   "run": [
+    54.511,
+    55.962
+   ],
+   "cut_s": 55.237
+  }
+ ]
+}
