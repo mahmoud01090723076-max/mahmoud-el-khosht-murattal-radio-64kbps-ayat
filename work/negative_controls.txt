@@ -130,3 +130,18 @@ EDITIONS 001006 128 5.7460 s (253399 samples) 64 5.7460 s (253399 samples) -> pa
 EDITIONS 001007 128 14.5610 s (642140 samples) 64 14.5610 s (642140 samples) -> pass
 GATE PASS 0
 exit=0
+
+=== 2026-12-07 gate.py (the generalised four-fact check) ===
+-- good tree, surah 001:
+EDITIONS 001006 128 222 frames (255744 samples, header 5.7460 s) 64 222 frames (255744 samples, header 5.7460 s) leftover 0/0 -> pass
+EDITIONS 001007 128 560 frames (645120 samples, header 14.5610 s) 64 560 frames (645120 samples, header 14.5610 s) leftover 0/0 -> pass
+GATE PASS 0
+exit=0
+-- broken tree: 128/001004 truncated to 60000 bytes, 64/001005 truncated to 30000 bytes, in a copy at /tmp/gatetest:
+SEAM worst |delta| 35217 samples (tolerance 220)
+CLOSURE 001004 tail silence 0.000 s, last-200ms rms 0.36011 -> FAIL
+CLOSURE 001005 tail silence 0.573 s, last-200ms rms 0.00000 -> pass
+EDITIONS 001004 128 144 frames (165888 samples, header 4.5090 s) 64 175 frames (201600 samples, header 4.5090 s) leftover -230/0 -> FAIL
+EDITIONS 001005 128 255 frames (293760 samples, header 6.6040 s) 64 144 frames (165888 samples, header 6.6040 s) leftover 0/-137 -> FAIL
+GATE FAIL [20, 30, 40]
+exit=0
