@@ -1,0 +1,116 @@
+{
+ "surah": "111",
+ "ayahs": 5,
+ "audio_s": 55.579,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/111001.json",
+ "audio": "src/Surah-1195.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 9,
+  "segments": 9
+ },
+ "tokens": {
+  "expected": 32,
+  "heard": 36,
+  "paired": 32
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "111001",
+   "before_ayah": "111002",
+   "last_word": "وَتَبَّ",
+   "first_word": "مَآ",
+   "last_word_heard": "وتب",
+   "first_word_heard": "ما",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    20.735,
+    21.773
+   ],
+   "cut_s": 21.254
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "111002",
+   "before_ayah": "111003",
+   "last_word": "كَسَبَ",
+   "first_word": "سَيَصْلَىٰ",
+   "last_word_heard": "كسب",
+   "first_word_heard": "سيصلى",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    27.258,
+    28.111
+   ],
+   "cut_s": 27.684
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "111003",
+   "before_ayah": "111004",
+   "last_word": "لَهَبٍ",
+   "first_word": "وَٱمْرَأَتُهُۥ",
+   "last_word_heard": "لهب",
+   "first_word_heard": "وامرأته",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    32.426,
+    33.219
+   ],
+   "cut_s": 32.823
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "111004",
+   "before_ayah": "111005",
+   "last_word": "ٱلْحَطَبِ",
+   "first_word": "فِى",
+   "last_word_heard": "الحطب",
+   "first_word_heard": "في",
+   "segments": [
+    5,
+    6
+   ],
+   "status": "cut",
+   "run": [
+    37.923,
+    38.763
+   ],
+   "cut_s": 38.343
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "111005",
+   "before_ayah": null,
+   "last_word": "مَّسَدٍۭ",
+   "closing": true,
+   "last_word_heard": "مسد",
+   "segment": [
+    38.763,
+    44.139
+   ],
+   "status": "cut",
+   "run": [
+    44.139,
+    45.584
+   ],
+   "cut_s": 44.862
+  }
+ ]
+}
