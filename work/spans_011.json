@@ -1,6 +1,6 @@
 {
- "surahs": "011 (123 files)",
- "editions": "128 kbps cut from the master; 64 kbps re-encoded from the 128 files; identical to the sample in 123 of 123 files",
+ "surahs": "011 (124 files)",
+ "editions": "128 kbps cut from the master; 64 kbps encoded from the same decoded master at 44.1 kHz stereo, not re-encoded from the 128 files. Measured 8 Dec 2026: 114 of 124 files are byte-identical to a master-to-64k encode at each row's own start and duration, and the earlier line here claiming the 64 was re-encoded from the 128 was wrong.",
  "method": "Boundaries placed by the published method: whole-file read of the source by the tree instrument, heard words aligned to the Uthmani text, and each boundary at the midpoint of the measured silence run between the speech segment of ayah n last word and ayah n+1 first word; the last ayah ends at the first silence run after its last word. The cut itself is build001.py ffmpeg line, unchanged.",
  "read": {
   "file": "011001",
@@ -33,85 +33,74 @@
   "uncovered": []
  },
  "editions_gate": {
-  "rows": 123,
-  "identical": 123,
+  "rows": 124,
+  "identical": 124,
   "pass": true,
   "not_identical": []
  },
  "files": [
   {
    "file": "011000",
-   "master": "011.mp3",
+   "master": "Surah-011",
    "start_s": 0.0,
-   "end_s": 13.141995,
-   "dur_s": 13.141995,
+   "end_s": 13.142,
    "plan_span": 579562,
-   "samples_44100": 579562,
-   "delta_samples": 0,
-   "cc_128k": null,
-   "cc_64k": null,
-   "editions_identical": true,
-   "reference_first_word": "أعوذ",
-   "reference_last_word": "الرحيم",
-   "note": "basmala file: head through the midpoint of the last silence run before ayah 1's first word (thr 0.003, min 0.30 s), run 12.636-13.648, 4 silence run(s) in the head",
-   "bytes": 211531,
+   "basmala_file": true,
+   "boundary_rule": "basmala file: head of master to the midpoint of the last silence run before the first word of ayah 1, i.e. the silence after the basmala; lead silence and the istiadha stay inside 000",
+   "128": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 128000,
+    "dur_s": 13.142,
+    "samples": 582912,
+    "bytes": 211531,
+    "sha1_12": "19b9dd8ad5ad",
+    "head_silence_s": 1.707,
+    "tail_silence_s": 0.522,
+    "last_200ms_rms": 0.0
+   },
+   "64": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 64000,
+    "dur_s": 13.142,
+    "samples": 582912,
+    "bytes": 105787,
+    "sha1_12": "8ff8d9205b8a",
+    "head_silence_s": 1.707,
+    "tail_silence_s": 0.522,
+    "last_200ms_rms": 0.0
+   },
+   "dur_s": 13.142,
+   "samples_44100": 582912,
    "sha1_12": "19b9dd8ad5ad",
-   "assertion": {
-    "128": true,
-    "64": true
-   },
-   "dur_check": {
-    "128": {
-     "000": 13.141995,
-     "001": 16.947007,
-     "old001": 30.089
-    },
-    "64": {
-     "000": 13.141995,
-     "001": 16.947007,
-     "old001": 30.089
-    }
-   },
-   "frames": {
-    "128": [
-     503,
-     649
-    ],
-    "64": [
-     503,
-     649
-    ]
-   },
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+   "bytes": 211531,
+   "editions_identical": true,
+   "basmala_rule": {
+    "b000": 13.142,
     "run": [
      12.636,
      13.648
     ],
-    "run_midpoint_s": 13.142,
-    "cut_s": 13.141995,
-    "delta_s": -0.0,
-    "derived_from": "the published 000 file duration against the master head runs",
-    "head_runs": [
-     0.0,
-     6.294,
-     12.636,
-     17.781,
-     29.734
-    ],
-    "head_run_count": 4
+    "method": "midpoint of the last silence run before the first word of ayah 1 (the silence after the basmala)",
+    "basmala_last_word": "الرحيم",
+    "basmala_end_s": 12.28,
+    "runs_in_head": 7,
+    "picked_run_index": 3,
+    "positional_index": 3,
+    "agree": true
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "basmala-rule"
   },
   {
    "file": "011001",
    "master": "Surah-011",
-   "start_s": 13.142,
+   "start_s": 13.141995,
    "end_s": 30.089,
-   "plan_span": 1326925,
+   "plan_span": 747363,
    "boundary_rule": "cut",
    "cut_s": 30.089,
    "last_word": "خَبِيرٍ",
@@ -126,11 +115,11 @@
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 30.089,
-    "samples": 1329408,
-    "bytes": 482368,
-    "sha1_12": "dae3370beba8",
-    "head_silence_s": 1.707,
+    "dur_s": 16.947,
+    "samples": 749952,
+    "bytes": 272135,
+    "sha1_12": "2d8df387a40f",
+    "head_silence_s": 0.507,
     "tail_silence_s": 0.394,
     "last_200ms_rms": 0.0
    },
@@ -138,47 +127,29 @@
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 30.089,
-    "samples": 1329408,
-    "bytes": 241206,
-    "sha1_12": "98278843264c",
-    "head_silence_s": 1.707,
+    "dur_s": 16.947,
+    "samples": 749952,
+    "bytes": 136089,
+    "sha1_12": "ffc786ab84d3",
+    "head_silence_s": 0.509,
     "tail_silence_s": 0.394,
     "last_200ms_rms": 0.0
    },
    "dur_s": 16.947,
-   "samples_44100": 1329408,
-   "delta_samples": 2483,
-   "sha1_12": "dae3370beba8",
-   "bytes": 482368,
-   "head_silence_s": 1.707,
+   "samples_44100": 749952,
+   "delta_samples": 2589,
+   "sha1_12": "2d8df387a40f",
+   "bytes": 272135,
+   "head_silence_s": 0.507,
    "tail_silence_s": 0.394,
    "editions_identical": true,
-   "first_heard_token": "8",
+   "first_heard_token": "ألف",
    "last_heard_token": "خبير",
-   "tokens_heard": 26,
-   "span_correction": {
-    "by": "pusher",
-    "date": "2026-12-08",
-    "was": {
-     "start_s": 0.0,
-     "dur_s": 30.089
-    },
-    "now": {
-     "start_s": 13.142,
-     "dur_s": 16.947
-    },
-    "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
-    "proof": "000 13.1420 + 001 16.9470 = 30.0890 against the recorded old 001 30.0890, within one frame 0.02612"
-   },
+   "tokens_heard": 14,
+   "match_ratio": 0.7,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 1,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011002",
@@ -231,14 +202,10 @@
    "first_heard_token": "أن",
    "last_heard_token": "وبشير",
    "tokens_heard": 10,
+   "match_ratio": 0.929,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 2,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011003",
@@ -291,14 +258,10 @@
    "first_heard_token": "وأنا",
    "last_heard_token": "كبير",
    "tokens_heard": 31,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 3,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011004",
@@ -351,14 +314,10 @@
    "first_heard_token": "إلى",
    "last_heard_token": "قدير",
    "tokens_heard": 8,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 4,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011005",
@@ -411,14 +370,10 @@
    "first_heard_token": "ألا",
    "last_heard_token": "الصدور",
    "tokens_heard": 19,
+   "match_ratio": 0.917,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 5,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011006",
@@ -471,14 +426,10 @@
    "first_heard_token": "وما",
    "last_heard_token": "185.",
    "tokens_heard": 17,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 6,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011007",
@@ -531,14 +482,10 @@
    "first_heard_token": "الذي",
    "last_heard_token": "مبين",
    "tokens_heard": 47,
+   "match_ratio": 0.875,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 7,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011008",
@@ -591,14 +538,10 @@
    "first_heard_token": "ولإن",
    "last_heard_token": "يستهزئون",
    "tokens_heard": 22,
+   "match_ratio": 0.723,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 8,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011009",
@@ -651,14 +594,10 @@
    "first_heard_token": "وإن",
    "last_heard_token": "كفور",
    "tokens_heard": 11,
+   "match_ratio": 0.875,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 9,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011010",
@@ -711,14 +650,10 @@
    "first_heard_token": "ولإن",
    "last_heard_token": "فخور",
    "tokens_heard": 13,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 10,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011011",
@@ -771,14 +706,10 @@
    "first_heard_token": "الذين",
    "last_heard_token": "كبير",
    "tokens_heard": 9,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 11,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011012",
@@ -831,14 +762,10 @@
    "first_heard_token": "فلعلك",
    "last_heard_token": "2.",
    "tokens_heard": 29,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 12,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011013",
@@ -891,14 +818,10 @@
    "first_heard_token": "أم",
    "last_heard_token": "صادقين",
    "tokens_heard": 32,
+   "match_ratio": 0.74,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 13,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011014",
@@ -951,14 +874,10 @@
    "first_heard_token": "لم",
    "last_heard_token": "مسلمون",
    "tokens_heard": 16,
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 14,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
   },
   {
    "file": "011015",
@@ -1011,14 +930,10 @@
    "first_heard_token": "كان",
    "last_heard_token": "يبخسون",
    "tokens_heard": 14,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 15,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011016",
@@ -1071,14 +986,10 @@
    "first_heard_token": "أولئك",
    "last_heard_token": "يعملون",
    "tokens_heard": 16,
+   "match_ratio": 0.833,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 16,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011017",
@@ -1131,14 +1042,10 @@
    "first_heard_token": "أف",
    "last_heard_token": "يؤمنون",
    "tokens_heard": 41,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 17,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011018",
@@ -1191,79 +1098,73 @@
    "first_heard_token": "-",
    "last_heard_token": "الظالمين",
    "tokens_heard": 28,
+   "match_ratio": 0.8,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 18,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011019",
    "master": "Surah-011",
    "start_s": 523.569,
-   "end_s": 538.58,
-   "plan_span": 661985,
-   "boundary_rule": "voiced-cut: no pause at any step, cut at the read word edge",
-   "cut_s": 538.58,
+   "end_s": 539.543,
+   "plan_span": 704453,
+   "boundary_rule": "cut",
+   "cut_s": 539.543,
    "last_word": "كَٰفِرُونَ",
    "first_word": "أُو۟لَٰٓئِكَ",
    "last_word_heard": "كافرون",
    "first_word_heard": "كافرون",
+   "run": [
+    538.693,
+    540.394
+   ],
    "128": {
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 15.011,
-    "samples": 664704,
-    "bytes": 241206,
-    "sha1_12": "4662836bb8ae",
+    "dur_s": 15.974,
+    "samples": 707328,
+    "bytes": 256671,
+    "sha1_12": "a36895627a1e",
     "head_silence_s": 0.68,
-    "tail_silence_s": 0.0,
-    "last_200ms_rms": 0.16803
+    "tail_silence_s": 0.871,
+    "last_200ms_rms": 0.0
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 15.011,
-    "samples": 664704,
-    "bytes": 120625,
-    "sha1_12": "cb5f9027e856",
+    "dur_s": 15.974,
+    "samples": 707328,
+    "bytes": 128357,
+    "sha1_12": "98e979af6585",
     "head_silence_s": 0.682,
-    "tail_silence_s": 0.0,
-    "last_200ms_rms": 0.15882
+    "tail_silence_s": 0.871,
+    "last_200ms_rms": 0.0
    },
-   "dur_s": 15.011,
-   "samples_44100": 664704,
-   "delta_samples": 2719,
-   "sha1_12": "4662836bb8ae",
-   "bytes": 241206,
+   "dur_s": 15.974,
+   "samples_44100": 707328,
+   "delta_samples": 2875,
+   "sha1_12": "a36895627a1e",
+   "bytes": 256671,
    "head_silence_s": 0.68,
-   "tail_silence_s": 0.0,
+   "tail_silence_s": 0.871,
    "editions_identical": true,
    "first_heard_token": "الذين",
    "last_heard_token": "كافرون",
    "tokens_heard": 16,
-   "ends_in_sound": true,
-   "held_rule": "voiced cut: no silence run at any threshold step between the two words; the cut is at the read word edge, so this file ends in sound and the closure gate fails it by design",
-   "cut_kind": null,
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 19,
-    "as": "not determined"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "match_ratio": 0.545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011020",
    "master": "Surah-011",
-   "start_s": 538.58,
+   "start_s": 539.543,
    "end_s": 571.006,
-   "plan_span": 1429987,
+   "plan_span": 1387519,
    "boundary_rule": "cut",
    "cut_s": 571.006,
    "last_word": "يُبْصِرُونَ",
@@ -1278,45 +1179,41 @@
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 32.426,
-    "samples": 1433088,
-    "bytes": 519985,
-    "sha1_12": "1c26ebc7d714",
-    "head_silence_s": 0.0,
-    "tail_silence_s": 0.894,
+    "dur_s": 31.463,
+    "samples": 1390464,
+    "bytes": 504520,
+    "sha1_12": "772654c2eba1",
+    "head_silence_s": 0.851,
+    "tail_silence_s": 0.893,
     "last_200ms_rms": 0.0
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 32.426,
-    "samples": 1433088,
-    "bytes": 260014,
-    "sha1_12": "e80455dbd026",
-    "head_silence_s": 0.0,
+    "dur_s": 31.463,
+    "samples": 1390464,
+    "bytes": 252282,
+    "sha1_12": "18fcd9a9331e",
+    "head_silence_s": 0.853,
     "tail_silence_s": 0.894,
     "last_200ms_rms": 0.0
    },
-   "dur_s": 32.426,
-   "samples_44100": 1433088,
-   "delta_samples": 3101,
-   "sha1_12": "1c26ebc7d714",
-   "bytes": 519985,
-   "head_silence_s": 0.0,
-   "tail_silence_s": 0.894,
+   "dur_s": 31.463,
+   "samples_44100": 1390464,
+   "delta_samples": 2945,
+   "sha1_12": "772654c2eba1",
+   "bytes": 504520,
+   "head_silence_s": 0.851,
+   "tail_silence_s": 0.893,
    "editions_identical": true,
    "first_heard_token": "-",
    "last_heard_token": "يبصرون",
    "tokens_heard": 34,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 20,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011021",
@@ -1369,14 +1266,10 @@
    "first_heard_token": "-",
    "last_heard_token": "183",
    "tokens_heard": 11,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 21,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011022",
@@ -1429,14 +1322,10 @@
    "first_heard_token": "لا",
    "last_heard_token": "الأخسرون",
    "tokens_heard": 7,
+   "match_ratio": 0.938,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 22,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011023",
@@ -1489,14 +1378,10 @@
    "first_heard_token": "إن",
    "last_heard_token": "2.",
    "tokens_heard": 14,
+   "match_ratio": 0.955,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 23,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011024",
@@ -1549,14 +1434,10 @@
    "first_heard_token": "مثل",
    "last_heard_token": "تذكرون",
    "tokens_heard": 12,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 24,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011025",
@@ -1609,14 +1490,10 @@
    "first_heard_token": "أرسلنا",
    "last_heard_token": "مبين",
    "tokens_heard": 8,
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 25,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
   },
   {
    "file": "011026",
@@ -1669,14 +1546,10 @@
    "first_heard_token": "لا",
    "last_heard_token": "أليم",
    "tokens_heard": 10,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 26,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011027",
@@ -1729,14 +1602,10 @@
    "first_heard_token": "فقال",
    "last_heard_token": "كاذبين",
    "tokens_heard": 29,
+   "match_ratio": 0.955,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 27,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011028",
@@ -1789,79 +1658,73 @@
    "first_heard_token": "قال",
    "last_heard_token": "كارهون",
    "tokens_heard": 27,
+   "match_ratio": 0.705,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 28,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011029",
    "master": "Surah-011",
    "start_s": 747.026,
-   "end_s": 777.63,
-   "plan_span": 1349636,
-   "boundary_rule": "voiced-cut: no pause at any step, cut at the read word edge",
-   "cut_s": 777.63,
+   "end_s": 778.644,
+   "plan_span": 1394353,
+   "boundary_rule": "cut",
+   "cut_s": 778.644,
    "last_word": "تَجْهَلُونَ",
    "first_word": "وَيَٰقَوْمِ",
    "last_word_heard": "تجهلون",
    "first_word_heard": "ويا",
+   "run": [
+    778.324,
+    778.965
+   ],
    "128": {
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 30.604,
-    "samples": 1352448,
-    "bytes": 490728,
-    "sha1_12": "798b7304fef9",
+    "dur_s": 31.618,
+    "samples": 1397376,
+    "bytes": 507028,
+    "sha1_12": "6cbad6a27855",
     "head_silence_s": 0.599,
-    "tail_silence_s": 0.0,
-    "last_200ms_rms": 0.23015
+    "tail_silence_s": 0.379,
+    "last_200ms_rms": 0.0
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 30.604,
-    "samples": 1352448,
-    "bytes": 245386,
-    "sha1_12": "f10450b8929c",
+    "dur_s": 31.618,
+    "samples": 1397376,
+    "bytes": 253536,
+    "sha1_12": "aeca2a4bad9f",
     "head_silence_s": 0.599,
-    "tail_silence_s": 0.0,
-    "last_200ms_rms": 0.21997
+    "tail_silence_s": 0.379,
+    "last_200ms_rms": 0.0
    },
-   "dur_s": 30.604,
-   "samples_44100": 1352448,
-   "delta_samples": 2812,
-   "sha1_12": "798b7304fef9",
-   "bytes": 490728,
+   "dur_s": 31.618,
+   "samples_44100": 1397376,
+   "delta_samples": 3023,
+   "sha1_12": "6cbad6a27855",
+   "bytes": 507028,
    "head_silence_s": 0.599,
-   "tail_silence_s": 0.0,
+   "tail_silence_s": 0.379,
    "editions_identical": true,
    "first_heard_token": "قوم",
    "last_heard_token": "تجهلون",
    "tokens_heard": 21,
-   "ends_in_sound": true,
-   "held_rule": "voiced cut: no silence run at any threshold step between the two words; the cut is at the read word edge, so this file ends in sound and the closure gate fails it by design",
-   "cut_kind": null,
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 29,
-    "as": "not determined"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "match_ratio": 0.75,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011030",
    "master": "Surah-011",
-   "start_s": 777.63,
+   "start_s": 778.644,
    "end_s": 792.011,
-   "plan_span": 634202,
+   "plan_span": 589485,
    "boundary_rule": "cut",
    "cut_s": 792.011,
    "last_word": "تَذَكَّرُونَ",
@@ -1876,11 +1739,11 @@
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 14.381,
-    "samples": 637056,
-    "bytes": 231175,
-    "sha1_12": "a6dcb2b61135",
-    "head_silence_s": 0.0,
+    "dur_s": 13.367,
+    "samples": 592128,
+    "bytes": 214875,
+    "sha1_12": "da45f42199c6",
+    "head_silence_s": 0.321,
     "tail_silence_s": 0.369,
     "last_200ms_rms": 0.0
    },
@@ -1888,33 +1751,29 @@
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 14.381,
-    "samples": 637056,
-    "bytes": 115609,
-    "sha1_12": "e4cebc4e38cf",
-    "head_silence_s": 0.0,
+    "dur_s": 13.367,
+    "samples": 592128,
+    "bytes": 107459,
+    "sha1_12": "8715768bcf34",
+    "head_silence_s": 0.321,
     "tail_silence_s": 0.369,
     "last_200ms_rms": 0.0
    },
-   "dur_s": 14.381,
-   "samples_44100": 637056,
-   "delta_samples": 2854,
-   "sha1_12": "a6dcb2b61135",
-   "bytes": 231175,
-   "head_silence_s": 0.0,
+   "dur_s": 13.367,
+   "samples_44100": 592128,
+   "delta_samples": 2643,
+   "sha1_12": "da45f42199c6",
+   "bytes": 214875,
+   "head_silence_s": 0.321,
    "tail_silence_s": 0.369,
    "editions_identical": true,
-   "first_heard_token": "ويا",
+   "first_heard_token": "قوم",
    "last_heard_token": "تذكرون",
-   "tokens_heard": 10,
+   "tokens_heard": 9,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 30,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011031",
@@ -1967,14 +1826,10 @@
    "first_heard_token": "ولا",
    "last_heard_token": "الظالمين",
    "tokens_heard": 37,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 31,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011032",
@@ -2027,14 +1882,10 @@
    "first_heard_token": "قالوا",
    "last_heard_token": "الصادقين",
    "tokens_heard": 14,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 32,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011033",
@@ -2087,14 +1938,10 @@
    "first_heard_token": "قال",
    "last_heard_token": "بمعجزين",
    "tokens_heard": 10,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 33,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011034",
@@ -2147,14 +1994,10 @@
    "first_heard_token": "-",
    "last_heard_token": "ترجعون",
    "tokens_heard": 21,
+   "match_ratio": 0.75,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 34,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011035",
@@ -2207,14 +2050,10 @@
    "first_heard_token": "يقولون",
    "last_heard_token": "تجرمون",
    "tokens_heard": 9,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 35,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011036",
@@ -2267,14 +2106,10 @@
    "first_heard_token": "وأوحي",
    "last_heard_token": "20.",
    "tokens_heard": 18,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 36,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011037",
@@ -2327,14 +2162,10 @@
    "first_heard_token": "وصناع",
    "last_heard_token": "مقرقون",
    "tokens_heard": 11,
+   "match_ratio": 0.917,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 37,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011038",
@@ -2387,14 +2218,10 @@
    "first_heard_token": "ويصنع",
    "last_heard_token": "5",
    "tokens_heard": 22,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 38,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011039",
@@ -2447,14 +2274,10 @@
    "first_heard_token": "تعلمون",
    "last_heard_token": "7.",
    "tokens_heard": 10,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 39,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011040",
@@ -2507,14 +2330,10 @@
    "first_heard_token": "حتى",
    "last_heard_token": "قليل",
    "tokens_heard": 26,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 40,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011041",
@@ -2567,14 +2386,10 @@
    "first_heard_token": "ركبوا",
    "last_heard_token": "رحيم",
    "tokens_heard": 10,
+   "match_ratio": 0.833,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 41,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011042",
@@ -2627,14 +2442,10 @@
    "first_heard_token": "وهي",
    "last_heard_token": "الكافريد",
    "tokens_heard": 26,
+   "match_ratio": 0.5,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 42,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011043",
@@ -2687,14 +2498,10 @@
    "first_heard_token": "قال",
    "last_heard_token": "المغرقين",
    "tokens_heard": 30,
+   "match_ratio": 0.938,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 43,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011044",
@@ -2747,14 +2554,10 @@
    "first_heard_token": "-",
    "last_heard_token": "الظالمين",
    "tokens_heard": 24,
+   "match_ratio": 0.844,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 44,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011045",
@@ -2807,14 +2610,10 @@
    "first_heard_token": "وناد",
    "last_heard_token": "الحاكمين",
    "tokens_heard": 15,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 45,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011046",
@@ -2867,14 +2666,10 @@
    "first_heard_token": "قال",
    "last_heard_token": "الجاهلين",
    "tokens_heard": 28,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 46,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011047",
@@ -2927,14 +2722,10 @@
    "first_heard_token": "قال",
    "last_heard_token": "الخاصرين",
    "tokens_heard": 19,
+   "match_ratio": 0.833,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 47,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011048",
@@ -2987,79 +2778,73 @@
    "first_heard_token": "قيل",
    "last_heard_token": "أليم",
    "tokens_heard": 20,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 48,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011049",
    "master": "Surah-011",
    "start_s": 1247.615,
-   "end_s": 1274.47,
-   "plan_span": 1184305,
-   "boundary_rule": "voiced-cut: no pause at any step, cut at the read word edge",
-   "cut_s": 1274.47,
+   "end_s": 1275.271,
+   "plan_span": 1219629,
+   "boundary_rule": "cut",
+   "cut_s": 1275.271,
    "last_word": "لِلْمُتَّقِينَ",
    "first_word": "وَإِلَىٰ",
    "last_word_heard": "للمتقين",
    "first_word_heard": "للمتقين",
+   "run": [
+    1274.58,
+    1275.961
+   ],
    "128": {
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 26.855,
-    "samples": 1187712,
-    "bytes": 430959,
-    "sha1_12": "096a16d102b0",
+    "dur_s": 27.656,
+    "samples": 1222272,
+    "bytes": 443498,
+    "sha1_12": "0ae1c320152b",
     "head_silence_s": 1.019,
-    "tail_silence_s": 0.0,
-    "last_200ms_rms": 0.17558
+    "tail_silence_s": 0.711,
+    "last_200ms_rms": 0.0
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 26.855,
-    "samples": 1187712,
-    "bytes": 215501,
-    "sha1_12": "7de14e12fa6a",
+    "dur_s": 27.656,
+    "samples": 1222272,
+    "bytes": 221771,
+    "sha1_12": "fce7bd87da52",
     "head_silence_s": 1.019,
-    "tail_silence_s": 0.0,
-    "last_200ms_rms": 0.16524
+    "tail_silence_s": 0.711,
+    "last_200ms_rms": 0.0
    },
-   "dur_s": 26.855,
-   "samples_44100": 1187712,
-   "delta_samples": 3407,
-   "sha1_12": "096a16d102b0",
-   "bytes": 430959,
+   "dur_s": 27.656,
+   "samples_44100": 1222272,
+   "delta_samples": 2643,
+   "sha1_12": "0ae1c320152b",
+   "bytes": 443498,
    "head_silence_s": 1.019,
-   "tail_silence_s": 0.0,
+   "tail_silence_s": 0.711,
    "editions_identical": true,
    "first_heard_token": "تلك",
    "last_heard_token": "للمتقين",
    "tokens_heard": 29,
-   "ends_in_sound": true,
-   "held_rule": "voiced cut: no silence run at any threshold step between the two words; the cut is at the read word edge, so this file ends in sound and the closure gate fails it by design",
-   "cut_kind": null,
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 49,
-    "as": "not determined"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "match_ratio": 0.591,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011050",
    "master": "Surah-011",
-   "start_s": 1274.47,
+   "start_s": 1275.271,
    "end_s": 1296.603,
-   "plan_span": 976065,
+   "plan_span": 940741,
    "boundary_rule": "cut",
    "cut_s": 1296.603,
    "last_word": "مُفْتَرُونَ",
@@ -3074,45 +2859,41 @@
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 22.133,
-    "samples": 979200,
-    "bytes": 355309,
-    "sha1_12": "b8d3e9366af0",
-    "head_silence_s": 0.0,
-    "tail_silence_s": 1.187,
+    "dur_s": 21.332,
+    "samples": 943488,
+    "bytes": 342352,
+    "sha1_12": "c9eb3c2780c7",
+    "head_silence_s": 0.691,
+    "tail_silence_s": 1.192,
     "last_200ms_rms": 0.0
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 22.133,
-    "samples": 979200,
-    "bytes": 177676,
-    "sha1_12": "b52283d0c8f1",
-    "head_silence_s": 0.0,
+    "dur_s": 21.332,
+    "samples": 943488,
+    "bytes": 171198,
+    "sha1_12": "44e70718f629",
+    "head_silence_s": 0.691,
     "tail_silence_s": 1.192,
     "last_200ms_rms": 0.0
    },
-   "dur_s": 22.133,
-   "samples_44100": 979200,
-   "delta_samples": 3135,
-   "sha1_12": "b8d3e9366af0",
-   "bytes": 355309,
-   "head_silence_s": 0.0,
-   "tail_silence_s": 1.187,
+   "dur_s": 21.332,
+   "samples_44100": 943488,
+   "delta_samples": 2747,
+   "sha1_12": "c9eb3c2780c7",
+   "bytes": 342352,
+   "head_silence_s": 0.691,
+   "tail_silence_s": 1.192,
    "editions_identical": true,
    "first_heard_token": "وإلى",
    "last_heard_token": "مفترون",
    "tokens_heard": 19,
+   "match_ratio": 0.667,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 50,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011051",
@@ -3165,14 +2946,10 @@
    "first_heard_token": "يا",
    "last_heard_token": "تعقلون",
    "tokens_heard": 14,
+   "match_ratio": 0.75,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 51,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011052",
@@ -3225,14 +3002,10 @@
    "first_heard_token": "ويا",
    "last_heard_token": "مجرمين",
    "tokens_heard": 22,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 52,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011053",
@@ -3285,14 +3058,10 @@
    "first_heard_token": "قالوا",
    "last_heard_token": "بمؤمنين",
    "tokens_heard": 22,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 53,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011054",
@@ -3345,14 +3114,10 @@
    "first_heard_token": "إن",
    "last_heard_token": "تشركون",
    "tokens_heard": 17,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 54,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011055",
@@ -3405,14 +3170,10 @@
    "first_heard_token": "من",
    "last_heard_token": "تنظرون",
    "tokens_heard": 7,
+   "match_ratio": 0.833,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 55,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011056",
@@ -3465,14 +3226,10 @@
    "first_heard_token": "-",
    "last_heard_token": "مستقيم",
    "tokens_heard": 23,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 56,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011057",
@@ -3525,14 +3282,10 @@
    "first_heard_token": "فإن",
    "last_heard_token": "حفير",
    "tokens_heard": 22,
+   "match_ratio": 0.875,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 57,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011058",
@@ -3585,14 +3338,10 @@
    "first_heard_token": "ولما",
    "last_heard_token": "غليض",
    "tokens_heard": 22,
+   "match_ratio": 0.875,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 58,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011059",
@@ -3645,14 +3394,10 @@
    "first_heard_token": "وتلك",
    "last_heard_token": "عنيد",
    "tokens_heard": 12,
+   "match_ratio": 0.917,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 59,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011060",
@@ -3705,14 +3450,10 @@
    "first_heard_token": "وأتبع",
    "last_heard_token": "هود",
    "tokens_heard": 18,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 60,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011061",
@@ -3765,14 +3506,10 @@
    "first_heard_token": "وإلى",
    "last_heard_token": "مجيب",
    "tokens_heard": 32,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 61,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011062",
@@ -3825,14 +3562,10 @@
    "first_heard_token": "قالوا",
    "last_heard_token": "مريب",
    "tokens_heard": 28,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 62,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011063",
@@ -3885,14 +3618,10 @@
    "first_heard_token": "-",
    "last_heard_token": "تخصير",
    "tokens_heard": 33,
+   "match_ratio": 0.65,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 63,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011064",
@@ -3945,14 +3674,10 @@
    "first_heard_token": "ويا",
    "last_heard_token": "قريب",
    "tokens_heard": 18,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 64,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011065",
@@ -4005,14 +3730,10 @@
    "first_heard_token": "فعقروها",
    "last_heard_token": "مكذوب",
    "tokens_heard": 11,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 65,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011066",
@@ -4065,14 +3786,10 @@
    "first_heard_token": "فلما",
    "last_heard_token": "العزيز",
    "tokens_heard": 25,
+   "match_ratio": 0.917,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 66,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011067",
@@ -4125,14 +3842,10 @@
    "first_heard_token": "وأخذ",
    "last_heard_token": "جاثمين",
    "tokens_heard": 8,
+   "match_ratio": 0.855,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 67,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011068",
@@ -4185,14 +3898,10 @@
    "first_heard_token": "كأ",
    "last_heard_token": "لثمود",
    "tokens_heard": 14,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 68,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011069",
@@ -4245,14 +3954,10 @@
    "first_heard_token": "-",
    "last_heard_token": "5",
    "tokens_heard": 19,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 69,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011070",
@@ -4305,14 +4010,10 @@
    "first_heard_token": "فلما",
    "last_heard_token": "لوت",
    "tokens_heard": 29,
+   "match_ratio": 0.795,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 70,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011071",
@@ -4365,14 +4066,10 @@
    "first_heard_token": "ومرأته",
    "last_heard_token": "يعقوب",
    "tokens_heard": 9,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 71,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011072",
@@ -4425,14 +4122,10 @@
    "first_heard_token": "يا",
    "last_heard_token": "عجيب",
    "tokens_heard": 12,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 72,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011073",
@@ -4485,14 +4178,10 @@
    "first_heard_token": "-",
    "last_heard_token": "5",
    "tokens_heard": 16,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 73,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011074",
@@ -4545,14 +4234,10 @@
    "first_heard_token": "ذهب",
    "last_heard_token": "6",
    "tokens_heard": 11,
+   "match_ratio": 0.833,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 74,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011075",
@@ -4605,14 +4290,10 @@
    "first_heard_token": "إن",
    "last_heard_token": "منيب",
    "tokens_heard": 5,
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 75,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "match_ratio": 0.611,
+   "digits_stripped": [],
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
   },
   {
    "file": "011076",
@@ -4665,14 +4346,10 @@
    "first_heard_token": "إبراهيم",
    "last_heard_token": "مردود",
    "tokens_heard": 13,
+   "match_ratio": 0.929,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 76,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011077",
@@ -4725,14 +4402,10 @@
    "first_heard_token": "جاءت",
    "last_heard_token": "عصيب",
    "tokens_heard": 12,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 77,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011078",
@@ -4785,14 +4458,10 @@
    "first_heard_token": "وجاءه",
    "last_heard_token": "الرشيد",
    "tokens_heard": 35,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 78,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011079",
@@ -4845,14 +4514,10 @@
    "first_heard_token": "قالوا",
    "last_heard_token": "129.",
    "tokens_heard": 14,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 79,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011080",
@@ -4905,14 +4570,10 @@
    "first_heard_token": "قال",
    "last_heard_token": "شديد",
    "tokens_heard": 11,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 80,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011081",
@@ -4965,14 +4626,10 @@
    "first_heard_token": "قالوا",
    "last_heard_token": "بقريب",
    "tokens_heard": 32,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 81,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011082",
@@ -5025,14 +4682,10 @@
    "first_heard_token": "فلما",
    "last_heard_token": "موضود",
    "tokens_heard": 12,
+   "match_ratio": 0.775,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 82,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011083",
@@ -5085,14 +4738,10 @@
    "first_heard_token": "مسو",
    "last_heard_token": "ببعيد",
    "tokens_heard": 9,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 83,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011084",
@@ -5145,79 +4794,73 @@
    "first_heard_token": "وإلى",
    "last_heard_token": "محيط",
    "tokens_heard": 27,
+   "match_ratio": 0.75,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 84,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011085",
    "master": "Surah-011",
    "start_s": 2143.071,
-   "end_s": 2162.71,
-   "plan_span": 866080,
-   "boundary_rule": "voiced-cut: no pause at any step, cut at the read word edge",
-   "cut_s": 2162.71,
+   "end_s": 2163.649,
+   "plan_span": 907490,
+   "boundary_rule": "cut",
+   "cut_s": 2163.649,
    "last_word": "مُفْسِدِينَ",
    "first_word": "بَقِيَّتُ",
    "last_word_heard": "مفسدين",
    "first_word_heard": "مفسدين",
+   "run": [
+    2162.776,
+    2164.521
+   ],
    "128": {
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 19.639,
-    "samples": 868608,
-    "bytes": 315185,
-    "sha1_12": "3a7918077aae",
+    "dur_s": 20.578,
+    "samples": 910080,
+    "bytes": 330231,
+    "sha1_12": "f87e82973993",
     "head_silence_s": 0.533,
-    "tail_silence_s": 0.0,
-    "last_200ms_rms": 0.17172
+    "tail_silence_s": 0.879,
+    "last_200ms_rms": 0.0
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 19.639,
-    "samples": 868608,
-    "bytes": 157614,
-    "sha1_12": "bbb0038b8a43",
+    "dur_s": 20.578,
+    "samples": 910080,
+    "bytes": 165137,
+    "sha1_12": "786861f4f446",
     "head_silence_s": 0.533,
-    "tail_silence_s": 0.0,
-    "last_200ms_rms": 0.16442
+    "tail_silence_s": 0.879,
+    "last_200ms_rms": 0.0
    },
-   "dur_s": 19.639,
-   "samples_44100": 868608,
-   "delta_samples": 2528,
-   "sha1_12": "3a7918077aae",
-   "bytes": 315185,
+   "dur_s": 20.578,
+   "samples_44100": 910080,
+   "delta_samples": 2590,
+   "sha1_12": "f87e82973993",
+   "bytes": 330231,
    "head_silence_s": 0.533,
-   "tail_silence_s": 0.0,
+   "tail_silence_s": 0.879,
    "editions_identical": true,
    "first_heard_token": "ويا",
    "last_heard_token": "مفسدين",
    "tokens_heard": 21,
-   "ends_in_sound": true,
-   "held_rule": "voiced cut: no silence run at any threshold step between the two words; the cut is at the read word edge, so this file ends in sound and the closure gate fails it by design",
-   "cut_kind": null,
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 85,
-    "as": "not determined"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "match_ratio": 0.6,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011086",
    "master": "Surah-011",
-   "start_s": 2162.71,
+   "start_s": 2163.649,
    "end_s": 2182.762,
-   "plan_span": 884293,
+   "plan_span": 842883,
    "boundary_rule": "cut",
    "cut_s": 2182.762,
    "last_word": "بِحَفِيظٍ",
@@ -5232,11 +4875,11 @@
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 20.052,
-    "samples": 887040,
-    "bytes": 321872,
-    "sha1_12": "2229fabb4c46",
-    "head_silence_s": 0.0,
+    "dur_s": 19.113,
+    "samples": 845568,
+    "bytes": 306826,
+    "sha1_12": "88740923af07",
+    "head_silence_s": 0.873,
     "tail_silence_s": 0.55,
     "last_200ms_rms": 0.0
    },
@@ -5244,33 +4887,29 @@
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 20.052,
-    "samples": 887040,
-    "bytes": 160958,
-    "sha1_12": "e94d83908e60",
-    "head_silence_s": 0.0,
-    "tail_silence_s": 0.55,
+    "dur_s": 19.113,
+    "samples": 845568,
+    "bytes": 153435,
+    "sha1_12": "0267bc980ea8",
+    "head_silence_s": 0.873,
+    "tail_silence_s": 0.552,
     "last_200ms_rms": 0.0
    },
-   "dur_s": 20.052,
-   "samples_44100": 887040,
-   "delta_samples": 2747,
-   "sha1_12": "2229fabb4c46",
-   "bytes": 321872,
-   "head_silence_s": 0.0,
+   "dur_s": 19.113,
+   "samples_44100": 845568,
+   "delta_samples": 2685,
+   "sha1_12": "88740923af07",
+   "bytes": 306826,
+   "head_silence_s": 0.873,
    "tail_silence_s": 0.55,
    "editions_identical": true,
-   "first_heard_token": "2.",
+   "first_heard_token": "بقيية",
    "last_heard_token": "بحفير",
-   "tokens_heard": 19,
+   "tokens_heard": 18,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 86,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011087",
@@ -5323,14 +4962,10 @@
    "first_heard_token": "قالوا",
    "last_heard_token": "الرشيد",
    "tokens_heard": 22,
+   "match_ratio": 0.917,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 87,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011088",
@@ -5383,14 +5018,10 @@
    "first_heard_token": "قال",
    "last_heard_token": "أنيب",
    "tokens_heard": 37,
+   "match_ratio": 0.75,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 88,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011089",
@@ -5443,14 +5074,10 @@
    "first_heard_token": "ويا",
    "last_heard_token": "ببعيد",
    "tokens_heard": 25,
+   "match_ratio": 0.875,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 89,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011090",
@@ -5503,14 +5130,10 @@
    "first_heard_token": "واستغفر",
    "last_heard_token": "ودود",
    "tokens_heard": 9,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 90,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011091",
@@ -5563,14 +5186,10 @@
    "first_heard_token": "قالوا",
    "last_heard_token": "بعزيز",
    "tokens_heard": 25,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 91,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011092",
@@ -5623,14 +5242,10 @@
    "first_heard_token": "قال",
    "last_heard_token": "محيط",
    "tokens_heard": 16,
+   "match_ratio": 0.75,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 92,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011093",
@@ -5683,14 +5298,10 @@
    "first_heard_token": "ويا",
    "last_heard_token": "رقيب",
    "tokens_heard": 20,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 93,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011094",
@@ -5743,14 +5354,10 @@
    "first_heard_token": "ولما",
    "last_heard_token": "جاثمين",
    "tokens_heard": 26,
+   "match_ratio": 0.788,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 94,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011095",
@@ -5803,14 +5410,10 @@
    "first_heard_token": "كأل",
    "last_heard_token": "9.",
    "tokens_heard": 12,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 95,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011096",
@@ -5863,14 +5466,10 @@
    "first_heard_token": "ولقد",
    "last_heard_token": "مبين",
    "tokens_heard": 6,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 96,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011097",
@@ -5923,14 +5522,10 @@
    "first_heard_token": "إلى",
    "last_heard_token": "برشيد",
    "tokens_heard": 10,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 97,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011098",
@@ -5983,79 +5578,73 @@
    "first_heard_token": "يقدم",
    "last_heard_token": "المورود",
    "tokens_heard": 9,
+   "match_ratio": 0.762,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 98,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011099",
    "master": "Surah-011",
    "start_s": 2501.367,
-   "end_s": 2515.13,
-   "plan_span": 606948,
-   "boundary_rule": "voiced-cut: no pause at any step, cut at the read word edge",
-   "cut_s": 2515.13,
+   "end_s": 2515.814,
+   "plan_span": 637112,
+   "boundary_rule": "cut",
+   "cut_s": 2515.814,
    "last_word": "ٱلْمَرْفُودُ",
    "first_word": "ذَٰلِكَ",
    "last_word_heard": "المرفود",
    "first_word_heard": "المرفود",
+   "run": [
+    2515.327,
+    2516.301
+   ],
    "128": {
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 13.763,
-    "samples": 609408,
-    "bytes": 221144,
-    "sha1_12": "c29b94442783",
+    "dur_s": 14.447,
+    "samples": 640512,
+    "bytes": 232429,
+    "sha1_12": "949a8475acbd",
     "head_silence_s": 0.571,
-    "tail_silence_s": 0.0,
-    "last_200ms_rms": 0.27316
+    "tail_silence_s": 0.525,
+    "last_200ms_rms": 0.0
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 13.763,
-    "samples": 609408,
-    "bytes": 110594,
-    "sha1_12": "c84d88dfbda4",
+    "dur_s": 14.447,
+    "samples": 640512,
+    "bytes": 116236,
+    "sha1_12": "8d101b4dd979",
     "head_silence_s": 0.571,
-    "tail_silence_s": 0.0,
-    "last_200ms_rms": 0.25125
+    "tail_silence_s": 0.53,
+    "last_200ms_rms": 0.0
    },
-   "dur_s": 13.763,
-   "samples_44100": 609408,
-   "delta_samples": 2460,
-   "sha1_12": "c29b94442783",
-   "bytes": 221144,
+   "dur_s": 14.447,
+   "samples_44100": 640512,
+   "delta_samples": 3400,
+   "sha1_12": "949a8475acbd",
+   "bytes": 232429,
    "head_silence_s": 0.571,
-   "tail_silence_s": 0.0,
+   "tail_silence_s": 0.525,
    "editions_identical": true,
    "first_heard_token": "في",
    "last_heard_token": "المرفود",
    "tokens_heard": 12,
-   "ends_in_sound": true,
-   "held_rule": "voiced cut: no silence run at any threshold step between the two words; the cut is at the read word edge, so this file ends in sound and the closure gate fails it by design",
-   "cut_kind": null,
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 99,
-    "as": "not determined"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "match_ratio": 0.529,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011100",
    "master": "Surah-011",
-   "start_s": 2515.13,
+   "start_s": 2515.814,
    "end_s": 2532.875,
-   "plan_span": 782555,
+   "plan_span": 752391,
    "boundary_rule": "cut",
    "cut_s": 2532.875,
    "last_word": "وَحَصِيدٌ",
@@ -6070,11 +5659,11 @@
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 17.745,
-    "samples": 785664,
-    "bytes": 285092,
-    "sha1_12": "0536391e36dc",
-    "head_silence_s": 0.0,
+    "dur_s": 17.061,
+    "samples": 755712,
+    "bytes": 274225,
+    "sha1_12": "ab03ed2d41b2",
+    "head_silence_s": 0.487,
     "tail_silence_s": 0.561,
     "last_200ms_rms": 0.0
    },
@@ -6082,33 +5671,29 @@
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 17.745,
-    "samples": 785664,
-    "bytes": 142568,
-    "sha1_12": "e0cf818221ec",
-    "head_silence_s": 0.0,
+    "dur_s": 17.061,
+    "samples": 755712,
+    "bytes": 137134,
+    "sha1_12": "53b8c5fcf7d0",
+    "head_silence_s": 0.487,
     "tail_silence_s": 0.561,
     "last_200ms_rms": 0.0
    },
-   "dur_s": 17.745,
-   "samples_44100": 785664,
-   "delta_samples": 3109,
-   "sha1_12": "0536391e36dc",
-   "bytes": 285092,
-   "head_silence_s": 0.0,
+   "dur_s": 17.061,
+   "samples_44100": 755712,
+   "delta_samples": 3321,
+   "sha1_12": "ab03ed2d41b2",
+   "bytes": 274225,
+   "head_silence_s": 0.487,
    "tail_silence_s": 0.561,
    "editions_identical": true,
    "first_heard_token": "ذلك",
    "last_heard_token": "وحصيد",
    "tokens_heard": 14,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 100,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011101",
@@ -6161,14 +5746,10 @@
    "first_heard_token": "ظلمناهم",
    "last_heard_token": "تتبيب",
    "tokens_heard": 23,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 101,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011102",
@@ -6221,14 +5802,10 @@
    "first_heard_token": "أخذ",
    "last_heard_token": "شديد",
    "tokens_heard": 11,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 102,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011103",
@@ -6281,14 +5858,10 @@
    "first_heard_token": "إن",
    "last_heard_token": "مشهود",
    "tokens_heard": 16,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 103,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011104",
@@ -6341,14 +5914,10 @@
    "first_heard_token": "نأخره",
    "last_heard_token": "معدود",
    "tokens_heard": 4,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 104,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011105",
@@ -6401,14 +5970,10 @@
    "first_heard_token": "يأت",
    "last_heard_token": "يوسعيد",
    "tokens_heard": 9,
+   "match_ratio": 0.955,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 105,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011106",
@@ -6461,14 +6026,10 @@
    "first_heard_token": "فأما",
    "last_heard_token": "وشهيق",
    "tokens_heard": 9,
+   "match_ratio": 0.955,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 106,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011107",
@@ -6521,14 +6082,10 @@
    "first_heard_token": "خالدين",
    "last_heard_token": "يريد",
    "tokens_heard": 14,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 107,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011108",
@@ -6581,14 +6138,10 @@
    "first_heard_token": "الذين",
    "last_heard_token": "مجذوذ",
    "tokens_heard": 16,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 108,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011109",
@@ -6641,14 +6194,10 @@
    "first_heard_token": "تكفي",
    "last_heard_token": "قوس",
    "tokens_heard": 29,
+   "match_ratio": 0.786,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 109,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011110",
@@ -6701,14 +6250,10 @@
    "first_heard_token": "-",
    "last_heard_token": "مليب",
    "tokens_heard": 21,
+   "match_ratio": 0.875,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 110,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011111",
@@ -6761,14 +6306,10 @@
    "first_heard_token": "وإن",
    "last_heard_token": "خبير",
    "tokens_heard": 11,
+   "match_ratio": 0.917,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 111,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011112",
@@ -6821,14 +6362,10 @@
    "first_heard_token": "فاستقم",
    "last_heard_token": "بصير",
    "tokens_heard": 12,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 112,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011113",
@@ -6881,14 +6418,10 @@
    "first_heard_token": "ولا",
    "last_heard_token": "تنصرون",
    "tokens_heard": 17,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 113,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011114",
@@ -6941,14 +6474,10 @@
    "first_heard_token": "وأقم",
    "last_heard_token": "للذاكرين",
    "tokens_heard": 14,
+   "match_ratio": 0.911,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 114,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011115",
@@ -7001,14 +6530,10 @@
    "first_heard_token": "فإن",
    "last_heard_token": "المحسنين",
    "tokens_heard": 6,
+   "match_ratio": 0.938,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 115,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011116",
@@ -7061,14 +6586,10 @@
    "first_heard_token": "-",
    "last_heard_token": "مجرمين",
    "tokens_heard": 27,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 116,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011117",
@@ -7121,14 +6642,10 @@
    "first_heard_token": "-",
    "last_heard_token": "مصلحون",
    "tokens_heard": 14,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 117,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011118",
@@ -7181,14 +6698,10 @@
    "first_heard_token": "ولو",
    "last_heard_token": "5",
    "tokens_heard": 17,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 118,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011119",
@@ -7241,14 +6754,10 @@
    "first_heard_token": "مرحم",
    "last_heard_token": "5.",
    "tokens_heard": 16,
+   "match_ratio": 0.929,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 119,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011120",
@@ -7301,14 +6810,10 @@
    "first_heard_token": "وكل",
    "last_heard_token": "للمؤمنين",
    "tokens_heard": 17,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 120,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011121",
@@ -7361,14 +6866,10 @@
    "first_heard_token": "وقل",
    "last_heard_token": "عاملون",
    "tokens_heard": 9,
+   "match_ratio": 0.892,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 121,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011122",
@@ -7421,14 +6922,10 @@
    "first_heard_token": "وانتظروا",
    "last_heard_token": "منتظرون",
    "tokens_heard": 3,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 122,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   },
   {
    "file": "011123",
@@ -7481,24 +6978,12 @@
    "first_heard_token": "غيب",
    "last_heard_token": "تعملون",
    "tokens_heard": 15,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 123,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "placed_by": "measured-run-midpoint"
   }
  ],
- "held_rows": [
-  "011019",
-  "011029",
-  "011049",
-  "011085",
-  "011099"
- ],
- "held_note": "5 rows are voiced cuts: no pause exists between the last word of the ayah and the first word of the next at any threshold step, so the seam is inside voiced audio and the file ends in sound. Named, not guessed.",
  "repairs": [
   {
    "gap": [
@@ -8094,57 +7579,27 @@
   }
  ],
  "repairs_count": 48,
- "placement_pass": {
-  "by": "work/derive_routes.py",
-  "at": "8 Dec 2026",
-  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
-  "tolerance_s": 0.002,
-  "mapping": "work/DERIVE-ROUTES.md",
-  "counts": {
-   "derived": 118,
-   "not_determined": 5,
-   "from_bounds_row": 123,
-   "match_ratio_null": 246,
-   "digits_stripped_null": 246
-  }
- },
- "basmala_000": {
-  "rule": "000 is the head through the midpoint of the last silence run before the first word of ayah 1, threshold 0.003, minimum 0.30 s",
-  "split_s": 13.141995,
-  "head_runs": [
-   0.0,
-   6.294,
-   12.636,
-   17.781,
-   29.734
+ "hole_routes": {
+  "floors": [
+   2.0,
+   1.0
   ],
-  "head_run_count": 4,
-  "assertion": {
-   "128": true,
-   "64": true
+  "count_distinct": 0,
+  "count_at_2s_is_subset": true,
+  "count_2s": 0,
+  "count_1s": 0,
+  "routes": {
+   "recovered": 0,
+   "not-a-hole": 0,
+   "split": 0,
+   "open": 0
   },
-  "dur": {
-   "128": {
-    "000": 13.141995,
-    "001": 16.947007,
-    "old001": 30.089
-   },
-   "64": {
-    "000": 13.141995,
-    "001": 16.947007,
-    "old001": 30.089
-   }
-  },
-  "frames": {
-   "128": [
-    503,
-    649
-   ],
-   "64": [
-    503,
-    649
-   ]
-  },
-  "provenance": "derived 8 Dec 2026 from the published 000 file and the master head: the split is the file's own duration, it equals the run midpoint to 0.0000 s, and 000 + 001 equals the published cut 30.089 s to 0.0000 s"
+  "note": "measured, not unknown: find_holes was run on this read at the 2.0 s and 1.0 s floors and returned zero stretches. routes sum to count_distinct plus recovered = 0."
+ },
+ "editions_route_correction": {
+  "date": "8 Dec 2026",
+  "was": "128 kbps cut from the master; 64 kbps re-encoded from the 128 files; identical to the sample in 124 of 124 files",
+  "why": "decoded-PCM test: the published 64k file 011051 matches a master-to-64k encode at correlation 1.00000 and 161 dB, while a 128-to-64 re-encode matches at 0.99157 and 17 dB; rebuilding all 124 64k files from the master leaves 114 byte-identical and moves exactly the ten whose boundaries moved",
+  "effect": "documentation only"
  }
 }
