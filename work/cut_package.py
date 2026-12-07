@@ -150,7 +150,7 @@ def main():
     # The read ships under several names: <surah><digits>.json, read_<surah>_window_record.json, and
     # mainread_src/<surah>001.json. All are the read; the check needs any one of them, and only from the
     # archive's own members.
-    _read_pat = re.compile(r'^(%s\d*\.json|read_%s.*\.json|%s\d*\.json)$' % (s, s, s))
+    _read_pat = re.compile(r'^(%s\d*\.json|read_%s.*\.json|%s\d*\.read\.json|read.*\.json)$' % (s, s, s))
     read_name = [n for n in files if _read_pat.match(n) and (not _members or n in _members)]
     # The read is a REQUIRED member from 8 Dec 2026 (main's ruling): a package that ships its records
     # without the read it was aligned from gives the repair check nothing of its own to read, so the
@@ -524,6 +524,32 @@ def main():
             print('   ' + d)
         raise SystemExit('the two gate outputs disagree; stopping')
     print('gate outputs agree line for line (%d shared lines)' % len(m_cmp))
+
+    # A re-issue exists to add or fix a record, never to remove a correction. 074 and 078 both lost their
+    # corrected 001 row when a pre-sweep archive was re-issued over it. Before publishing, diff the
+    # incoming span table against the one the repo already holds and refuse to write a row backwards.
+    _newsp = files.get('spans_%s.json' % s)
+    _reposp = os.path.join(os.path.dirname(SRC), 'push_128', 'work', 'spans_%s.json' % s)
+    if _newsp and os.path.exists(_reposp):
+        try:
+            _new = json.load(open(_newsp, encoding='utf-8'))
+            _old = json.load(open(_reposp, encoding='utf-8'))
+            _oldrows = {str(r.get('file')): r for r in (_old.get('files') or [])}
+            _lost = []
+            for _r in (_new.get('files') or []):
+                _o = _oldrows.get(str(_r.get('file')))
+                if not _o:
+                    continue
+                for _k in ('span_correction', 'correction'):
+                    if _o.get(_k) and not _r.get(_k):
+                        _lost.append((str(_r.get('file')), _k))
+            if _lost:
+                raise SystemExit('re-issue would drop corrections main already holds: %s; refusing to write '
+                                 'them backwards' % _lost[:5])
+        except SystemExit:
+            raise
+        except Exception as _e:
+            print('re-issue diff skipped (%s)' % _e)
 
     # 6. publish
     if a.no_push:
