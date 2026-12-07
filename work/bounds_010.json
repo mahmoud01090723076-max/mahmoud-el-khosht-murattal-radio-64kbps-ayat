@@ -5,7 +5,7 @@
  "stream": false,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file | read in sequential slices of the decoded signal at measured-silence midpoints because a single whole-file pass exceeds this sandbox's 120 s process limit; identical model and settings per slice, word times shifted by slice start, no word straddles a seam",
  "reader": "read_source.py",
- "read": "/home/sandbox/work/mainread_src/010.json",
+ "read": "work/mainread_src/010.json",
  "audio": "src/010.mp3",
  "dropped_heard_words": 0,
  "dropped_heard_mid": [],
@@ -26,8 +26,8 @@
  },
  "tokens": {
   "expected": 1842,
-  "heard": 1941,
-  "paired": 1816
+  "heard": 1951,
+  "paired": 1823
  },
  "merges": [
   {

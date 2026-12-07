@@ -7,7 +7,7 @@
   "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file | read in sequential slices of the decoded signal at measured-silence midpoints because a single whole-file pass exceeds this sandbox's 120 s process limit; identical model and settings per slice, word times shifted by slice start, no word straddles a seam",
   "tree_instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
   "parts": 24,
-  "words": 2062,
+  "words": 2072,
   "sha1_12": "6c0b4d5eaee8",
   "repairs": [
    {
@@ -1247,7 +1247,7 @@
    "editions_identical": true,
    "first_heard_token": "2.",
    "last_heard_token": "الشاكرين",
-   "tokens_heard": 49
+   "tokens_heard": 55
   },
   {
    "file": "010023",
@@ -2755,7 +2755,7 @@
    "editions_identical": true,
    "first_heard_token": "ثم",
    "last_heard_token": "تستعجلون",
-   "tokens_heard": 8
+   "tokens_heard": 12
   },
   {
    "file": "010052",
@@ -5773,5 +5773,116 @@
    "last_heard_token": "الحاكمين",
    "tokens_heard": 10
   }
- ]
+ ],
+ "repairs": [
+  {
+   "gap": [
+    627.02,
+    634.96
+   ],
+   "window": [
+    624.02,
+    637.96
+   ],
+   "words": 6,
+   "audio": "src/010.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    1421.534,
+    1428.03
+   ],
+   "window": [
+    1418.534,
+    1431.03
+   ],
+   "words": 0,
+   "audio": "src/010.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    1421.534,
+    1429.43
+   ],
+   "window": [
+    1381.534,
+    1432.43
+   ],
+   "words": 8,
+   "audio": "src/010.mp3",
+   "rule": "mid-chunk retry: window started 40 s before the hole so the region sits inside the chunk, not at an edge",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "repair": 1,
+   "region": [
+    1381.076,
+    1384.627
+   ],
+   "window": [
+    1380.076,
+    1385.627
+   ],
+   "words_added": 3,
+   "heard": "لكل أمة أجل"
+  },
+  {
+   "repair": 2,
+   "region": [
+    1385.472,
+    1397.195
+   ],
+   "window": [
+    1384.472,
+    1398.195
+   ],
+   "words_added": 9,
+   "heard": "- إذا جاء أجلهم فلا يستأخرون ساعة ولا يستقدمون"
+  },
+  {
+   "repair": 3,
+   "region": [
+    1413.125,
+    1420.47
+   ],
+   "window": [
+    1412.125,
+    1421.47
+   ],
+   "words_added": 6,
+   "heard": "ثم إذا ما وقع آمن تنبه"
+  },
+  {
+   "repair": 4,
+   "region": [
+    1759.064,
+    1768.381
+   ],
+   "window": [
+    1758.064,
+    1769.381
+   ],
+   "words_added": 9,
+   "heard": "هو الذي جعل لكم الليل لتسكن فيه والمهار مبصرا."
+  },
+  {
+   "repair": 5,
+   "region": [
+    1769.038,
+    1777.119
+   ],
+   "window": [
+    1768.038,
+    1778.119
+   ],
+   "words_added": 5,
+   "heard": "في ذلك لآيات لقوم يسمعون"
+  }
+ ],
+ "repairs_count": 8,
+ "holes_note": "find_holes.py run on this read after every repair pass: 0 holes remain. The 1421.534-1429.430 region that survived a 3 s-context window came back on a mid-chunk retry (window started 40 s earlier); its 8 words are in repairs with rule mid-chunk retry. No cut value moved."
 }
