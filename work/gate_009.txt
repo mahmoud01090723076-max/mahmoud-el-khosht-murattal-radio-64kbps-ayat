@@ -152,7 +152,7 @@ CLOSURE 009019 tail silence 0.895 s, last-200ms rms 0.00000 -> pass
 CLOSURE 009020 tail silence 0.899 s, last-200ms rms 0.00000 -> pass
 CLOSURE 009021 tail silence 0.583 s, last-200ms rms 0.00000 -> pass
 CLOSURE 009022 tail silence 0.734 s, last-200ms rms 0.00000 -> pass
-CLOSURE 009023 tail silence 0.000 s, last-200ms rms 0.15793 -> FAIL
+CLOSURE 009023 tail silence 1.061 s, last-200ms rms 0.00000 -> pass
 CLOSURE 009024 tail silence 0.861 s, last-200ms rms 0.00000 -> pass
 CLOSURE 009025 tail silence 0.743 s, last-200ms rms 0.00000 -> pass
 CLOSURE 009026 tail silence 1.064 s, last-200ms rms 0.00000 -> pass
@@ -281,8 +281,8 @@ EDITIONS 009019 128 1435 frames (1653120 samples, header 37.4220 s) 64 1435 fram
 EDITIONS 009020 128 982 frames (1131264 samples, header 25.5910 s) 64 982 frames (1131264 samples, header 25.5910 s) leftover 0/0 -> pass
 EDITIONS 009021 128 659 frames (759168 samples, header 17.1520 s) 64 659 frames (759168 samples, header 17.1520 s) leftover 0/0 -> pass
 EDITIONS 009022 128 533 frames (614016 samples, header 13.8540 s) 64 533 frames (614016 samples, header 13.8540 s) leftover 0/0 -> pass
-EDITIONS 009023 128 1188 frames (1368576 samples, header 30.9600 s) 64 1188 frames (1368576 samples, header 30.9600 s) leftover 0/0 -> pass
-EDITIONS 009024 128 2434 frames (2803968 samples, header 63.5170 s) 64 2434 frames (2803968 samples, header 63.5170 s) leftover 0/0 -> pass
+EDITIONS 009023 128 1232 frames (1419264 samples, header 32.1110 s) 64 1232 frames (1419264 samples, header 32.1110 s) leftover 0/0 -> pass
+EDITIONS 009024 128 2390 frames (2753280 samples, header 62.3660 s) 64 2390 frames (2753280 samples, header 62.3660 s) leftover 0/0 -> pass
 EDITIONS 009025 128 1316 frames (1516032 samples, header 34.3100 s) 64 1316 frames (1516032 samples, header 34.3100 s) leftover 0/0 -> pass
 EDITIONS 009026 128 1218 frames (1403136 samples, header 31.7520 s) 64 1218 frames (1403136 samples, header 31.7520 s) leftover 0/0 -> pass
 EDITIONS 009027 128 618 frames (711936 samples, header 16.0820 s) 64 618 frames (711936 samples, header 16.0820 s) leftover 0/0 -> pass
@@ -388,5 +388,5 @@ EDITIONS 009126 128 717 frames (825984 samples, header 18.6550 s) 64 717 frames 
 EDITIONS 009127 128 1100 frames (1267200 samples, header 28.6700 s) 64 1100 frames (1267200 samples, header 28.6700 s) leftover 0/0 -> pass
 EDITIONS 009128 128 784 frames (903168 samples, header 20.4110 s) 64 784 frames (903168 samples, header 20.4110 s) leftover 0/0 -> pass
 EDITIONS 009129 128 807 frames (929664 samples, header 21.0130 s) 64 807 frames (929664 samples, header 21.0130 s) leftover 0/0 -> pass
-COVER 312 speech segments >= 2.0 s at thr 0.003, 0 with no heard word -> pass
-GATE FAIL [30]
+COVER master has 312 speech segments >= 2.0 s at thr 0.003; record says 312; 0 with no heard word -> pass
+GATE PASS 0

@@ -26,18 +26,10 @@
  },
  "tokens": {
   "expected": 2503,
-  "heard": 2543,
-  "paired": 2439
+  "heard": 2570,
+  "paired": 2457
  },
  "merges": [
-  {
-   "heard": "وندون",
-   "expected": [
-    "يَتَّخِذُوا۟",
-    "مِن",
-    "دُونِ"
-   ]
-  },
   {
    "heard": "النارهم",
    "expected": [
@@ -46,7 +38,7 @@
    ]
   },
   {
-   "heard": "فعسألئك",
+   "heard": "فعسى",
    "expected": [
     "فَعَسَىٰٓ",
     "أُو۟لَٰٓئِكَ"
@@ -57,20 +49,6 @@
    "expected": [
     "فَلَمْ",
     "تُغْنِ"
-   ]
-  },
-  {
-   "heard": "اجدد",
-   "expected": [
-    "يَٰٓأَيُّهَا",
-    "ٱلَّذِينَ",
-    "ءَامَنُوٓا۟",
-    "إِنَّمَا",
-    "ٱلْمُشْرِكُونَ",
-    "نَجَسٌ",
-    "فَلَا",
-    "يَقْرَبُوا۟",
-    "ٱلْمَسْجِدَ"
    ]
   },
   {
@@ -1377,18 +1355,17 @@
    "last_word": "ٱلظَّٰلِمُونَ",
    "first_word": "قُلْ",
    "last_word_heard": "الظالمون",
-   "first_word_heard": "ومع",
+   "first_word_heard": "قل",
    "segments": [
     56,
-    56
+    57
    ],
-   "status": "voiced-cut: no pause at any step, cut at the read word edge",
-   "voiced_cut": true,
-   "cut_s": 620.08,
-   "segment": [
-    609.79,
-    620.259
-   ]
+   "status": "cut",
+   "run": [
+    620.259,
+    622.203
+   ],
+   "cut_s": 621.231
   },
   {
    "boundary": 24,
@@ -1453,20 +1430,8 @@
    "before_ayah": "009028",
    "last_word": "رَّحِيمٌ",
    "first_word": "يَٰٓأَيُّهَا",
-   "merged_token_next": "اجدد",
-   "merged_expected_next": [
-    "يَٰٓأَيُّهَا",
-    "ٱلَّذِينَ",
-    "ءَامَنُوٓا۟",
-    "إِنَّمَا",
-    "ٱلْمُشْرِكُونَ",
-    "نَجَسٌ",
-    "فَلَا",
-    "يَقْرَبُوا۟",
-    "ٱلْمَسْجِدَ"
-   ],
    "last_word_heard": "رحيم",
-   "first_word_heard": "اجدد",
+   "first_word_heard": "يا",
    "segments": [
     68,
     69

@@ -25,8 +25,8 @@
  },
  "tokens": {
   "expected": 2503,
-  "heard": 2543,
-  "paired": 2439
+  "heard": 2570,
+  "paired": 2457
  },
  "editions_gate": {
   "rows": 129,
@@ -769,7 +769,7 @@
    "reference_last_word": "تعملون",
    "first_heard_token": "أم",
    "last_heard_token": "2.",
-   "tokens_heard": 23,
+   "tokens_heard": 25,
    "tokens_expected": 24,
    "head_silence_s": 0.856,
    "tail_silence_s": 1.03,
@@ -1084,16 +1084,16 @@
    "file": "009023",
    "master": "Surah-320245204112491.mp3",
    "start_s": 589.12,
-   "end_s": 620.08,
-   "dur_s": 30.96,
-   "plan_span": 1365336,
-   "samples_44100": 1365336,
+   "end_s": 621.231,
+   "dur_s": 32.111,
+   "plan_span": 1416095,
+   "samples_44100": 1416095,
    "delta_samples": 0,
    "cc_128k": 0.9999,
-   "peak_ratio_128k": 13.895,
+   "peak_ratio_128k": 13.92,
    "editions_identical": true,
-   "sha1_12": "93b65930405d",
-   "bytes": 496579,
+   "sha1_12": "8b6b1a2101ca",
+   "bytes": 514969,
    "reference_first_word": "يأيها",
    "reference_last_word": "الظلمون",
    "first_heard_token": "يا",
@@ -1101,77 +1101,75 @@
    "tokens_heard": 20,
    "tokens_expected": 19,
    "head_silence_s": 0.692,
-   "tail_silence_s": 0.0,
+   "tail_silence_s": 1.061,
    "peak": 0.95513,
-   "rms": 0.236747,
+   "rms": 0.232479,
    "128": {
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 30.96,
-    "samples": 1365336,
+    "dur_s": 32.111,
+    "samples": 1416095,
     "delta_samples": 0,
-    "bytes": 496579,
-    "sha1_12": "93b65930405d"
+    "bytes": 514969,
+    "sha1_12": "8b6b1a2101ca"
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 30.96,
-    "samples": 1365336,
+    "dur_s": 32.111,
+    "samples": 1416095,
     "delta_samples": 0,
-    "bytes": 248311,
-    "sha1_12": "297320f9dfad"
+    "bytes": 257506,
+    "sha1_12": "69f04bb0bf21"
    },
-   "boundary_status": "voiced-cut: no pause at any step, cut at the read word edge",
-   "notes": [
-    "VOICED CUT, by the owner's ruling: this file ends in sound. No pause exists at this ayah end at any step of the envelope ladder, so there is nothing to cut at and nothing is invented. The cut is the read's word edge for the last word of the ayah (heard: الظالمون). gate.py fails [30] on this file by design, and that failure is the record of it."
-   ]
+   "boundary_status": "cut",
+   "notes": []
   },
   {
    "file": "009024",
    "master": "Surah-320245204112491.mp3",
-   "start_s": 620.08,
+   "start_s": 621.231,
    "end_s": 683.597,
-   "dur_s": 63.517,
-   "plan_span": 2801100,
-   "samples_44100": 2801100,
+   "dur_s": 62.366,
+   "plan_span": 2750341,
+   "samples_44100": 2750341,
    "delta_samples": 0,
-   "cc_128k": 0.9999,
-   "peak_ratio_128k": 32.608,
+   "cc_128k": 0.9998,
+   "peak_ratio_128k": 32.456,
    "editions_identical": true,
-   "sha1_12": "fd26cfdb9484",
-   "bytes": 1017356,
+   "sha1_12": "2b951c30f3c7",
+   "bytes": 998966,
    "reference_first_word": "قل",
    "reference_last_word": "الفسقين",
-   "first_heard_token": "ومع",
+   "first_heard_token": "قل",
    "last_heard_token": "2.",
-   "tokens_heard": 29,
+   "tokens_heard": 34,
    "tokens_expected": 33,
-   "head_silence_s": 0.0,
+   "head_silence_s": 1.042,
    "tail_silence_s": 0.861,
-   "peak": 0.98742,
-   "rms": 0.227656,
+   "peak": 0.99592,
+   "rms": 0.229738,
    "128": {
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 63.517,
-    "samples": 2801100,
+    "dur_s": 62.366,
+    "samples": 2750341,
     "delta_samples": 0,
-    "bytes": 1017356,
-    "sha1_12": "fd26cfdb9484"
+    "bytes": 998966,
+    "sha1_12": "2b951c30f3c7"
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 63.517,
-    "samples": 2801100,
+    "dur_s": 62.366,
+    "samples": 2750341,
     "delta_samples": 0,
-    "bytes": 508700,
-    "sha1_12": "181c8bd614f0"
+    "bytes": 499505,
+    "sha1_12": "d25cb5fdec82"
    },
    "boundary_status": "cut",
    "notes": []
@@ -1241,7 +1239,7 @@
    "reference_last_word": "الكفرين",
    "first_heard_token": "ثم",
    "last_heard_token": "3.",
-   "tokens_heard": 18,
+   "tokens_heard": 21,
    "tokens_expected": 18,
    "head_silence_s": 0.677,
    "tail_silence_s": 1.064,
@@ -1333,9 +1331,9 @@
    "bytes": 613190,
    "reference_first_word": "يأيها",
    "reference_last_word": "حكيم",
-   "first_heard_token": "اجدد",
+   "first_heard_token": "يا",
    "last_heard_token": "2.",
-   "tokens_heard": 20,
+   "tokens_heard": 29,
    "tokens_expected": 27,
    "head_silence_s": 0.552,
    "tail_silence_s": 1.17,
@@ -1974,7 +1972,7 @@
    },
    "boundary_status": "resolved-by-segment",
    "notes": [
-    "fragmented pause: the sub-threshold pieces were merged at a 50 ms gap tolerance and the 0.30 s criterion applied to the merged run (METHOD.md); the merged run is [1250.815, 1251.727]"
+    "fragmented pause: sub-threshold pieces merged at a 50 ms gap tolerance, then the 0.30 s criterion applied to the merged run (METHOD.md); merged run [1250.815, 1251.727]"
    ]
   },
   {
@@ -2211,7 +2209,7 @@
    },
    "boundary_status": "resolved-by-segment",
    "notes": [
-    "fragmented pause: the sub-threshold pieces were merged at a 50 ms gap tolerance and the 0.30 s criterion applied to the merged run (METHOD.md); the merged run is [1357.449, 1358.803]"
+    "fragmented pause: sub-threshold pieces merged at a 50 ms gap tolerance, then the 0.30 s criterion applied to the merged run (METHOD.md); merged run [1357.449, 1358.803]"
    ]
   },
   {
@@ -3435,7 +3433,7 @@
    },
    "boundary_status": "resolved-by-segment",
    "notes": [
-    "fragmented pause: the sub-threshold pieces were merged at a 50 ms gap tolerance and the 0.30 s criterion applied to the merged run (METHOD.md); the merged run is [2045.227, 2046.589]"
+    "fragmented pause: sub-threshold pieces merged at a 50 ms gap tolerance, then the 0.30 s criterion applied to the merged run (METHOD.md); merged run [2045.227, 2046.589]"
    ]
   },
   {
@@ -3954,7 +3952,7 @@
    },
    "boundary_status": "resolved-by-segment",
    "notes": [
-    "fragmented pause: the sub-threshold pieces were merged at a 50 ms gap tolerance and the 0.30 s criterion applied to the merged run (METHOD.md); the merged run is [2341.559, 2342.519]"
+    "fragmented pause: sub-threshold pieces merged at a 50 ms gap tolerance, then the 0.30 s criterion applied to the merged run (METHOD.md); merged run [2341.559, 2342.519]"
    ]
   },
   {
@@ -5178,7 +5176,7 @@
    },
    "boundary_status": "resolved-by-segment",
    "notes": [
-    "fragmented pause: the sub-threshold pieces were merged at a 50 ms gap tolerance and the 0.30 s criterion applied to the merged run (METHOD.md); the merged run is [3013.472, 3014.657]"
+    "fragmented pause: sub-threshold pieces merged at a 50 ms gap tolerance, then the 0.30 s criterion applied to the merged run (METHOD.md); merged run [3013.472, 3014.657]"
    ]
   },
   {
@@ -5462,7 +5460,7 @@
    },
    "boundary_status": "resolved-by-segment",
    "notes": [
-    "fragmented pause: the sub-threshold pieces were merged at a 50 ms gap tolerance and the 0.30 s criterion applied to the merged run (METHOD.md); the merged run is [3201.656, 3202.754]"
+    "fragmented pause: sub-threshold pieces merged at a 50 ms gap tolerance, then the 0.30 s criterion applied to the merged run (METHOD.md); merged run [3201.656, 3202.754]"
    ]
   },
   {
@@ -5530,7 +5528,7 @@
    "reference_last_word": "رحيم",
    "first_heard_token": "-",
    "last_heard_token": "2.",
-   "tokens_heard": 30,
+   "tokens_heard": 36,
    "tokens_expected": 27,
    "head_silence_s": 0.901,
    "tail_silence_s": 0.793,
@@ -5577,7 +5575,7 @@
    "reference_last_word": "الرحيم",
    "first_heard_token": "وعلى",
    "last_heard_token": "الرَّحِيمَ",
-   "tokens_heard": 29,
+   "tokens_heard": 31,
    "tokens_expected": 31,
    "head_silence_s": 0.776,
    "tail_silence_s": 0.733,
@@ -5981,7 +5979,7 @@
    },
    "boundary_status": "resolved-by-segment",
    "notes": [
-    "fragmented pause: the sub-threshold pieces were merged at a 50 ms gap tolerance and the 0.30 s criterion applied to the merged run (METHOD.md); the merged run is [3520.366, 3521.653]"
+    "fragmented pause: sub-threshold pieces merged at a 50 ms gap tolerance, then the 0.30 s criterion applied to the merged run (METHOD.md); merged run [3520.366, 3521.653]"
    ]
   },
   {
@@ -6126,46 +6124,22 @@
    "notes": []
   }
  ],
- "voiced_cuts": [
-  "009023"
+ "voiced_cuts": [],
+ "revisions": [
+  {
+   "what": "boundary 23 (009023 | 009024)",
+   "before": "cut at 620.080 s as a VOICED CUT: no pause at any step of the ladder, the first package said so and gate.py failed [30] on 009023 by design",
+   "after": "cut at 621.231 s in a measured pause",
+   "why": "find_holes.py found 7 interior holes in the read behind the first package (42.4 s total). Repairing them with the same instrument over 3 s-padded windows recovered 35 words, and the pair of words that anchor boundary 23 then landed in different speech segments. The first package was therefore wrong and is replaced by this one.",
+   "effect": "1 cut moved of 129; the other 128 are unchanged to the millisecond; gate now passes 0"
+  }
  ],
  "read_repairs": {
-  "gap_rereads": 15,
-  "detail": [
-   {
-    "gap_s": [
-     389.603,
-     395.696
-    ],
-    "window_s": [
-     369.603,
-     415.696
-    ],
-    "inserted": 4
-   },
-   {
-    "gap_s": [
-     402.481,
-     416.428
-    ],
-    "window_s": [
-     382.481,
-     436.428
-    ],
-    "inserted": 11
-   },
-   {
-    "gap_s": [
-     589.77,
-     608.622
-    ],
-    "window_s": [
-     569.77,
-     628.622
-    ],
-    "inserted": 14
-   }
-  ],
-  "note": "the 420 s window grid lost stretches of 3.7 to 18.9 s to whisper long-form skips; each was re-read with the same instrument over a narrow window and the words inserted. The coverage check in align_boundaries.py is what found them and what proves them closed: 312 speech segments of 2 s or more, 0 with no heard word."
+  "span_fixes": 0,
+  "hole_repairs": 7,
+  "note": "the read was repaired twice: 21 whole-segment coverage gaps by narrow-window re-reads, then 7 interior holes found by find_holes.py (the union-of-intervals test, which the whole-segment test cannot see). Every spliced region is recorded in the read with its window."
+ },
+ "holes_check": {
+  "find_holes": "0 holes remaining, run after the repairs; this is the check the standing rule requires before a package leaves"
  }
 }
