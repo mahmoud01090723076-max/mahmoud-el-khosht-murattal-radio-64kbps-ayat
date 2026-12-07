@@ -970,5 +970,190 @@
    "cut_s": 964.351,
    "cut_kind": "silence"
   }
- ]
+ ],
+ "read_record": {
+  "spliced": [
+   {
+    "gap": [
+     243.692,
+     249.04
+    ],
+    "window": [
+     238.366,
+     254.366
+    ],
+    "words": 4,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     235.189,
+     242.642
+    ],
+    "window": [
+     230.916,
+     246.916
+    ],
+    "words": 5,
+    "beam": 5,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     273.269,
+     289.89
+    ],
+    "window": [
+     270.269,
+     292.89
+    ],
+    "words": 12,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     477.898,
+     485.283
+    ],
+    "window": [
+     473.591,
+     489.591
+    ],
+    "words": 5,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     469.283,
+     476.641
+    ],
+    "window": [
+     464.962,
+     480.962
+    ],
+    "words": 6,
+    "beam": 1,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     720.582,
+     728.008
+    ],
+    "window": [
+     716.295,
+     732.295
+    ],
+    "words": 5,
+    "beam": 1,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     177.191,
+     189.28
+    ],
+    "window": [
+     174.191,
+     192.28
+    ],
+    "words": 8,
+    "audio": "src/057.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     487.848,
+     499.28
+    ],
+    "window": [
+     484.848,
+     502.28
+    ],
+    "words": 8,
+    "audio": "src/057.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     864.77,
+     868.155
+    ],
+    "window": [
+     858.462,
+     874.462
+    ],
+    "words": 2,
+    "audio": "src/057.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     869.351,
+     872.33
+    ],
+    "window": [
+     862.841,
+     878.841
+    ],
+    "words": 2,
+    "audio": "src/057.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   }
+  ],
+  "restored": [
+   {
+    "word": "اردوان",
+    "s": 872.33,
+    "e": 873.73,
+    "why": "deleted by an empty or short repair pass; restored from the pre-repair read (read_diff.py)"
+   }
+  ],
+  "seam_stripped": [
+   {
+    "word": " وقاتلوا",
+    "s": 240.58,
+    "e": 243.06,
+    "kept": 240.46
+   },
+   {
+    "word": " الحسنة",
+    "s": 247.27,
+    "e": 249.89,
+    "kept": 247.03
+   },
+   {
+    "word": " موتها",
+    "s": 474.66,
+    "e": 476.26,
+    "kept": 474.65
+   },
+   {
+    "word": " لا",
+    "s": 712.44,
+    "e": 713.02,
+    "kept": 712.29
+   },
+   {
+    "word": "-الذين",
+    "s": 720.44,
+    "e": 721.84,
+    "kept": 720.31
+   }
+  ],
+  "seam_restored": [],
+  "read": "work/mainread_src/057001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
+ }
 }
