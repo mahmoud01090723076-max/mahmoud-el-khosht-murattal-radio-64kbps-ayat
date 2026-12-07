@@ -656,5 +656,223 @@
    "cut_s": 814.172,
    "cut_kind": "silence"
   }
- ]
+ ],
+ "read_record": {
+  "spliced": [
+   {
+    "gap": [
+     124.472,
+     137.96
+    ],
+    "window": [
+     121.472,
+     140.96
+    ],
+    "words": 11,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     224.217,
+     233.53
+    ],
+    "window": [
+     220.874,
+     236.874
+    ],
+    "words": 11,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     234.618,
+     242.085
+    ],
+    "window": [
+     230.351,
+     246.351
+    ],
+    "words": 8,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     226.085,
+     233.53
+    ],
+    "window": [
+     221.808,
+     237.808
+    ],
+    "words": 9,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     234.618,
+     248.243
+    ],
+    "window": [
+     231.618,
+     251.243
+    ],
+    "words": 13,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     298.865,
+     310.298
+    ],
+    "window": [
+     295.865,
+     313.298
+    ],
+    "words": 11,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     363.839,
+     378.37
+    ],
+    "window": [
+     360.839,
+     381.37
+    ],
+    "words": 10,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     379.904,
+     392.837
+    ],
+    "window": [
+     376.904,
+     395.837
+    ],
+    "words": 9,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     483.481,
+     489.992
+    ],
+    "window": [
+     478.736,
+     494.736
+    ],
+    "words": 5,
+    "beam": 5,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     483.481,
+     498.768
+    ],
+    "window": [
+     480.481,
+     501.768
+    ],
+    "words": 12,
+    "beam": 1,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     500.081,
+     504.701
+    ],
+    "window": [
+     494.391,
+     510.391
+    ],
+    "words": 4,
+    "beam": 5,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     611.411,
+     623.603
+    ],
+    "window": [
+     608.411,
+     626.603
+    ],
+    "words": 10,
+    "beam": 1,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     625.77,
+     635.936
+    ],
+    "window": [
+     622.77,
+     638.936
+    ],
+    "words": 5,
+    "beam": 1,
+    "chunk": 2
+   },
+   {
+    "gap": [
+     249.916,
+     256.09
+    ],
+    "window": [
+     245.003,
+     261.003
+    ],
+    "words": 6,
+    "audio": "src/058.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   }
+  ],
+  "restored": [],
+  "seam_stripped": [
+   {
+    "word": " ما",
+    "s": 234.6,
+    "e": 234.94,
+    "kept": 234.21
+   },
+   {
+    "word": " يا",
+    "s": 483.5,
+    "e": 484.12,
+    "kept": 483.08
+   },
+   {
+    "word": " أيها",
+    "s": 484.48,
+    "e": 485.88,
+    "kept": 484.12
+   },
+   {
+    "word": " إذا",
+    "s": 488.38,
+    "e": 489.84,
+    "kept": 488.24
+   }
+  ],
+  "seam_restored": [],
+  "read": "work/mainread_src/058001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
+ }
 }
