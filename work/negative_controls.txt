@@ -145,3 +145,13 @@ EDITIONS 001004 128 144 frames (165888 samples, header 4.5090 s) 64 175 frames (
 EDITIONS 001005 128 255 frames (293760 samples, header 6.6040 s) 64 144 frames (165888 samples, header 6.6040 s) leftover 0/-137 -> FAIL
 GATE FAIL [20, 30, 40]
 exit=0
+
+=== 2026-12-07 merged tokens, the rule and its guard, on synthetic reads of 001 ===
+-- (a) the last two words of ayah 6 merged into one heard token, inside one speech segment: boundary 6 still cut at 40.789, deltas all 0.0 ms, pass True
+-- (b) a merged token covering the last word of ayah 2 and the first word of ayah 3: boundary 2 flagged 'merged token covers the last word of this ayah and the first of the next: seam inside voiced audio', deltas [0,None,0,0,0,0,0], pass False
+-- (c) a merged token covering only ayah 6's words but whose span reaches into the next speech segment (36.36-42.00): boundary 6 flagged 'merged token crosses a speech segment boundary: the merge swallowed a real boundary', pass False
+=== readers on 001, peak RSS measured on this box ===
+read_source 811 MB, read_source_mem 993 MB, read_source_windows 807 MB (66.8 s file); feature extraction alone on a 1200 s file peaks 1139 MB
+-- read_source_mem word list identical to read_source's, element for element: True
+-- read_source_windows with a single 1200 s window and with 40 s/10 s windows: boundaries 0.0 ms in both; word times differ from the whole-file read by up to about 20 ms because the audio reaches the model decoded by ffmpeg rather than by decode_audio
+-- align_boundaries --stream vs whole-file on 001: runs and segments identical (10 runs, 9 segments), rows identical, deltas 0.0 ms

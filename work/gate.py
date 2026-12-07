@@ -30,13 +30,17 @@ TAIL_THR = 0.005       # -46 dB
 SEAM_TOL = 220         # samples at 44.1 kHz = 5 ms
 
 
-def sha12(p):
+def sha_full(p):
     import hashlib
     h = hashlib.sha1()
     with open(p, 'rb') as f:
         for b in iter(lambda: f.read(1 << 20), b''):
             h.update(b)
-    return h.hexdigest()[:12]
+    return h.hexdigest()
+
+
+def sha12(p):
+    return sha_full(p)[:12]
 
 
 def probe(p):
@@ -84,7 +88,13 @@ def main():
     if not master_path:
         cand = [os.path.join(ROOT, 'src', f) for f in sorted(os.listdir(os.path.join(ROOT, 'src')))
                 if f.endswith('.mp3')] if os.path.isdir(os.path.join(ROOT, 'src')) else []
-        hit = [p for p in cand if sha12(p) == src['sha1_12']]
+        # hash the bytes and compare the digest. Never compare a header value: an ETag such as
+        # "9d2a6d622b6fda1:0" looks like a digest prefix and is not one, and a table that recorded it
+        # would fail a perfectly good master. The full digest is preferred when the table carries one.
+        if src.get('sha1_full'):
+            hit = [p for p in cand if sha_full(p) == src['sha1_full']]
+        else:
+            hit = [p for p in cand if sha12(p) == src['sha1_12']]
         master_path = hit[0] if len(hit) == 1 else ''
     if not master_path:
         print('SOURCE no master under src/ carries sha1_12 %s -> FAIL' % src.get('sha1_12'))
