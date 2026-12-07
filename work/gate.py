@@ -70,6 +70,83 @@ def frames(path):
     return n, len(b) - i
 
 
+MUQ = set('\u0627\u062d\u0631\u0633\u0635\u0637\u0639\u0642\u0643\u0644\u0645\u0646\u0647\u064a')
+BAND = (1.4, 3.3)   # voiced seconds per letter name, measured across 042 (1.81, 3.25), 044 (1.48), 050 (1.40).
+# Extend this band only with measurements, never by judgement. The owner listened to 042's حم and عسق on
+# 7 Dec 2026 and confirmed every letter name is present at 1.808 s/letter, so the middle of the band is
+# cleared by ear: do not tighten it toward 1.4, or correct ayahs will start failing test 4.
+
+
+def _letter_tokens(txt):
+    import re as _re
+    diac = _re.compile('[\u0610-\u061A\u064B-\u065F\u0653-\u0655\u0670\u06D6-\u06ED\u0640\u06E1-\u06E9]')
+    toks = [diac.sub('', t).replace('\u0671', '\u0627') for t in txt.split()]
+    toks = [t for t in toks if t]
+    if toks[:4] == ['\u0628\u0633\u0645', '\u0627\u0644\u0644\u0647', '\u0627\u0644\u0631\u062d\u0645\u0646', '\u0627\u0644\u0631\u062d\u064a\u0645']:
+        toks = toks[4:]
+    return toks
+
+
+def letter_ayah_exemption(root, s, u, master):
+    """Owner ruling 7 Dec 2026: a no-word segment may pass COVER when the ayah it belongs to is
+    letter-only in the Uthmani text, the segment is voiced with a measured run before and after it,
+    the whole segment sits inside one file, and its voiced duration matches this reciter's measured
+    rate for a letter name. Every test prints its numbers; any test that cannot be measured fails."""
+    lines, ok = [], True
+    ayah, fspan = None, None
+    try:
+        sp = json.load(open(os.path.join(root, 'work', 'spans_%s.json' % s), encoding='utf-8'))
+        for f in sp.get('files') or []:
+            if f.get('start_s') is not None and f['start_s'] <= u['start_s'] and f['end_s'] >= u['end_s']:
+                fspan = f
+                ayah = s + str(f['file'])[-3:]
+                break
+    except Exception as e:
+        lines.append('COVER-EXEMPT 3 whole segment inside one file -> FAIL (spans unreadable: %s)' % e)
+        return {'ok': False, 'lines': lines}
+    toks = []
+    if ayah:
+        for line in open(os.path.join(root, 'work', 'tools', 'quran-uthmani.txt'), encoding='utf-8'):
+            f = line.split('|')
+            if len(f) >= 3 and f[0].strip() == str(int(s)) and f[1].strip() == str(int(ayah[-3:])):
+                toks = _letter_tokens(f[2])
+                break
+    letters = sum(len(t) for t in toks) if toks else 0
+    letter_only = bool(toks) and all(set(t) <= MUQ and len(t) <= 6 for t in toks)
+    ok = ok and letter_only
+    lines.append('COVER-EXEMPT 1 letter-only ayah: %s is %s (%d letter name(s)) -> %s'
+                 % (ayah or 'unknown', ' '.join(toks) if toks else 'not read', letters,
+                    'pass' if letter_only else 'FAIL'))
+    before = after = None
+    if master is not None:
+        R, _ = runs(master, thr=0.003, minlen=0.30)
+        for a, b, m in R:
+            if abs(b - u['start_s']) <= 0.20:
+                before = (a, b)
+            if abs(a - u['end_s']) <= 0.20:
+                after = (a, b)
+    runs_ok = before is not None and after is not None
+    ok = ok and runs_ok
+    lines.append('COVER-EXEMPT 2 measured silence: before %s, after %s -> %s'
+                 % ('%.3f-%.3f (%.3f s)' % (before[0], before[1], before[1] - before[0]) if before else 'none',
+                    '%.3f-%.3f (%.3f s)' % (after[0], after[1], after[1] - after[0]) if after else 'none',
+                    'pass' if runs_ok else 'FAIL'))
+    inside = fspan is not None
+    ok = ok and inside
+    lines.append('COVER-EXEMPT 3 whole segment inside one file: %s %s -> %s'
+                 % (fspan['file'] if fspan else 'no file',
+                    '%.3f-%.3f' % (fspan['start_s'], fspan['end_s']) if fspan else '', 'pass' if inside else 'FAIL'))
+    rate = (u['dur_s'] / letters) if letters else None
+    rate_ok = rate is not None and BAND[0] <= rate <= BAND[1]
+    ok = ok and rate_ok
+    lines.append('COVER-EXEMPT 4 rate: %.3f s voiced for %d letter name(s) = %s s/letter, band %.1f-%.1f -> %s'
+                 % (u['dur_s'], letters, '%.3f' % rate if rate else 'n/a', BAND[0], BAND[1],
+                    'pass' if rate_ok else 'FAIL'))
+    lines.append('COVER-EXEMPT %s %.3f-%.3f -> %s'
+                 % (ayah or 'unknown', u['start_s'], u['end_s'], 'PASS' if ok else 'FAIL'))
+    return {'ok': ok, 'lines': lines}
+
+
 def main():
     import argparse
     ap = argparse.ArgumentParser()
@@ -275,6 +352,19 @@ def main():
                 if inside:
                     print('COVER-EXEMPT basmala: gap %s-%s s lies inside the 000 file (%.3f s), which this '
                           'reader reads without words -> exempt' % (u.get('start_s'), u.get('end_s'), d000))
+                    continue
+                # Muqatta'at exemption (main's block, merged so one gate carries both): a no-word segment
+                # may pass when the ayah is letter-only, the segment is voiced with a measured run either
+                # side, it sits inside one file, and its rate matches this reciter's band. Every test
+                # prints its numbers and any test that cannot be measured fails.
+                ex = {'ok': False, 'lines': []}
+                try:
+                    ex = letter_ayah_exemption(ROOT, s, u, load(master_path) if master_path else None)
+                except Exception as e:
+                    ex = {'ok': False, 'lines': ['COVER-EXEMPT could not run: %s' % e]}
+                for l in ex['lines']:
+                    print(l)
+                if ex['ok']:
                     continue
                 print('COVER gap %s-%s s (%s s) peak rms %s no heard word -> FAIL'
                       % (u.get('start_s'), u.get('end_s'), u.get('dur_s'), u.get('peak_rms')))
