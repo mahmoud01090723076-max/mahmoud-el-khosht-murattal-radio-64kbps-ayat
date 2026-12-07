@@ -1,0 +1,13 @@
+{
+ "what": "the 64k edition in this tree was built by transcoding each 128k file, not by encoding the part master at the row's own start_s and end_s",
+ "settled_rule": "a 64k file is encoded from the part master at the row's own start_s and end_s at 64 kbps; it is never transcoded from the 128k edition",
+ "practice_evidence": "work/build001.py builds the 64k file with the 128k file as its input (the second ffmpeg call in the per-row loop), so every shipped 64k file is a second-generation encode of the same audio",
+ "consequence": [
+  "the audio carries a second lossy generation on top of the 128k generation; there is no first-generation 64k file in this tree",
+  "the boundaries and the sample counts are identical between the editions because they come from the 128k analysis, so every span and editions gate still holds",
+  "the two editions are not independent encodes, and no 64k row can be presented as encoded from the master"
+ ],
+ "not_rebuilt": "the shipped 64k files were left as built; a rebuild from the masters is a separate job with the same spans, a master encode at 64k, a re-run of the editions gate, and a bit comparison against the current files",
+ "recorded_at": "2026-12-07",
+ "recorded_by": "the Khosht cutting-and-pushing lane, on the coordinator's instruction"
+}
