@@ -2,21 +2,36 @@
  "surah": "101",
  "ayahs": 11,
  "audio_s": 81.376,
+ "stream": false,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
- "read": "/home/sandbox/128k/work/mainread_src/101001.json",
- "audio": "src/Surah-1185.mp3",
+ "reader": "read_source.py",
+ "read": "/tmp/read_101_filtered.json",
+ "audio": "src/surah_101.mp3",
  "dropped_heard_words": 0,
+ "dropped_heard_mid": [],
+ "coverage": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "uncovered_min_s": 2.0,
+  "segments_ge_min": 12,
+  "uncovered": []
+ },
  "silence": {
   "thr_rms": 0.003,
   "minlen_s": 0.3,
   "runs": 15,
-  "segments": 15
+  "segments": 15,
+  "gap_merge_s": 0.05,
+  "merged_runs": 0
  },
  "tokens": {
   "expected": 45,
-  "heard": 51,
-  "paired": 44
+  "heard": 48,
+  "paired": 45
  },
+ "merges": [],
+ "digits_stripped": [],
+ "empty_stripped": [],
  "rows": [
   {
    "boundary": 1,
@@ -24,96 +39,34 @@
    "before_ayah": "101002",
    "last_word": "ٱلْقَارِعَةُ",
    "first_word": "مَا",
+   "straddled_locator_first": {
+    "heard": "ما",
+    "s": 16.22,
+    "e": 17.46,
+    "segments": [
+     2,
+     3
+    ]
+   },
+   "segment_anchor_first": {
+    "expected": "ٱلْقَارِعَةُ",
+    "heard": "القارعة",
+    "segment": 3,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
    "last_word_heard": "القارعة",
-   "first_word_heard": "13",
+   "first_word_heard": "ما",
    "segments": [
     2,
-    2
+    3
    ],
-   "status": "cut",
-   "segment": [
-    14.786,
-    16.453
-   ],
-   "voiced_seam": {
-    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
-    "expected": {
-     "last": "ٱلْقَارِعَةُ",
-     "first": "مَا"
-    },
-    "heard": {
-     "last": [
-      "القارعة",
-      14.6,
-      16.22
-     ],
-     "first": [
-      "13",
-      16.22,
-      17.22
-     ]
-    },
-    "match_ratio": {
-     "last": 1.0,
-     "first": 0.0
-    },
-    "word_edge_s": 16.22,
-    "segment_covered": [
-     14.6,
-     17.22
-    ],
-    "quietest_frame": {
-     "at_s": 14.6,
-     "rms": 0.0,
-     "from_edge_ms": 1620.0
-    }
-   },
-   "cut_kind": "silence",
-   "cut_s": 16.884,
+   "status": "resolved-by-segment",
    "run": [
     16.453,
     17.315
    ],
-   "placed_by": "SEGMENT-RESOLVE",
-   "segment_resolve": {
-    "rule": "segment-resolve: locate between the segments holding the nearest trusted paired words",
-    "anchors": {
-     "left": {
-      "word": "ٱلْقَارِعَةُ",
-      "heard": "القارعة",
-      "at_s": [
-       14.6,
-       16.22
-      ],
-      "segment": 2
-     },
-     "right": {
-      "word": "ٱلْقَارِعَةُ",
-      "heard": "مالقارعة",
-      "at_s": [
-       17.22,
-       18.96
-      ],
-      "segment": 3
-     }
-    },
-    "segment_bounds": [
-     [
-      14.786,
-      16.453
-     ],
-     [
-      17.315,
-      19.089
-     ]
-    ],
-    "runs_between": [
-     [
-      16.453,
-      17.315
-     ]
-    ]
-   }
+   "cut_s": 16.884
   },
   {
    "boundary": 2,
@@ -121,7 +74,7 @@
    "before_ayah": "101003",
    "last_word": "ٱلْقَارِعَةُ",
    "first_word": "وَمَآ",
-   "last_word_heard": "مالقارعة",
+   "last_word_heard": "القارعة",
    "first_word_heard": "وما",
    "segments": [
     3,
@@ -132,8 +85,7 @@
     19.089,
     19.931
    ],
-   "cut_s": 19.51,
-   "cut_kind": "silence"
+   "cut_s": 19.51
   },
   {
    "boundary": 3,
@@ -141,64 +93,18 @@
    "before_ayah": "101004",
    "last_word": "ٱلْقَارِعَةُ",
    "first_word": "يَوْمَ",
+   "last_word_heard": "القارعة",
+   "first_word_heard": "يوم",
+   "segments": [
+    4,
+    5
+   ],
    "status": "cut",
-   "voiced_seam": {
-    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
-    "expected": {
-     "last": "ٱلْقَارِعَةُ",
-     "first": "يَوْمَ"
-    },
-    "unpaired": {
-     "last_expected": "ٱلْقَارِعَةُ",
-     "first_expected": "يَوْمَ"
-    }
-   },
-   "cut_kind": "silence",
-   "cut_s": 25.142,
    "run": [
     24.531,
     25.753
    ],
-   "placed_by": "SEGMENT-RESOLVE",
-   "segment_resolve": {
-    "rule": "segment-resolve: locate between the segments holding the nearest trusted paired words",
-    "anchors": {
-     "left": {
-      "word": "أَدْرَىٰكَ",
-      "heard": "أدراك",
-      "at_s": [
-       20.6,
-       22.62
-      ],
-      "segment": 4
-     },
-     "right": {
-      "word": "يَوْمَ",
-      "heard": "يوم",
-      "at_s": [
-       24.4,
-       26.28
-      ],
-      "segment": 5
-     }
-    },
-    "segment_bounds": [
-     [
-      19.931,
-      24.531
-     ],
-     [
-      25.753,
-      32.616
-     ]
-    ],
-    "runs_between": [
-     [
-      24.531,
-      25.753
-     ]
-    ]
-   }
+   "cut_s": 25.142
   },
   {
    "boundary": 4,
@@ -217,8 +123,7 @@
     32.616,
     33.521
    ],
-   "cut_s": 33.069,
-   "cut_kind": "silence"
+   "cut_s": 33.069
   },
   {
    "boundary": 5,
@@ -237,8 +142,7 @@
     40.325,
     41.079
    ],
-   "cut_s": 40.702,
-   "cut_kind": "silence"
+   "cut_s": 40.702
   },
   {
    "boundary": 6,
@@ -257,8 +161,7 @@
     46.829,
     47.615
    ],
-   "cut_s": 47.222,
-   "cut_kind": "silence"
+   "cut_s": 47.222
   },
   {
    "boundary": 7,
@@ -277,8 +180,7 @@
     51.598,
     52.451
    ],
-   "cut_s": 52.025,
-   "cut_kind": "silence"
+   "cut_s": 52.025
   },
   {
    "boundary": 8,
@@ -297,8 +199,7 @@
     57.518,
     58.177
    ],
-   "cut_s": 57.847,
-   "cut_kind": "silence"
+   "cut_s": 57.847
   },
   {
    "boundary": 9,
@@ -317,8 +218,7 @@
     61.674,
     62.423
    ],
-   "cut_s": 62.049,
-   "cut_kind": "silence"
+   "cut_s": 62.049
   },
   {
    "boundary": 10,
@@ -337,8 +237,7 @@
     66.832,
     67.524
    ],
-   "cut_s": 67.178,
-   "cut_kind": "silence"
+   "cut_s": 67.178
   },
   {
    "boundary": 11,
@@ -356,8 +255,7 @@
     69.939,
     71.38
    ],
-   "cut_s": 70.659,
-   "cut_kind": "silence"
+   "cut_s": 70.659
   }
  ]
 }
