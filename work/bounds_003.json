@@ -2596,7 +2596,7 @@
     2029.764,
     2034.177
    ],
-   "cut_kind": null,
+   "cut_kind": "contiguous_join",
    "facts": {
     "prev_word_end_s": 2033.58,
     "next_word_start_s": 2033.58,
@@ -2608,11 +2608,28 @@
     "rule": "published align_boundaries.py: no pause at any ladder step -> voiced cut at the read word edge, flagged not guessed"
    },
    "cut_kind_derived": {
-    "rule": "not determined",
-    "why": "the row carries no measured run; the row says 'contiguous_join', which is not one of the six routes"
+    "rule": "cut placed where no silence run carries the boundary and the read tokens are contiguous across it",
+    "tol_s": 0.002,
+    "evidence": {
+     "word_gap_s": 0.0,
+     "prev_word_end_s": 2033.58,
+     "next_word_start_s": 2033.58,
+     "silence_run_at_any_ladder_step": false,
+     "cut_s": 2033.58
+    },
+    "tokens": {
+     "last_token": "العظيم",
+     "first_token": "ومن"
+    },
+    "derived_from": "the row's own facts block (word gap, word edges, ladder result)"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "contiguous_join": {
+    "last_token": "العظيم",
+    "first_token": "ومن"
+   },
+   "placed_by": "published align_boundaries.py: no pause at any ladder step -> voiced cut at the read word edge, flagged not guessed"
   },
   {
    "boundary": 75,
@@ -6157,7 +6174,7 @@
     4948.937,
     4956.543
    ],
-   "cut_kind": null,
+   "cut_kind": "contiguous_join",
    "facts": {
     "prev_word_end_s": 4956.25,
     "next_word_start_s": 4956.25,
@@ -6169,11 +6186,28 @@
     "rule": "published align_boundaries.py: no pause at any ladder step -> voiced cut at the read word edge, flagged not guessed"
    },
    "cut_kind_derived": {
-    "rule": "not determined",
-    "why": "the row carries no measured run; the row says 'contiguous_join', which is not one of the six routes"
+    "rule": "cut placed where no silence run carries the boundary and the read tokens are contiguous across it",
+    "tol_s": 0.002,
+    "evidence": {
+     "word_gap_s": 0.0,
+     "prev_word_end_s": 4956.25,
+     "next_word_start_s": 4956.25,
+     "silence_run_at_any_ladder_step": false,
+     "cut_s": 4956.25
+    },
+    "tokens": {
+     "last_token": "عظيم",
+     "first_token": "ولا"
+    },
+    "derived_from": "the row's own facts block (word gap, word edges, ladder result)"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "contiguous_join": {
+    "last_token": "عظيم",
+    "first_token": "ولا"
+   },
+   "placed_by": "published align_boundaries.py: no pause at any ladder step -> voiced cut at the read word edge, flagged not guessed"
   },
   {
    "boundary": 180,

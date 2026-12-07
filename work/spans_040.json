@@ -176,6 +176,72 @@
  ],
  "files": [
   {
+   "file": "040000",
+   "master": "040.mp3",
+   "start_s": 0.0,
+   "end_s": 13.409002,
+   "dur_s": 13.409002,
+   "plan_span": 591337,
+   "samples_44100": 591337,
+   "delta_samples": 0,
+   "cc_128k": null,
+   "cc_64k": null,
+   "editions_identical": true,
+   "reference_first_word": "أعوذ",
+   "reference_last_word": "الرحيم",
+   "note": "basmala file: head through the midpoint of the last silence run before ayah 1's first word (thr 0.003, min 0.30 s), run 13.030-13.788, 3 silence run(s) in the head",
+   "bytes": 215711,
+   "sha1_12": "28ae3420e6f8",
+   "assertion": {
+    "128": true,
+    "64": true
+   },
+   "dur_check": {
+    "128": {
+     "000": 13.409002,
+     "001": 3.638005,
+     "old001": 17.047
+    },
+    "64": {
+     "000": 13.409002,
+     "001": 3.638005,
+     "old001": 17.047
+    }
+   },
+   "frames": {
+    "128": [
+     513,
+     139
+    ],
+    "64": [
+     513,
+     139
+    ]
+   },
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     13.03,
+     13.788
+    ],
+    "run_midpoint_s": 13.409,
+    "cut_s": 13.409002,
+    "delta_s": 0.0,
+    "derived_from": "the published 000 file duration against the master head runs",
+    "head_runs": [
+     0.0,
+     6.682,
+     13.03,
+     16.658
+    ],
+    "head_run_count": 3
+   },
+   "match_ratio": null,
+   "digits_stripped": null
+  },
+  {
    "file": "040001",
    "master": "Surah-320245202142339.mp3",
    "start_s": 13.409,
@@ -7719,5 +7785,43 @@
    "match_ratio_null": 170,
    "digits_stripped_null": 170
   }
+ },
+ "basmala_000": {
+  "rule": "000 is the head through the midpoint of the last silence run before the first word of ayah 1, threshold 0.003, minimum 0.30 s",
+  "split_s": 13.409002,
+  "head_runs": [
+   0.0,
+   6.682,
+   13.03,
+   16.658
+  ],
+  "head_run_count": 3,
+  "assertion": {
+   "128": true,
+   "64": true
+  },
+  "dur": {
+   "128": {
+    "000": 13.409002,
+    "001": 3.638005,
+    "old001": 17.047
+   },
+   "64": {
+    "000": 13.409002,
+    "001": 3.638005,
+    "old001": 17.047
+   }
+  },
+  "frames": {
+   "128": [
+    513,
+    139
+   ],
+   "64": [
+    513,
+    139
+   ]
+  },
+  "provenance": "derived 8 Dec 2026 from the published 000 file and the master head: the split is the file's own duration, it equals the run midpoint to 0.0000 s, and 000 + 001 equals the published cut 17.047 s to 0.0000 s"
  }
 }

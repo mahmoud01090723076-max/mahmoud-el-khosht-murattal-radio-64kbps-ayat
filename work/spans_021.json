@@ -19,6 +19,72 @@
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
  "files": [
   {
+   "file": "021000",
+   "master": "021.mp3",
+   "start_s": 0.0,
+   "end_s": 12.922993,
+   "dur_s": 12.922993,
+   "plan_span": 569904,
+   "samples_44100": 569904,
+   "delta_samples": 0,
+   "cc_128k": null,
+   "cc_64k": null,
+   "editions_identical": true,
+   "reference_first_word": "أعوذ",
+   "reference_last_word": "الرحيم",
+   "note": "basmala file: head through the midpoint of the last silence run before ayah 1's first word (thr 0.003, min 0.30 s), run 12.370-13.476, 4 silence run(s) in the head",
+   "bytes": 207769,
+   "sha1_12": "354b23868b28",
+   "assertion": {
+    "128": true,
+    "64": true
+   },
+   "dur_check": {
+    "128": {
+     "000": 12.922993,
+     "001": 10.69,
+     "old001": 23.613
+    },
+    "64": {
+     "000": 12.922993,
+     "001": 10.69,
+     "old001": 23.613
+    }
+   },
+   "frames": {
+    "128": [
+     495,
+     409
+    ],
+    "64": [
+     495,
+     409
+    ]
+   },
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     12.37,
+     13.476
+    ],
+    "run_midpoint_s": 12.923,
+    "cut_s": 12.922993,
+    "delta_s": -0.0,
+    "derived_from": "the published 000 file duration against the master head runs",
+    "head_runs": [
+     0.0,
+     6.973,
+     12.37,
+     23.058
+    ],
+    "head_run_count": 4
+   },
+   "match_ratio": null,
+   "digits_stripped": null
+  },
+  {
    "file": "021001",
    "master": "surah_021",
    "boundary_status": "cut",
@@ -5982,5 +6048,43 @@
    "match_ratio_null": 224,
    "digits_stripped_null": 224
   }
+ },
+ "basmala_000": {
+  "rule": "000 is the head through the midpoint of the last silence run before the first word of ayah 1, threshold 0.003, minimum 0.30 s",
+  "split_s": 12.922993,
+  "head_runs": [
+   0.0,
+   6.973,
+   12.37,
+   23.058
+  ],
+  "head_run_count": 4,
+  "assertion": {
+   "128": true,
+   "64": true
+  },
+  "dur": {
+   "128": {
+    "000": 12.922993,
+    "001": 10.69,
+    "old001": 23.613
+   },
+   "64": {
+    "000": 12.922993,
+    "001": 10.69,
+    "old001": 23.613
+   }
+  },
+  "frames": {
+   "128": [
+    495,
+    409
+   ],
+   "64": [
+    495,
+    409
+   ]
+  },
+  "provenance": "derived 8 Dec 2026 from the published 000 file and the master head: the split is the file's own duration, it equals the run midpoint to 0.0000 s, and 000 + 001 equals the published cut 23.613 s to 0.0000 s"
  }
 }

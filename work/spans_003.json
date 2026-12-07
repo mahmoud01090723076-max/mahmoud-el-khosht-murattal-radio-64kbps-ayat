@@ -24,8 +24,74 @@
  },
  "files": [
   {
-   "file": "003001",
+   "file": "003000",
+   "master": "003.mp3",
    "start_s": 0.0,
+   "end_s": 12.681995,
+   "dur_s": 12.681995,
+   "plan_span": 559276,
+   "samples_44100": 559276,
+   "delta_samples": 0,
+   "cc_128k": null,
+   "cc_64k": null,
+   "editions_identical": true,
+   "reference_first_word": "أعوذ",
+   "reference_last_word": "الرحيم",
+   "note": "basmala file: head through the midpoint of the last silence run before ayah 1's first word (thr 0.003, min 0.30 s), run 12.165-13.199, 4 silence run(s) in the head",
+   "bytes": 204008,
+   "sha1_12": "a9d6579b2224",
+   "assertion": {
+    "128": true,
+    "64": true
+   },
+   "dur_check": {
+    "128": {
+     "000": 12.681995,
+     "001": 8.910998,
+     "old001": 21.593
+    },
+    "64": {
+     "000": 12.681995,
+     "001": 8.910998,
+     "old001": 21.593
+    }
+   },
+   "frames": {
+    "128": [
+     485,
+     341
+    ],
+    "64": [
+     485,
+     341
+    ]
+   },
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     12.165,
+     13.199
+    ],
+    "run_midpoint_s": 12.682,
+    "cut_s": 12.681995,
+    "delta_s": -0.0,
+    "derived_from": "the published 000 file duration against the master head runs",
+    "head_runs": [
+     0.0,
+     6.423,
+     12.165,
+     21.054
+    ],
+    "head_run_count": 4
+   },
+   "match_ratio": null,
+   "digits_stripped": null
+  },
+  {
+   "file": "003001",
+   "start_s": 12.681995,
    "end_s": 21.593,
    "dur_s": 21.592993,
    "plan_span": 952251,
@@ -70,7 +136,15 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "span_correction": {
+    "old_start_s": 0.0,
+    "old_end_s": 21.593,
+    "new_start_s": 12.681995,
+    "new_end_s": 21.593,
+    "tol_s": 0.002,
+    "why": "the row still claims the span 001 had before its 000 was cut; the published file is 8.9110 s long, which is 12.6820 s to 21.5930 s in the master"
+   }
   },
   {
    "file": "003002",
@@ -3640,14 +3714,23 @@
     "delta_samples": 0,
     "sha1_12": "a65a6cb5499b"
    },
-   "cut_kind": null,
+   "cut_kind": "contiguous_join",
    "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 74,
-    "as": "not determined"
+    "rule": "cut placed where no silence run carries the boundary and the read tokens are contiguous across it",
+    "tol_s": 0.002,
+    "tokens": {
+     "last_token": "العظيم",
+     "first_token": "ومن"
+    },
+    "derived_from": "the bounds row of the same boundary (b74)"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "contiguous_join": {
+    "last_token": "العظيم",
+    "first_token": "ومن"
+   },
+   "placed_by": "published align_boundaries.py: no pause at any ladder step -> voiced cut at the read word edge, flagged not guessed"
   },
   {
    "file": "003075",
@@ -8785,14 +8868,23 @@
     "delta_samples": 0,
     "sha1_12": "af82222dc9db"
    },
-   "cut_kind": null,
+   "cut_kind": "contiguous_join",
    "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 179,
-    "as": "not determined"
+    "rule": "cut placed where no silence run carries the boundary and the read tokens are contiguous across it",
+    "tol_s": 0.002,
+    "tokens": {
+     "last_token": "عظيم",
+     "first_token": "ولا"
+    },
+    "derived_from": "the bounds row of the same boundary (b179)"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "contiguous_join": {
+    "last_token": "عظيم",
+    "first_token": "ولا"
+   },
+   "placed_by": "published align_boundaries.py: no pause at any ladder step -> voiced cut at the read word edge, flagged not guessed"
   },
   {
    "file": "003180",
@@ -10685,5 +10777,43 @@
    "match_ratio_null": 400,
    "digits_stripped_null": 400
   }
+ },
+ "basmala_000": {
+  "rule": "000 is the head through the midpoint of the last silence run before the first word of ayah 1, threshold 0.003, minimum 0.30 s",
+  "split_s": 12.681995,
+  "head_runs": [
+   0.0,
+   6.423,
+   12.165,
+   21.054
+  ],
+  "head_run_count": 4,
+  "assertion": {
+   "128": true,
+   "64": true
+  },
+  "dur": {
+   "128": {
+    "000": 12.681995,
+    "001": 8.910998,
+    "old001": 21.593
+   },
+   "64": {
+    "000": 12.681995,
+    "001": 8.910998,
+    "old001": 21.593
+   }
+  },
+  "frames": {
+   "128": [
+    485,
+    341
+   ],
+   "64": [
+    485,
+    341
+   ]
+  },
+  "provenance": "derived 8 Dec 2026 from the published 000 file and the master head: the split is the file's own duration, it equals the run midpoint to 0.0000 s, and 000 + 001 equals the published cut 21.593 s to 0.0000 s"
  }
 }

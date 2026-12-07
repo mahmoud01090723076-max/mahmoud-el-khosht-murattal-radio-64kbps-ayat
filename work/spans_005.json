@@ -47,9 +47,77 @@
  "complete_scope": "surah 005 only: every delivered file of this surah in both editions has a span row here.",
  "files": [
   {
+   "file": "005000",
+   "master": "005.mp3",
+   "start_s": 0.0,
+   "end_s": 12.327007,
+   "dur_s": 12.327007,
+   "plan_span": 543621,
+   "samples_44100": 543621,
+   "delta_samples": 0,
+   "cc_128k": null,
+   "cc_64k": null,
+   "editions_identical": true,
+   "reference_first_word": "أعوذ",
+   "reference_last_word": "الرحيم",
+   "note": "basmala file: head through the midpoint of the last silence run before ayah 1's first word (thr 0.003, min 0.30 s), run 11.755-12.899, 6 silence run(s) in the head",
+   "bytes": 198156,
+   "sha1_12": "69d733d3520f",
+   "assertion": {
+    "128": true,
+    "64": true
+   },
+   "dur_check": {
+    "128": {
+     "000": 12.327007,
+     "001": 30.909002,
+     "old001": 43.236
+    },
+    "64": {
+     "000": 12.327007,
+     "001": 30.909002,
+     "old001": 43.236
+    }
+   },
+   "frames": {
+    "128": [
+     472,
+     1183
+    ],
+    "64": [
+     472,
+     1183
+    ]
+   },
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     11.755,
+     12.899
+    ],
+    "run_midpoint_s": 12.327,
+    "cut_s": 12.327007,
+    "delta_s": 0.0,
+    "derived_from": "the published 000 file duration against the master head runs",
+    "head_runs": [
+     0.0,
+     6.03,
+     11.755,
+     21.56,
+     36.417,
+     42.493
+    ],
+    "head_run_count": 6
+   },
+   "match_ratio": null,
+   "digits_stripped": null
+  },
+  {
    "file": "005001",
    "master": "Surah-320245202738507.mp3",
-   "start_s": 0.0,
+   "start_s": 12.327007,
    "end_s": 43.236,
    "dur_s": 43.236,
    "plan_span": 1906708,
@@ -101,7 +169,15 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "span_correction": {
+    "old_start_s": 0.0,
+    "old_end_s": 43.236,
+    "new_start_s": 12.327007,
+    "new_end_s": 43.236,
+    "tol_s": 0.002,
+    "why": "the row still claims the span 001 had before its 000 was cut; the published file is 30.9090 s long, which is 12.3270 s to 43.2360 s in the master"
+   }
   },
   {
    "file": "005002",
@@ -6685,5 +6761,45 @@
    "match_ratio_null": 240,
    "digits_stripped_null": 240
   }
+ },
+ "basmala_000": {
+  "rule": "000 is the head through the midpoint of the last silence run before the first word of ayah 1, threshold 0.003, minimum 0.30 s",
+  "split_s": 12.327007,
+  "head_runs": [
+   0.0,
+   6.03,
+   11.755,
+   21.56,
+   36.417,
+   42.493
+  ],
+  "head_run_count": 6,
+  "assertion": {
+   "128": true,
+   "64": true
+  },
+  "dur": {
+   "128": {
+    "000": 12.327007,
+    "001": 30.909002,
+    "old001": 43.236
+   },
+   "64": {
+    "000": 12.327007,
+    "001": 30.909002,
+    "old001": 43.236
+   }
+  },
+  "frames": {
+   "128": [
+    472,
+    1183
+   ],
+   "64": [
+    472,
+    1183
+   ]
+  },
+  "provenance": "derived 8 Dec 2026 from the published 000 file and the master head: the split is the file's own duration, it equals the run midpoint to 0.0000 s, and 000 + 001 equals the published cut 43.236 s to 0.0000 s"
  }
 }
