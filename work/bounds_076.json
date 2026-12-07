@@ -419,7 +419,8 @@
     209.23,
     210.031
    ],
-   "second_decode": "segment rule by hand: token قوارير 206.68-209.34 (ayah 15 last word) and token قوارير 210.06-211.46 (ayah 16 first word) are separate tokens in the read; a junk token 'من' 209.34-209.38 shifted the pairing. One build run 209.230-210.031 between them."
+   "second_decode": "segment rule by hand: token قوارير 206.68-209.34 (ayah 15 last word) and token قوارير 210.06-211.46 (ayah 16 first word) are separate tokens in the read; a junk token 'من' 209.34-209.38 shifted the pairing. One build run 209.230-210.031 between them.",
+   "pairing_note": "On the de-duplicated read align_boundaries.py flags this row \"voiced-cut: no pause at any step\" and gives the beam-1 word edge 209.340; work/segment_resolve.py then places it at 209.630, the midpoint of the measured run 209.230-210.031, which is the published cut. Re-run with the seven duplicate tokens present, segment_resolve gives the same 209.630 from the same run, so the value does not depend on the duplicates; what the duplicates changed was only the status align wrote."
   },
   {
    "boundary": 16,
@@ -797,5 +798,88 @@
    "chunk": 0
   }
  ],
- "read_mode": "chunked whole-file read: 2 chunks at 240 s, 8 s overlap, seams at silence midpoints; same instrument and settings as read_source.py, split only because one command here is capped at 120 s"
+ "read_mode": "chunked whole-file read: 2 chunks at 240 s, 8 s overlap, seams at silence midpoints; same instrument and settings as read_source.py, split only because one command here is capped at 120 s ; 7 adjacent duplicate tokens removed (see \"dedup\")",
+ "dedup": {
+  "removed": [
+   {
+    "w": "فيها",
+    "kept": [
+     231.69,
+     233.69
+    ],
+    "dropped": [
+     231.9,
+     233.68
+    ]
+   },
+   {
+    "w": "ويطوف",
+    "kept": [
+     238.6,
+     240.0
+    ],
+    "dropped": [
+     238.77,
+     239.99
+    ]
+   },
+   {
+    "w": "عليهم",
+    "kept": [
+     239.99,
+     241.25
+    ],
+    "dropped": [
+     240.0,
+     241.26
+    ]
+   },
+   {
+    "w": "وإلدان",
+    "kept": [
+     241.25,
+     242.37
+    ],
+    "dropped": [
+     241.26,
+     242.36
+    ]
+   },
+   {
+    "w": "مخلدون",
+    "kept": [
+     242.36,
+     244.78
+    ],
+    "dropped": [
+     242.37,
+     244.77
+    ]
+   },
+   {
+    "w": "إذا",
+    "kept": [
+     244.77,
+     245.47
+    ],
+    "dropped": [
+     244.78,
+     245.48
+    ]
+   },
+   {
+    "w": "رأيتهم",
+    "kept": [
+     245.47,
+     246.85
+    ],
+    "dropped": [
+     245.48,
+     246.86
+    ]
+   }
+  ],
+  "rule": "adjacent duplicate token: same normalised word with starts within 0.6 s; the first kept",
+  "why": "the splice deleted by word start and inserted by midpoint, so a word whose start fell just outside the window survived next to its re-heard copy"
+ }
 }
