@@ -1,0 +1,387 @@
+{
+ "surah": "091",
+ "ayahs": 15,
+ "audio_s": 116.938,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/091001.json",
+ "audio": "src/Surah-1175.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 20,
+  "segments": 20
+ },
+ "tokens": {
+  "expected": 63,
+  "heard": 68,
+  "paired": 63
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "091001",
+   "before_ayah": "091002",
+   "last_word": "وَضُحَىٰهَا",
+   "first_word": "وَٱلْقَمَرِ",
+   "last_word_heard": "وضحاها",
+   "first_word_heard": "والقمر",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    17.953,
+    18.764
+   ],
+   "cut_s": 18.358,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "091002",
+   "before_ayah": "091003",
+   "last_word": "تَلَىٰهَا",
+   "first_word": "وَٱلنَّهَارِ",
+   "last_word_heard": "تلاها",
+   "first_word_heard": "والنهار",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    22.345,
+    23.357
+   ],
+   "cut_s": 22.851,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "091003",
+   "before_ayah": "091004",
+   "last_word": "جَلَّىٰهَا",
+   "first_word": "وَٱلَّيْلِ",
+   "last_word_heard": "جلها",
+   "first_word_heard": "والليل",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    28.232,
+    28.92
+   ],
+   "cut_s": 28.576,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "091004",
+   "before_ayah": "091005",
+   "last_word": "يَغْشَىٰهَا",
+   "first_word": "وَٱلسَّمَآءِ",
+   "last_word_heard": "يغشاها",
+   "first_word_heard": "والسماء",
+   "segments": [
+    5,
+    6
+   ],
+   "status": "cut",
+   "run": [
+    32.862,
+    33.666
+   ],
+   "cut_s": 33.264,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "091005",
+   "before_ayah": "091006",
+   "last_word": "بَنَىٰهَا",
+   "first_word": "وَٱلْأَرْضِ",
+   "last_word_heard": "بناها",
+   "first_word_heard": "والأرض",
+   "segments": [
+    6,
+    7
+   ],
+   "status": "cut",
+   "run": [
+    38.624,
+    39.294
+   ],
+   "cut_s": 38.959,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 6,
+   "after_ayah": "091006",
+   "before_ayah": "091007",
+   "last_word": "طَحَىٰهَا",
+   "first_word": "وَنَفْسٍ",
+   "last_word_heard": "طحاها",
+   "first_word_heard": "ونفس",
+   "segments": [
+    7,
+    8
+   ],
+   "status": "cut",
+   "run": [
+    42.942,
+    43.665
+   ],
+   "cut_s": 43.303,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 7,
+   "after_ayah": "091007",
+   "before_ayah": "091008",
+   "last_word": "سَوَّىٰهَا",
+   "first_word": "فَأَلْهَمَهَا",
+   "last_word_heard": "سواها",
+   "first_word_heard": "فألهمها",
+   "segments": [
+    8,
+    9
+   ],
+   "status": "cut",
+   "run": [
+    47.963,
+    48.698
+   ],
+   "cut_s": 48.331,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 8,
+   "after_ayah": "091008",
+   "before_ayah": "091009",
+   "last_word": "وَتَقْوَىٰهَا",
+   "first_word": "قَدْ",
+   "last_word_heard": "وتقواها",
+   "first_word_heard": "قد",
+   "segments": [
+    9,
+    10
+   ],
+   "status": "cut",
+   "run": [
+    54.406,
+    55.981
+   ],
+   "cut_s": 55.194,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 9,
+   "after_ayah": "091009",
+   "before_ayah": "091010",
+   "last_word": "زَكَّىٰهَا",
+   "first_word": "وَقَدْ",
+   "last_word_heard": "زكها",
+   "first_word_heard": "وقد",
+   "segments": [
+    10,
+    10
+   ],
+   "status": "cut",
+   "segment": [
+    55.981,
+    60.561
+   ],
+   "cut_kind": "voiced_word_edge",
+   "cut_s": 59.84,
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "زَكَّىٰهَا",
+     "first": "وَقَدْ"
+    },
+    "heard": {
+     "last": [
+      "زكها",
+      57.98,
+      59.84
+     ],
+     "first": [
+      "وقد",
+      59.84,
+      61.78
+     ]
+    },
+    "match_ratio": {
+     "last": 0.8,
+     "first": 1.0
+    },
+    "word_edge_s": 59.84,
+    "segment_covered": [
+     57.98,
+     61.78
+    ],
+    "quietest_frame": {
+     "at_s": 60.657,
+     "rms": 0.0,
+     "from_edge_ms": 817.0
+    }
+   }
+  },
+  {
+   "boundary": 10,
+   "after_ayah": "091010",
+   "before_ayah": "091011",
+   "last_word": "دَسَّىٰهَا",
+   "first_word": "كَذَّبَتْ",
+   "last_word_heard": "دسها",
+   "first_word_heard": "كذبت",
+   "segments": [
+    11,
+    12
+   ],
+   "status": "cut",
+   "run": [
+    65.965,
+    66.772
+   ],
+   "cut_s": 66.369,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 11,
+   "after_ayah": "091011",
+   "before_ayah": "091012",
+   "last_word": "بِطَغْوَىٰهَآ",
+   "first_word": "إِذِ",
+   "last_word_heard": "بطغوها",
+   "first_word_heard": "إذ",
+   "segments": [
+    12,
+    12
+   ],
+   "status": "cut",
+   "segment": [
+    66.772,
+    71.416
+   ],
+   "cut_kind": "voiced_word_edge",
+   "cut_s": 70.94,
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "بِطَغْوَىٰهَآ",
+     "first": "إِذِ"
+    },
+    "heard": {
+     "last": [
+      "بطغوها",
+      68.96,
+      70.94
+     ],
+     "first": [
+      "إذ",
+      70.94,
+      72.6
+     ]
+    },
+    "match_ratio": {
+     "last": 0.857,
+     "first": 1.0
+    },
+    "word_edge_s": 70.94,
+    "segment_covered": [
+     68.96,
+     72.6
+    ],
+    "quietest_frame": {
+     "at_s": 71.498,
+     "rms": 0.0,
+     "from_edge_ms": 558.0
+    }
+   }
+  },
+  {
+   "boundary": 12,
+   "after_ayah": "091012",
+   "before_ayah": "091013",
+   "last_word": "أَشْقَىٰهَا",
+   "first_word": "فَقَالَ",
+   "last_word_heard": "أشقها",
+   "first_word_heard": "فقال",
+   "segments": [
+    13,
+    14
+   ],
+   "status": "cut",
+   "run": [
+    76.56,
+    77.404
+   ],
+   "cut_s": 76.982,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 13,
+   "after_ayah": "091013",
+   "before_ayah": "091014",
+   "last_word": "وَسُقْيَٰهَا",
+   "first_word": "فَكَذَّبُوهُ",
+   "last_word_heard": "وسقياها",
+   "first_word_heard": "فكذبوه",
+   "segments": [
+    14,
+    15
+   ],
+   "status": "cut",
+   "run": [
+    86.017,
+    87.076
+   ],
+   "cut_s": 86.546,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 14,
+   "after_ayah": "091014",
+   "before_ayah": "091015",
+   "last_word": "فَسَوَّىٰهَا",
+   "first_word": "وَلَا",
+   "last_word_heard": "فسواها",
+   "first_word_heard": "ولا",
+   "segments": [
+    16,
+    17
+   ],
+   "status": "cut",
+   "run": [
+    100.803,
+    101.567
+   ],
+   "cut_s": 101.185,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 15,
+   "after_ayah": "091015",
+   "before_ayah": null,
+   "last_word": "عُقْبَٰهَا",
+   "closing": true,
+   "last_word_heard": "قباها",
+   "segment": [
+    101.567,
+    105.496
+   ],
+   "status": "cut",
+   "run": [
+    105.496,
+    106.941
+   ],
+   "cut_s": 106.219,
+   "cut_kind": "silence"
+  }
+ ]
+}
