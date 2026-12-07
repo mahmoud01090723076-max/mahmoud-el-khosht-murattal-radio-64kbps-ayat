@@ -206,7 +206,7 @@ def main():
     # the corpus rule is one ayah file per ayah plus one basmala file 000, except الفاتحة and التوبة
     has000 = all(('%s000' % s) in per_ed[ed] for ed in per_ed) if per_ed else False
     want_n = n_ref + (1 if has000 else 0)
-    ok_count = (n_ref > 0 and len(rows) == n_ref
+    ok_count = (n_ref > 0 and len(rows) == want_n
                 and all(len(per_ed[ed]) == want_n for ed in per_ed))
     print('COUNT %s files 128 %d, 64 %d, in the table %d, reference %d ayahs, basmala 000 %s -> %s'
           % (s, len(per_ed['128']), len(per_ed['64']), len(rows), n_ref,
