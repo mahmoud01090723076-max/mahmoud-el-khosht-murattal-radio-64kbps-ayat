@@ -1,0 +1,387 @@
+{
+ "surahs": "106 (4 files)",
+ "editions": "128 kbps and 64 kbps; the 64 kbps edition is a re-encode of the 128 kbps files, not an independent cut. Timings measured separately in each edition and identical to the sample in 4 of 4 files",
+ "method": "Transcription-first, the published method: whole-source read with the tree instrument, heard words aligned to the Uthmani text, each word assigned to the speech segment it overlaps most, and the boundary after ayah n placed at the midpoint of the silence run between the segment carrying ayah n's last word and the segment carrying ayah n+1's first word. The last ayah ends at the first silence run after the segment that carries its last word, because the closing formula is not in the Uthmani text. All source silence is kept, head and between ayahs; nothing is trimmed, faded or removed; the only operation is the cut. WHAT THIS PROVES: each file is the same stretch of the same master, located to one sample at 16 kHz by cross-correlation, the seams close to zero samples, and every file ends in measured silence. WHAT THIS DOES NOT PROVE: that every word inside a file is right; that needs a full word-level read of each delivered file, which this pass does not carry.",
+ "masters": {
+  "Surah-1190.mp3": "chapter file of reader 14 (محمود الخشت, type مرتل), https://api.masrquraan.com/Chapters/Surah-32024520465627.mp3, 893222 bytes, decoded 55.765 s, sha1 2d2ce5ece04c, equal to the declared Content-Length and to the 206 range total"
+ },
+ "source": {
+  "url": "https://api.masrquraan.com/Chapters/Surah-32024520465627.mp3",
+  "bytes": 893222,
+  "content_length": 893222,
+  "range_total": 893222,
+  "sha1_12": "2d2ce5ece04c",
+  "decoded_s": 55.764625,
+  "sr": 44100,
+  "ch": 2,
+  "bitrate": 128000
+ },
+ "part_join": {},
+ "seams": "One shared point per boundary, the midpoint of the measured pause. Each seam is reported with its delta in samples at 44.1 kHz; tolerance is 220 samples (5 ms).",
+ "seam_exceptions": [],
+ "voiced_cuts": [],
+ "voiced_cut_note": "A voiced cut is a boundary with no silence run between the two words: the reader joined them (وصل) in the source. The cut is the read word edge, by the owner ruling of 7 Dec 2026, not the midpoint of any silence, because there is none. The only way such a file differs from a silent cut is that it ends in sound: its tail silence is 0 and its last-50 ms level is not zero, so the closure fact of the gate reports FAIL for that file and for no other. That is the expected shape of a voiced cut, not a defect of the cut.",
+ "editions_gate": {
+  "rule": "the 64 kbps edition is a re-encode of the 128 kbps files; identical to the sample in both",
+  "rows": 4,
+  "identical": 4,
+  "pass": true,
+  "not_identical": []
+ },
+ "cc": {
+  "min": 0.9916,
+  "min_128k": 0.9965,
+  "min_64k": 0.9916,
+  "rows": 4,
+  "peak_ratio_min_128k": 8.036
+ },
+ "part_end_tails": {
+  "Surah-1190.mp3": {
+   "last_file": "106004",
+   "file_end_s": 45.028,
+   "tail_s": 10.737,
+   "note": "voiced audio in the source after the last ayah file and in no delivered file: the closing formula the build deletes by convention, measured acoustically, not transcribed."
+  }
+ },
+ "surah_join": {
+  "from_prev": "not applicable: this file opens at the source first sample",
+  "to_next": "pending: next surah not measured"
+ },
+ "unassigned_audio": [],
+ "complete": true,
+ "complete_scope": "surah 106 only: every delivered file of this surah in both editions has a span row here.",
+ "known_boundaries": [
+  19.214,
+  26.977,
+  32.678,
+  45.028
+ ],
+ "files": [
+  {
+   "file": "106001",
+   "master": "Surah-1190.mp3",
+   "start_s": 0.0,
+   "end_s": 19.214,
+   "dur_s": 19.214,
+   "plan_span": 847337,
+   "samples_44100": 847337,
+   "delta_samples": 0,
+   "cc_128k": 0.9999,
+   "cc_64k": 0.9965,
+   "editions_identical": true,
+   "peak_ratio_128k": 12.202,
+   "search_128k": "full-master chunked",
+   "sha1_12": "d0257c221dbc",
+   "bytes": 308497,
+   "reference_first_word": "بسم",
+   "reference_last_word": "قريش",
+   "first_heard_token": "أعوذ",
+   "opens_on_own_first_word": null,
+   "opens_ratio": 0.0,
+   "opens_token_matches_reference": false,
+   "opening_segment": {
+    "file_segment_index": 0,
+    "expected_segment_index": 0,
+    "segment_start_s": 1.981,
+    "head_silence_s": 1.982
+   },
+   "opens_with_note": "the isti'adha (أعوذ بالله من الشيطان الرجيم) is heard before this surah's basmala, as in 001001",
+   "last_heard_token": "قرش",
+   "tokens_heard": 11,
+   "tokens_expected": 6,
+   "head_silence_s": 1.982,
+   "tail_silence_s": 0.45,
+   "last200ms_rms": 0.0,
+   "last50ms_rms": 0.0,
+   "peak": 0.814,
+   "rms": 0.20712,
+   "boundary_run": {
+    "start_s": 18.764,
+    "end_s": 19.664,
+    "dur_s": 0.9,
+    "mid_s": 19.214,
+    "max_rms_in_run": 0.002643
+   },
+   "cut_kind": "silence",
+   "voiced_seam": null,
+   "128": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 128000,
+    "dur_s": 19.214,
+    "samples": 847337,
+    "bytes": 308497,
+    "sha1_12": "d0257c221dbc"
+   },
+   "64": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 64000,
+    "dur_s": 19.214,
+    "samples": 847337,
+    "bytes": 154270,
+    "sha1_12": "ef2d4c5b5f42"
+   },
+   "overlap_samples": 0,
+   "overlap_ms": 0
+  },
+  {
+   "file": "106002",
+   "master": "Surah-1190.mp3",
+   "start_s": 19.214,
+   "end_s": 26.977,
+   "dur_s": 7.763,
+   "plan_span": 342349,
+   "samples_44100": 342348,
+   "delta_samples": -1,
+   "cc_128k": 0.9965,
+   "cc_64k": 0.9916,
+   "editions_identical": true,
+   "peak_ratio_128k": 11.885,
+   "search_128k": "sequential, window 0.4 s back / 8 s forward of the previous file end",
+   "sha1_12": "83570f6d955a",
+   "bytes": 125431,
+   "reference_first_word": "إلفهم",
+   "reference_last_word": "والصيف",
+   "first_heard_token": "إيلاف",
+   "opens_on_own_first_word": true,
+   "opens_ratio": 0.6,
+   "opens_token_matches_reference": true,
+   "opening_segment": {
+    "file_segment_index": 3,
+    "expected_segment_index": 3,
+    "segment_start_s": 19.664,
+    "head_silence_s": 0.45
+   },
+   "opens_with_note": null,
+   "last_heard_token": "والصيف",
+   "tokens_heard": 3,
+   "tokens_expected": 4,
+   "head_silence_s": 0.45,
+   "tail_silence_s": 0.506,
+   "last200ms_rms": 0.0,
+   "last50ms_rms": 0.0,
+   "peak": 0.7661,
+   "rms": 0.23016,
+   "boundary_run": {
+    "start_s": 26.468,
+    "end_s": 27.487,
+    "dur_s": 1.019,
+    "mid_s": 26.977,
+    "max_rms_in_run": 0.002921
+   },
+   "cut_kind": "silence",
+   "voiced_seam": null,
+   "128": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 128000,
+    "dur_s": 7.763,
+    "samples": 342348,
+    "bytes": 125431,
+    "sha1_12": "83570f6d955a"
+   },
+   "64": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 64000,
+    "dur_s": 7.763,
+    "samples": 342348,
+    "bytes": 62737,
+    "sha1_12": "89aec8899e39"
+   },
+   "overlap_samples": 0,
+   "overlap_ms": 0
+  },
+  {
+   "file": "106003",
+   "master": "Surah-1190.mp3",
+   "start_s": 26.977,
+   "end_s": 32.678,
+   "dur_s": 5.701,
+   "plan_span": 251414,
+   "samples_44100": 251414,
+   "delta_samples": 0,
+   "cc_128k": 0.9984,
+   "cc_64k": 0.9935,
+   "editions_identical": true,
+   "peak_ratio_128k": 8.078,
+   "search_128k": "sequential, window 0.4 s back / 8 s forward of the previous file end",
+   "sha1_12": "51b82847b58e",
+   "bytes": 92413,
+   "reference_first_word": "فليعبدوا",
+   "reference_last_word": "البيت",
+   "first_heard_token": "فاليعبد",
+   "opens_on_own_first_word": true,
+   "opens_ratio": 0.8,
+   "opens_token_matches_reference": true,
+   "opening_segment": {
+    "file_segment_index": 4,
+    "expected_segment_index": 4,
+    "segment_start_s": 27.487,
+    "head_silence_s": 0.51
+   },
+   "opens_with_note": null,
+   "last_heard_token": "البيت",
+   "tokens_heard": 3,
+   "tokens_expected": 4,
+   "head_silence_s": 0.51,
+   "tail_silence_s": 0.407,
+   "last200ms_rms": 0.0,
+   "last50ms_rms": 0.0,
+   "peak": 0.7627,
+   "rms": 0.21602,
+   "boundary_run": {
+    "start_s": 32.272,
+    "end_s": 33.085,
+    "dur_s": 0.813,
+    "mid_s": 32.678,
+    "max_rms_in_run": 0.002951
+   },
+   "cut_kind": "silence",
+   "voiced_seam": null,
+   "128": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 128000,
+    "dur_s": 5.701,
+    "samples": 251414,
+    "bytes": 92413,
+    "sha1_12": "51b82847b58e"
+   },
+   "64": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 64000,
+    "dur_s": 5.701,
+    "samples": 251414,
+    "bytes": 46228,
+    "sha1_12": "24fdd5104906"
+   },
+   "overlap_samples": 0,
+   "overlap_ms": 0
+  },
+  {
+   "file": "106004",
+   "master": "Surah-1190.mp3",
+   "start_s": 32.678,
+   "end_s": 45.028,
+   "dur_s": 12.35,
+   "plan_span": 544635,
+   "samples_44100": 544635,
+   "delta_samples": 0,
+   "cc_128k": 0.9994,
+   "cc_64k": 0.9962,
+   "editions_identical": true,
+   "peak_ratio_128k": 8.036,
+   "search_128k": "sequential, window 0.4 s back / 8 s forward of the previous file end",
+   "sha1_12": "bd84599754ca",
+   "bytes": 198574,
+   "reference_first_word": "الذى",
+   "reference_last_word": "خوف",
+   "first_heard_token": "الذي",
+   "opens_on_own_first_word": true,
+   "opens_ratio": 1.0,
+   "opens_token_matches_reference": true,
+   "opening_segment": {
+    "file_segment_index": 5,
+    "expected_segment_index": 5,
+    "segment_start_s": 33.085,
+    "head_silence_s": 0.407
+   },
+   "opens_with_note": null,
+   "last_heard_token": "خوف",
+   "tokens_heard": 6,
+   "tokens_expected": 7,
+   "head_silence_s": 0.407,
+   "tail_silence_s": 0.75,
+   "last200ms_rms": 0.0,
+   "last50ms_rms": 0.0,
+   "peak": 0.7671,
+   "rms": 0.24004,
+   "boundary_run": {
+    "start_s": 44.288,
+    "end_s": 45.769,
+    "dur_s": 1.481,
+    "mid_s": 45.028,
+    "max_rms_in_run": 0.002815
+   },
+   "cut_kind": "silence",
+   "voiced_seam": null,
+   "128": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 128000,
+    "dur_s": 12.35,
+    "samples": 544635,
+    "bytes": 198574,
+    "sha1_12": "bd84599754ca"
+   },
+   "64": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 64000,
+    "dur_s": 12.35,
+    "samples": 544635,
+    "bytes": 99309,
+    "sha1_12": "f013e99fe8bc"
+   },
+   "overlap_samples": 0,
+   "overlap_ms": 0
+  }
+ ],
+ "quick_check": {
+  "boundary_inside_quiet_run": true,
+  "no_voiced_sample_within_50ms_of_last_sample": true,
+  "next_file_opens_on_its_own_first_word": true,
+  "opening_token_matches_reference": [
+   {
+    "file": "106001",
+    "heard": "أعوذ",
+    "reference": "بسم",
+    "ratio": 0.0
+   }
+  ],
+  "seam_closes_to_zero": true,
+  "seam_deltas_samples": {
+   "106001|106002": 0,
+   "106002|106003": 0,
+   "106003|106004": 0
+  },
+  "seam_within_gate_tolerance": true,
+  "per_file": [
+   {
+    "file": "106001",
+    "quiet_run_max_rms": 0.002643,
+    "last50ms_rms": 0.0,
+    "opens_with": "أعوذ",
+    "reference_first_word": "بسم",
+    "opens_on_own_first_word": null
+   },
+   {
+    "file": "106002",
+    "quiet_run_max_rms": 0.002921,
+    "last50ms_rms": 0.0,
+    "opens_with": "إيلاف",
+    "reference_first_word": "إلفهم",
+    "opens_on_own_first_word": true
+   },
+   {
+    "file": "106003",
+    "quiet_run_max_rms": 0.002951,
+    "last50ms_rms": 0.0,
+    "opens_with": "فاليعبد",
+    "reference_first_word": "فليعبدوا",
+    "opens_on_own_first_word": true
+   },
+   {
+    "file": "106004",
+    "quiet_run_max_rms": 0.002815,
+    "last50ms_rms": 0.0,
+    "opens_with": "الذي",
+    "reference_first_word": "الذى",
+    "opens_on_own_first_word": true
+   }
+  ]
+ }
+}

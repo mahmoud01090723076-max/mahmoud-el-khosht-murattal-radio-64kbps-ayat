@@ -1,0 +1,97 @@
+{
+ "surah": "106",
+ "ayahs": 4,
+ "audio_s": 55.765,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/106001.json",
+ "audio": "src/Surah-1190.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 8,
+  "segments": 8
+ },
+ "tokens": {
+  "expected": 26,
+  "heard": 29,
+  "paired": 26
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "106001",
+   "before_ayah": "106002",
+   "last_word": "قُرَيْشٍ",
+   "first_word": "إِۦلَٰفِهِمْ",
+   "last_word_heard": "قرش",
+   "first_word_heard": "إيلاف",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    18.764,
+    19.664
+   ],
+   "cut_s": 19.214
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "106002",
+   "before_ayah": "106003",
+   "last_word": "وَٱلصَّيْفِ",
+   "first_word": "فَلْيَعْبُدُوا۟",
+   "last_word_heard": "والصيف",
+   "first_word_heard": "فاليعبد",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    26.468,
+    27.487
+   ],
+   "cut_s": 26.977
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "106003",
+   "before_ayah": "106004",
+   "last_word": "ٱلْبَيْتِ",
+   "first_word": "ٱلَّذِىٓ",
+   "last_word_heard": "البيت",
+   "first_word_heard": "الذي",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    32.272,
+    33.085
+   ],
+   "cut_s": 32.678
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "106004",
+   "before_ayah": null,
+   "last_word": "خَوْفٍۭ",
+   "closing": true,
+   "last_word_heard": "خوف",
+   "segment": [
+    33.085,
+    44.288
+   ],
+   "status": "cut",
+   "run": [
+    44.288,
+    45.769
+   ],
+   "cut_s": 45.028
+  }
+ ]
+}
