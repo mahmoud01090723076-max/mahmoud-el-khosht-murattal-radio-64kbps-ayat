@@ -1402,5 +1402,48 @@
    "cut_s": 593.367,
    "cut_kind": "silence"
   }
- ]
+ ],
+ "read_record": {
+  "spliced": [
+   {
+    "gap": [
+     81.17,
+     91.496
+    ],
+    "window": [
+     78.17,
+     94.496
+    ],
+    "words": 7,
+    "audio": "src/050.mp3",
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+   },
+   {
+    "gap": [
+     92.726,
+     98.12
+    ],
+    "window": [
+     89.726,
+     101.12
+    ],
+    "words": 3,
+    "audio": "src/050.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+   }
+  ],
+  "restored": [
+   {
+    "word": " ومالها",
+    "s": 97.94,
+    "e": 99.54,
+    "why": "real dropped word (50:6 وما لها) found at the 1.0 s floor, recovered at beam 1 from a 16 s window"
+   }
+  ],
+  "seam_stripped": [],
+  "seam_restored": [],
+  "read": "work/mainread_src/050001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
+ }
 }
