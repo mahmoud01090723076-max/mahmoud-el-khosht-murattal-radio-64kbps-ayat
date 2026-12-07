@@ -1,0 +1,78 @@
+{
+ "surah": "110",
+ "ayahs": 3,
+ "audio_s": 51.655,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/110001.json",
+ "audio": "src/Surah-1194.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 8,
+  "segments": 8
+ },
+ "tokens": {
+  "expected": 28,
+  "heard": 37,
+  "paired": 28
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "110001",
+   "before_ayah": "110002",
+   "last_word": "وَٱلْفَتْحُ",
+   "first_word": "وَرَأَيْتَ",
+   "last_word_heard": "والفت",
+   "first_word_heard": "ورأيت",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    20.432,
+    21.44
+   ],
+   "cut_s": 20.936
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "110002",
+   "before_ayah": "110003",
+   "last_word": "أَفْوَاجًا",
+   "first_word": "فَسَبِّحْ",
+   "last_word_heard": "أفواجا",
+   "first_word_heard": "فسبح",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    29.513,
+    30.435
+   ],
+   "cut_s": 29.974
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "110003",
+   "before_ayah": null,
+   "last_word": "تَوَّابًۢا",
+   "closing": true,
+   "last_word_heard": "توابا",
+   "segment": [
+    36.023,
+    40.21
+   ],
+   "status": "cut",
+   "run": [
+    40.21,
+    41.659
+   ],
+   "cut_s": 40.934
+  }
+ ]
+}
