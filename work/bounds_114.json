@@ -2,9 +2,11 @@
  "surah": "114",
  "ayahs": 6,
  "audio_s": 58.04,
+ "stream": false,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
- "read": "/tmp/kh/114/work/mainread_src/114001.json",
- "audio": "/tmp/kh/114/src/Surah-320245202425960.mp3",
+ "reader": "read_source.py",
+ "read": "work/mainread_src/114001.json",
+ "audio": "src/nas_full.mp3",
  "dropped_heard_words": 0,
  "silence": {
   "thr_rms": 0.003,
@@ -14,9 +16,37 @@
  },
  "tokens": {
   "expected": 29,
-  "heard": 37,
+  "heard": 32,
   "paired": 29
  },
+ "merges": [],
+ "digits_stripped": [
+  {
+   "w": "10.",
+   "s": 0.0,
+   "e": 1.08
+  },
+  {
+   "w": "11.",
+   "s": 7.96,
+   "e": 8.66
+  },
+  {
+   "w": "12.",
+   "s": 13.58,
+   "e": 14.5
+  },
+  {
+   "w": "13.",
+   "s": 19.54,
+   "e": 19.7
+  },
+  {
+   "w": "14.",
+   "s": 23.5,
+   "e": 23.6
+  }
+ ],
  "rows": [
   {
    "boundary": 1,
@@ -44,16 +74,17 @@
    "last_word": "ٱلنَّاسِ",
    "first_word": "إِلَٰهِ",
    "last_word_heard": "الناس",
-   "first_word_heard": "14.",
+   "first_word_heard": "إله",
    "segments": [
     3,
-    3
+    4
    ],
-   "status": "no silence run between the two words: seam inside voiced audio",
-   "segment": [
-    20.173,
-    23.473
-   ]
+   "status": "cut",
+   "run": [
+    23.473,
+    24.052
+   ],
+   "cut_s": 23.762
   },
   {
    "boundary": 3,
@@ -130,5 +161,21 @@
    ],
    "cut_s": 47.278
   }
+ ],
+ "known": [
+  19.874,
+  23.762,
+  27.392,
+  34.241,
+  41.315,
+  47.278
+ ],
+ "delta_ms": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
  ]
 }

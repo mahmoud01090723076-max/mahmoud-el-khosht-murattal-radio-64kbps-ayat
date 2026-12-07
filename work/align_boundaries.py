@@ -37,13 +37,22 @@ voiced audio. That is reported, never guessed.
     python3 align_boundaries.py --surah 001 --read work/mainread_src/001001.json \
         --audio src/fatiha_full.mp3 --out work/bounds_001.json --known 13.198,19.160,...
 """
-import argparse, json, subprocess, sys, difflib
+import argparse, json, re, subprocess, sys, difflib
 import numpy as np
 sys.path.insert(0, 'work/tools')
 import grade_wf as G
 
 SR, HOP, THR, MINLEN = 16000, 16, 0.003, 0.30
 ISTI = ['أعوذ', 'بالله', 'من', 'الشيطان', 'الرجيم']
+
+# A digit token is not a word of the text. The reader emits them at some ayah starts: on 114 it
+# produced five of them ("13." at 19.54, "14." at 23.50, and so on), and the one at 23.50 stole the
+# alignment partner for إله, which pushed boundary 2 to "seam inside voiced audio" while the audio has
+# a 0.527 s pause at 23.473-24.000. The guard is deliberately narrow: only tokens that are nothing but
+# digits, optionally followed by one separator, are stripped. A token with any letter in it is never
+# touched. Every stripped token is written into the output with its time, so the raw read stays the
+# raw read and the stripping is auditable.
+DIGITS = re.compile(r'^[0-9\u0660-\u0669]+[.,\u060C]?$')
 
 
 def _runs_from_rms(rms, dur):
@@ -134,6 +143,8 @@ def main():
     ap.add_argument('--out', required=True)
     ap.add_argument('--known', default='')
     ap.add_argument('--drop-first', type=int, default=0, help='negative control: drop N heard words')
+    ap.add_argument('--keep-digits', action='store_true',
+                    help='do not strip digit tokens; for reproducing the raw read behaviour')
     ap.add_argument('--stream', action='store_true',
                     help='decode the source in blocks; bit-identical frame RMS, bounded memory')
     a = ap.parse_args()
@@ -152,6 +163,15 @@ def main():
         exp += toks
     read = json.load(open(a.read, encoding='utf-8'))
     heard = read['words'][a.drop_first:]
+    stripped = []
+    if not a.keep_digits:
+        keep = []
+        for w in heard:
+            if DIGITS.match(w['w'].strip()):
+                stripped.append({'w': w['w'].strip(), 's': w['s'], 'e': w['e']})
+            else:
+                keep.append(w)
+        heard = keep
     h = [G.norm(w['w']) for w in heard]
     e = [G.norm(t) for t in exp]
     sm = difflib.SequenceMatcher(None, h, e, autojunk=False)
@@ -267,6 +287,7 @@ def main():
            'tokens': {'expected': len(exp), 'heard': len(heard), 'paired': len(pair)},
            'merges': [{'heard': heard[i]['w'].strip(), 'expected': [exp[j] for j in idx]}
                       for i, idx in merges],
+           'digits_stripped': stripped,
            'rows': rows}
     if known:
         got = [r.get('cut_s') for r in rows]
