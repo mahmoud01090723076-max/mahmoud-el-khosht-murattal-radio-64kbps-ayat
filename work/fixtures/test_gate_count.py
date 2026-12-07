@@ -34,4 +34,18 @@ case('D with 000: 3 ayahs, 4 files, 3 rows', ['b1','b2','b3'], 3, True,
 # E: with 000 and a file missing in one edition - new must fail, old already fails
 case('E with 000: 4 rows, 64 short one file', ['b1','b2','b3','b0'], 3, True,
      ['999000.mp3','999001.mp3','999002.mp3'], False, False)
+# F and G: the basmala rule itself, المائدة's own record as the failing case
+def basmala(surah, has000):
+    expect000 = surah not in ('001', '009')
+    return not (expect000 and not has000) and not (has000 and not expect000)
+
+for name, surah, has000, expect in (
+        ("F 005 with no 000 (its record on main today)", '005', False, False),
+        ("G 005 with its 000", '005', True, True),
+        ("H 001 with no 000, exempt", '001', False, True),
+        ("I 009 with no 000, exempt", '009', False, True)):
+    got = basmala(surah, has000)
+    print('%-46s basmala rule %-5s %s' % (name, got, 'ok' if got is expect else 'FIXTURE MISMATCH'))
+    assert got is expect
+
 print('PASS: old fails A and passes D, new passes A and fails D, B passes both, C fails both')

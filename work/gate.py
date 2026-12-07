@@ -217,6 +217,17 @@ def main():
                                                     sorted(per_ed[ed] - want_names)[:5]))
         fails.append(15)
 
+    # ---- basmala 000 is mandatory: 112 files, every surah except الفاتحة (001) and التوبة (009).
+    # The count line above printed the basmala state and passed either way, so a surah with no 000
+    # walked through its own gate. It is not a surah that passed.
+    expect000 = s not in ('001', '009')
+    if expect000 and not has000:
+        print('COUNT %s basmala 000 absent -> FAIL (mandatory for this surah)' % s)
+        fails.append(16)
+    elif has000 and not expect000:
+        print('COUNT %s basmala 000 present -> FAIL (not allowed for this surah)' % s)
+        fails.append(16)
+
     # ---- 20 seam gate
     meas = {}; cursor = None
     if master_path:
