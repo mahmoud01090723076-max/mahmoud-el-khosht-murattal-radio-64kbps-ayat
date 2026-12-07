@@ -1,5 +1,5 @@
 {
- "surahs": "054 (55 files)",
+ "surahs": "054 (55 files: 54 ayah files plus 000)",
  "editions": "128 kbps and 64 kbps; the 64 kbps edition is a re-encode of the 128 kbps files, not an independent cut. Timings measured separately in each edition and identical to the sample in 55 of 55 files",
  "method": "Transcription-first, the published method: whole-source read with the tree instrument, heard words aligned to the Uthmani text, each word assigned to the speech segment it overlaps most, and the boundary after ayah n placed at the midpoint of the silence run between the segment carrying ayah n's last word and the segment carrying ayah n+1's first word. The last ayah ends at the first silence run after the segment that carries its last word, because the closing formula is not in the Uthmani text. All source silence is kept, head and between ayahs; nothing is trimmed, faded or removed; the only operation is the cut. WHAT THIS PROVES: each file is the same stretch of the same master, located to one sample at 16 kHz by cross-correlation, the seams close to zero samples, and every file ends in measured silence. WHAT THIS DOES NOT PROVE: that every word inside a file is right; that needs a full word-level read of each delivered file, which this pass does not carry.",
  "masters": {
@@ -146,21 +146,65 @@
  ],
  "files": [
   {
+   "file": "054000",
+   "master": "054.mp3",
+   "start_s": 0.0,
+   "end_s": 15.971,
+   "dur_s": 15.971,
+   "plan_span": 704321,
+   "samples_44100": 704321,
+   "delta_samples": 0,
+   "cc_128k": null,
+   "cc_64k": null,
+   "editions_identical": true,
+   "reference_first_word": "أعوذ",
+   "reference_last_word": "الرحيم",
+   "note": "basmala file: head through the midpoint of the third silence run of the head (thr 0.003, min 0.30 s)",
+   "bytes": 256671,
+   "sha1_12": "923a400a204a",
+   "assertion": {
+    "128": true,
+    "64": true
+   },
+   "dur_check": {
+    "128": {
+     "000": 15.971,
+     "001": 7.781,
+     "old001": 23.752
+    },
+    "64": {
+     "000": 15.971,
+     "001": 7.781,
+     "old001": 23.752
+    }
+   },
+   "frames": {
+    "128": [
+     613,
+     299
+    ],
+    "64": [
+     613,
+     299
+    ]
+   }
+  },
+  {
    "file": "054001",
    "master": "054.mp3",
    "start_s": 15.971,
    "end_s": 23.752,
    "dur_s": 7.781,
-   "plan_span": 1047463,
-   "samples_44100": 1047463,
+   "plan_span": 343142,
+   "samples_44100": 343142,
    "delta_samples": 0,
    "cc_128k": 0.9999,
    "cc_64k": 0.9966,
    "editions_identical": true,
    "peak_ratio_128k": 15.758,
    "search_128k": "full-master chunked",
-   "sha1_12": "a064a7f86101",
-   "bytes": 381222,
+   "sha1_12": "7080af906b43",
+   "bytes": 125431,
    "reference_first_word": "بسم",
    "reference_last_word": "القمر",
    "first_heard_token": "أعوذ",
@@ -213,6 +257,7 @@
    },
    "overlap_samples": 0,
    "overlap_ms": 0,
+   "note": "re-cut at the basmala end by backfill_000: was 0.000-23.752 (23.752 s), now 15.9710-23.752 (7.7810 s)",
    "span_correction": {
     "by": "pusher",
     "date": "2026-12-08",
@@ -4699,5 +4744,61 @@
     "opens_on_own_first_word": true
    }
   ]
+ },
+ "basmala_000": {
+  "rule": "000 is the head through the midpoint of the pause after the basmala, that pause being the third silence run of the head at threshold 0.003 and minimum 0.30 s; 001 is re-cut from that instant to its published end",
+  "split_s": 15.971,
+  "head_runs": [
+   [
+    0.0,
+    2.155
+   ],
+   [
+    7.628,
+    9.698
+   ],
+   [
+    15.105,
+    16.837
+   ],
+   [
+    23.184,
+    24.32
+   ]
+  ],
+  "assertion": {
+   "128": true,
+   "64": true
+  },
+  "dur": {
+   "128": {
+    "000": 15.971,
+    "001": 7.781,
+    "old001": 23.752
+   },
+   "64": {
+    "000": 15.971,
+    "001": 7.781,
+    "old001": 23.752
+   }
+  },
+  "frames": {
+   "128": [
+    613,
+    299
+   ],
+   "64": [
+    613,
+    299
+   ]
+  }
+ },
+ "read_record": {
+  "spliced": [],
+  "restored": [],
+  "seam_stripped": [],
+  "seam_restored": [],
+  "read": "work/mainread_src/054001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
  }
 }
