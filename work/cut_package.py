@@ -18,7 +18,7 @@ disagreement rather than pushing something it cannot vouch for:
     python3 cut_package.py --surah 112 --package /downloads/pkg_112.zip
     python3 cut_package.py --surah 112 --package ... --no-push --scratch /tmp/t112
 """
-import argparse, hashlib, json, os, re, shutil, subprocess, sys, zipfile
+import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, zipfile
 _re2 = re
 
 SRC = os.path.expanduser('~/work/khosht')
@@ -416,6 +416,13 @@ def main():
             if l.startswith('SOURCE'):
                 # same fact, different filename: keep everything after the filename
                 l = re.sub(r'^SOURCE \S+', 'SOURCE <master>', l)
+            if l.startswith('READ '):
+                # The read mode string grew a dedup note after the worker ran its gate, so the archive's
+                # gate file and the package's spans describe the same read in different words. The count
+                # itself is not lost by comparing only the first clause: both gates print it on their
+                # dedup line, which is compared as its own fact (a worker saying 7 against my 8 stops the
+                # comparison there).
+                l = l.split(' ; ')[0]
             out.append(l)
         return out
 
@@ -446,16 +453,44 @@ def main():
                     break
         d000 = _hdr(os.path.join(work, '128', '%s000.mp3' % s))
         d001 = _hdr(os.path.join(work, '128', '%s001.mp3' % s))
-        if old001 is None:
-            raise SystemExit('001 split: the worker gate carries no EDITIONS line for %s001, so the split '
-                             'cannot be proved; not pushing' % s)
+
+        def _hdr_main(name):
+            # main's own copy of a published file, read out of the repository rather than from the tree's
+            # working directory, so a stale checkout cannot become the baseline.
+            with tempfile.NamedTemporaryFile(suffix='.mp3') as tf:
+                r = subprocess.run(['git', 'show', 'origin/main:' + name], cwd=_repo128,
+                                   stdout=tf, stderr=subprocess.PIPE)
+                if r.returncode:
+                    return None
+                tf.flush()
+                return _hdr(tf.name)
+
+        _repo128 = os.path.join(os.path.dirname(SRC), 'push_128')
+        b000, b001 = _hdr_main('%s000.mp3' % s), _hdr_main('%s001.mp3' % s)
+        # What the split must preserve depends on whether the surah already has a 000.
+        #
+        # First cut: the package's gate measured the unsplit 001, so new 000 + new 001 must equal it.
+        # Re-issue: main already carries a 000 and a split 001, and the package's gate measures the SPLIT
+        # 001 - so comparing the sum against that line can never pass. 074's re-issue was refused by
+        # exactly that (000 14.059 + 001 5.238 = 19.297 against a 001 of 5.238, while main's own pair is
+        # 14.059 + 5.238). Deleting the check would remove the only proof that the re-cut lost no audio,
+        # so the baseline moves to main's pair instead: the same equality, measured against the right one.
+        if b000 is not None and b001 is not None:
+            expected = b000 + b001
+            base_note = 'main 000 %.4f + main 001 %.4f = %.4f' % (b000, b001, expected)
+        elif old001 is not None:
+            expected = old001
+            base_note = 'the worker old 001 %.4f' % old001
+        else:
+            raise SystemExit('001 split: neither main nor the worker gate carries a 001 for %s, so the '
+                             'split cannot be proved; not pushing' % s)
         frame = 1152 / 44100.0
-        if abs((d000 + d001) - old001) > frame:
-            raise SystemExit('001 split does not add up: 000 %.4f + 001 %.4f = %.4f against the old 001 '
-                             '%.4f (tolerance one frame %.4f); not pushing'
-                             % (d000, d001, d000 + d001, old001, frame))
-        print('%s001 split proved: 000 %.4f + 001 %.4f = %.4f, the worker old 001 %.4f, frame-equal '
-              '(%d comparison lines naming 001 set aside)' % (s, d000, d001, d000 + d001, old001,
+        if abs((d000 + d001) - expected) > frame:
+            raise SystemExit('001 split does not add up: 000 %.4f + 001 %.4f = %.4f against %s '
+                             '(tolerance one frame %.4f); not pushing'
+                             % (d000, d001, d000 + d001, base_note, frame))
+        print('%s001 split proved: 000 %.4f + 001 %.4f = %.4f, %s, frame-equal '
+              '(%d comparison lines naming 001 set aside)' % (s, d000, d001, d000 + d001, base_note,
                                                               before - len(m) - len(t)))
     # Contiguous joins. The owner ruled (7 Dec 2026) that where the reciter leaves no silence the cut goes
     # at the read's word edge, and main's instruction is to treat such a file as a contiguous join: check
