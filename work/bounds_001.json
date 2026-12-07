@@ -1,0 +1,172 @@
+{
+ "surah": "001",
+ "ayahs": 7,
+ "audio_s": 66.769,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "work/mainread_src/001001.json",
+ "audio": "src/fatiha_full.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 10,
+  "segments": 9
+ },
+ "tokens": {
+  "expected": 34,
+  "heard": 37,
+  "paired": 34
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "001001",
+   "before_ayah": "001002",
+   "last_word": "ٱلرَّحِيمِ",
+   "first_word": "ٱلْحَمْدُ",
+   "last_word_heard": "الرحيم",
+   "first_word_heard": "الحمد",
+   "segments": [
+    1,
+    2
+   ],
+   "status": "cut",
+   "run": [
+    12.692,
+    13.704
+   ],
+   "cut_s": 13.198
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "001002",
+   "before_ayah": "001003",
+   "last_word": "ٱلْعَٰلَمِينَ",
+   "first_word": "ٱلرَّحْمَٰنِ",
+   "last_word_heard": "العالمين",
+   "first_word_heard": "الرحمن",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    18.753,
+    19.567
+   ],
+   "cut_s": 19.16
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "001003",
+   "before_ayah": "001004",
+   "last_word": "ٱلرَّحِيمِ",
+   "first_word": "مَٰلِكِ",
+   "last_word_heard": "الرحيم",
+   "first_word_heard": "مالك",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    23.451,
+    24.409
+   ],
+   "cut_s": 23.93
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "001004",
+   "before_ayah": "001005",
+   "last_word": "ٱلدِّينِ",
+   "first_word": "إِيَّاكَ",
+   "last_word_heard": "الدين",
+   "first_word_heard": "إياك",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    27.964,
+    28.914
+   ],
+   "cut_s": 28.439
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "001005",
+   "before_ayah": "001006",
+   "last_word": "نَسْتَعِينُ",
+   "first_word": "ٱهْدِنَا",
+   "last_word_heard": "نستعين",
+   "first_word_heard": "إهدنا",
+   "segments": [
+    5,
+    6
+   ],
+   "status": "cut",
+   "run": [
+    34.506,
+    35.579
+   ],
+   "cut_s": 35.043
+  },
+  {
+   "boundary": 6,
+   "after_ayah": "001006",
+   "before_ayah": "001007",
+   "last_word": "ٱلْمُسْتَقِيمَ",
+   "first_word": "صِرَٰطَ",
+   "last_word_heard": "المستقيم",
+   "first_word_heard": "صراط",
+   "segments": [
+    6,
+    7
+   ],
+   "status": "cut",
+   "run": [
+    40.152,
+    41.426
+   ],
+   "cut_s": 40.789
+  },
+  {
+   "boundary": 7,
+   "after_ayah": "001007",
+   "before_ayah": null,
+   "last_word": "ٱلضَّآلِّينَ",
+   "closing": true,
+   "last_word_heard": "اللين",
+   "segment": [
+    41.426,
+    54.88
+   ],
+   "status": "cut",
+   "run": [
+    54.88,
+    55.821
+   ],
+   "cut_s": 55.35
+  }
+ ],
+ "known": [
+  13.198,
+  19.16,
+  23.93,
+  28.439,
+  35.043,
+  40.789,
+  55.35
+ ],
+ "delta_ms": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ]
+}

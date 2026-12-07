@@ -2,6 +2,8 @@
 
 > **هذا المستودع: النسخة 64 كيلوبت، معاد ترميزها من نسخة 128 كيلوبت بالمُرمِّز نفسه (`libmp3lame`، 64 كيلوبت، 44100 هرتز، ستيريو).** النسخة الأصلية 128 كيلوبت في https://github.com/mahmoud01090723076-max/mahmoud-el-khosht-murattal-radio-128kbps-ayat.
 
+**طريقة تحديد حدود الآيات لكل سورة بعد الفاتحة، ومعها الضبط على الفاتحة وأدلة أن الضبط يفشل حين يجب: `METHOD.md`، والأداة `work/align_boundaries.py`.**
+
 ## المستودعان
 
 - النسخة 128 كيلوبت: https://github.com/mahmoud01090723076-max/mahmoud-el-khosht-murattal-radio-128kbps-ayat
