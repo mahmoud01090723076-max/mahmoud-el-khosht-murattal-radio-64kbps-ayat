@@ -1,0 +1,234 @@
+{
+ "surah": "104",
+ "ayahs": 9,
+ "audio_s": 72.274,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/104001.json",
+ "audio": "src/Surah-1188.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 13,
+  "segments": 12
+ },
+ "tokens": {
+  "expected": 42,
+  "heard": 48,
+  "paired": 42
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "104001",
+   "before_ayah": "104002",
+   "last_word": "لُّمَزَةٍ",
+   "first_word": "ٱلَّذِى",
+   "last_word_heard": "اللمزة",
+   "first_word_heard": "الذي",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    19.055,
+    19.704
+   ],
+   "cut_s": 19.38,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "104002",
+   "before_ayah": "104003",
+   "last_word": "وَعَدَّدَهُۥ",
+   "first_word": "يَحْسَبُ",
+   "last_word_heard": "وعدد",
+   "first_word_heard": "يحسب",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    24.54,
+    25.28
+   ],
+   "cut_s": 24.91,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "104003",
+   "before_ayah": "104004",
+   "last_word": "أَخْلَدَهُۥ",
+   "first_word": "كَلَّا",
+   "last_word_heard": "أخلد",
+   "first_word_heard": "كلا",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    30.516,
+    31.325
+   ],
+   "cut_s": 30.92,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "104004",
+   "before_ayah": "104005",
+   "last_word": "ٱلْحُطَمَةِ",
+   "first_word": "وَمَآ",
+   "last_word_heard": "الحطم",
+   "first_word_heard": "وما",
+   "segments": [
+    5,
+    6
+   ],
+   "status": "cut",
+   "run": [
+    36.611,
+    37.301
+   ],
+   "cut_s": 36.956,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "104005",
+   "before_ayah": "104006",
+   "last_word": "ٱلْحُطَمَةُ",
+   "first_word": "نَارُ",
+   "last_word_heard": "الحطم",
+   "first_word_heard": "نار",
+   "segments": [
+    6,
+    7
+   ],
+   "status": "cut",
+   "run": [
+    41.581,
+    42.298
+   ],
+   "cut_s": 41.94,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 6,
+   "after_ayah": "104006",
+   "before_ayah": "104007",
+   "last_word": "ٱلْمُوقَدَةُ",
+   "first_word": "ٱلَّتِى",
+   "last_word_heard": "الموقد",
+   "first_word_heard": "التي",
+   "segments": [
+    7,
+    8
+   ],
+   "status": "cut",
+   "run": [
+    45.585,
+    46.262
+   ],
+   "cut_s": 45.924,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 7,
+   "after_ayah": "104007",
+   "before_ayah": "104008",
+   "last_word": "ٱلْأَفْـِٔدَةِ",
+   "first_word": "إِنَّهَا",
+   "last_word_heard": "الأفئد",
+   "first_word_heard": "إنها",
+   "segments": [
+    8,
+    9
+   ],
+   "status": "cut",
+   "run": [
+    50.696,
+    51.44
+   ],
+   "cut_s": 51.068,
+   "cut_kind": "silence"
+  },
+  {
+   "boundary": 8,
+   "after_ayah": "104008",
+   "before_ayah": "104009",
+   "last_word": "مُّؤْصَدَةٌ",
+   "first_word": "فِى",
+   "last_word_heard": "مصد",
+   "first_word_heard": "في",
+   "segments": [
+    9,
+    9
+   ],
+   "status": "cut",
+   "segment": [
+    51.44,
+    56.346
+   ],
+   "cut_kind": "voiced_word_edge",
+   "cut_s": 55.92,
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "مُّؤْصَدَةٌ",
+     "first": "فِى"
+    },
+    "heard": {
+     "last": [
+      "مصد",
+      54.54,
+      55.92
+     ],
+     "first": [
+      "في",
+      55.92,
+      57.18
+     ]
+    },
+    "match_ratio": {
+     "last": 0.75,
+     "first": 1.0
+    },
+    "word_edge_s": 55.92,
+    "segment_covered": [
+     54.54,
+     57.18
+    ],
+    "quietest_frame": {
+     "at_s": 56.477,
+     "rms": 0.0,
+     "from_edge_ms": 557.0
+    }
+   }
+  },
+  {
+   "boundary": 9,
+   "after_ayah": "104009",
+   "before_ayah": null,
+   "last_word": "مُّمَدَّدَةٍۭ",
+   "closing": true,
+   "last_word_heard": "ممدد",
+   "segment": [
+    57.106,
+    60.822
+   ],
+   "status": "cut",
+   "run": [
+    60.822,
+    62.279
+   ],
+   "cut_s": 61.55,
+   "cut_kind": "silence"
+  }
+ ]
+}
