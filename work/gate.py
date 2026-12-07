@@ -250,16 +250,32 @@ def main():
             print('COVER-UNVERIFIED no master to measure the record against -> could not check')
             unverified.append('50')
         else:
+            bad = []
             import align_boundaries as A
             segs, _r, _d, _m = A.segments_and_runs(master_path, stream=True)
             measured = sum(1 for a, b in segs if b - a >= min_s)
             agree = (measured == ge)
-            ok = (not unc) and agree
+            ok = (not bad) and agree
             print('COVER master has %d speech segments >= %.1f s at thr %.3f; record says %d; %d with '
                   'no heard word -> %s' % (measured, min_s, thr, ge, len(unc), 'pass' if ok else 'FAIL'))
+            # The basmala is its own file now (000), and this reader skips it, so the stretch it occupies
+            # carries no heard word by construction. An uncovered span that lies entirely inside the 000
+            # file is accounted for by that file and is not a dropped read; anything reaching past 000 is
+            # still a hole and still fails.
+            d000 = 0.0
+            p000 = os.path.join(ROOT, '128', '%s000.mp3' % s)
+            if os.path.exists(p000):
+                d000 = probe(p000)[0]
             for u in unc:
+                inside = u.get('start_s') is not None and u.get('end_s') is not None and \
+                    float(u['end_s']) <= d000 + 0.001 and d000 > 0
+                if inside:
+                    print('COVER-EXEMPT basmala: gap %s-%s s lies inside the 000 file (%.3f s), which this '
+                          'reader reads without words -> exempt' % (u.get('start_s'), u.get('end_s'), d000))
+                    continue
                 print('COVER gap %s-%s s (%s s) peak rms %s no heard word -> FAIL'
                       % (u.get('start_s'), u.get('end_s'), u.get('dur_s'), u.get('peak_rms')))
+                bad.append(u)
             if not agree:
                 print('COVER record and master disagree on the segment count (%d vs %d); the record '
                       'does not describe this file -> FAIL' % (ge, measured))

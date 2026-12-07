@@ -19,6 +19,7 @@ disagreement rather than pushing something it cannot vouch for:
     python3 cut_package.py --surah 112 --package ... --no-push --scratch /tmp/t112
 """
 import argparse, hashlib, json, os, re, shutil, subprocess, sys, zipfile
+_re2 = re
 
 SRC = os.path.expanduser('~/work/khosht')
 TREE128 = os.path.expanduser('~/work/push_128')
@@ -177,7 +178,7 @@ def main():
                          'empty (%s); holding the package' % places)
     if have:
         print('repairs recorded in %s: %s region(s)' % (', '.join(have), places[have[0]]))
-        for r in (s_rep or b_rep or r_rep)[:6]:
+        for r in ((s_rep or b_rep or r_rep) or [])[:6]:
             print('   repair %s' % json.dumps(r, ensure_ascii=False)[:240])
     else:
         print('no repair record in the package (no repairs declared)')
@@ -247,8 +248,22 @@ def main():
             continue
         out128 = os.path.join(work, '128', nm + '.mp3')
         if a.resume and os.path.exists(out128) and os.path.exists(os.path.join(work, '64', nm + '.mp3')):
-            made.append(nm)
-            continue
+            # A killed run leaves a half-written file behind, and a resume that trusts existence then
+            # publishes it: 033053 went out at 33.75 s against a planned 108.99 s that way. Compare each
+            # existing file's duration with the plan and re-cut the ones that do not match.
+            def _d(p):
+                r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+                                    '-of', 'default=nw=1:nk=1', p], capture_output=True, text=True)
+                try:
+                    return float(r.stdout.strip())
+                except ValueError:
+                    return -1.0
+            want = en - st
+            d128, d64 = _d(out128), _d(os.path.join(work, '64', nm + '.mp3'))
+            if abs(d128 - want) <= 0.5 and abs(d64 - want) <= 0.5:
+                made.append(nm)
+                continue
+            print('resume: %s was %.3f / %.3f s against a planned %.3f s; re-cutting' % (nm, d128, d64, want))
         must('ffmpeg', '-v', 'error', '-i', wav, '-ss', '%.3f' % st, '-t', '%.3f' % (en - st),
              '-ar', '44100', '-ac', '2', '-c:a', 'libmp3lame', '-b:a', '128k', out128, '-y')
         out64 = os.path.join(work, '64', nm + '.mp3')
@@ -320,6 +335,9 @@ def main():
             l = l.strip()
             if not l:
                 continue
+            if _re2.match(r'^exit \d+$', l):
+                # some lanes append their own exit line to gate_<surah>.txt; it is not a gate fact
+                continue
             if l.startswith('COUNT'):
                 # the count line gained the basmala fact; compare the check, not the sentence
                 l = 'COUNT'
@@ -376,7 +394,7 @@ def main():
     # segments with no heard word). A package built before they existed cannot carry them, so they are
     # printed separately as declared additions and never counted as a disagreement. Every other line
     # must match exactly.
-    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ', 'READ ', 'COVER', 'COVER-UNVERIFIED')
+    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ', 'READ ', 'COUNT', 'COVER', 'COVER-UNVERIFIED')
     # A line is a declared addition only if the worker's gate does not print it too. Once a box pulls
     # the same gate, COUNT/COVER/READ appear on both sides and must compare as shared lines.
     added = [l for l in m if l.startswith(mine_only) and l not in t]
