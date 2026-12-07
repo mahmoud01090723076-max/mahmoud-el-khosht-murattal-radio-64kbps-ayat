@@ -96,9 +96,9 @@
   {
    "file": "078001",
    "master": "Surah-320245202417870.mp3",
-   "start_s": 0.0,
+   "start_s": 12.588,
    "end_s": 19.149,
-   "dur_s": 19.149,
+   "dur_s": 6.561,
    "plan_span": 844471,
    "samples_44100": 844471,
    "delta_samples": 0,
@@ -160,7 +160,14 @@
     "sha1_12": "dbfee9de3562"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "span_correction": {
+    "by": "pusher",
+    "date": "2026-12-08",
+    "reapplied": true,
+    "reason": "re-issue of a pre-sweep archive overwrote the corrected 001 row; re-applied on top of it",
+    "proof": "000 12.5880 + 001 6.5610 = 19.1490 against the recorded old 001 19.1490, within one frame 0.02612"
+   }
   },
   {
    "file": "078002",
