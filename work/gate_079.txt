@@ -1,6 +1,6 @@
 SOURCE surah_079.mp3 bytes 5092876 declared 5092876 range-total 5092876 -> True | decoded 318.238 s vs 318.238 -> True | frames 12185 leftover 0 -> True
 READ read not named | read mode not stated in spans
-COUNT 079 files 128 46, 64 46, in the table 46, reference 46 ayahs -> pass
+COUNT 079 files 128 47, 64 47, in the table 46, reference 46 ayahs, basmala 000 present -> pass
 SEAM 079001|079002 delta 0 samples
 SEAM 079002|079003 delta 0 samples
 SEAM 079003|079004 delta 0 samples
@@ -47,7 +47,7 @@ SEAM 079043|079044 delta 0 samples
 SEAM 079044|079045 delta 0 samples
 SEAM 079045|079046 delta 0 samples
 SEAM worst |delta| 33 samples (tolerance 220)
-CLOSURE 079001 tail silence 0.304 s, last-200ms rms 0.00064 -> pass
+CLOSURE 079001 tail silence 0.306 s, last-200ms rms 0.00064 -> pass
 CLOSURE 079002 tail silence 0.312 s, last-200ms rms 0.00012 -> pass
 CLOSURE 079003 tail silence 0.305 s, last-200ms rms 0.00056 -> pass
 CLOSURE 079004 tail silence 0.299 s, last-200ms rms 0.00000 -> pass
@@ -93,7 +93,8 @@ CLOSURE 079043 tail silence 0.421 s, last-200ms rms 0.00000 -> pass
 CLOSURE 079044 tail silence 0.783 s, last-200ms rms 0.00000 -> pass
 CLOSURE 079045 tail silence 0.441 s, last-200ms rms 0.00000 -> pass
 CLOSURE 079046 tail silence 0.620 s, last-200ms rms 0.00000 -> pass
-EDITIONS 079001 128 712 frames (820224 samples, header 18.5450 s) 64 712 frames (820224 samples, header 18.5450 s) leftover 0/0 -> pass
+VOICED-CUT 079001 cut 18.545 s; no qualifying silence run within 2.0 s (nearest 0.301 s away) -> pass
+EDITIONS 079001 128 199 frames (229248 samples, header 5.1330 s) 64 199 frames (229248 samples, header 5.1330 s) leftover 0/0 -> pass
 EDITIONS 079002 128 181 frames (208512 samples, header 4.6690 s) 64 181 frames (208512 samples, header 4.6690 s) leftover 0/0 -> pass
 EDITIONS 079003 128 152 frames (175104 samples, header 3.9170 s) 64 152 frames (175104 samples, header 3.9170 s) leftover 0/0 -> pass
 EDITIONS 079004 128 157 frames (180864 samples, header 4.0480 s) 64 157 frames (180864 samples, header 4.0480 s) leftover 0/0 -> pass
@@ -139,5 +140,5 @@ EDITIONS 079043 128 232 frames (267264 samples, header 5.9850 s) 64 232 frames (
 EDITIONS 079044 128 225 frames (259200 samples, header 5.8230 s) 64 225 frames (259200 samples, header 5.8230 s) leftover 0/0 -> pass
 EDITIONS 079045 128 384 frames (442368 samples, header 9.9670 s) 64 384 frames (442368 samples, header 9.9670 s) leftover 0/0 -> pass
 EDITIONS 079046 128 512 frames (589824 samples, header 13.3220 s) 64 512 frames (589824 samples, header 13.3220 s) leftover 0/0 -> pass
-COVER 49 speech segments >= 2.0 s at thr 0.003, 0 with no heard word -> pass
+COVER master has 49 speech segments >= 2.0 s at thr 0.003 (50 in all); record says 49 (not stated in all); 0 with no heard word -> pass
 GATE PASS 0
