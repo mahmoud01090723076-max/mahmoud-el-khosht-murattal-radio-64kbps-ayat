@@ -549,9 +549,13 @@ def main():
     # COUNT and COVER are my additions to the gate (ayah count against the reference, and long speech
     # segments with no heard word). A package built before they existed cannot carry them, so they are
     # printed separately as declared additions and never counted as a disagreement. Every other line
-    # must match exactly.
-    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ', 'READ ', 'VOICED-CUT ', 'COUNT', 'COVER',
-                 'COVER-UNVERIFIED', 'VOICED-CUT')
+    # must match exactly. PLACE is the placement record's own line (the six-value route, the three
+    # states, the rule behind a voiced cut, the inferred flag): it was added on 8 Dec 2026, so no
+    # package built before it can carry it, and it describes the record the package ships rather than
+    # the audio - the gate on both sides reads the same spans and bounds. TREE is the provenance line
+    # gate_run.py sets, not a fact about a file.
+    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ', 'READ ', 'VOICED-CUT ', 'PLACE ', 'TREE ',
+                 'COUNT', 'COVER', 'COVER-UNVERIFIED', 'VOICED-CUT', 'PLACE', 'TREE')
     # A line is a declared addition only if the worker's gate does not print it too. Once a box pulls
     # the same gate, COUNT/COVER/READ appear on both sides and must compare as shared lines.
     added = [l for l in m if l.startswith(mine_only) and l not in t]

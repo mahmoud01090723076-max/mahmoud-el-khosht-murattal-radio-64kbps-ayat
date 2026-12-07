@@ -5,7 +5,10 @@
  10  source gate: the master is not the file the server declared (bytes, frame alignment, duration)
  20  seam gate: a boundary is not one shared point (delta > 5 ms between one file's end and the next file's start)
  30  closure gate: a file ends while audio is still sounding (no measured tail silence)
- 40  editions gate: the 64 kbps edition does not match the 128 kbps edition to the sample
+  40  editions gate: the 64 kbps edition does not match the 128 kbps edition to the sample
+ 51  coverage: a hole left open with no windowed attempt behind it (a hole nobody measured)
+ 60  placement record: a field of the current generation is absent or wrong
+ 70  placement record: the row predates the field the check requires (a VERSION, not a fault)
 
 This is the generalisation of gate001.py, which was written for surah 001 only. It reads
 work/spans_<surah>.json for the source record and the per-file rows, and it takes no other input, so
@@ -18,7 +21,7 @@ gate instead of being checked under the wrong name.
 Every check prints what it measured. A check is only trusted once it has been shown to fail on a
 broken input; work/negative_controls.txt holds the runs.
 """
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
 import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools'))
@@ -26,8 +29,11 @@ from env import load, runs, SR
 from spans import measure, measure_full
 
 MIN_TAIL = 0.20        # s of measured silence at the end of every file
-TAIL_THR = 0.005       # -46 dB
+TAIL_THR = 0.005       # -46 dB; the floor under the relative route, and the fallback when a file has
+                       # no measurable speech level
 SEAM_TOL = 220         # samples at 44.1 kHz = 5 ms
+REL_DB = 25.0          # a tail this far below the file's own speech level is silence (043056: 30 dB)
+SPEECH_MIN = 0.02      # below this the relative route is not available and the floor is the test
 
 
 def sha_full(p):
@@ -75,6 +81,304 @@ BAND = (1.4, 3.3)   # voiced seconds per letter name, measured across 042 (1.81,
 # Extend this band only with measurements, never by judgement. The owner listened to 042's حم and عسق on
 # 7 Dec 2026 and confirmed every letter name is present at 1.808 s/letter, so the middle of the band is
 # cleared by ear: do not tighten it toward 1.4, or correct ayahs will start failing test 4.
+
+
+# ==================== the placement record: routes, states, rules ====================
+# The six routes, defined once, before any lane fills the field. cut_kind answers "which route placed
+# this cut". The old value "silence" answered a different question (was this a silence cut) and never
+# which rule placed it, so it is refused. A row written before this contract is refused as a VERSION,
+# because no row can be at fault for a field that postdates it - but it is still refused: an unchecked
+# row is not a passed row.
+CUT_KINDS = ('silence_midpoint', 'voiced_word_edge', 'second_decode_voiced_edge',
+             'segment_route', 'run_in_token', 'stepped_threshold')
+VOICED_KINDS = ('voiced_word_edge', 'second_decode_voiced_edge', 'run_in_token', 'stepped_threshold')
+# A span that was extended carries its evidence: the heard interval, the window it was read in, the
+# pads and the beams. The flag that the interval was INFERRED is required the way placed_by is.
+EXTENSION_KEYS = ('heard_s', 'heard_e', 'window_s', 'window', 'pad_s', 'pads', 'beams',
+                  'extended', 'span_extended')
+VERSION = 70           # the row predates the field the check requires
+RECORD = 60            # the row carries the generation and the field is absent or wrong
+HOLE_UNMEASURED = 51   # a hole left open with no windowed attempt behind it
+LATIN = re.compile('[A-Za-z]')
+ARABIC = re.compile('[\u0600-\u06FF]')
+DIGITS = re.compile('[0-9]')
+
+
+def speech_level(x):
+    """The file's own speech level: the 90th percentile of its 20 ms frame rms. Measured, not assumed."""
+    hop = int(0.020 * SR)
+    n = len(x) // hop
+    if n < 1:
+        return 0.0
+    rms = np.sqrt((x[:n * hop].reshape(n, hop) ** 2).mean(axis=1))
+    return float(np.percentile(rms, 90))
+
+
+def closure_tail(x):
+    """Silence at the end of a file, measured against the same file's speech level.
+
+    The relative route is the test: a tail this far below the file's own speech is silence, however
+    loud it is. The absolute threshold stays underneath as a floor, so the route can never be stricter
+    than the absolute test it replaces, and it is the fallback when no speech level can be measured.
+    043056 is the case that forced it: a 0.094 s tail at the absolute 0.005 (a FAIL against a 0.20 s
+    minimum) is 0.317 s at -25 dB of its own speech, and the owner's ruling is that its cut is right.
+    """
+    dur = len(x) / SR
+    speech = speech_level(x)
+    rel_thr = round(speech * 10 ** (-REL_DB / 20.0), 6)
+    if speech >= SPEECH_MIN:
+        thr = max(rel_thr, TAIL_THR)
+        route = ('relative route: -%g dB of speech %.4f = %.5f' % (REL_DB, speech, rel_thr)
+                 if rel_thr > TAIL_THR else
+                 'absolute floor: -%g dB of speech %.4f is %.5f, below the floor %.3f'
+                 % (REL_DB, speech, rel_thr, TAIL_THR))
+    else:
+        thr = TAIL_THR
+        route = 'absolute fallback: no measurable speech level (%.4f)' % speech
+    R, _ = runs(x, thr, 0.010)
+    tail = R[-1] if R and abs(R[-1][1] - dur) < 0.02 else (dur, dur, 0.0)
+    t = round(tail[1] - tail[0], 3)
+    floor = round(float(np.sqrt((x[-int(0.2 * SR):] ** 2).mean())), 5)
+    Rabs, _ = runs(x, TAIL_THR, 0.010)
+    tabs = round(Rabs[-1][1] - Rabs[-1][0], 3) if Rabs and abs(Rabs[-1][1] - dur) < 0.02 else 0.0
+    db = round(20 * np.log10(floor / speech), 1) if speech > 0 and floor > 0 else None
+    return {'dur': dur, 'speech': speech, 'thr': thr, 'route': route, 'tail': t, 'floor': floor,
+            'ok': (t >= MIN_TAIL and floor <= thr), 'abs_tail': tabs, 'db_below_speech': db}
+
+
+def surah_has_read(ROOT, rec, s):
+    """Does this surah ship a read? A field that claims work must be checked against the work existing."""
+    rp = (rec or {}).get('read')
+    cands = []
+    if isinstance(rp, str):
+        cands.append(rp)
+    elif isinstance(rp, list):
+        cands += [x for x in rp if isinstance(x, str)]
+    for p in cands:
+        q = p if os.path.isabs(p) else os.path.join(ROOT, p)
+        if os.path.exists(q):
+            return True
+    return False
+
+
+def row_generation(row):
+    """A row's generation, from the fields it carries, never from a list of surah names. B is the
+    generation this gate requires: match_ratio, digits_stripped and a cut_kind from the six-value set."""
+    if 'match_ratio' in row and 'digits_stripped' in row and 'cut_kind' in row:
+        return 'B'
+    return 'A'
+
+
+def is_voiced(row, voiced_cuts=frozenset()):
+    """A placement that is not a pause placement, from the row's own fields or the record's list."""
+    k = str(row.get('cut_kind') or '')
+    return (k in VOICED_KINDS or k == 'contiguous_join' or bool(row.get('voiced_seam'))
+            or bool(row.get('voiced_cut')) or bool(row.get('contiguous_join'))
+            or str(row.get('file') or '') in voiced_cuts)
+
+
+def row_findings(row, gen, has_read, voiced_cuts=frozenset()):
+    """Every refusal one placement row earns, as (class, code, detail). The code says whether the row
+    is at fault (60) or predates the field (70); the class is one fact, so a record that is old
+    everywhere is one line with a count and not four thousand lines."""
+    out = []
+    code = VERSION if gen == 'A' else RECORD
+    old = ' (the row is generation A: the field postdates it)' if gen == 'A' else ''
+    for f in ('match_ratio', 'digits_stripped'):
+        if f not in row:
+            out.append((f, code, 'absent' + old))
+            continue
+        v = row[f]
+        if f == 'match_ratio':
+            if v is not None and (isinstance(v, bool) or not isinstance(v, (int, float))):
+                out.append((f, RECORD, 'neither a number nor null: %r' % (v,)))
+        else:
+            if v is not None and not isinstance(v, list):
+                out.append((f, RECORD, 'neither a list nor null: %r' % (v,)))
+            elif v == [] and not has_read:
+                out.append((f, RECORD, '[] claims a measurement, and the surah ships no read: '
+                                       'nothing could have been stripped'))
+    if 'cut_kind' not in row:
+        out.append(('cut_kind', code, 'absent' + old))
+    elif str(row.get('cut_kind')) not in CUT_KINDS:
+        out.append(('cut_kind', code, '%r is outside the six-value set' % (row.get('cut_kind'),)))
+    if is_voiced(row, voiced_cuts):
+        pb = row.get('placed_by')
+        if not (isinstance(pb, str) and pb.strip()):
+            out.append(('placed_by', code, 'voiced placement with no rule named' + old))
+    ev = sorted(k for k in EXTENSION_KEYS if k in row)
+    if ev and 'inferred' not in row:
+        out.append(('inferred', RECORD, 'extended span (%s) with no inferred flag' % ', '.join(ev)))
+    if 'inferred' in row:
+        if not isinstance(row['inferred'], bool):
+            out.append(('inferred', RECORD, 'inferred is %r, not a flag' % (row['inferred'],)))
+        elif row['inferred'] is True:
+            miss = [n for n, have in (('window', 'window_s' in row or 'window' in row),
+                                      ('pads', 'pads' in row or 'pad_s' in row),
+                                      ('beams', 'beams' in row)) if not have]
+            if miss:
+                out.append(('inferred', RECORD, 'inferred interval without %s' % ', '.join(miss)))
+    return out
+
+
+def placement_report(ROOT, s, spans_rows, voiced_cuts=frozenset()):
+    """One line per finding class per record family: the counts, the generations and the rows named."""
+    lines, codes = [], []
+    rec = None
+    bp = os.path.join(ROOT, 'work', 'bounds_%s.json' % s)
+    if os.path.exists(bp):
+        try:
+            rec = json.load(open(bp, encoding='utf-8'))
+        except Exception as e:
+            lines.append('PLACE bounds_%s.json unreadable (%s) -> the placement record was not checked'
+                         % (s, e))
+    has_read = surah_has_read(ROOT, rec, s)
+    for family, rws in (('bounds', (rec or {}).get('rows') or []), ('spans', spans_rows or [])):
+        if not rws:
+            continue
+        gen = {'A': 0, 'B': 0}
+        groups = {}
+        for r in rws:
+            g = row_generation(r)
+            gen[g] += 1
+            for cls, code, detail in row_findings(r, g, has_read, voiced_cuts):
+                groups.setdefault((cls, code, detail), []).append(
+                    str(r.get('file') or r.get('boundary') or '?'))
+        lines.append('PLACE %s %s rows %d: generation B %d, generation A %d%s'
+                     % (s, family, len(rws), gen['B'], gen['A'],
+                        '' if gen['A'] == 0 else ' (the gate requires generation B: match_ratio, '
+                        'digits_stripped, a cut_kind from the six-value set, placed_by where voiced)'))
+        nm = sum(1 for r in rws if r.get('match_ratio', 'absent') is None)
+        nd = sum(1 for r in rws if r.get('digits_stripped', 'absent') is None)
+        if nm or nd:
+            lines.append('PLACE %s %s not measured: match_ratio null x%d, digits_stripped null x%d '
+                         '(a work queue, not a red wall)' % (s, family, nm, nd))
+        if not groups:
+            lines.append('PLACE %s %s every row carries the current generation and the current values -> pass'
+                         % (s, family))
+        for (cls, code, detail), who in sorted(groups.items()):
+            codes.append(code)
+            lines.append('PLACE %s %s %s %s x%d -> %s %d [first: %s]'
+                         % (s, family, cls, detail, len(who),
+                            'VERSION' if code == VERSION else ('RECORD' if code == RECORD else code),
+                            code, ' '.join(who[:3])))
+    return lines, codes
+
+
+def stripped_tokens(ROOT, rec, s):
+    """Every token the aligner dropped, with its span: the record's own lists, and the read itself,
+    where a non-Arabic word still has a span. This is the accounting that decides whether a head gap
+    is a hole."""
+    out = []
+    for key in ('digits_stripped', 'empty_stripped', 'non_arabic_stripped', 'english_stripped',
+                'stripped_non_arabic', 'stripped'):
+        v = (rec or {}).get(key)
+        if isinstance(v, list):
+            for t in v:
+                if isinstance(t, dict) and t.get('s') is not None and t.get('e') is not None:
+                    out.append({'w': str(t.get('w', '')), 's': float(t['s']), 'e': float(t['e']),
+                                'src': key})
+    rp = (rec or {}).get('read')
+    if isinstance(rp, str) and rp:
+        q = rp if os.path.isabs(rp) else os.path.join(ROOT, rp)
+        try:
+            words = json.load(open(q, encoding='utf-8')).get('words') or []
+        except Exception:
+            words = []
+        for t in words:
+            if not isinstance(t, dict) or t.get('s') is None or t.get('e') is None:
+                continue
+            w = str(t.get('w', ''))
+            if not ARABIC.search(w) and (LATIN.search(w) or DIGITS.search(w)):
+                out.append({'w': w, 's': float(t['s']), 'e': float(t['e']), 'src': 'read'})
+    return out
+
+
+def _union_cover(iv):
+    iv = sorted(iv)
+    tot, cur = 0.0, None
+    for a, b in iv:
+        if cur is None or a > cur[1]:
+            if cur:
+                tot += cur[1] - cur[0]
+            cur = [a, b]
+        else:
+            cur[1] = max(cur[1], b)
+    if cur:
+        tot += cur[1] - cur[0]
+    return tot
+
+
+def stripped_accounting(gap, tokens):
+    """Is this gap's audio accounted for by a token the aligner stripped rather than by nothing?
+    The test is the audio being accounted for, never the position in the file: a gap with a stripped
+    token behind it is excluded, a gap with nothing behind it is a hole like any other. A gap that
+    only a numeral accounts for is not excluded here - the numeral bucket is its own check."""
+    a, b = float(gap['start_s']), float(gap['end_s'])
+    width = max(b - a, 1e-9)
+    inside = [t for t in tokens if t['e'] > a and t['s'] < b]
+    latin = [t for t in inside if LATIN.search(t['w']) and not ARABIC.search(t['w'])]
+    numeral = [t for t in inside if not (LATIN.search(t['w']) and not ARABIC.search(t['w']))
+               and DIGITS.search(t['w'])]
+    cover = _union_cover([(max(a, t['s']), min(b, t['e'])) for t in inside
+                          if min(b, t['e']) > max(a, t['s'])])
+    frac = cover / width
+    if latin and frac >= 0.80:
+        return {'ok': True, 'line': 'COVER gap %.3f-%.3f s (%.3f s) accounted for by %d stripped token(s) '
+                                    'covering %.3f s (%.0f%%): %s -> English rendering, excluded, not a hole'
+                                    % (a, b, width, len(inside), cover, 100 * frac,
+                                       ' '.join(repr(t['w'].strip()) for t in latin[:6]))}
+    if numeral and frac >= 0.80:
+        return {'ok': False, 'line': 'COVER gap %.3f-%.3f s (%.3f s) accounted for by stripped numeral '
+                                     'token(s) %s covering %.3f s -> not excluded here (the numeral class '
+                                     'is a separate check), counted below'
+                                     % (a, b, width, ' '.join(repr(t['w'].strip()) for t in numeral[:6]), cover)}
+    return {'ok': False, 'line': 'COVER gap %.3f-%.3f s (%.3f s): %d stripped token(s) inside covering '
+                                 '%.3f s (%.0f%%), none of them non-Arabic -> a hole, checked below'
+                                 % (a, b, width, len(inside), cover, 100 * frac)}
+
+
+def hole_attempt_verdict(hole, file_dur):
+    """A hole may only be open if the record says someone looked and how hard. An attempt is a windowed
+    read that states its window length and its hop; a whole-file unpadded window is not an attempt,
+    because a whole-file pass under-hears (004119: 17 and 20 tokens whole-file, 21 of 21 in a 20 s
+    window)."""
+    at = hole.get('attempts')
+    if at is None:
+        at = hole.get('window_attempts')
+    if isinstance(at, dict):
+        at = [at]
+    at = at or []
+    valid, bad = [], []
+    for t in at:
+        if not isinstance(t, dict):
+            bad.append(('not a record', t))
+            continue
+        wl = t.get('window_s')
+        if wl is None and isinstance(t.get('window'), (list, tuple)) and len(t['window']) == 2:
+            wl = float(t['window'][1]) - float(t['window'][0])
+        hop = t.get('hop_s')
+        if wl is None or hop is None:
+            bad.append(('no window length or no hop', t))
+        elif file_dur is not None and float(wl) >= float(file_dur) - 0.001:
+            bad.append(('whole-file window, which is not a window', t))
+        else:
+            valid.append({'window_s': wl, 'hop_s': hop, 'pad_s': t.get('pad_s'),
+                          'heard': t.get('heard'), 'beams': t.get('beams')})
+    if valid:
+        shown = '; '.join('window %s s, hop %s s, pad %s s%s'
+                          % (v['window_s'], v['hop_s'], v['pad_s'],
+                             ', heard %s' % (v['heard'],) if v['heard'] is not None else '')
+                          for v in valid[:3])
+        return {'ok': True, 'line': 'COVER gap %.3f-%.3f s stays open with %d windowed attempt(s) (%s)%s'
+                                    ' -> FAIL (a hole is a hole)'
+                                    % (float(hole['start_s']), float(hole['end_s']), len(valid), shown,
+                                       '' if not bad else ', %d rejected: %s'
+                                       % (len(bad), bad[0][0]))}
+    return {'ok': False, 'line': 'COVER gap %.3f-%.3f s stays open with no windowed attempt recorded '
+                                 '(%d attempt(s), all rejected: %s) -> the hole was not measured'
+                                 % (float(hole['start_s']), float(hole['end_s']), len(at),
+                                    bad[0][0] if bad else 'none recorded')}
 
 
 def _letter_tokens(txt):
@@ -156,6 +460,8 @@ def main():
     a = ap.parse_args()
     ROOT = a.root
     s = a.surah.zfill(3)
+    if os.environ.get('TREE'):
+        print('TREE %s' % os.environ['TREE'])
     table = json.load(open(os.path.join(ROOT, 'work', 'spans_%s.json' % s), encoding='utf-8'))
     src = table['source']; rows = table['files']
     fails = []
@@ -256,11 +562,9 @@ def main():
         q = os.path.join(ROOT, '128', r['file'] + '.mp3')
         if not os.path.exists(q):
             continue
-        x = load(q); R, _ = runs(x, TAIL_THR, 0.010)
-        tail = R[-1] if R and abs(R[-1][1] - len(x) / SR) < 0.02 else (len(x) / SR, len(x) / SR, 0.0)
-        t = round(tail[1] - tail[0], 3)
-        floor = round(float(np.sqrt((x[-int(0.2 * SR):] ** 2).mean())), 5)
-        ok = t >= MIN_TAIL and floor <= TAIL_THR
+        x = load(q)
+        c = closure_tail(x)
+        t, floor, ok = c['tail'], c['floor'], c['ok']
         # CONTIGUOUS-JOIN: the owner's ruling of 7 Dec 2026 (message 71427145) is that a letter running
         # into the next ayah is fine when the files join continuously. A row recorded as a contiguous
         # join is exempt from the closure test only when the join itself measures zero samples - the
@@ -279,7 +583,11 @@ def main():
             print('CLOSURE %s tail silence %.3f s, last-200ms rms %.5f -> CONTIGUOUS-JOIN (owner ruling, '
                   'seam 0 samples), not a defect' % (r['file'], t, floor))
             continue
-        print('CLOSURE %s tail silence %.3f s, last-200ms rms %.5f -> %s' % (r['file'], t, floor, 'pass' if ok else 'FAIL'))
+        print('CLOSURE %s tail silence %.3f s at thr %.5f (%s; the absolute route measures %.3f s at %.3f), '
+              'last-200ms rms %.5f (%s dB below speech) -> %s'
+              % (r['file'], t, c['thr'], c['route'], c['abs_tail'], TAIL_THR, floor,
+                 'n/a' if c['db_below_speech'] is None else '%.1f' % c['db_below_speech'],
+                 'pass' if ok else 'FAIL'))
         if not ok:
             fails.append(30)
 
@@ -337,6 +645,14 @@ def main():
                 print('VOICED-CUT %s cut %.3f s; no qualifying silence run within 2.0 s (nearest %.3f s away) '
                       '-> pass' % (_f, _cut, _near))
 
+    # ---- 60/70 placement record: the six-value route, the three states, the rule behind a voiced
+    # placement, and the flag that marks an inferred interval. One line per finding class.
+    _pl, _plc = placement_report(ROOT, s, rows, _vc_files)
+    for _l in _pl:
+        print(_l)
+    for _c in _plc:
+        fails.append(_c)
+
     # ---- 40 editions gate
     # counted from the frame headers, not from the container duration: a truncated file keeps the
     # duration its Xing/Info header declares, so a header comparison passes on a cut file (this gate
@@ -362,8 +678,14 @@ def main():
     # absent fact fails, because an unchecked read is not a passed read.
     bp = os.path.join(ROOT, 'work', 'bounds_%s.json' % s)
     cov = None
+    rec = None
     if os.path.exists(bp):
-        cov = json.load(open(bp, encoding='utf-8')).get('coverage')
+        try:
+            rec = json.load(open(bp, encoding='utf-8'))
+        except Exception as e:
+            print('COVER-UNVERIFIED bounds_%s.json unreadable (%s) -> the coverage fact was not checked'
+                  % (s, e))
+        cov = (rec or {}).get('coverage')
     if cov and not isinstance(cov, dict):
         print('COVER-UNVERIFIED coverage fact in bounds_%s.json is %s, not a record; not a pass'
               % (s, type(cov).__name__))
@@ -441,7 +763,19 @@ def main():
             p000 = os.path.join(ROOT, '128', '%s000.mp3' % s)
             if os.path.exists(p000):
                 d000 = probe(p000)[0]
+            _dur = probe(master_path)[0] if master_path else None
+            _strip = stripped_tokens(ROOT, rec, s)
             for u in unc:
+                # The read renders the isti'adha and the basmala in English at every head, and the
+                # aligner strips non-Arabic tokens, so COVER prints a gap there although the audio is
+                # accounted for. The test is the audio being accounted for, never the position in the
+                # file: a head gap with a stripped token behind it is excluded, one with nothing
+                # behind it is a hole like any other.
+                if u.get('start_s') is not None and u.get('end_s') is not None:
+                    _sa = stripped_accounting(u, _strip)
+                    print(_sa['line'])
+                    if _sa['ok']:
+                        continue
                 inside = u.get('start_s') is not None and u.get('end_s') is not None and \
                     float(u['end_s']) <= d000 + 0.001 and d000 > 0
                 if inside:
@@ -461,6 +795,10 @@ def main():
                     print(l)
                 if ex['ok']:
                     continue
+                _va = hole_attempt_verdict(u, _dur)
+                print(_va['line'])
+                if not _va['ok']:
+                    fails.append(HOLE_UNMEASURED)
                 print('COVER gap %s-%s s (%s s) peak rms %s no heard word -> FAIL'
                       % (u.get('start_s'), u.get('end_s'), u.get('dur_s'), u.get('peak_rms')))
                 bad.append(u)
