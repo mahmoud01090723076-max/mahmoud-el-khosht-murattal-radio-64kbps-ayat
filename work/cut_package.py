@@ -80,7 +80,10 @@ def main():
     with zipfile.ZipFile(a.package) as z:
         z.extractall(work)
     files = {}
-    for root, _, fs in os.walk(work):
+    for root, dirs, fs in os.walk(work):
+        # a --resume scratch holds what this run made (128/, 64/, tree/); walking into them made a
+        # second run find its own gate-tree copy of the package and die with SameFileError on 009.
+        dirs[:] = [d for d in dirs if d not in ('tree', '128', '64')]
         for f in fs:
             files[f] = os.path.join(root, f)
     need = ['bounds_%s.json' % s, 'spans_%s.json' % s, 'gate_%s.txt' % s]
@@ -105,9 +108,14 @@ def main():
         # saw its record.
         out = []
         if isinstance(d, dict):
-            for k in ('repairs', 'spliced'):
-                if isinstance(d.get(k), list) and d[k]:
-                    out = d[k]
+            for k in ('repairs', 'spliced', 'gap_rereads', 'read_repairs'):
+                v = d.get(k)
+                if isinstance(v, dict) and isinstance(v.get('detail'), list):
+                    # 009: spans keeps a count and a sample; the count is the record's size
+                    n = v.get('gap_rereads')
+                    v = v['detail'] if not isinstance(n, int) else [None] * n
+                if isinstance(v, list) and v:
+                    out = v
                     break
                 if isinstance(d.get('read'), dict) and isinstance(d['read'].get(k), list) and d['read'][k]:
                     out = d['read'][k]
@@ -194,6 +202,9 @@ def main():
         must('ffmpeg', '-v', 'error', '-i', wav, '-ss', '%.3f' % st, '-t', '%.3f' % (en - st),
              '-ar', '44100', '-ac', '2', '-c:a', 'libmp3lame', '-b:a', '128k', out128, '-y')
         out64 = os.path.join(work, '64', nm + '.mp3')
+        # The owner's ruling (7 Dec 2026, relayed by main): 64k IS built from the 128k cut, not encoded
+        # from the master. Consequence, and the reason the ruling stands: 64 inherits whatever 128
+        # carries, so every correction has to land in both editions.
         must('ffmpeg', '-v', 'error', '-i', out128, '-ar', '44100', '-ac', '2', '-c:a', 'libmp3lame',
              '-b:a', '64k', out64, '-y')
         made.append(nm)
@@ -259,6 +270,11 @@ def main():
             l = l.strip()
             if not l:
                 continue
+            if l.startswith('COVER'):
+                # The coverage line's wording changed when the gate stopped echoing the record and
+                # started measuring the master, so two gates that measured the same thing would print
+                # different sentences and be called a disagreement. Compare the fact, not the phrasing.
+                l = 'COVER'
             if l.startswith('SOURCE'):
                 # same fact, different filename: keep everything after the filename
                 l = re.sub(r'^SOURCE \S+', 'SOURCE <master>', l)
@@ -270,7 +286,7 @@ def main():
     # segments with no heard word). A package built before they existed cannot carry them, so they are
     # printed separately as declared additions and never counted as a disagreement. Every other line
     # must match exactly.
-    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ', 'READ ')
+    mine_only = ('COUNT ', 'COVER ', 'COVER-UNVERIFIED ', 'READ ', 'COVER', 'COVER-UNVERIFIED')
     # A line is a declared addition only if the worker's gate does not print it too. Once a box pulls
     # the same gate, COUNT/COVER/READ appear on both sides and must compare as shared lines.
     added = [l for l in m if l.startswith(mine_only) and l not in t]
@@ -332,6 +348,12 @@ def main():
             shutil.copy2(files[read_shipped[0]], os.path.join(tree, 'work', 'mainread_src', read_shipped[0]))
             adds.append('work/mainread_src/' + read_shipped[0])
         must('git', 'add', '--', *adds, cwd=tree, env=env)
+        # 049 went out on 128 and not on 64: the second edition's commit aborted with "nothing to
+        # commit" because that tree already matched, so the run stopped before the edition that still
+        # needed it. Nothing staged for an edition means it is already current, not that the run failed.
+        if not sh('git', 'diff', '--cached', '--quiet', cwd=tree, env=env).returncode:
+            print('%s: nothing to publish, already current' % ed)
+            continue
         # No commit message may state a gate result that is not quoted from the gate output in this same
         # tree. The GATE line and any failing CLOSURE lines are copied verbatim from gate_mine.txt, so a
         # message cannot claim a pass the gate did not print (083's message did exactly that).

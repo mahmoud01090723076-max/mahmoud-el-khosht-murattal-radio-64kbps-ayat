@@ -46,6 +46,7 @@ for i,(n,s,e) in enumerate(plan):
         assert r.returncode==0, r.stderr[-500:]
     out64=os.path.join(ROOT,'64',n+'.mp3')
     if not os.path.exists(out64):
+        # the owner's ruling: 64k is built from the 128k cut, so it inherits whatever 128 carries
         r=subprocess.run(['ffmpeg','-v','error','-i',out128,'-ar','44100','-ac','2','-c:a','libmp3lame','-b:a','64k',out64,'-y'],capture_output=True,text=True)
         assert r.returncode==0, r.stderr[-500:]
     row={'file':n+'.mp3','start_s':round(s,3),'end_s':round(e,3),'plan_span':round(e*44100)-round(s*44100)}

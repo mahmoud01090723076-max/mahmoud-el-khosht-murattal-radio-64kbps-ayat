@@ -82,6 +82,7 @@ def main():
     table = json.load(open(os.path.join(ROOT, 'work', 'spans_%s.json' % s), encoding='utf-8'))
     src = table['source']; rows = table['files']
     fails = []
+    unverified = []
 
     # ---- 10 source gate
     master_path = a.master
@@ -110,6 +111,10 @@ def main():
                  d, src['decoded_s'], ok_dur, n, left, ok_frames))
         if not (ok_bytes and ok_dur and ok_frames):
             fails.append(10)
+
+    # ---- 05 read line: how the source was read, in the gate output, not buried in a side file
+    rm = table.get('read_mode')
+    print('READ %s | %s' % (table.get('read', 'read not named'), rm if rm else 'read mode not stated in spans'))
 
     # ---- 15 count gate: one file per ayah, counted from the reference, not from the table
     import grade_wf as G
@@ -164,6 +169,21 @@ def main():
         t = round(tail[1] - tail[0], 3)
         floor = round(float(np.sqrt((x[-int(0.2 * SR):] ** 2).mean())), 5)
         ok = t >= MIN_TAIL and floor <= TAIL_THR
+        # CONTIGUOUS-JOIN: the owner's ruling of 7 Dec 2026 (message 71427145) is that a letter running
+        # into the next ayah is fine when the files join continuously. A row recorded as a contiguous
+        # join is exempt from the closure test only when the join itself measures zero samples - the
+        # file ends in sound because the next file starts at that same instant, with no gap and no
+        # overlap. A voiced cut where a pause existed somewhere in the window is not a join and stays red.
+        cj = (r.get('cut_kind') == 'contiguous_join' or bool(r.get('contiguous_join')))
+        seam_zero = False
+        if cj:
+            nxt = [x for x in rows if x['boundary'] == r['boundary'] + 1]
+            if nxt and r['file'] in meas and nxt[0]['file'] in meas:
+                seam_zero = abs(round((meas[nxt[0]['file']]['start_s'] - meas[r['file']]['end_s']) * 44100)) == 0
+        if cj and seam_zero:
+            print('CLOSURE %s tail silence %.3f s, last-200ms rms %.5f -> CONTIGUOUS-JOIN (owner ruling, '
+                  'seam 0 samples), not a defect' % (r['file'], t, floor))
+            continue
         print('CLOSURE %s tail silence %.3f s, last-200ms rms %.5f -> %s' % (r['file'], t, floor, 'pass' if ok else 'FAIL'))
         if not ok:
             fails.append(30)
@@ -195,25 +215,61 @@ def main():
     cov = None
     if os.path.exists(bp):
         cov = json.load(open(bp, encoding='utf-8')).get('coverage')
+    if cov and not isinstance(cov, dict):
+        print('COVER-UNVERIFIED coverage fact in bounds_%s.json is %s, not a record; not a pass'
+              % (s, type(cov).__name__))
+        cov = None
     if not cov:
         # The package was built before the coverage fact existed. That is not a pass and not a failure of
         # the audio: it is an unchecked read, so it is printed as such and cut_package refuses to publish
         # a surah while it stands, unless the caller takes that on explicitly.
         print('COVER-UNVERIFIED no coverage fact in bounds_%s.json (package predates the check)' % s)
     else:
-        unc = cov.get('uncovered') or []
-        print('COVER %d speech segments >= %.1f s at thr %.3f, %d with no heard word -> %s'
-              % (cov.get('segments_ge_min', 0), cov.get('uncovered_min_s', 2.0), cov.get('thr_rms', 0.003),
-                 len(unc), 'pass' if not unc else 'FAIL'))
-        for u in unc:
-            print('COVER gap %.3f-%.3f s (%.3f s) peak rms %s no heard word -> FAIL'
-                  % (u['start_s'], u['end_s'], u['dur_s'], u['peak_rms']))
-        if unc:
-            fails.append(50)
+        # The record is a claim; this gate checks it against the master instead of printing it back.
+        # Two shapes are in use: align_boundaries.coverage() writes segments_ge_min/uncovered, and the
+        # 082-114 lane writes segments_ge_2s/holes. Reading only the first shape made this gate print
+        # "COVER 0 speech segments >= 2.0 s, 0 with no heard word -> pass" for 30 published surahs whose
+        # record carried the second: cov.get('segments_ge_min', 0) returned 0 and an empty gap list read
+        # as a pass, so a record the gate could not read was reported as a clean one. Absent is now a
+        # third state, and the long-segment count is measured from the master here, never taken on trust.
+        ge = cov.get('segments_ge_min', cov.get('segments_ge_2s'))
+        unc = cov.get('uncovered')
+        if unc is None:
+            unc = cov.get('holes')
+        min_s = cov.get('min_seg_s', cov.get('uncovered_min_s', 2.0))
+        thr = cov.get('thr_rms', 0.003)
+        if ge is None or unc is None:
+            print('COVER-UNVERIFIED coverage record in an unrecognised shape %s in bounds_%s.json; '
+                  'not a pass' % (sorted(cov)[:8], s))
+            unverified.append('50')
+        elif not master_path:
+            print('COVER-UNVERIFIED no master to measure the record against -> could not check')
+            unverified.append('50')
+        else:
+            import align_boundaries as A
+            segs, _r, _d, _m = A.segments_and_runs(master_path, stream=True)
+            measured = sum(1 for a, b in segs if b - a >= min_s)
+            agree = (measured == ge)
+            ok = (not unc) and agree
+            print('COVER master has %d speech segments >= %.1f s at thr %.3f; record says %d; %d with '
+                  'no heard word -> %s' % (measured, min_s, thr, ge, len(unc), 'pass' if ok else 'FAIL'))
+            for u in unc:
+                print('COVER gap %s-%s s (%s s) peak rms %s no heard word -> FAIL'
+                      % (u.get('start_s'), u.get('end_s'), u.get('dur_s'), u.get('peak_rms')))
+            if not agree:
+                print('COVER record and master disagree on the segment count (%d vs %d); the record '
+                      'does not describe this file -> FAIL' % (ge, measured))
+            if not ok:
+                fails.append(50)
 
     if fails:
         print('GATE FAIL', sorted(set(fails)))
         return min(fails)
+    if unverified:
+        # pass, fail, could-not-check: a check that never ran is not a pass. 25 says nothing failed and
+        # something required was not measured, so the caller must decide rather than read a clean line.
+        print('GATE COULD-NOT-CHECK 25 (unmeasured: %s)' % ','.join(sorted(set(unverified))))
+        return 25
     print('GATE PASS 0')
     return 0
 
