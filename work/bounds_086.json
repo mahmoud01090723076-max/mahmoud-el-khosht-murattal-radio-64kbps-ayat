@@ -36,7 +36,20 @@
     19.133
    ],
    "cut_s": 18.776,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     18.418,
+     19.133
+    ],
+    "run_midpoint_s": 18.776,
+    "cut_s": 18.776,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 2,
@@ -88,7 +101,7 @@
      "from_edge_ms": 1121.0
     }
    },
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "cut_s": 24.053,
    "run": [
     23.698,
@@ -133,7 +146,25 @@
       24.407
      ]
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "SEGMENT-RESOLVE",
+    "family": "SEGMENT-RESOLVE",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     23.698,
+     24.407
+    ],
+    "run_midpoint_s": 24.053,
+    "cut_s": 24.053,
+    "delta_s": 0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 3,
@@ -153,7 +184,20 @@
     28.456
    ],
    "cut_s": 28.067,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     27.678,
+     28.456
+    ],
+    "run_midpoint_s": 28.067,
+    "cut_s": 28.067,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 4,
@@ -173,7 +217,20 @@
     36.296
    ],
    "cut_s": 35.823,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     35.35,
+     36.296
+    ],
+    "run_midpoint_s": 35.823,
+    "cut_s": 35.823,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 5,
@@ -249,7 +306,9 @@
      ]
     ],
     "note": "the tree instrument (small, beam 1) gave one token for two utterances; small at beam 5 separates them into two tokens with a shared word edge and no silence run between them. The cut is that word edge, the owner ruling for a seam inside voiced audio, and the placement comes from a different decode than the rest of the surah."
-   }
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 6,
@@ -269,7 +328,20 @@
     50.257
    ],
    "cut_s": 49.837,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     49.417,
+     50.257
+    ],
+    "run_midpoint_s": 49.837,
+    "cut_s": 49.837,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 7,
@@ -289,7 +361,20 @@
     57.863
    ],
    "cut_s": 57.455,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     57.047,
+     57.863
+    ],
+    "run_midpoint_s": 57.455,
+    "cut_s": 57.455,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 8,
@@ -309,7 +394,20 @@
     64.671
    ],
    "cut_s": 63.948,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     63.225,
+     64.671
+    ],
+    "run_midpoint_s": 63.948,
+    "cut_s": 63.948,
+    "delta_s": -0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 9,
@@ -329,7 +427,20 @@
     70.02
    ],
    "cut_s": 69.667,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     69.315,
+     70.02
+    ],
+    "run_midpoint_s": 69.667,
+    "cut_s": 69.667,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 10,
@@ -349,7 +460,20 @@
     77.663
    ],
    "cut_s": 77.202,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     76.741,
+     77.663
+    ],
+    "run_midpoint_s": 77.202,
+    "cut_s": 77.202,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 11,
@@ -369,7 +493,20 @@
     82.724
    ],
    "cut_s": 82.386,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     82.048,
+     82.724
+    ],
+    "run_midpoint_s": 82.386,
+    "cut_s": 82.386,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 12,
@@ -389,7 +526,20 @@
     86.559
    ],
    "cut_s": 86.192,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     85.826,
+     86.559
+    ],
+    "run_midpoint_s": 86.192,
+    "cut_s": 86.192,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 13,
@@ -409,7 +559,20 @@
     92.036
    ],
    "cut_s": 91.713,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     91.39,
+     92.036
+    ],
+    "run_midpoint_s": 91.713,
+    "cut_s": 91.713,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 14,
@@ -429,7 +592,20 @@
     95.475
    ],
    "cut_s": 95.1,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     94.724,
+     95.475
+    ],
+    "run_midpoint_s": 95.1,
+    "cut_s": 95.1,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 15,
@@ -449,7 +625,20 @@
     101.089
    ],
    "cut_s": 100.746,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     100.403,
+     101.089
+    ],
+    "run_midpoint_s": 100.746,
+    "cut_s": 100.746,
+    "delta_s": -0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 16,
@@ -469,7 +658,20 @@
     104.614
    ],
    "cut_s": 104.261,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     103.907,
+     104.614
+    ],
+    "run_midpoint_s": 104.261,
+    "cut_s": 104.261,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 17,
@@ -488,7 +690,20 @@
     112.428
    ],
    "cut_s": 111.819,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     111.21,
+     112.428
+    ],
+    "run_midpoint_s": 111.819,
+    "cut_s": 111.819,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   }
  ],
  "coverage": {
@@ -503,5 +718,20 @@
   "checked": "2026-12-07",
   "falsified": "the check was shown to fail: removing every heard word whose midpoint falls inside the longest segment of 082 (40.560-49.349 s, 8.789 s) made it report exactly that segment as a hole; restoring the read returned 0. Script work/falsify_coverage.py, commit ab58eb5.",
   "limit": "a token stretched over a pause hides a hole from this check, because the token covers the gap (094: one token 36.62-43.44 s for two utterances). The pairing count in tokens.paired vs tokens.expected is the first check for that class, and a token of 2.8 s or more holding a pause with speech on both sides gets a second decode."
+ },
+ "placement_pass": {
+  "by": "work/derive_routes.py",
+  "at": "8 Dec 2026",
+  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
+  "tolerance_s": 0.002,
+  "mapping": "work/DERIVE-ROUTES.md",
+  "counts": {
+   "kept": 2,
+   "mapped": 1,
+   "derived": 15,
+   "from_bounds_row": 16,
+   "match_ratio_null": 34,
+   "digits_stripped_null": 34
+  }
  }
 }

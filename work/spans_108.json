@@ -101,7 +101,7 @@
     "mid_s": 19.8,
     "max_rms_in_run": 0.002481
    },
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -136,7 +136,14 @@
     },
     "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
     "proof": "000 13.5350 + 001 6.2650 = 19.8000 against the recorded old 001 19.8000, within one frame 0.02612"
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 1,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "108002",
@@ -183,7 +190,7 @@
     "mid_s": 23.73,
     "max_rms_in_run": 0.002726
    },
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -204,7 +211,14 @@
     "sha1_12": "72122560a1c9"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 2,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "108003",
@@ -251,7 +265,7 @@
     "mid_s": 29.037,
     "max_rms_in_run": 0.002637
    },
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -272,7 +286,14 @@
     "sha1_12": "f12444757d23"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 3,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   }
  ],
  "quick_check": {
@@ -319,5 +340,18 @@
     "opens_on_own_first_word": true
    }
   ]
+ },
+ "placement_pass": {
+  "by": "work/derive_routes.py",
+  "at": "8 Dec 2026",
+  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
+  "tolerance_s": 0.002,
+  "mapping": "work/DERIVE-ROUTES.md",
+  "counts": {
+   "derived": 3,
+   "from_bounds_row": 3,
+   "match_ratio_null": 6,
+   "digits_stripped_null": 6
+  }
  }
 }

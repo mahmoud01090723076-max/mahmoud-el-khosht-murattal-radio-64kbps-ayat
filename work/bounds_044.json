@@ -126,7 +126,20 @@
     17.136
    ],
    "cut_s": 16.792,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     16.448,
+     17.136
+    ],
+    "run_midpoint_s": 16.792,
+    "cut_s": 16.792,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 2,
@@ -162,7 +175,7 @@
     22.473
    ],
    "cut_s": 21.822,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -201,7 +214,25 @@
      21.172,
      22.473
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     21.172,
+     22.473
+    ],
+    "run_midpoint_s": 21.822,
+    "cut_s": 21.822,
+    "delta_s": -0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 3,
@@ -221,7 +252,20 @@
     39.885
    ],
    "cut_s": 39.325,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     38.766,
+     39.885
+    ],
+    "run_midpoint_s": 39.325,
+    "cut_s": 39.325,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 4,
@@ -241,7 +285,20 @@
     46.76
    ],
    "cut_s": 46.287,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     45.813,
+     46.76
+    ],
+    "run_midpoint_s": 46.287,
+    "cut_s": 46.287,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 5,
@@ -261,7 +318,20 @@
     58.431
    ],
    "cut_s": 58.034,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     57.637,
+     58.431
+    ],
+    "run_midpoint_s": 58.034,
+    "cut_s": 58.034,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 6,
@@ -297,7 +367,7 @@
     70.462
    ],
    "cut_s": 69.495,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -336,7 +406,25 @@
      68.529,
      70.462
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     68.529,
+     70.462
+    ],
+    "run_midpoint_s": 69.495,
+    "cut_s": 69.495,
+    "delta_s": -0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 7,
@@ -372,7 +460,7 @@
     83.96
    ],
    "cut_s": 83.383,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -411,7 +499,25 @@
      82.807,
      83.96
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     82.807,
+     83.96
+    ],
+    "run_midpoint_s": 83.383,
+    "cut_s": 83.383,
+    "delta_s": -0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 8,
@@ -447,7 +553,7 @@
     101.696
    ],
    "cut_s": 101.112,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -486,7 +592,25 @@
      100.527,
      101.696
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     100.527,
+     101.696
+    ],
+    "run_midpoint_s": 101.112,
+    "cut_s": 101.112,
+    "delta_s": 0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 9,
@@ -506,7 +630,20 @@
     108.285
    ],
    "cut_s": 107.808,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     107.331,
+     108.285
+    ],
+    "run_midpoint_s": 107.808,
+    "cut_s": 107.808,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 10,
@@ -529,7 +666,7 @@
     118.708
    ],
    "cut_s": 118.283,
-   "cut_kind": "silence",
+   "cut_kind": "stepped_threshold",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -564,7 +701,25 @@
     }
    },
    "placed_by": "stepped threshold (align_boundaries), pause found by raising the threshold",
-   "rms_at_cut": 0.0
+   "rms_at_cut": 0.0,
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "stepped threshold (align_boundaries), pause found by raising the threshold",
+    "family": "stepped threshold",
+    "to": "stepped_threshold",
+    "why": "the cut came from a stepped threshold on the envelope or a ladder step, not from a measured pause",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     117.858,
+     118.708
+    ],
+    "run_midpoint_s": 118.283,
+    "cut_s": 118.283,
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 11,
@@ -584,7 +739,20 @@
     127.894
    ],
    "cut_s": 127.449,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     127.004,
+     127.894
+    ],
+    "run_midpoint_s": 127.449,
+    "cut_s": 127.449,
+    "delta_s": -0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 12,
@@ -604,7 +772,20 @@
     136.736
    ],
    "cut_s": 136.421,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     136.106,
+     136.736
+    ],
+    "run_midpoint_s": 136.421,
+    "cut_s": 136.421,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 13,
@@ -640,7 +821,7 @@
     148.078
    ],
    "cut_s": 147.591,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -679,7 +860,25 @@
      147.105,
      148.078
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     147.105,
+     148.078
+    ],
+    "run_midpoint_s": 147.591,
+    "cut_s": 147.591,
+    "delta_s": -0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 14,
@@ -715,7 +914,7 @@
     157.936
    ],
    "cut_s": 157.457,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -754,7 +953,25 @@
      156.977,
      157.936
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     156.977,
+     157.936
+    ],
+    "run_midpoint_s": 157.457,
+    "cut_s": 157.457,
+    "delta_s": 0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 15,
@@ -779,7 +996,20 @@
     171.162
    ],
    "cut_s": 170.702,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     170.242,
+     171.162
+    ],
+    "run_midpoint_s": 170.702,
+    "cut_s": 170.702,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 16,
@@ -799,7 +1029,20 @@
     183.034
    ],
    "cut_s": 182.617,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     182.2,
+     183.034
+    ],
+    "run_midpoint_s": 182.617,
+    "cut_s": 182.617,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 17,
@@ -819,7 +1062,20 @@
     195.983
    ],
    "cut_s": 195.296,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     194.609,
+     195.983
+    ],
+    "run_midpoint_s": 195.296,
+    "cut_s": 195.296,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 18,
@@ -839,7 +1095,20 @@
     209.383
    ],
    "cut_s": 208.812,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     208.24,
+     209.383
+    ],
+    "run_midpoint_s": 208.812,
+    "cut_s": 208.812,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 19,
@@ -859,7 +1128,20 @@
     224.212
    ],
    "cut_s": 223.566,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     222.921,
+     224.212
+    ],
+    "run_midpoint_s": 223.566,
+    "cut_s": 223.566,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 20,
@@ -879,7 +1161,20 @@
     233.757
    ],
    "cut_s": 233.24,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     232.723,
+     233.757
+    ],
+    "run_midpoint_s": 233.24,
+    "cut_s": 233.24,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 21,
@@ -899,7 +1194,20 @@
     240.093
    ],
    "cut_s": 239.582,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     239.071,
+     240.093
+    ],
+    "run_midpoint_s": 239.582,
+    "cut_s": 239.582,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 22,
@@ -919,7 +1227,20 @@
     253.225
    ],
    "cut_s": 252.561,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     251.898,
+     253.225
+    ],
+    "run_midpoint_s": 252.561,
+    "cut_s": 252.561,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 23,
@@ -939,7 +1260,20 @@
     263.225
    ],
    "cut_s": 262.667,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     262.108,
+     263.225
+    ],
+    "run_midpoint_s": 262.667,
+    "cut_s": 262.667,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 24,
@@ -975,7 +1309,7 @@
     274.689
    ],
    "cut_s": 273.806,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1014,7 +1348,25 @@
      272.923,
      274.689
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     272.923,
+     274.689
+    ],
+    "run_midpoint_s": 273.806,
+    "cut_s": 273.806,
+    "delta_s": -0.0,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 25,
@@ -1034,7 +1386,20 @@
     283.148
    ],
    "cut_s": 282.534,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     281.921,
+     283.148
+    ],
+    "run_midpoint_s": 282.534,
+    "cut_s": 282.534,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 26,
@@ -1054,7 +1419,20 @@
     290.175
    ],
    "cut_s": 289.627,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     289.08,
+     290.175
+    ],
+    "run_midpoint_s": 289.627,
+    "cut_s": 289.627,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 27,
@@ -1074,7 +1452,20 @@
     298.065
    ],
    "cut_s": 297.435,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     296.806,
+     298.065
+    ],
+    "run_midpoint_s": 297.435,
+    "cut_s": 297.435,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 28,
@@ -1094,7 +1485,20 @@
     305.927
    ],
    "cut_s": 305.284,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     304.641,
+     305.927
+    ],
+    "run_midpoint_s": 305.284,
+    "cut_s": 305.284,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 29,
@@ -1114,7 +1518,20 @@
     319.196
    ],
    "cut_s": 318.353,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     317.509,
+     319.196
+    ],
+    "run_midpoint_s": 318.353,
+    "cut_s": 318.353,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 30,
@@ -1150,7 +1567,7 @@
     330.616
    ],
    "cut_s": 330.133,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1189,7 +1606,25 @@
      329.65,
      330.616
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     329.65,
+     330.616
+    ],
+    "run_midpoint_s": 330.133,
+    "cut_s": 330.133,
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 31,
@@ -1209,7 +1644,20 @@
     342.651
    ],
    "cut_s": 342.166,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     341.68,
+     342.651
+    ],
+    "run_midpoint_s": 342.166,
+    "cut_s": 342.166,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 32,
@@ -1229,7 +1677,20 @@
     351.037
    ],
    "cut_s": 350.538,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     350.039,
+     351.037
+    ],
+    "run_midpoint_s": 350.538,
+    "cut_s": 350.538,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 33,
@@ -1265,7 +1726,7 @@
     363.389
    ],
    "cut_s": 362.816,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1304,7 +1765,25 @@
      362.242,
      363.389
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     362.242,
+     363.389
+    ],
+    "run_midpoint_s": 362.816,
+    "cut_s": 362.816,
+    "delta_s": 0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 34,
@@ -1340,7 +1819,7 @@
     372.254
    ],
    "cut_s": 371.732,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1379,7 +1858,25 @@
      371.21,
      372.254
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     371.21,
+     372.254
+    ],
+    "run_midpoint_s": 371.732,
+    "cut_s": 371.732,
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 35,
@@ -1399,7 +1896,20 @@
     383.775
    ],
    "cut_s": 382.688,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     381.602,
+     383.775
+    ],
+    "run_midpoint_s": 382.688,
+    "cut_s": 382.688,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 36,
@@ -1412,7 +1922,7 @@
     394.04,
     395.14
    ],
-   "cut_kind": "silence",
+   "cut_kind": "run_in_token",
    "cut_s": 394.59,
    "placed_by": "RUN-INSIDE-MERGED-TOKEN",
    "repeated_word": {
@@ -1492,7 +2002,25 @@
      361.5,
      427.06
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "RUN-INSIDE-MERGED-TOKEN",
+    "family": "RUN-INSIDE-MERGED-TOKEN",
+    "to": "run_in_token",
+    "why": "the cut sits inside the first heard token, at the run found there",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     394.04,
+     395.14
+    ],
+    "run_midpoint_s": 394.59,
+    "cut_s": 394.59,
+    "delta_s": -0.0,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 37,
@@ -1512,7 +2040,20 @@
     414.584
    ],
    "cut_s": 413.653,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     412.721,
+     414.584
+    ],
+    "run_midpoint_s": 413.653,
+    "cut_s": 413.653,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 38,
@@ -1548,7 +2089,7 @@
     425.054
    ],
    "cut_s": 424.49,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1587,7 +2128,25 @@
      423.927,
      425.054
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     423.927,
+     425.054
+    ],
+    "run_midpoint_s": 424.49,
+    "cut_s": 424.49,
+    "delta_s": -0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 39,
@@ -1608,13 +2167,31 @@
     425.054,
     437.753
    ],
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "run": [
     437.753,
     439.972
    ],
    "placed_by": "run midpoint: the repaired read collapsed both words into one segment, but the 2.219 s run 437.753-439.972 lies between them and the fully paired earlier read gave the same 438.862",
-   "rms_at_cut": 0.0
+   "rms_at_cut": 0.0,
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "run midpoint",
+    "family": "run midpoint",
+    "to": "silence_midpoint",
+    "why": "the cut is the midpoint of a measured pause (the owner's ruling of 7 Dec 2026, or a hand row that says it took the same rule)",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     437.753,
+     439.972
+    ],
+    "run_midpoint_s": 438.862,
+    "cut_s": 438.862,
+    "delta_s": -0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 40,
@@ -1634,7 +2211,20 @@
     448.312
    ],
    "cut_s": 447.796,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     447.28,
+     448.312
+    ],
+    "run_midpoint_s": 447.796,
+    "cut_s": 447.796,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 41,
@@ -1654,7 +2244,20 @@
     461.619
    ],
    "cut_s": 461.089,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     460.559,
+     461.619
+    ],
+    "run_midpoint_s": 461.089,
+    "cut_s": 461.089,
+    "delta_s": -0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 42,
@@ -1690,7 +2293,7 @@
     473.273
    ],
    "cut_s": 472.761,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1729,7 +2332,25 @@
      472.249,
      473.273
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     472.249,
+     473.273
+    ],
+    "run_midpoint_s": 472.761,
+    "cut_s": 472.761,
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 43,
@@ -1749,7 +2370,20 @@
     478.938
    ],
    "cut_s": 478.548,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     478.157,
+     478.938
+    ],
+    "run_midpoint_s": 478.548,
+    "cut_s": 478.548,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 44,
@@ -1769,7 +2403,20 @@
     482.916
    ],
    "cut_s": 482.461,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     482.005,
+     482.916
+    ],
+    "run_midpoint_s": 482.461,
+    "cut_s": 482.461,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 45,
@@ -1789,7 +2436,20 @@
     487.877
    ],
    "cut_s": 487.638,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     487.398,
+     487.877
+    ],
+    "run_midpoint_s": 487.638,
+    "cut_s": 487.638,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 46,
@@ -1809,7 +2469,20 @@
     492.303
    ],
    "cut_s": 491.832,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     491.361,
+     492.303
+    ],
+    "run_midpoint_s": 491.832,
+    "cut_s": 491.832,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 47,
@@ -1845,7 +2518,7 @@
     500.642
    ],
    "cut_s": 500.121,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1884,7 +2557,25 @@
      499.6,
      500.642
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     499.6,
+     500.642
+    ],
+    "run_midpoint_s": 500.121,
+    "cut_s": 500.121,
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 48,
@@ -1920,7 +2611,7 @@
     510.423
    ],
    "cut_s": 509.947,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1959,7 +2650,25 @@
      509.471,
      510.423
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     509.471,
+     510.423
+    ],
+    "run_midpoint_s": 509.947,
+    "cut_s": 509.947,
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 49,
@@ -1995,7 +2704,7 @@
     518.672
    ],
    "cut_s": 518.177,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -2034,7 +2743,25 @@
      517.681,
      518.672
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     517.681,
+     518.672
+    ],
+    "run_midpoint_s": 518.177,
+    "cut_s": 518.177,
+    "delta_s": 0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 50,
@@ -2070,7 +2797,7 @@
     528.14
    ],
    "cut_s": 527.597,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -2109,7 +2836,25 @@
      527.054,
      528.14
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     527.054,
+     528.14
+    ],
+    "run_midpoint_s": 527.597,
+    "cut_s": 527.597,
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 51,
@@ -2145,7 +2890,7 @@
     535.862
    ],
    "cut_s": 535.491,
-   "cut_kind": "silence",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -2184,7 +2929,25 @@
      535.121,
      535.862
     ]
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "placed_by mapping",
+    "from": "segment route",
+    "family": "segment route",
+    "to": "segment_route",
+    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
+    "mapping": "work/DERIVE-ROUTES.md",
+    "run": [
+     535.121,
+     535.862
+    ],
+    "run_midpoint_s": 535.491,
+    "cut_s": 535.491,
+    "delta_s": -0.0005,
+    "numbers_say": "silence_midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 52,
@@ -2204,7 +2967,20 @@
     542.542
    ],
    "cut_s": 542.111,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     541.679,
+     542.542
+    ],
+    "run_midpoint_s": 542.111,
+    "cut_s": 542.111,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 53,
@@ -2224,7 +3000,20 @@
     554.5
    ],
    "cut_s": 554.031,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     553.561,
+     554.5
+    ],
+    "run_midpoint_s": 554.031,
+    "cut_s": 554.031,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 54,
@@ -2244,7 +3033,20 @@
     562.608
    ],
    "cut_s": 562.065,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     561.522,
+     562.608
+    ],
+    "run_midpoint_s": 562.065,
+    "cut_s": 562.065,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 55,
@@ -2264,7 +3066,20 @@
     570.695
    ],
    "cut_s": 570.228,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     569.762,
+     570.695
+    ],
+    "run_midpoint_s": 570.228,
+    "cut_s": 570.228,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 56,
@@ -2284,7 +3099,20 @@
     583.741
    ],
    "cut_s": 583.37,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     582.998,
+     583.741
+    ],
+    "run_midpoint_s": 583.37,
+    "cut_s": 583.37,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 57,
@@ -2304,7 +3132,20 @@
     594.016
    ],
    "cut_s": 593.49,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     592.964,
+     594.016
+    ],
+    "run_midpoint_s": 593.49,
+    "cut_s": 593.49,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 58,
@@ -2324,7 +3165,20 @@
     605.344
    ],
    "cut_s": 604.866,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     604.388,
+     605.344
+    ],
+    "run_midpoint_s": 604.866,
+    "cut_s": 604.866,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 59,
@@ -2343,7 +3197,20 @@
     613.368
    ],
    "cut_s": 612.764,
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     612.16,
+     613.368
+    ],
+    "run_midpoint_s": 612.764,
+    "cut_s": 612.764,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   }
  ],
  "read_record": {
@@ -2397,5 +3264,20 @@
   "seam_restored": [],
   "read": "work/mainread_src/044001.json",
   "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
+ },
+ "placement_pass": {
+  "by": "work/derive_routes.py",
+  "at": "8 Dec 2026",
+  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
+  "tolerance_s": 0.002,
+  "mapping": "work/DERIVE-ROUTES.md",
+  "counts": {
+   "mapped": 20,
+   "derived": 39,
+   "from_bounds_row": 59,
+   "no_bounds_row": 1,
+   "match_ratio_null": 119,
+   "digits_stripped_null": 119
+  }
  }
 }

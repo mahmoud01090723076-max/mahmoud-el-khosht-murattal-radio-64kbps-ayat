@@ -35,7 +35,21 @@
     19.388,
     20.213
    ],
-   "cut_s": 19.8
+   "cut_s": 19.8,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     19.388,
+     20.213
+    ],
+    "run_midpoint_s": 19.8,
+    "cut_s": 19.8,
+    "delta_s": -0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 2,
@@ -54,7 +68,21 @@
     23.368,
     24.092
    ],
-   "cut_s": 23.73
+   "cut_s": 23.73,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     23.368,
+     24.092
+    ],
+    "run_midpoint_s": 23.73,
+    "cut_s": 23.73,
+    "delta_s": 0.0
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "boundary": 3,
@@ -72,7 +100,21 @@
     28.315,
     29.758
    ],
-   "cut_s": 29.037
+   "cut_s": 29.037,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     28.315,
+     29.758
+    ],
+    "run_midpoint_s": 29.037,
+    "cut_s": 29.037,
+    "delta_s": 0.0005
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   }
  ],
  "coverage": {
@@ -87,5 +129,18 @@
   "checked": "2026-12-07",
   "falsified": "the check was shown to fail: removing every heard word whose midpoint falls inside the longest segment of 082 (40.560-49.349 s, 8.789 s) made it report exactly that segment as a hole; restoring the read returned 0. Script work/falsify_coverage.py, commit ab58eb5.",
   "limit": "a token stretched over a pause hides a hole from this check, because the token covers the gap (094: one token 36.62-43.44 s for two utterances). The pairing count in tokens.paired vs tokens.expected is the first check for that class, and a token of 2.8 s or more holding a pause with speech on both sides gets a second decode."
+ },
+ "placement_pass": {
+  "by": "work/derive_routes.py",
+  "at": "8 Dec 2026",
+  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
+  "tolerance_s": 0.002,
+  "mapping": "work/DERIVE-ROUTES.md",
+  "counts": {
+   "derived": 3,
+   "from_bounds_row": 3,
+   "match_ratio_null": 6,
+   "digits_stripped_null": 6
+  }
  }
 }

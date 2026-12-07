@@ -75,7 +75,15 @@
     },
     "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
     "proof": "000 11.9540 + 001 2.1650 = 14.1190 against the recorded old 001 14.1190, within one frame 0.02612"
-   }
+   },
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 1,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020002",
@@ -120,7 +128,15 @@
     "bytes": 68171,
     "sha1_12": "43463acedd7b"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 2,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020003",
@@ -165,7 +181,15 @@
     "bytes": 48945,
     "sha1_12": "eda9d74c3fb1"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 3,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020004",
@@ -210,7 +234,15 @@
     "bytes": 83635,
     "sha1_12": "e716283611b0"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 4,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020005",
@@ -255,7 +287,15 @@
     "bytes": 42257,
     "sha1_12": "13242c422d9e"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 5,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020006",
@@ -300,7 +340,15 @@
     "bytes": 88651,
     "sha1_12": "00e3ecbffcfc"
    },
-   "opens_on_own_first_word": false
+   "opens_on_own_first_word": false,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 6,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020007",
@@ -345,7 +393,15 @@
     "bytes": 83217,
     "sha1_12": "c69df1e9029d"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 7,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020008",
@@ -390,7 +446,15 @@
     "bytes": 85934,
     "sha1_12": "6acfd6656e6f"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 8,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020009",
@@ -435,7 +499,15 @@
     "bytes": 42048,
     "sha1_12": "395b352936e2"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 9,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020010",
@@ -480,7 +552,15 @@
     "bytes": 334202,
     "sha1_12": "b04a8866294a"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 10,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020011",
@@ -525,7 +605,15 @@
     "bytes": 63782,
     "sha1_12": "fa787db6fb28"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 11,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020012",
@@ -570,7 +658,15 @@
     "bytes": 105160,
     "sha1_12": "6d4a8f13e33e"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 12,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020013",
@@ -615,7 +711,15 @@
     "bytes": 55841,
     "sha1_12": "582fd40304d0"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 13,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020014",
@@ -660,7 +764,15 @@
     "bytes": 124177,
     "sha1_12": "028a5ad98ebb"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 14,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020015",
@@ -705,7 +817,15 @@
     "bytes": 110594,
     "sha1_12": "3cdec00966cd"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 15,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020016",
@@ -750,7 +870,15 @@
     "bytes": 94084,
     "sha1_12": "acb5a3c89031"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 16,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020017",
@@ -795,7 +923,15 @@
     "bytes": 48318,
     "sha1_12": "82cb541996f6"
    },
-   "opens_on_own_first_word": false
+   "opens_on_own_first_word": false,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 17,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020018",
@@ -840,7 +976,15 @@
     "bytes": 118535,
     "sha1_12": "30dd6cda8c59"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 18,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020019",
@@ -885,7 +1029,15 @@
     "bytes": 40377,
     "sha1_12": "ced4a6a50df3"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 19,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020020",
@@ -930,7 +1082,15 @@
     "bytes": 62319,
     "sha1_12": "bf9f1b11c432"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 20,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020021",
@@ -975,7 +1135,15 @@
     "bytes": 75067,
     "sha1_12": "63f306138201"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 21,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020022",
@@ -1020,7 +1188,15 @@
     "bytes": 117281,
     "sha1_12": "4ce3b8a92a29"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 22,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020023",
@@ -1065,7 +1241,15 @@
     "bytes": 46437,
     "sha1_12": "209a892dbc3c"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 23,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020024",
@@ -1110,7 +1294,15 @@
     "bytes": 54796,
     "sha1_12": "8c7b26242b51"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 24,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020025",
@@ -1155,7 +1347,15 @@
     "bytes": 38914,
     "sha1_12": "acbca87f4c0a"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 25,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020026",
@@ -1200,7 +1400,15 @@
     "bytes": 36197,
     "sha1_12": "55d5575cc874"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 26,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020027",
@@ -1245,7 +1453,15 @@
     "bytes": 47900,
     "sha1_12": "0d28a059feb4"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 27,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020028",
@@ -1290,7 +1506,15 @@
     "bytes": 28047,
     "sha1_12": "9a6c2b501d96"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 28,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020029",
@@ -1335,7 +1559,15 @@
     "bytes": 48527,
     "sha1_12": "45ec4efe4366"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 29,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020030",
@@ -1380,7 +1612,15 @@
     "bytes": 25330,
     "sha1_12": "0deb7cb76761"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 30,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020031",
@@ -1425,7 +1665,15 @@
     "bytes": 38705,
     "sha1_12": "ed035df00cbe"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 31,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020032",
@@ -1470,7 +1718,15 @@
     "bytes": 41630,
     "sha1_12": "008e6bd7ddab"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 32,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020033",
@@ -1515,7 +1771,15 @@
     "bytes": 38496,
     "sha1_12": "a926f5207baf"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 33,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020034",
@@ -1560,7 +1824,15 @@
     "bytes": 34107,
     "sha1_12": "8ff90d5cf50b"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 34,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020035",
@@ -1605,7 +1877,15 @@
     "bytes": 52706,
     "sha1_12": "0e6fcf4aadec"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 35,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020036",
@@ -1650,7 +1930,15 @@
     "bytes": 53751,
     "sha1_12": "9d23507b8f7d"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 36,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020037",
@@ -1695,7 +1983,15 @@
     "bytes": 60230,
     "sha1_12": "b4c59b4ac9fb"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 37,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020038",
@@ -1740,7 +2036,15 @@
     "bytes": 69425,
     "sha1_12": "dc7e988b6c2d"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 38,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020039",
@@ -1785,7 +2089,15 @@
     "bytes": 290943,
     "sha1_12": "a07e3edc4702"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 39,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020040",
@@ -1830,7 +2142,15 @@
     "bytes": 381431,
     "sha1_12": "bbf761123a78"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 40,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020041",
@@ -1875,7 +2195,15 @@
     "bytes": 35152,
     "sha1_12": "3303d6bbed8e"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 41,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020042",
@@ -1920,7 +2248,15 @@
     "bytes": 81546,
     "sha1_12": "cdcb220872cf"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 42,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020043",
@@ -1965,7 +2301,15 @@
     "bytes": 65872,
     "sha1_12": "3914efcd7b64"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 43,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020044",
@@ -2010,7 +2354,15 @@
     "bytes": 84471,
     "sha1_12": "33984dfdda24"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 44,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020045",
@@ -2055,7 +2407,15 @@
     "bytes": 113101,
     "sha1_12": "f05dd007f203"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 45,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020046",
@@ -2100,7 +2460,15 @@
     "bytes": 87815,
     "sha1_12": "9d4b97ab19b2"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 46,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020047",
@@ -2145,7 +2513,15 @@
     "bytes": 266284,
     "sha1_12": "fd890cf85c6d"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 47,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020048",
@@ -2190,7 +2566,15 @@
     "bytes": 113728,
     "sha1_12": "a8e26b4b98cc"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 48,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020049",
@@ -2235,7 +2619,15 @@
     "bytes": 51870,
     "sha1_12": "22eb187027b9"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 49,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020050",
@@ -2280,7 +2672,15 @@
     "bytes": 93457,
     "sha1_12": "40a418c86fd4"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 50,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020051",
@@ -2325,7 +2725,15 @@
     "bytes": 51244,
     "sha1_12": "43384a4bf400"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 51,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020052",
@@ -2370,7 +2778,15 @@
     "bytes": 103488,
     "sha1_12": "2a9e859417cb"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 52,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020053",
@@ -2415,7 +2831,15 @@
     "bytes": 306408,
     "sha1_12": "e2d4a8ce53f5"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 53,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020054",
@@ -2460,7 +2884,15 @@
     "bytes": 103488,
     "sha1_12": "a3ce908c6a6e"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 54,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020055",
@@ -2505,7 +2937,15 @@
     "bytes": 93875,
     "sha1_12": "4bc755dfa895"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 55,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020056",
@@ -2550,7 +2990,15 @@
     "bytes": 73813,
     "sha1_12": "f37753448c67"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 56,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020057",
@@ -2595,7 +3043,15 @@
     "bytes": 78202,
     "sha1_12": "326b70c53f43"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 57,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020058",
@@ -2640,7 +3096,15 @@
     "bytes": 224697,
     "sha1_12": "86cfdd7a39a1"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 58,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020059",
@@ -2685,7 +3149,15 @@
     "bytes": 83217,
     "sha1_12": "3cc4aa69cd5a"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 59,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020060",
@@ -2730,7 +3202,15 @@
     "bytes": 70261,
     "sha1_12": "798f714b43e7"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 60,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020061",
@@ -2775,7 +3255,15 @@
     "bytes": 150091,
     "sha1_12": "e73e589bc1b4"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 61,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020062",
@@ -2820,7 +3308,15 @@
     "bytes": 88651,
     "sha1_12": "b88da6a80e63"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 62,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020063",
@@ -2865,7 +3361,15 @@
     "bytes": 218427,
     "sha1_12": "a3821747cd69"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 63,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020064",
@@ -2910,7 +3414,15 @@
     "bytes": 107668,
     "sha1_12": "d09305161726"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 64,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020065",
@@ -2955,7 +3467,15 @@
     "bytes": 135671,
     "sha1_12": "0c54a1c28014"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 65,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020066",
@@ -3000,7 +3520,15 @@
     "bytes": 142150,
     "sha1_12": "918897fa3ee0"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 66,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020067",
@@ -3045,7 +3573,15 @@
     "bytes": 60857,
     "sha1_12": "021a50af5ede"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 67,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020068",
@@ -3090,7 +3626,15 @@
     "bytes": 65663,
     "sha1_12": "c226a7ea9865"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 68,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020069",
@@ -3135,7 +3679,15 @@
     "bytes": 157614,
     "sha1_12": "45f6e9ae5ab6"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 69,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020070",
@@ -3180,7 +3732,15 @@
     "bytes": 113101,
     "sha1_12": "f1a0f1eb3bf3"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 70,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020071",
@@ -3225,7 +3785,15 @@
     "bytes": 384984,
     "sha1_12": "8f751bc99110"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 71,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020072",
@@ -3270,7 +3838,15 @@
     "bytes": 223861,
     "sha1_12": "5b90b375d2f3"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 72,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020073",
@@ -3315,7 +3891,15 @@
     "bytes": 183946,
     "sha1_12": "6a545f730da0"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 73,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020074",
@@ -3360,7 +3944,15 @@
     "bytes": 136507,
     "sha1_12": "dc6a021337e0"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 74,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020075",
@@ -3405,7 +3997,15 @@
     "bytes": 121461,
     "sha1_12": "f50fc1ead0f4"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 75,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020076",
@@ -3450,7 +4050,15 @@
     "bytes": 161376,
     "sha1_12": "03e075bdfd18"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 76,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020077",
@@ -3495,7 +4103,15 @@
     "bytes": 239952,
     "sha1_12": "4f569cf4e89a"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 77,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020078",
@@ -3540,7 +4156,15 @@
     "bytes": 100981,
     "sha1_12": "363cbfa54b70"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 78,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020079",
@@ -3585,7 +4209,15 @@
     "bytes": 55632,
     "sha1_12": "5cc4a21818ed"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 79,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020080",
@@ -3630,7 +4262,15 @@
     "bytes": 221353,
     "sha1_12": "9b4c224e5750"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 80,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020081",
@@ -3675,7 +4315,15 @@
     "bytes": 166182,
     "sha1_12": "e67aa330f191"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 81,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020082",
@@ -3720,7 +4368,15 @@
     "bytes": 111639,
     "sha1_12": "2bd0e094c7d6"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 82,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020083",
@@ -3765,7 +4421,15 @@
     "bytes": 57513,
     "sha1_12": "512d29115b44"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 83,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020084",
@@ -3810,7 +4474,15 @@
     "bytes": 86352,
     "sha1_12": "26748a622816"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 84,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020085",
@@ -3855,7 +4527,15 @@
     "bytes": 95129,
     "sha1_12": "f19f8cff01f8"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 85,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020086",
@@ -3900,7 +4580,15 @@
     "bytes": 340471,
     "sha1_12": "c0e5b90a309e"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 86,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020087",
@@ -3945,7 +4633,15 @@
     "bytes": 252700,
     "sha1_12": "5280819155c1"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 87,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020088",
@@ -3990,7 +4686,15 @@
     "bytes": 130447,
     "sha1_12": "4692818d37c3"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 88,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020089",
@@ -4035,7 +4739,15 @@
     "bytes": 111012,
     "sha1_12": "01b235f8ed94"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 89,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020090",
@@ -4080,7 +4792,15 @@
     "bytes": 186035,
     "sha1_12": "2e31369387f8"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 90,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020091",
@@ -4125,7 +4845,15 @@
     "bytes": 88024,
     "sha1_12": "22aadb4ea598"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 91,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020092",
@@ -4170,7 +4898,15 @@
     "bytes": 64409,
     "sha1_12": "f8960dbc791a"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 92,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020093",
@@ -4215,7 +4951,15 @@
     "bytes": 49781,
     "sha1_12": "2db72f8ed242"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 93,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020094",
@@ -4260,7 +5004,15 @@
     "bytes": 192932,
     "sha1_12": "3fb9620a1f1b"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 94,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020095",
@@ -4305,7 +5057,15 @@
     "bytes": 43511,
     "sha1_12": "6679af6c17e7"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 95,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020096",
@@ -4350,7 +5110,15 @@
     "bytes": 170780,
     "sha1_12": "35096955484d"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 96,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020097",
@@ -4395,7 +5163,15 @@
     "bytes": 292197,
     "sha1_12": "1d05e94e02b4"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 97,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020098",
@@ -4440,7 +5216,15 @@
     "bytes": 134417,
     "sha1_12": "f63c7a2404f3"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 98,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020099",
@@ -4485,7 +5269,15 @@
     "bytes": 135462,
     "sha1_12": "72198da390df"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 99,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020100",
@@ -4530,7 +5322,15 @@
     "bytes": 79456,
     "sha1_12": "3399e51dbd88"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 100,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020101",
@@ -4575,7 +5375,15 @@
     "bytes": 78411,
     "sha1_12": "c2390da8f396"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 101,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020102",
@@ -4620,7 +5428,15 @@
     "bytes": 102444,
     "sha1_12": "758069dbd2af"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 102,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020103",
@@ -4665,7 +5481,15 @@
     "bytes": 70470,
     "sha1_12": "1921c4d6be79"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 103,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020104",
@@ -4710,7 +5534,15 @@
     "bytes": 111639,
     "sha1_12": "28aa1ed7be3e"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 104,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020105",
@@ -4755,7 +5587,15 @@
     "bytes": 80710,
     "sha1_12": "dec3b00e1fa1"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 105,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020106",
@@ -4800,7 +5640,15 @@
     "bytes": 45392,
     "sha1_12": "0882535f2a46"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 106,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020107",
@@ -4845,7 +5693,15 @@
     "bytes": 65245,
     "sha1_12": "6f8a0f1a3b19"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 107,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020108",
@@ -4890,7 +5746,15 @@
     "bytes": 146747,
     "sha1_12": "366979f1980f"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 108,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020109",
@@ -4935,7 +5799,15 @@
     "bytes": 109131,
     "sha1_12": "e045eb7445bd"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 109,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020110",
@@ -4980,7 +5852,15 @@
     "bytes": 91786,
     "sha1_12": "d5f34f422fbf"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 110,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020111",
@@ -5025,7 +5905,15 @@
     "bytes": 79456,
     "sha1_12": "c1222b90827c"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 111,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020112",
@@ -5070,7 +5958,15 @@
     "bytes": 110594,
     "sha1_12": "8393d718df85"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 112,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020113",
@@ -5115,7 +6011,15 @@
     "bytes": 156569,
     "sha1_12": "4cdcbe3e0ce6"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 113,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020114",
@@ -5160,7 +6064,15 @@
     "bytes": 171616,
     "sha1_12": "d95b7ec7263c"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 114,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020115",
@@ -5205,7 +6117,15 @@
     "bytes": 108504,
     "sha1_12": "4020aa3273c4"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 115,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020116",
@@ -5250,7 +6170,15 @@
     "bytes": 119371,
     "sha1_12": "ddb2eab26e3a"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 116,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020117",
@@ -5295,7 +6223,15 @@
     "bytes": 145284,
     "sha1_12": "355388317846"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 117,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020118",
@@ -5340,7 +6276,15 @@
     "bytes": 63155,
     "sha1_12": "05d4d3c56a35"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 118,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020119",
@@ -5385,7 +6329,15 @@
     "bytes": 59812,
     "sha1_12": "a925bed966f6"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 119,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020120",
@@ -5430,7 +6382,15 @@
     "bytes": 128775,
     "sha1_12": "952f7b659db0"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 120,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020121",
@@ -5475,7 +6435,15 @@
     "bytes": 180184,
     "sha1_12": "8a968f2dbe1c"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 121,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020122",
@@ -5520,7 +6488,15 @@
     "bytes": 67335,
     "sha1_12": "8c23bdda88d9"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 122,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020123",
@@ -5565,7 +6541,15 @@
     "bytes": 206097,
     "sha1_12": "6091278324e1"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 123,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020124",
@@ -5610,7 +6594,15 @@
     "bytes": 139851,
     "sha1_12": "341057257df7"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 124,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020125",
@@ -5655,7 +6647,15 @@
     "bytes": 86352,
     "sha1_12": "0abb6342126e"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 125,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020126",
@@ -5700,7 +6700,15 @@
     "bytes": 104742,
     "sha1_12": "78daa76897b2"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 126,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020127",
@@ -5745,7 +6753,15 @@
     "bytes": 141105,
     "sha1_12": "8aa855b12bc4"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 127,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020128",
@@ -5790,7 +6806,15 @@
     "bytes": 177049,
     "sha1_12": "8d29e49e1c70"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 128,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020129",
@@ -5835,7 +6859,15 @@
     "bytes": 116654,
     "sha1_12": "6747c9679e7a"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 129,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020130",
@@ -5880,7 +6912,15 @@
     "bytes": 220099,
     "sha1_12": "d97cf76dc24f"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 130,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020131",
@@ -5925,7 +6965,15 @@
     "bytes": 244341,
     "sha1_12": "d794a8a762b8"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 131,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020132",
@@ -5970,7 +7018,15 @@
     "bytes": 141314,
     "sha1_12": "84a83a9051ed"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 132,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020133",
@@ -6015,7 +7071,15 @@
     "bytes": 138597,
     "sha1_12": "59f957354767"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 133,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020134",
@@ -6060,7 +7124,15 @@
     "bytes": 254999,
     "sha1_12": "39c52ca0a275"
    },
-   "opens_on_own_first_word": true
+   "opens_on_own_first_word": true,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 134,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "020135",
@@ -6105,7 +7177,28 @@
     "bytes": 140060,
     "sha1_12": "56fde4e40a83"
    },
-   "opens_on_own_first_word": false
+   "opens_on_own_first_word": false,
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 135,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   }
- ]
+ ],
+ "placement_pass": {
+  "by": "work/derive_routes.py",
+  "at": "8 Dec 2026",
+  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
+  "tolerance_s": 0.002,
+  "mapping": "work/DERIVE-ROUTES.md",
+  "counts": {
+   "derived": 135,
+   "from_bounds_row": 135,
+   "match_ratio_null": 270,
+   "digits_stripped_null": 270
+  }
+ }
 }

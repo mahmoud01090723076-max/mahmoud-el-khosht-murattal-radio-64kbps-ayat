@@ -142,7 +142,7 @@
     "mid_s": 19.994,
     "max_rms_in_run": 0.002147
    },
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -177,7 +177,14 @@
     },
     "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
     "proof": "000 14.1180 + 001 5.8760 = 19.9940 against the recorded old 001 19.9940, within one frame 0.02612"
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 1,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "109002",
@@ -224,7 +231,7 @@
     "mid_s": 25.699,
     "max_rms_in_run": 0.002676
    },
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -245,7 +252,14 @@
     "sha1_12": "f49689b974d3"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 2,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "109003",
@@ -339,7 +353,9 @@
     "sha1_12": "d03377f3ec86"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "109004",
@@ -386,7 +402,7 @@
     "mid_s": 39.8,
     "max_rms_in_run": 0.00164
    },
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -407,7 +423,14 @@
     "sha1_12": "dfc73c304842"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 4,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "109005",
@@ -454,7 +477,7 @@
     "mid_s": 47.534,
     "max_rms_in_run": 0.002807
    },
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -475,7 +498,14 @@
     "sha1_12": "a58dc91db2df"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 5,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "109006",
@@ -522,7 +552,7 @@
     "mid_s": 60.751,
     "max_rms_in_run": 0.002478
    },
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -543,7 +573,14 @@
     "sha1_12": "069bf510e3ff"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 6,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   }
  ],
  "quick_check": {
@@ -617,5 +654,19 @@
     "opens_on_own_first_word": true
    }
   ]
+ },
+ "placement_pass": {
+  "by": "work/derive_routes.py",
+  "at": "8 Dec 2026",
+  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
+  "tolerance_s": 0.002,
+  "mapping": "work/DERIVE-ROUTES.md",
+  "counts": {
+   "kept": 2,
+   "derived": 5,
+   "from_bounds_row": 5,
+   "match_ratio_null": 12,
+   "digits_stripped_null": 12
+  }
  }
 }

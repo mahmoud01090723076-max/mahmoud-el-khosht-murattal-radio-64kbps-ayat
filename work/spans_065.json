@@ -35,7 +35,7 @@
     "dur_s": 75.057
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "span_correction": {
     "by": "pusher",
     "date": "2026-12-08",
@@ -49,7 +49,14 @@
     },
     "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
     "proof": "000 13.4060 + 001 61.6510 = 75.0570 against the recorded old 001 75.0570, within one frame 0.02612"
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 1,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065002",
@@ -84,7 +91,14 @@
     "dur_s": 52.448
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 2,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065003",
@@ -119,7 +133,14 @@
     "dur_s": 26.011
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 3,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065004",
@@ -154,7 +175,14 @@
     "dur_s": 47.066
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 4,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065005",
@@ -189,7 +217,14 @@
     "dur_s": 22.615
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 5,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065006",
@@ -224,7 +259,14 @@
     "dur_s": 68.461
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 6,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065007",
@@ -259,7 +301,14 @@
     "dur_s": 40.161
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 7,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065008",
@@ -294,7 +343,14 @@
     "dur_s": 27.233
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 8,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065009",
@@ -329,7 +385,14 @@
     "dur_s": 10.572
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 9,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065010",
@@ -364,7 +427,14 @@
     "dur_s": 23.581
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 10,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065011",
@@ -399,7 +469,14 @@
     "dur_s": 62.154
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 11,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "065012",
@@ -434,7 +511,14 @@
     "dur_s": 46.142
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 12,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   }
  ],
  "source": {
@@ -544,5 +628,18 @@
  },
  "read_parts": null,
  "repairs": [],
- "repair_note": "no repairs were needed: the whole-file read covered every speech segment of 2 s or more"
+ "repair_note": "no repairs were needed: the whole-file read covered every speech segment of 2 s or more",
+ "placement_pass": {
+  "by": "work/derive_routes.py",
+  "at": "8 Dec 2026",
+  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
+  "tolerance_s": 0.002,
+  "mapping": "work/DERIVE-ROUTES.md",
+  "counts": {
+   "derived": 12,
+   "from_bounds_row": 12,
+   "match_ratio_null": 24,
+   "digits_stripped_null": 24
+  }
+ }
 }

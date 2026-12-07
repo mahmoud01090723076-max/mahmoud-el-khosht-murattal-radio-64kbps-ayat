@@ -35,7 +35,7 @@
     "dur_s": 17.064
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence",
+   "cut_kind": "silence_midpoint",
    "span_correction": {
     "by": "pusher",
     "date": "2026-12-08",
@@ -49,7 +49,14 @@
     },
     "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
     "proof": "000 13.3170 + 001 3.7470 = 17.0640 against the recorded old 001 17.0640, within one frame 0.02612"
-   }
+   },
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 1,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077002",
@@ -84,7 +91,14 @@
     "dur_s": 4.012
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 2,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077003",
@@ -119,7 +133,14 @@
     "dur_s": 4.694
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 3,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077004",
@@ -154,7 +175,14 @@
     "dur_s": 3.949
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 4,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077005",
@@ -189,7 +217,14 @@
     "dur_s": 4.083
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 5,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077006",
@@ -224,7 +259,14 @@
     "dur_s": 3.6843
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 6,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077007",
@@ -259,7 +301,14 @@
     "dur_s": 5.554
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 7,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077008",
@@ -294,7 +343,14 @@
     "dur_s": 4.727
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 8,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077009",
@@ -329,7 +385,14 @@
     "dur_s": 4.8598
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 9,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077010",
@@ -364,7 +427,14 @@
     "dur_s": 3.818
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 10,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077011",
@@ -399,7 +469,14 @@
     "dur_s": 3.818
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 11,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077012",
@@ -434,7 +511,14 @@
     "dur_s": 4.241
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 12,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077013",
@@ -469,7 +553,14 @@
     "dur_s": 2.623
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 13,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077014",
@@ -504,7 +595,14 @@
     "dur_s": 5.863
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 14,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077015",
@@ -539,7 +637,14 @@
     "dur_s": 6.828
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 15,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077016",
@@ -574,7 +679,14 @@
     "dur_s": 5.287
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 16,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077017",
@@ -609,7 +721,14 @@
     "dur_s": 6.592
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 17,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077018",
@@ -644,7 +763,14 @@
     "dur_s": 6.423
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 18,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077019",
@@ -679,7 +805,14 @@
     "dur_s": 7.794
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 19,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077020",
@@ -714,7 +847,14 @@
     "dur_s": 9.881
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 20,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077021",
@@ -749,7 +889,14 @@
     "dur_s": 7.751
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 21,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077022",
@@ -784,7 +931,14 @@
     "dur_s": 5.043
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 22,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077023",
@@ -819,7 +973,14 @@
     "dur_s": 5.967
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 23,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077024",
@@ -854,7 +1015,14 @@
     "dur_s": 7.159
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 24,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077025",
@@ -889,7 +1057,14 @@
     "dur_s": 5.315
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 25,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077026",
@@ -924,7 +1099,14 @@
     "dur_s": 5.889
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 26,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077027",
@@ -959,7 +1141,14 @@
     "dur_s": 14.725
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 27,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077028",
@@ -994,7 +1183,14 @@
     "dur_s": 7.006
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 28,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077029",
@@ -1029,7 +1225,14 @@
     "dur_s": 10.217
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 29,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077030",
@@ -1064,7 +1267,14 @@
     "dur_s": 8.459
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 30,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077031",
@@ -1099,7 +1309,14 @@
     "dur_s": 6.542
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 31,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077032",
@@ -1134,7 +1351,14 @@
     "dur_s": 6.921
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 32,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077033",
@@ -1169,7 +1393,14 @@
     "dur_s": 6.174
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 33,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077034",
@@ -1204,7 +1435,14 @@
     "dur_s": 6.728
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 34,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077035",
@@ -1239,7 +1477,14 @@
     "dur_s": 6.185
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 35,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077036",
@@ -1274,7 +1519,14 @@
     "dur_s": 6.265
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 36,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077037",
@@ -1309,7 +1561,14 @@
     "dur_s": 7.389
    },
    "placed_by": "SEGMENT",
-   "cut_kind": "silence"
+   "cut_kind": "segment_route",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 37,
+    "as": "placed_by mapping"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077038",
@@ -1344,7 +1603,14 @@
     "dur_s": 8.509
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 38,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077039",
@@ -1379,7 +1645,14 @@
     "dur_s": 8.116
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 39,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077040",
@@ -1414,7 +1687,14 @@
     "dur_s": 6.598
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "segment_route",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 40,
+    "as": "placed_by mapping"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077041",
@@ -1449,7 +1729,14 @@
     "dur_s": 8.163
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 41,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077042",
@@ -1484,7 +1771,14 @@
     "dur_s": 7.107
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 42,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077043",
@@ -1519,7 +1813,14 @@
     "dur_s": 10.857
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 43,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077044",
@@ -1554,7 +1855,14 @@
     "dur_s": 7.601
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 44,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077045",
@@ -1589,7 +1897,14 @@
     "dur_s": 7.115
    },
    "placed_by": "SEGMENT",
-   "cut_kind": "silence"
+   "cut_kind": "segment_route",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 45,
+    "as": "placed_by mapping"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077046",
@@ -1624,7 +1939,14 @@
     "dur_s": 9.8
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 46,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077047",
@@ -1659,7 +1981,14 @@
     "dur_s": 7.079
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 47,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077048",
@@ -1694,7 +2023,14 @@
     "dur_s": 7.619
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 48,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077049",
@@ -1729,7 +2065,14 @@
     "dur_s": 7.019
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 49,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   },
   {
    "file": "077050",
@@ -1764,7 +2107,14 @@
     "dur_s": 8.429
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "from the bounds row of the same boundary",
+    "boundary": 50,
+    "as": "cut at the run midpoint"
+   },
+   "match_ratio": null,
+   "digits_stripped": null
   }
  ],
  "source": {
@@ -2149,5 +2499,19 @@
   "all_overlaps_agree": true
  },
  "repairs": [],
- "repair_note": "no repairs were needed: the whole-file read covered every speech segment of 2 s or more"
+ "repair_note": "no repairs were needed: the whole-file read covered every speech segment of 2 s or more",
+ "placement_pass": {
+  "by": "work/derive_routes.py",
+  "at": "8 Dec 2026",
+  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
+  "tolerance_s": 0.002,
+  "mapping": "work/DERIVE-ROUTES.md",
+  "counts": {
+   "mapped": 3,
+   "derived": 47,
+   "from_bounds_row": 50,
+   "match_ratio_null": 100,
+   "digits_stripped_null": 100
+  }
+ }
 }
