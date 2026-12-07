@@ -101,9 +101,9 @@
   {
    "file": "050001",
    "master": "050.mp3",
-   "start_s": 0.0,
+   "start_s": 14.972,
    "end_s": 23.463,
-   "dur_s": 23.463,
+   "dur_s": 8.491,
    "plan_span": 1034718,
    "samples_44100": 1034718,
    "delta_samples": 0,
@@ -202,7 +202,21 @@
     "sha1_12": "2dfa88c8a8f3"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "span_correction": {
+    "by": "pusher",
+    "date": "2026-12-08",
+    "was": {
+     "start_s": 0.0,
+     "dur_s": 23.463
+    },
+    "now": {
+     "start_s": 14.972,
+     "dur_s": 8.491
+    },
+    "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
+    "proof": "000 14.9720 + 001 8.4910 = 23.4630 against the recorded old 001 23.4630, within one frame 0.02612"
+   }
   },
   {
    "file": "050002",

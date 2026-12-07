@@ -49,9 +49,9 @@
   {
    "file": "114001",
    "master": "Surah-320245202425960",
-   "start_s": 0.0,
+   "start_s": 14.238,
    "end_s": 19.874,
-   "dur_s": 19.874,
+   "dur_s": 5.636,
    "plan_span": 876443,
    "samples_44100": 878976,
    "delta_samples": 2533,
@@ -90,7 +90,21 @@
    },
    "overlap_samples": 0,
    "overlap_ms": 0,
-   "leading_content": "isti'adha (أعوذ بالله من الشيطان الرجيم) then the basmala, then ayah 1; the first file opens at the master's first sample, so the head silence stays"
+   "leading_content": "isti'adha (أعوذ بالله من الشيطان الرجيم) then the basmala, then ayah 1; the first file opens at the master's first sample, so the head silence stays",
+   "span_correction": {
+    "by": "pusher",
+    "date": "2026-12-08",
+    "was": {
+     "start_s": 0.0,
+     "dur_s": 19.874
+    },
+    "now": {
+     "start_s": 14.238,
+     "dur_s": 5.636
+    },
+    "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
+    "proof": "000 14.2378 + 001 5.6370 = 19.8748 against the recorded old 001 19.8740, within one frame 0.02612"
+   }
   },
   {
    "file": "114002",

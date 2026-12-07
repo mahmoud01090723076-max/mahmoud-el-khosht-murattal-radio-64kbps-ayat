@@ -127,9 +127,9 @@
   {
    "file": "079001",
    "master": "Surah-320245202450299.mp3",
-   "start_s": 0.0,
+   "start_s": 13.412,
    "end_s": 18.545,
-   "dur_s": 18.545,
+   "dur_s": 5.133,
    "plan_span": 817835,
    "samples_44100": 817835,
    "delta_samples": 0,
@@ -223,7 +223,21 @@
     "sha1_12": "bebc7b24520a"
    },
    "overlap_samples": 0,
-   "overlap_ms": 0
+   "overlap_ms": 0,
+   "span_correction": {
+    "by": "pusher",
+    "date": "2026-12-08",
+    "was": {
+     "start_s": 0.0,
+     "dur_s": 18.545
+    },
+    "now": {
+     "start_s": 13.412,
+     "dur_s": 5.133
+    },
+    "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
+    "proof": "000 13.4120 + 001 5.1330 = 18.5450 against the recorded old 001 18.5450, within one frame 0.02612"
+   }
   },
   {
    "file": "079002",

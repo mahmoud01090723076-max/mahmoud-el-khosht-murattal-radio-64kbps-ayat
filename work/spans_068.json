@@ -5,9 +5,9 @@
   {
    "file": "068001",
    "master": "Surah-068",
-   "start_s": 0.0,
+   "start_s": 14.172,
    "end_s": 23.326,
-   "dur_s": 23.326,
+   "dur_s": 9.154,
    "plan_span": 1028677,
    "samples_44100": 1028677,
    "delta_samples": 0,
@@ -35,7 +35,21 @@
     "dur_s": 23.326
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "silence"
+   "cut_kind": "silence",
+   "span_correction": {
+    "by": "pusher",
+    "date": "2026-12-08",
+    "was": {
+     "start_s": 0.0,
+     "dur_s": 23.326
+    },
+    "now": {
+     "start_s": 14.172,
+     "dur_s": 9.154
+    },
+    "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
+    "proof": "000 14.1720 + 001 9.1540 = 23.3260 against the recorded old 001 23.3260, within one frame 0.02612"
+   }
   },
   {
    "file": "068002",

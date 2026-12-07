@@ -22,9 +22,9 @@
    "file": "020001",
    "master": "surah_020",
    "boundary_status": "cut",
-   "start_s": 0.0,
+   "start_s": 11.954,
    "end_s": 14.119,
-   "dur_s": 14.119,
+   "dur_s": 2.165,
    "plan_span": 622648,
    "samples_44100": 622648,
    "delta_samples": 0,
@@ -61,7 +61,21 @@
     "bytes": 113519,
     "sha1_12": "27ea18bd6106"
    },
-   "opens_on_own_first_word": false
+   "opens_on_own_first_word": false,
+   "span_correction": {
+    "by": "pusher",
+    "date": "2026-12-08",
+    "was": {
+     "start_s": 0.0,
+     "dur_s": 14.119
+    },
+    "now": {
+     "start_s": 11.954,
+     "dur_s": 2.165
+    },
+    "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
+    "proof": "000 11.9540 + 001 2.1650 = 14.1190 against the recorded old 001 14.1190, within one frame 0.02612"
+   }
   },
   {
    "file": "020002",
