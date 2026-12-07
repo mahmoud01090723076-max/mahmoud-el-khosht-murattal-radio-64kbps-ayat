@@ -1,6 +1,7 @@
 # المصحف المرتل بصوت الشيخ محمود محمد الخشت، آية آية
 
 > **هذا المستودع: النسخة 64 كيلوبت، معاد ترميزها من نسخة 128 كيلوبت بالمُرمِّز نفسه (`libmp3lame`، 64 كيلوبت، 44100 هرتز، ستيريو).** النسخة الأصلية 128 كيلوبت في https://github.com/mahmoud01090723076-max/mahmoud-el-khosht-murattal-radio-128kbps-ayat.
+
 ## المستودعان
 
 - النسخة 128 كيلوبت: https://github.com/mahmoud01090723076-max/mahmoud-el-khosht-murattal-radio-128kbps-ayat
