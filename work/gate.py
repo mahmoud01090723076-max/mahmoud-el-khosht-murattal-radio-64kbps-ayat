@@ -181,7 +181,10 @@ def main():
         cj = (r.get('cut_kind') == 'contiguous_join' or bool(r.get('contiguous_join')))
         seam_zero = False
         if cj:
-            nxt = [x for x in rows if x['boundary'] == r['boundary'] + 1]
+            # spans rows carry 'file', not 'boundary'; matching on a key they do not have crashed the
+            # gate on 025 with a KeyError, which the pusher read as "codes []" and refused.
+            idx = next((i for i, x in enumerate(rows) if x is r), None)
+            nxt = [rows[idx + 1]] if idx is not None and idx + 1 < len(rows) else []
             if nxt and r['file'] in meas and nxt[0]['file'] in meas:
                 seam_zero = abs(round((meas[nxt[0]['file']]['start_s'] - meas[r['file']]['end_s']) * 44100)) == 0
         if cj and seam_zero:
