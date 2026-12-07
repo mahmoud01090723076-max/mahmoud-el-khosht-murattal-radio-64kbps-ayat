@@ -4554,5 +4554,99 @@
    "chunk": 0
   }
  ],
- "read_mode": "chunked whole-file read: 2 chunks at 240 s, 8 s overlap, seams at silence midpoints; same instrument and settings as read_source.py, split only because one command here is capped at 120 s"
+ "read_mode": "chunked whole-file read: 2 chunks at 240 s, 8 s overlap, seams at silence midpoints; same instrument and settings as read_source.py, split only because one command here is capped at 120 s ; 8 adjacent duplicate tokens removed (see \"dedup\")",
+ "dedup": {
+  "removed": [
+   {
+    "w": "قلوبهم",
+    "kept": [
+     235.4,
+     237.04
+    ],
+    "dropped": [
+     235.47,
+     237.13
+    ]
+   },
+   {
+    "w": "مرض",
+    "kept": [
+     237.04,
+     238.36
+    ],
+    "dropped": [
+     237.13,
+     238.41
+    ]
+   },
+   {
+    "w": "والكافرون",
+    "kept": [
+     238.36,
+     242.08
+    ],
+    "dropped": [
+     238.41,
+     242.13
+    ]
+   },
+   {
+    "w": "وليقول",
+    "kept": [
+     243.32,
+     244.72
+    ],
+    "dropped": [
+     243.77,
+     244.47
+    ]
+   },
+   {
+    "w": "الذين",
+    "kept": [
+     244.47,
+     246.11
+    ],
+    "dropped": [
+     244.72,
+     246.12
+    ]
+   },
+   {
+    "w": "في",
+    "kept": [
+     246.11,
+     246.51
+    ],
+    "dropped": [
+     246.12,
+     246.54
+    ]
+   },
+   {
+    "w": "قلوبهم",
+    "kept": [
+     246.51,
+     248.13
+    ],
+    "dropped": [
+     246.54,
+     248.1
+    ]
+   },
+   {
+    "w": "مرض",
+    "kept": [
+     248.1,
+     249.4
+    ],
+    "dropped": [
+     248.13,
+     249.31
+    ]
+   }
+  ],
+  "rule": "adjacent duplicate token: same normalised word with starts within 0.6 s; the first kept",
+  "why": "the splice deleted by word start and inserted by midpoint, so a word whose start fell just outside the window survived next to its re-heard copy"
+ }
 }
