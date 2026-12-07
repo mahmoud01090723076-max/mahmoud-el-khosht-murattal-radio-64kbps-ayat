@@ -1,0 +1,352 @@
+{
+ "001001": {
+  "heard": [
+   "أعوذ",
+   "بالله",
+   "من",
+   "الشيطان",
+   "الرجيم",
+   "بسم",
+   "الله",
+   "الرحمن",
+   "الرحيم"
+  ],
+  "expected": [
+   "أعوذ",
+   "بالله",
+   "من",
+   "الشيطان",
+   "الرجيم",
+   "بِسْمِ",
+   "ٱللَّهِ",
+   "ٱلرَّحْمَٰنِ",
+   "ٱلرَّحِيمِ"
+  ],
+  "grade": [
+   {
+    "heard": "أعوذ",
+    "expected": "أعوذ",
+    "cls": "exact"
+   },
+   {
+    "heard": "بالله",
+    "expected": "بالله",
+    "cls": "exact"
+   },
+   {
+    "heard": "من",
+    "expected": "من",
+    "cls": "exact"
+   },
+   {
+    "heard": "الشيطان",
+    "expected": "الشيطان",
+    "cls": "exact"
+   },
+   {
+    "heard": "الرجيم",
+    "expected": "الرجيم",
+    "cls": "exact"
+   },
+   {
+    "heard": "بسم",
+    "expected": "بِسْمِ",
+    "cls": "exact"
+   },
+   {
+    "heard": "الله",
+    "expected": "ٱللَّهِ",
+    "cls": "exact"
+   },
+   {
+    "heard": "الرحمن",
+    "expected": "ٱلرَّحْمَٰنِ",
+    "cls": "exact [dagger fold]"
+   },
+   {
+    "heard": "الرحيم",
+    "expected": "ٱلرَّحِيمِ",
+    "cls": "exact"
+   }
+  ],
+  "n_heard": 9,
+  "n_expected": 9,
+  "exact": 8,
+  "open": [],
+  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+  "sha1_12": "34260f9dbbde",
+  "read_at": "2026-12-07T07:15:28",
+  "transcript": "أعوذ بالله من الشيطان الرجيم بسم الله الرحمن الرحيم"
+ },
+ "001002": {
+  "heard": [
+   "الحمد",
+   "لله",
+   "رب",
+   "العالمين"
+  ],
+  "expected": [
+   "ٱلْحَمْدُ",
+   "لِلَّهِ",
+   "رَبِّ",
+   "ٱلْعَٰلَمِينَ"
+  ],
+  "grade": [
+   {
+    "heard": "الحمد",
+    "expected": "ٱلْحَمْدُ",
+    "cls": "exact"
+   },
+   {
+    "heard": "لله",
+    "expected": "لِلَّهِ",
+    "cls": "exact"
+   },
+   {
+    "heard": "رب",
+    "expected": "رَبِّ",
+    "cls": "exact"
+   },
+   {
+    "heard": "العالمين",
+    "expected": "ٱلْعَٰلَمِينَ",
+    "cls": "exact"
+   }
+  ],
+  "n_heard": 4,
+  "n_expected": 4,
+  "exact": 4,
+  "open": [],
+  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+  "sha1_12": "5692d5c8f295",
+  "read_at": "2026-12-07T07:15:31",
+  "transcript": "الحمد لله رب العالمين"
+ },
+ "001003": {
+  "heard": [
+   "الرحمن",
+   "الرحيم"
+  ],
+  "expected": [
+   "ٱلرَّحْمَٰنِ",
+   "ٱلرَّحِيمِ"
+  ],
+  "grade": [
+   {
+    "heard": "الرحمن",
+    "expected": "ٱلرَّحْمَٰنِ",
+    "cls": "exact [dagger fold]"
+   },
+   {
+    "heard": "الرحيم",
+    "expected": "ٱلرَّحِيمِ",
+    "cls": "exact"
+   }
+  ],
+  "n_heard": 2,
+  "n_expected": 2,
+  "exact": 1,
+  "open": [],
+  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+  "sha1_12": "cc61a84b8e42",
+  "read_at": "2026-12-07T07:15:35",
+  "transcript": "الرحمن الرحيم"
+ },
+ "001004": {
+  "heard": [
+   "مالك",
+   "يوم",
+   "الدين"
+  ],
+  "expected": [
+   "مَٰلِكِ",
+   "يَوْمِ",
+   "ٱلدِّينِ"
+  ],
+  "grade": [
+   {
+    "heard": "مالك",
+    "expected": "مَٰلِكِ",
+    "cls": "exact"
+   },
+   {
+    "heard": "يوم",
+    "expected": "يَوْمِ",
+    "cls": "exact"
+   },
+   {
+    "heard": "الدين",
+    "expected": "ٱلدِّينِ",
+    "cls": "exact"
+   }
+  ],
+  "n_heard": 3,
+  "n_expected": 3,
+  "exact": 3,
+  "open": [],
+  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+  "sha1_12": "7926ae83f3a3",
+  "read_at": "2026-12-07T07:15:38",
+  "transcript": "مالك يوم الدين"
+ },
+ "001005": {
+  "heard": [
+   "إياك",
+   "نعبد",
+   "وإياك",
+   "نستعين"
+  ],
+  "expected": [
+   "إِيَّاكَ",
+   "نَعْبُدُ",
+   "وَإِيَّاكَ",
+   "نَسْتَعِينُ"
+  ],
+  "grade": [
+   {
+    "heard": "إياك",
+    "expected": "إِيَّاكَ",
+    "cls": "exact"
+   },
+   {
+    "heard": "نعبد",
+    "expected": "نَعْبُدُ",
+    "cls": "exact"
+   },
+   {
+    "heard": "وإياك",
+    "expected": "وَإِيَّاكَ",
+    "cls": "exact"
+   },
+   {
+    "heard": "نستعين",
+    "expected": "نَسْتَعِينُ",
+    "cls": "exact"
+   }
+  ],
+  "n_heard": 4,
+  "n_expected": 4,
+  "exact": 4,
+  "open": [],
+  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+  "sha1_12": "875b6fda7212",
+  "read_at": "2026-12-07T07:15:41",
+  "transcript": "إياك نعبد وإياك نستعين"
+ },
+ "001006": {
+  "heard": [
+   "اهدن",
+   "الصراط",
+   "المستقيم"
+  ],
+  "expected": [
+   "ٱهْدِنَا",
+   "ٱلصِّرَٰطَ",
+   "ٱلْمُسْتَقِيمَ"
+  ],
+  "grade": [
+   {
+    "heard": "اهدن",
+    "expected": "ٱهْدِنَا",
+    "cls": "imla'i ending (111)"
+   },
+   {
+    "heard": "الصراط",
+    "expected": "ٱلصِّرَٰطَ",
+    "cls": "exact"
+   },
+   {
+    "heard": "المستقيم",
+    "expected": "ٱلْمُسْتَقِيمَ",
+    "cls": "exact"
+   }
+  ],
+  "n_heard": 3,
+  "n_expected": 3,
+  "exact": 2,
+  "open": [],
+  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+  "sha1_12": "e987c0bd2275",
+  "read_at": "2026-12-07T07:15:45",
+  "transcript": "اهدن الصراط المستقيم"
+ },
+ "001007": {
+  "heard": [
+   "سراط",
+   "الذين",
+   "أنعمت",
+   "عليهم",
+   "غير",
+   "المغضوب",
+   "عليهم",
+   "ولد",
+   "ضال"
+  ],
+  "expected": [
+   "صِرَٰطَ",
+   "ٱلَّذِينَ",
+   "أَنْعَمْتَ",
+   "عَلَيْهِمْ",
+   "غَيْرِ",
+   "ٱلْمَغْضُوبِ",
+   "عَلَيْهِمْ",
+   "وَلَا",
+   "ٱلضَّآلِّينَ"
+  ],
+  "grade": [
+   {
+    "heard": "سراط",
+    "expected": "صِرَٰطَ",
+    "cls": "recogniser spelling, one letter"
+   },
+   {
+    "heard": "الذين",
+    "expected": "ٱلَّذِينَ",
+    "cls": "exact"
+   },
+   {
+    "heard": "أنعمت",
+    "expected": "أَنْعَمْتَ",
+    "cls": "exact"
+   },
+   {
+    "heard": "عليهم",
+    "expected": "عَلَيْهِمْ",
+    "cls": "exact"
+   },
+   {
+    "heard": "غير",
+    "expected": "غَيْرِ",
+    "cls": "exact"
+   },
+   {
+    "heard": "المغضوب",
+    "expected": "ٱلْمَغْضُوبِ",
+    "cls": "exact"
+   },
+   {
+    "heard": "عليهم",
+    "expected": "عَلَيْهِمْ",
+    "cls": "exact"
+   },
+   {
+    "heard": "ولد",
+    "expected": "وَلَا",
+    "cls": "recogniser spelling, one letter"
+   },
+   {
+    "heard": "ضال",
+    "expected": "ٱلضَّآلِّينَ",
+    "cls": "fragment of the word"
+   }
+  ],
+  "n_heard": 9,
+  "n_expected": 9,
+  "exact": 6,
+  "open": [],
+  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per delivered file",
+  "sha1_12": "ed94bc95b77a",
+  "read_at": "2026-12-07T07:15:48",
+  "transcript": "سراط الذين أنعمت عليهم غير المغضوب عليهم ولد ضال"
+ }
+}

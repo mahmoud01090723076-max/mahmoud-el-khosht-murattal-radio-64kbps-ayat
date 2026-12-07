@@ -1,0 +1,132 @@
+NEGATIVE CONTROLS for gate001.py - every check shown to fail on a broken input
+run 2026-12-07T05:17:41Z
+
+===== broken input: src
+SOURCE bytes 900000 declared 1068303 range-total 1068303 -> False | decoded 56.250 s vs 66.769 -> False | frames 2154 leftover -284 -> False
+SEAM 001001|001002 delta 0 samples
+SEAM 001002|001003 delta 0 samples
+SEAM 001003|001004 delta 0 samples
+SEAM 001004|001005 delta 0 samples
+SEAM 001005|001006 delta 0 samples
+SEAM 001006|001007 delta 0 samples
+SEAM worst |delta| 0 samples (tolerance 220)
+CLOSURE 001001 tail silence 0.549 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001002 tail silence 0.430 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001003 tail silence 0.512 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001004 tail silence 0.490 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001005 tail silence 0.573 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001006 tail silence 0.668 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001007 tail silence 0.501 s, last-200ms rms 0.00010 -> pass
+EDITIONS 001001 128 13.1980 s (582032 samples) 64 13.1980 s (582032 samples) -> pass
+EDITIONS 001002 128 5.9620 s (262924 samples) 64 5.9620 s (262924 samples) -> pass
+EDITIONS 001003 128 4.7700 s (210357 samples) 64 4.7700 s (210357 samples) -> pass
+EDITIONS 001004 128 4.5090 s (198847 samples) 64 4.5090 s (198847 samples) -> pass
+EDITIONS 001005 128 6.6040 s (291236 samples) 64 6.6040 s (291236 samples) -> pass
+EDITIONS 001006 128 5.7460 s (253399 samples) 64 5.7460 s (253399 samples) -> pass
+EDITIONS 001007 128 14.5610 s (642140 samples) 64 14.5610 s (642140 samples) -> pass
+GATE FAIL [10]
+exit=10
+
+===== broken input: seam
+SOURCE bytes 1068303 declared 1068303 range-total 1068303 -> True | decoded 66.769 s vs 66.769 -> True | frames 2556 leftover 0 -> True
+SEAM 001001|001002 delta -4322 samples
+SEAM 001002|001003 delta 0 samples
+SEAM 001003|001004 delta 0 samples
+SEAM 001004|001005 delta 0 samples
+SEAM 001005|001006 delta 0 samples
+SEAM 001006|001007 delta 0 samples
+SEAM worst |delta| 4322 samples (tolerance 220)
+CLOSURE 001001 tail silence 0.549 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001002 tail silence 0.430 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001003 tail silence 0.512 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001004 tail silence 0.490 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001005 tail silence 0.573 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001006 tail silence 0.668 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001007 tail silence 0.501 s, last-200ms rms 0.00010 -> pass
+EDITIONS 001001 128 13.1980 s (582032 samples) 64 13.1980 s (582032 samples) -> pass
+EDITIONS 001002 128 6.0600 s (267246 samples) 64 5.9620 s (262924 samples) -> FAIL
+EDITIONS 001003 128 4.7700 s (210357 samples) 64 4.7700 s (210357 samples) -> pass
+EDITIONS 001004 128 4.5090 s (198847 samples) 64 4.5090 s (198847 samples) -> pass
+EDITIONS 001005 128 6.6040 s (291236 samples) 64 6.6040 s (291236 samples) -> pass
+EDITIONS 001006 128 5.7460 s (253399 samples) 64 5.7460 s (253399 samples) -> pass
+EDITIONS 001007 128 14.5610 s (642140 samples) 64 14.5610 s (642140 samples) -> pass
+GATE FAIL [20, 40]
+exit=20
+
+===== broken input: closure
+SOURCE bytes 1068303 declared 1068303 range-total 1068303 -> True | decoded 66.769 s vs 66.769 -> True | frames 2556 leftover 0 -> True
+SEAM 001001|001002 delta 0 samples
+SEAM 001002|001003 delta 0 samples
+SEAM 001003|001004 delta 0 samples
+SEAM 001004|001005 delta 0 samples
+SEAM 001005|001006 delta 0 samples
+SEAM 001006|001007 delta 0 samples
+SEAM worst |delta| 0 samples (tolerance 220)
+CLOSURE 001001 tail silence 0.549 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001002 tail silence 0.430 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001003 tail silence 0.512 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001004 tail silence 0.490 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001005 tail silence 0.573 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001006 tail silence 0.668 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001007 tail silence 0.000 s, last-200ms rms 0.26973 -> FAIL
+EDITIONS 001001 128 13.1980 s (582032 samples) 64 13.1980 s (582032 samples) -> pass
+EDITIONS 001002 128 5.9620 s (262924 samples) 64 5.9620 s (262924 samples) -> pass
+EDITIONS 001003 128 4.7700 s (210357 samples) 64 4.7700 s (210357 samples) -> pass
+EDITIONS 001004 128 4.5090 s (198847 samples) 64 4.5090 s (198847 samples) -> pass
+EDITIONS 001005 128 6.6040 s (291236 samples) 64 6.6040 s (291236 samples) -> pass
+EDITIONS 001006 128 5.7460 s (253399 samples) 64 5.7460 s (253399 samples) -> pass
+EDITIONS 001007 128 9.2110 s (406205 samples) 64 14.5610 s (642140 samples) -> FAIL
+GATE FAIL [30, 40]
+exit=30
+
+===== broken input: editions
+SOURCE bytes 1068303 declared 1068303 range-total 1068303 -> True | decoded 66.769 s vs 66.769 -> True | frames 2556 leftover 0 -> True
+SEAM 001001|001002 delta 0 samples
+SEAM 001002|001003 delta 0 samples
+SEAM 001003|001004 delta 0 samples
+SEAM 001004|001005 delta 0 samples
+SEAM 001005|001006 delta 0 samples
+SEAM 001006|001007 delta 0 samples
+SEAM worst |delta| 0 samples (tolerance 220)
+CLOSURE 001001 tail silence 0.549 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001002 tail silence 0.430 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001003 tail silence 0.512 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001004 tail silence 0.490 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001005 tail silence 0.573 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001006 tail silence 0.668 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001007 tail silence 0.501 s, last-200ms rms 0.00010 -> pass
+EDITIONS 001001 128 13.1980 s (582032 samples) 64 13.1980 s (582032 samples) -> pass
+EDITIONS 001002 128 5.9620 s (262924 samples) 64 5.9620 s (262924 samples) -> pass
+EDITIONS 001003 128 4.7700 s (210357 samples) 64 4.7400 s (209034 samples) -> FAIL
+EDITIONS 001004 128 4.5090 s (198847 samples) 64 4.5090 s (198847 samples) -> pass
+EDITIONS 001005 128 6.6040 s (291236 samples) 64 6.6040 s (291236 samples) -> pass
+EDITIONS 001006 128 5.7460 s (253399 samples) 64 5.7460 s (253399 samples) -> pass
+EDITIONS 001007 128 14.5610 s (642140 samples) 64 14.5610 s (642140 samples) -> pass
+GATE FAIL [40]
+exit=40
+
+===== good build
+SOURCE bytes 1068303 declared 1068303 range-total 1068303 -> True | decoded 66.769 s vs 66.769 -> True | frames 2556 leftover 0 -> True
+SEAM 001001|001002 delta 0 samples
+SEAM 001002|001003 delta 0 samples
+SEAM 001003|001004 delta 0 samples
+SEAM 001004|001005 delta 0 samples
+SEAM 001005|001006 delta 0 samples
+SEAM 001006|001007 delta 0 samples
+SEAM worst |delta| 0 samples (tolerance 220)
+CLOSURE 001001 tail silence 0.549 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001002 tail silence 0.430 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001003 tail silence 0.512 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001004 tail silence 0.490 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001005 tail silence 0.573 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001006 tail silence 0.668 s, last-200ms rms 0.00000 -> pass
+CLOSURE 001007 tail silence 0.501 s, last-200ms rms 0.00010 -> pass
+EDITIONS 001001 128 13.1980 s (582032 samples) 64 13.1980 s (582032 samples) -> pass
+EDITIONS 001002 128 5.9620 s (262924 samples) 64 5.9620 s (262924 samples) -> pass
+EDITIONS 001003 128 4.7700 s (210357 samples) 64 4.7700 s (210357 samples) -> pass
+EDITIONS 001004 128 4.5090 s (198847 samples) 64 4.5090 s (198847 samples) -> pass
+EDITIONS 001005 128 6.6040 s (291236 samples) 64 6.6040 s (291236 samples) -> pass
+EDITIONS 001006 128 5.7460 s (253399 samples) 64 5.7460 s (253399 samples) -> pass
+EDITIONS 001007 128 14.5610 s (642140 samples) 64 14.5610 s (642140 samples) -> pass
+GATE PASS 0
+exit=0

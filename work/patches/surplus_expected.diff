@@ -1,0 +1,19 @@
+--- /dev/fd/63	2026-12-07 07:18:59.456212189 +0200
++++ work/tools/surplus.py	2026-12-07 07:18:59.456010286 +0200
+@@ -71,7 +71,15 @@
+     if not t:
+         return None
+     toks = [x for x in t.split() if norm(x)]
+-    if name.endswith('001') and [norm_nodag(x) for x in toks[:4]] == [norm_nodag(x) for x in BISM]:
++    # The basmala is a separate opening only where the surah has one: every surah except 001, where
++    # the basmala IS ayah 1, and 009, which has no basmala at all. The surah condition states the
++    # intent; the four-token content test is what actually decides. Without the surah condition the
++    # strip fires on 001001 and leaves an empty expectation, and surplus() then raises on exp[-1].
++    # 009001 is safe by luck rather than by rule: it opens براءة من الله ورسوله, which never matches
++    # the four basmala tokens. The same function is duplicated in certify.py, grade_wf.py and
++    # rule122.py and needs the same guard in all four.
++    if int(name[:3]) not in (1, 9) and name.endswith('001') \
++            and [norm_nodag(x) for x in toks[:4]] == [norm_nodag(x) for x in BISM]:
+         toks = toks[4:]
+     return toks
+ 
