@@ -211,11 +211,12 @@ def main():
             shutil.copy2(files[plan_name[0]], os.path.join(tree, 'work', 'plan%s.json' % s))
         shutil.copy2(os.path.join(work, 'gate_mine.txt'), os.path.join(tree, 'work', 'gate_%s.txt' % s))
         must('git', 'add', '-A', cwd=tree, env=env)
-        if g.returncode == 0:
-            msg = '%s: ملفات السورة في النسختين، مقصوصة من الماستر بالطريقة نفسها، والبوابة تمرّ 0' % s
-        else:
-            msg = ('%s: ملفات السورة في النسختين، والبوابة تُعلن %s على %s بقرار صاحب التسجيل: '
-                   'القطع على حافة الكلمة لعدم وجود سكوت في الغلاف' % (s, sorted(codes), ', '.join(closure_fail)))
+        # No commit message may state a gate result that is not quoted from the gate output in this same
+        # tree. The GATE line and any failing CLOSURE lines are copied verbatim from gate_mine.txt, so a
+        # message cannot claim a pass the gate did not print (083's message did exactly that).
+        quote = [l for l in mine if l.startswith('GATE ')] + \
+                [l for l in mine if l.startswith('CLOSURE') and l.rstrip().endswith('FAIL')]
+        msg = '%s: ملفات السورة في النسختين، مقصوصة من الماستر بالطريقة نفسها.\n\n%s' % (s, '\n'.join(quote))
         must('git', '-c', 'user.name=Instinct Agent', '-c', 'user.email=agent@instinct.com', 'commit',
              '-m', msg, cwd=tree, env=env)
         r = sh('git', 'push', url, 'main:main', cwd=tree, env=env)
