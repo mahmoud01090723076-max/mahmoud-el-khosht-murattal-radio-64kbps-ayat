@@ -1,0 +1,154 @@
+{
+ "surah": "107",
+ "ayahs": 7,
+ "audio_s": 66.399,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/home/sandbox/128k/work/mainread_src/107001.json",
+ "audio": "src/Surah-1191.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 11,
+  "segments": 11
+ },
+ "tokens": {
+  "expected": 34,
+  "heard": 37,
+  "paired": 34
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "107001",
+   "before_ayah": "107002",
+   "last_word": "بِٱلدِّينِ",
+   "first_word": "فَذَٰلِكَ",
+   "last_word_heard": "بالدين",
+   "first_word_heard": "فذلك",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    20.318,
+    21.047
+   ],
+   "cut_s": 20.683
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "107002",
+   "before_ayah": "107003",
+   "last_word": "ٱلْيَتِيمَ",
+   "first_word": "وَلَا",
+   "last_word_heard": "ليتيم",
+   "first_word_heard": "ولا",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    26.173,
+    26.965
+   ],
+   "cut_s": 26.569
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "107003",
+   "before_ayah": "107004",
+   "last_word": "ٱلْمِسْكِينِ",
+   "first_word": "فَوَيْلٌ",
+   "last_word_heard": "المسكين",
+   "first_word_heard": "فويل",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    32.641,
+    33.316
+   ],
+   "cut_s": 32.978
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "107004",
+   "before_ayah": "107005",
+   "last_word": "لِّلْمُصَلِّينَ",
+   "first_word": "ٱلَّذِينَ",
+   "last_word_heard": "للمصلين",
+   "first_word_heard": "الذين",
+   "segments": [
+    5,
+    6
+   ],
+   "status": "cut",
+   "run": [
+    37.235,
+    37.904
+   ],
+   "cut_s": 37.57
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "107005",
+   "before_ayah": "107006",
+   "last_word": "سَاهُونَ",
+   "first_word": "ٱلَّذِينَ",
+   "last_word_heard": "ساهون",
+   "first_word_heard": "الذين",
+   "segments": [
+    6,
+    7
+   ],
+   "status": "cut",
+   "run": [
+    44.318,
+    45.164
+   ],
+   "cut_s": 44.741
+  },
+  {
+   "boundary": 6,
+   "after_ayah": "107006",
+   "before_ayah": "107007",
+   "last_word": "يُرَآءُونَ",
+   "first_word": "وَيَمْنَعُونَ",
+   "last_word_heard": "يراءون",
+   "first_word_heard": "ويمنعون",
+   "segments": [
+    7,
+    8
+   ],
+   "status": "cut",
+   "run": [
+    50.449,
+    51.167
+   ],
+   "cut_s": 50.808
+  },
+  {
+   "boundary": 7,
+   "after_ayah": "107007",
+   "before_ayah": null,
+   "last_word": "ٱلْمَاعُونَ",
+   "closing": true,
+   "last_word_heard": "الماعون",
+   "segment": [
+    51.167,
+    54.962
+   ],
+   "status": "cut",
+   "run": [
+    54.962,
+    56.403
+   ],
+   "cut_s": 55.683
+  }
+ ]
+}
