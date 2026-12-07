@@ -592,9 +592,9 @@ def main():
             if extra in files:
                 adds.append('work/' + extra)
         if read_shipped:
-            os.makedirs(os.path.join(tree, 'work', 'mainread_src'), exist_ok=True)
-            shutil.copy2(files[read_shipped[0]], os.path.join(tree, 'work', 'mainread_src', read_shipped[0]))
+            land_read(tree, ed, files[read_shipped[0]], read_shipped[0])
             adds.append('work/mainread_src/' + read_shipped[0])
+            adds.append('work/reads.sha256')
         must('git', 'add', '--', *adds, cwd=tree, env=env)
         # 049 went out on 128 and not on 64: the second edition's commit aborted with "nothing to
         # commit" because that tree already matched, so the run stopped before the edition that still
@@ -622,6 +622,53 @@ def main():
             raise SystemExit('push rejected; pull and re-apply, do not force')
         print('%s pushed: %s' % (ed, sh('git', 'log', '--oneline', '-1', cwd=tree).stdout.strip()))
     print('DONE %s' % s)
+
+
+def _sha256_file(p):
+    h = hashlib.sha256()
+    with open(p, 'rb') as fh:
+        for blk in iter(lambda: fh.read(1 << 20), b''):
+            h.update(blk)
+    return h.hexdigest()
+
+
+def land_read(tree, ed, src_read, read_name):
+    """Put the package's read on main beside the record, and bind it to its hash.
+
+    Main's ruling (8 Dec 2026): the read is the one artefact that records what was actually heard, and
+    it was the only thing not in the repository - so a shipped record asserted things nobody could
+    check once the lane's tree went away. Every package that ships a read now lands it in
+    work/mainread_src/ in the same commit as the record, in both editions.
+
+    A landed read is only evidence if it is the read the record was cut from. A copy arriving under the
+    same name from another archive would be a different document with the same filename, so the hash is
+    checked against the package's own copy and written into work/reads.sha256 beside it.
+    """
+    dst_dir = os.path.join(tree, 'work', 'mainread_src')
+    os.makedirs(dst_dir, exist_ok=True)
+    dst = os.path.join(dst_dir, read_name)
+    shutil.copy2(src_read, dst)
+    src_hash, dst_hash = _sha256_file(src_read), _sha256_file(dst)
+    if src_hash != dst_hash:
+        # Do not leave the wrong copy in the tree: an uncommitted bad read is a trap for the next run,
+        # which would land it as if it had already been checked.
+        os.unlink(dst)
+        raise SystemExit('read landed in %s does not match the read in the package (%s vs %s); '
+                         'not committing' % (ed, dst_hash[:16], src_hash[:16]))
+    man_p = os.path.join(tree, 'work', 'reads.sha256')
+    man = {}
+    if os.path.exists(man_p):
+        with open(man_p, encoding='utf-8') as fh:
+            for line in fh:
+                parts = line.split()
+                if len(parts) == 2:
+                    man[parts[0]] = parts[1]
+    man[read_name] = src_hash
+    with open(man_p, 'w', encoding='utf-8') as fh:
+        for nm in sorted(man):
+            fh.write('%s %s\n' % (nm, man[nm]))
+    print('READ LANDED work/mainread_src/%s sha256 %s (%s)' % (read_name, src_hash, ed))
+    return src_hash
 
 
 if __name__ == '__main__':
