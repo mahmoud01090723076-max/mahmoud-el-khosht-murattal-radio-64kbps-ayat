@@ -1,0 +1,97 @@
+{
+ "surah": "112",
+ "ayahs": 4,
+ "audio_s": 41.403,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "read": "/tmp/kh/112/work/mainread_src/112001.json",
+ "audio": "/tmp/kh/112/src/Surah-320245204455540.mp3",
+ "dropped_heard_words": 0,
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 8,
+  "segments": 8
+ },
+ "tokens": {
+  "expected": 24,
+  "heard": 26,
+  "paired": 23
+ },
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "112001",
+   "before_ayah": "112002",
+   "last_word": "أَحَدٌ",
+   "first_word": "ٱللَّهُ",
+   "last_word_heard": "أحد",
+   "first_word_heard": "الله",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    18.008,
+    19.023
+   ],
+   "cut_s": 18.515
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "112002",
+   "before_ayah": "112003",
+   "last_word": "ٱلصَّمَدُ",
+   "first_word": "لَمْ",
+   "last_word_heard": "الصمد",
+   "first_word_heard": "لم",
+   "segments": [
+    3,
+    4
+   ],
+   "status": "cut",
+   "run": [
+    21.172,
+    21.993
+   ],
+   "cut_s": 21.582
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "112003",
+   "before_ayah": "112004",
+   "last_word": "يُولَدْ",
+   "first_word": "وَلَمْ",
+   "last_word_heard": "يولد",
+   "first_word_heard": "ولم",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    24.911,
+    25.686
+   ],
+   "cut_s": 25.299
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "112004",
+   "before_ayah": null,
+   "last_word": "أَحَدٌۢ",
+   "closing": true,
+   "last_word_heard": "أحد",
+   "segment": [
+    25.686,
+    29.938
+   ],
+   "status": "cut",
+   "run": [
+    29.938,
+    31.407
+   ],
+   "cut_s": 30.672
+  }
+ ]
+}
