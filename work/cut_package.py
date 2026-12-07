@@ -150,9 +150,28 @@ def main():
     # must agree. A package whose spans has no repair field at all is a different schema, not a missing
     # record; a package whose spans carries the field and is empty while the read carries repairs is the
     # 064 shape and is held.
+    # The counts do not have to match, and requiring that held a good package: 010's spans carries the
+    # five splices AND three hole-probe attempts (one of which added 0 words), while its read carries the
+    # five splices and the same three attempts under 'spliced'. What must hold is the invariant that
+    # matters: every region the read says it repaired appears in the record the surah ships.
+    def regions(d):
+        out = set()
+        for e in (d if isinstance(d, list) else []):
+            if not isinstance(e, dict):
+                continue
+            r = e.get('region') or e.get('gap')
+            added = e.get('words_added', e.get('words'))
+            if r and (added is None or added > 0):
+                out.add((round(float(r[0]), 2), round(float(r[1]), 2)))
+        return out
     have = [k for k in ('spans', 'bounds', 'bounds rows', 'read') if places.get(k)]
-    if have and len({places[k] for k in have}) > 1:
-        raise SystemExit('repair records disagree: %s; holding the package' % places)
+    r_regions = regions(r_rep) if r_rep else set()
+    rec_regions = regions(s_rep) | regions(b_rep)
+    missing = sorted(r_regions - rec_regions)
+    if missing:
+        raise SystemExit('repair record incomplete: the read repaired %d region(s) that the shipped record '
+                         'does not carry, e.g. %s (%s); holding the package'
+                         % (len(missing), missing[:3], places))
     if r_rep and has_repair_field(spans) and not s_rep:
         raise SystemExit('repair record incomplete: repairs in the read but the spans repair field is '
                          'empty (%s); holding the package' % places)
@@ -323,8 +342,36 @@ def main():
         before = len(m) + len(t)
         m = [l for l in m if ex not in l]
         t = [l for l in t if ex not in l]
-        print('%s001 re-cut to start at the basmala file (%d comparison lines naming it set aside)'
-              % (s, before - len(m) - len(t)))
+        # The comparison lines naming 001 are set aside because 001 is re-cut by construction, but the
+        # split is then PROVED rather than permitted: the new 000 plus the new 001 must equal the old 001
+        # to the frame. An exemption lets a mistake through; an equality check does not.
+        import re as _re
+
+        def _hdr(p):
+            r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration',
+                                '-of', 'default=nw=1:nk=1', p], capture_output=True, text=True)
+            return float(r.stdout.strip())
+
+        old001 = None
+        for l in theirs:
+            if l.startswith('EDITIONS %s001 ' % s):
+                mm = _re.search(r'header ([0-9.]+) s', l)
+                if mm:
+                    old001 = float(mm.group(1))
+                    break
+        d000 = _hdr(os.path.join(work, '128', '%s000.mp3' % s))
+        d001 = _hdr(os.path.join(work, '128', '%s001.mp3' % s))
+        if old001 is None:
+            raise SystemExit('001 split: the worker gate carries no EDITIONS line for %s001, so the split '
+                             'cannot be proved; not pushing' % s)
+        frame = 1152 / 44100.0
+        if abs((d000 + d001) - old001) > frame:
+            raise SystemExit('001 split does not add up: 000 %.4f + 001 %.4f = %.4f against the old 001 '
+                             '%.4f (tolerance one frame %.4f); not pushing'
+                             % (d000, d001, d000 + d001, old001, frame))
+        print('%s001 split proved: 000 %.4f + 001 %.4f = %.4f, the worker old 001 %.4f, frame-equal '
+              '(%d comparison lines naming 001 set aside)' % (s, d000, d001, d000 + d001, old001,
+                                                              before - len(m) - len(t)))
     # COUNT and COVER are my additions to the gate (ayah count against the reference, and long speech
     # segments with no heard word). A package built before they existed cannot carry them, so they are
     # printed separately as declared additions and never counted as a disagreement. Every other line
