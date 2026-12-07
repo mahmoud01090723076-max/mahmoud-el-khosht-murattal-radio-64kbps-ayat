@@ -3,10 +3,10 @@
  "ayahs": 50,
  "audio_s": 353.941,
  "stream": false,
- "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, read in overlapping parts at silence midpoints (see read_parts)",
  "reader": "read_source.py",
  "read": "work/mainread_src/077001.json",
- "audio": "src/Surah-320245202638104.mp3",
+ "audio": "src/077.mp3",
  "dropped_heard_words": 0,
  "dropped_heard_mid": [],
  "coverage": {
@@ -37,48 +37,38 @@
    "e": 2.22
   },
   {
-   "w": "5.",
-   "s": 25.72,
-   "e": 25.72
+   "w": "11",
+   "s": 7.14,
+   "e": 7.84
   },
   {
-   "w": "6.",
-   "s": 29.32,
-   "e": 29.56
+   "w": "12",
+   "s": 12.68,
+   "e": 13.42
   },
   {
-   "w": "7.",
-   "s": 33.42,
-   "e": 33.92
+   "w": "13",
+   "s": 16.7,
+   "e": 17.14
   },
   {
-   "w": "8.",
-   "s": 36.74,
-   "e": 37.46
-  },
-  {
-   "w": "9.",
-   "s": 42.64,
-   "e": 42.98
-  },
-  {
-   "w": "9.",
-   "s": 47.36,
-   "e": 47.56
+   "w": "14",
+   "s": 20.58,
+   "e": 21.28
   },
   {
    "w": "2.",
    "s": 174.2,
-   "e": 175.0
+   "e": 175.02
   },
   {
    "w": "3.",
-   "s": 184.36,
-   "e": 185.16
+   "s": 184.34,
+   "e": 185.08
   },
   {
    "w": "4.",
-   "s": 192.78,
+   "s": 193.22,
    "e": 193.22
   }
  ],
@@ -390,22 +380,6 @@
    "before_ayah": "077017",
    "last_word": "ٱلْأَوَّلِينَ",
    "first_word": "ثُمَّ",
-   "straddled_locator_first": {
-    "heard": "ثم",
-    "s": 84.54,
-    "e": 86.76,
-    "segments": [
-     17,
-     18
-    ]
-   },
-   "segment_anchor_first": {
-    "expected": "نُتْبِعُهُمُ",
-    "heard": "نتبعهم",
-    "segment": 18,
-    "why": "adjacent word stands in for the unpaired first word"
-   },
-   "resolved_by_segment": true,
    "last_word_heard": "الأولين",
    "first_word_heard": "ثم",
    "segments": [
@@ -418,8 +392,6 @@
     85.616
    ],
    "cut_s": 85.104,
-   "orig_status": "resolved-by-segment",
-   "placed_by": "SEGMENT",
    "cut_kind": "silence"
   },
   {
@@ -588,7 +560,7 @@
    "before_ayah": "077026",
    "last_word": "كِفَاتًا",
    "first_word": "أَحْيَآءً",
-   "last_word_heard": "كفاة",
+   "last_word_heard": "كفاتا",
    "first_word_heard": "أحياء",
    "segments": [
     27,
@@ -608,7 +580,7 @@
    "before_ayah": "077027",
    "last_word": "وَأَمْوَٰتًا",
    "first_word": "وَجَعَلْنَا",
-   "last_word_heard": "وأنوات",
+   "last_word_heard": "وأنواتا",
    "first_word_heard": "وجعلنا",
    "segments": [
     28,
@@ -649,7 +621,7 @@
    "last_word": "لِّلْمُكَذِّبِينَ",
    "first_word": "ٱنطَلِقُوٓا۟",
    "last_word_heard": "للمكذبين",
-   "first_word_heard": "إن",
+   "first_word_heard": "إِنْ",
    "segments": [
     30,
     31
@@ -668,8 +640,8 @@
    "before_ayah": "077030",
    "last_word": "تُكَذِّبُونَ",
    "first_word": "ٱنطَلِقُوٓا۟",
-   "last_word_heard": "تكذبون",
-   "first_word_heard": "إن",
+   "last_word_heard": "تُكَذِّبُون",
+   "first_word_heard": "إِنْ",
    "segments": [
     31,
     32
@@ -688,7 +660,7 @@
    "before_ayah": "077031",
    "last_word": "شُعَبٍ",
    "first_word": "لَّا",
-   "last_word_heard": "شعب",
+   "last_word_heard": "شُعبَ",
    "first_word_heard": "لا",
    "segments": [
     32,
@@ -841,39 +813,6 @@
     232.572,
     239.071
    ],
-   "voiced_seam": {
-    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
-    "expected": {
-     "last": "لِّلْمُكَذِّبِينَ",
-     "first": "هَٰذَا"
-    },
-    "heard": {
-     "last": [
-      "إذل",
-      234.8,
-      235.76
-     ],
-     "first": [
-      "المكذبين",
-      235.76,
-      239.02
-     ]
-    },
-    "match_ratio": {
-     "last": 0.182,
-     "first": 0.333
-    },
-    "word_edge_s": 235.76,
-    "segment_covered": [
-     234.8,
-     239.02
-    ],
-    "quietest_frame": {
-     "at_s": 236.579,
-     "rms": 0.001739,
-     "from_edge_ms": 819.0
-    }
-   },
    "cut_kind": "silence",
    "run": [
     239.071,
@@ -969,7 +908,7 @@
    "straddled_locator_first": {
     "heard": "إن",
     "s": 262.28,
-    "e": 263.64,
+    "e": 263.66,
     "segments": [
      42,
      43
@@ -994,9 +933,46 @@
     263.111
    ],
    "cut_s": 262.752,
-   "orig_status": "resolved-by-segment",
-   "placed_by": "SEGMENT",
-   "cut_kind": "silence"
+   "cut_kind": "silence",
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "لِّلْمُكَذِّبِينَ",
+     "first": "إِنَّ"
+    },
+    "heard": {
+     "last": [
+      "إذل",
+      258.42,
+      259.42
+     ],
+     "first": [
+      "إن",
+      262.28,
+      263.66
+     ]
+    },
+    "match_ratio": {
+     "last": 0.182,
+     "first": 1.0
+    },
+    "word_edge_s": 260.85,
+    "segment_covered": [
+     258.42,
+     263.66
+    ],
+    "quietest_frame": {
+     "at_s": 262.505,
+     "rms": 0.0,
+     "from_edge_ms": 1655.0
+    },
+    "run_midpoint_s": 262.752,
+    "run": [
+     262.394,
+     263.111
+    ]
+   }
   },
   {
    "boundary": 41,
@@ -1097,39 +1073,6 @@
     296.867,
     303.357
    ],
-   "voiced_seam": {
-    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
-    "expected": {
-     "last": "لِّلْمُكَذِّبِينَ",
-     "first": "كُلُوا۟"
-    },
-    "heard": {
-     "last": [
-      "إذل",
-      299.1,
-      300.12
-     ],
-     "first": [
-      "المكذبين",
-      300.12,
-      303.26
-     ]
-    },
-    "match_ratio": {
-     "last": 0.182,
-     "first": 0.167
-    },
-    "word_edge_s": 300.12,
-    "segment_covered": [
-     299.1,
-     303.26
-    ],
-    "quietest_frame": {
-     "at_s": 300.89,
-     "rms": 0.001346,
-     "from_edge_ms": 770.0
-    }
-   },
    "cut_kind": "silence",
    "run": [
     303.357,
