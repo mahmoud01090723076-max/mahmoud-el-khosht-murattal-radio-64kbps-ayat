@@ -758,5 +758,44 @@
    "cut_s": 421.684,
    "cut_kind": "silence"
   }
- ]
+ ],
+ "spliced": [
+  {
+   "gap": [
+    194.116,
+    209.194
+   ],
+   "window": [
+    191.116,
+    212.194
+   ],
+   "words": 9,
+   "chunk": 0
+  },
+  {
+   "gap": [
+    210.037,
+    218.924
+   ],
+   "window": [
+    207.037,
+    221.924
+   ],
+   "words": 5,
+   "chunk": 0
+  },
+  {
+   "gap": [
+    239.076,
+    246.768
+   ],
+   "window": [
+    236.076,
+    249.768
+   ],
+   "words": 6,
+   "chunk": 0
+  }
+ ],
+ "read_mode": "chunked whole-file read: 2 chunks at 240 s, 8 s overlap, seams at silence midpoints; same instrument and settings as read_source.py, split only because one command here is capped at 120 s"
 }

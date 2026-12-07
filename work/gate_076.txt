@@ -1,5 +1,5 @@
 SOURCE surah_076.mp3 bytes 6913088 declared 6913088 range-total 6913088 -> True | decoded 431.995 s vs 431.995 -> True | frames 16540 leftover 0 -> True
-READ read not named | read mode not stated in spans
+READ read not named | chunked whole-file read: 2 chunks at 240 s, 8 s overlap, seams at silence midpoints; same instrument and settings as read_source.py, split only because one command here is capped at 120 s
 COUNT 076 files 128 32, 64 32, in the table 31, reference 31 ayahs, basmala 000 present -> pass
 SEAM 076001|076002 delta 0 samples
 SEAM 076002|076003 delta 0 samples
