@@ -7,7 +7,7 @@ measured on origin/main after a fetch (128 tree 1fac2e6, 64 tree f0fe3c9), never
 
 | surah | why | state |
 | --- | --- | --- |
-| 011 | the lane's re-issue (records) | held by the lane |
+| 011 | five boundaries moved to their run midpoints (b19, b29, b49, b85, b99) | **landed 8 Dec 01:53, 128 a64d10a / 64 0724634, GATE PASS 0**; ten files moved in each edition, 114 unchanged and byte-identical in each |
 | 012 | first issue; will be re-issued once more for a zero-form hole_routes | **held: the package does not cut** |
 | 013 | re-issued for the hole-count wording | **held: the package does not cut** |
 | 014 | re-issued for the hole-count wording (distinct-2-routes-3 with one recovered stretch is the correct form) | **held: the package does not cut** |
@@ -32,6 +32,19 @@ the record makes a later audit impossible. Nothing has been cut and nothing push
 3. 043 and the nine 033-041 packages.
 4. METHOD additions, and the six corrections plus the 72 generated rows are done (78 landed, see
    work/QUEUE.md item 5).
+
+## The 64k edition's route, corrected 8 Dec 2026
+
+The records said the 64k edition was re-encoded from the 128k files. It was not. On 011051 the published
+64k file matches a master-to-64k encode at correlation 1.00000 and 161 dB (bytes identical), while a
+128-to-64 re-encode matches at 0.99157 and 17 dB. Rebuilding all 124 64k files of 011 from the master
+left 114 byte-identical. So: 128k is cut from the decoded master, 64k is encoded from the same decoded
+master, and the earlier line and commit de35dbf are stale. 011's record carries
+editions_route_correction with the numbers; the other 93 records still carry the old line.
+
+A package's work/mainread_src/<surah>.json must be shipped into the tree with the record, or the gate
+refuses every empty-list measurement as a claim of work that could not have been done (011 failed 60 on
+all 247 rows until the read was shipped).
 
 ## What is landed and green
 
