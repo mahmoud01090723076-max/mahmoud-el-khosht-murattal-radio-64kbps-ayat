@@ -2687,5 +2687,196 @@
    "cut_s": 724.998,
    "cut_kind": "silence"
   }
- ]
+ ],
+ "read_record": {
+  "spliced": [
+   {
+    "gap": [
+     242.472,
+     247.492
+    ],
+    "window": [
+     236.982,
+     252.982
+    ],
+    "words": 2,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     248.047,
+     250.099
+    ],
+    "window": [
+     241.073,
+     257.073
+    ],
+    "words": 2,
+    "beam": 1,
+    "chunk": 0
+   },
+   {
+    "gap": [
+     234.099,
+     241.699
+    ],
+    "window": [
+     229.899,
+     245.899
+    ],
+    "words": 4,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     478.585,
+     482.776
+    ],
+    "window": [
+     472.68,
+     488.68
+    ],
+    "words": 2,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     483.18,
+     486.072
+    ],
+    "window": [
+     476.626,
+     492.626
+    ],
+    "words": 3,
+    "beam": 1,
+    "chunk": 1
+   },
+   {
+    "gap": [
+     231.44,
+     233.7
+    ],
+    "window": [
+     224.57,
+     240.57
+    ],
+    "words": 1,
+    "audio": "src/056.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   },
+   {
+    "gap": [
+     270.82,
+     275.62
+    ],
+    "window": [
+     265.22,
+     281.22
+    ],
+    "words": 2,
+    "audio": "src/056.mp3",
+    "rule": "hole inside a segment (find_holes.py)",
+    "beam": 1,
+    "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off; window >= 16 s"
+   }
+  ],
+  "restored": [
+   {
+    "word": "في",
+    "s": 275.62,
+    "e": 277.02,
+    "why": "deleted by an empty or short repair pass; restored from the pre-repair read (read_diff.py)"
+   }
+  ],
+  "seam_stripped": [
+   {
+    "word": " إن",
+    "s": 236.76,
+    "e": 238.32,
+    "kept": 236.5
+   },
+   {
+    "word": " شاء",
+    "s": 238.32,
+    "e": 241.52,
+    "kept": 237.72
+   },
+   {
+    "word": " أبكارا",
+    "s": 246.16,
+    "e": 247.56,
+    "kept": 245.46
+   },
+   {
+    "word": " عربا",
+    "s": 247.91,
+    "e": 249.05,
+    "kept": 247.56
+   },
+   {
+    "word": " أترابا",
+    "s": 249.08,
+    "e": 251.5,
+    "kept": 249.05
+   },
+   {
+    "word": " فظلتم",
+    "s": 472.9,
+    "e": 474.68,
+    "kept": 472.85
+   },
+   {
+    "word": " تفكهون",
+    "s": 474.71,
+    "e": 477.51,
+    "kept": 474.68
+   },
+   {
+    "word": " إننا",
+    "s": 478.17,
+    "e": 480.19,
+    "kept": 477.52
+   },
+   {
+    "word": " لمغرمون",
+    "s": 480.19,
+    "e": 482.79,
+    "kept": 480.16
+   },
+   {
+    "word": " بل",
+    "s": 482.79,
+    "e": 483.65,
+    "kept": 482.79
+   },
+   {
+    "word": " نحن",
+    "s": 483.65,
+    "e": 484.35,
+    "kept": 483.65
+   },
+   {
+    "word": " محرومون",
+    "s": 484.37,
+    "e": 487.19,
+    "kept": 484.35
+   }
+  ],
+  "seam_restored": [
+   {
+    "word": " سلاما",
+    "s": 182.62,
+    "e": 184.68,
+    "why": "NOT a duplicate: 56:25-26 is الا قيلا سلاما سلاما, two real repetitions 2.06 s apart; the strip test allowed a pair that only abutted"
+   }
+  ],
+  "read": "work/mainread_src/056001.json",
+  "rule": "every entry carries its rule and beam; restored entries say which pass deleted the word, seam_stripped says which copy was kept"
+ }
 }
