@@ -2,6 +2,254 @@
  "surah": "002",
  "ayahs": 286,
  "audio_s": 9324.669,
+ "stream": true,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
+ "reader": "read_source.py",
+ "read": "work/mainread_src/002001.restored.json",
+ "audio": "src/002.mp3",
+ "dropped_heard_words": 0,
+ "dropped_heard_mid": [],
+ "coverage": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "uncovered_min_s": 2.0,
+  "segments_ge_min": 829,
+  "uncovered": []
+ },
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 842,
+  "segments": 841,
+  "gap_merge_s": 0.05,
+  "merged_runs": 8
+ },
+ "tokens": {
+  "expected": 6126,
+  "heard": 6318,
+  "paired": 6019
+ },
+ "merges": [
+  {
+   "heard": "مشاوفي",
+   "expected": [
+    "مَّشَوْا۟",
+    "فِيهِ"
+   ]
+  },
+  {
+   "heard": "وأتوبه",
+   "expected": [
+    "وَأُتُوا۟",
+    "بِهِۦ"
+   ]
+  },
+  {
+   "heard": "ماهي",
+   "expected": [
+    "مَا",
+    "هِىَ"
+   ]
+  },
+  {
+   "heard": "دعونا",
+   "expected": [
+    "ٱدْعُ",
+    "لَنَا"
+   ]
+  },
+  {
+   "heard": "وإنهم",
+   "expected": [
+    "وَإِنْ",
+    "هُمْ"
+   ]
+  },
+  {
+   "heard": "النارهم",
+   "expected": [
+    "ٱلنَّارِ",
+    "هُمْ"
+   ]
+  },
+  {
+   "heard": "ولاهم",
+   "expected": [
+    "وَلَا",
+    "هُمْ"
+   ]
+  },
+  {
+   "heard": "بلعنهم",
+   "expected": [
+    "بَل",
+    "لَّعَنَهُمُ"
+   ]
+  },
+  {
+   "heard": "ودكثير",
+   "expected": [
+    "وَدَّ",
+    "كَثِيرٌ"
+   ]
+  },
+  {
+   "heard": "مالك",
+   "expected": [
+    "مَا",
+    "لَكَ"
+   ]
+  },
+  {
+   "heard": "واملله",
+   "expected": [
+    "وَمَا",
+    "ٱللَّهُ"
+   ]
+  },
+  {
+   "heard": "ولاهم",
+   "expected": [
+    "وَلَا",
+    "هُمْ"
+   ]
+  },
+  {
+   "heard": "وفرقاب",
+   "expected": [
+    "وَفِى",
+    "ٱلرِّقَابِ"
+   ]
+  },
+  {
+   "heard": "كاربكم",
+   "expected": [
+    "كَانَ",
+    "مِنكُم"
+   ]
+  },
+  {
+   "heard": "وتدلوبها",
+   "expected": [
+    "وَتُدْلُوا۟",
+    "بِهَآ"
+   ]
+  },
+  {
+   "heard": "فإنزللت",
+   "expected": [
+    "فَإِن",
+    "زَلَلْتُم"
+   ]
+  },
+  {
+   "heard": "ومختلف",
+   "expected": [
+    "ٱلنَّاسِ",
+    "فِيمَا",
+    "ٱخْتَلَفُوا۟",
+    "فِيهِ",
+    "وَمَا",
+    "ٱخْتَلَفَ"
+   ]
+  },
+  {
+   "heard": "متانصر",
+   "expected": [
+    "مَتَىٰ",
+    "نَصْرُ"
+   ]
+  },
+  {
+   "heard": "ألقتال",
+   "expected": [
+    "قُلْ",
+    "قِتَالٌ"
+   ]
+  },
+  {
+   "heard": "النارهم",
+   "expected": [
+    "ٱلنَّارِ",
+    "هُمْ"
+   ]
+  },
+  {
+   "heard": "أوركبانا",
+   "expected": [
+    "أَوْ",
+    "رُكْبَانًا"
+   ]
+  },
+  {
+   "heard": "أنفسه",
+   "expected": [
+    "مَا",
+    "فَعَلْنَ",
+    "فِىٓ",
+    "أَنفُسِهِنَّ"
+   ]
+  },
+  {
+   "heard": "يؤتسعت",
+   "expected": [
+    "يُؤْتَ",
+    "سَعَةً"
+   ]
+  },
+  {
+   "heard": "لهما",
+   "expected": [
+    "لَّهُۥ",
+    "مَا"
+   ]
+  },
+  {
+   "heard": "النارهم",
+   "expected": [
+    "ٱلنَّارِ",
+    "هُمْ"
+   ]
+  },
+  {
+   "heard": "النارهم",
+   "expected": [
+    "ٱلنَّارِ",
+    "هُمْ"
+   ]
+  },
+  {
+   "heard": "الرباء",
+   "expected": [
+    "ٱلرِّبَوٰٓا۟",
+    "إِن"
+   ]
+  },
+  {
+   "heard": "واليتقى",
+   "expected": [
+    "وَلْيَتَّقِ",
+    "ٱللَّهَ"
+   ]
+  },
+  {
+   "heard": "الوليه",
+   "expected": [
+    "هُوَ",
+    "فَلْيُمْلِلْ",
+    "وَلِيُّهُۥ"
+   ]
+  },
+  {
+   "heard": "بهلا",
+   "expected": [
+    "بِهِ",
+    "ٱللَّهُ"
+   ]
+  }
+ ],
+ "digits_stripped": [],
+ "empty_stripped": [],
  "rows": [
   {
    "boundary": 1,
@@ -15,20 +263,35 @@
     2,
     2
    ],
-   "status": "measured: muqatta'at heard as four letter names, cut at the midpoint of the silence run 19.539-20.501",
+   "status": "measured: muqatta'at heard as one continuous voiced run, cut at the midpoint of the silence run 19.539-20.501",
    "voiced_cut": false,
    "cut_s": 20.02,
    "segment": [
-    12.88,
-    19.539
+    12.936,
+    19.418
    ],
    "cut_kind": "measured_muqattaat",
+   "run": [
+    19.539,
+    20.501
+   ],
    "facts": {
-    "segment_holding_the_letters": [
-     12.88,
-     19.539
+    "voiced_run_holding_the_letters": [
+     12.936,
+     19.418
     ],
-    "letter_names_heard": [
+    "voiced_seconds": 6.482,
+    "peak_rms": 0.693,
+    "pause_after_the_letters": [
+     19.539,
+     20.501
+    ],
+    "pause_seconds": 0.962,
+    "pause_peak_rms": 0.00279,
+    "cut_s": 20.02,
+    "rms_200ms_before_cut": 0.0,
+    "rms_200ms_after_cut": 0.0,
+    "asr_intervals_loose": [
      [
       "ألف",
       12.02,
@@ -50,14 +313,8 @@
       20.2
      ]
     ],
-    "voiced_seconds": 6.659,
-    "run": [
-     19.539,
-     20.501
-    ],
-    "cut_s": 20.02,
-    "why": "the aligner paired ذلك with the letter name لا at 13.36, which would cut 0.48 s into the 6.66 s of الم and truncate it; the letters are one ayah, not four words, so the boundary is the first silence run after the last letter name, placed by measurement as the owner ruled",
-    "aligner_row_status_before": "measured: muqatta'at heard as four letter names, cut at the midpoint of the silence run 19.539-20.501"
+    "correction": "the aligner proposed 13.36 for this boundary, inside the continuous voiced run at rms 0.01655, which would cut a letter name in half; the shipped 20.020 is the measured midpoint of the pause that follows. An earlier note calling 002001 truncated was about the aligner's 13.36, not about the shipped file: 002001 is whole.",
+    "why": "one continuous voiced run holds ألف, لا and ميم with no measurable pause between them; the ASR puts ميم end at 20.20, 0.78 s past the audio, which is the only reason the letters looked separable"
    }
   },
   {
@@ -3389,20 +3646,13 @@
    "before_ayah": "002171",
    "last_word": "يَهْتَدُونَ",
    "first_word": "وَمَثَلُ",
-   "segment_anchor_first": {
-    "expected": "ٱلَّذِينَ",
-    "heard": "الذين",
-    "segment": 411,
-    "why": "adjacent word stands in for the unpaired first word"
-   },
-   "resolved_by_segment": true,
    "last_word_heard": "يهتدون",
-   "first_word_heard": null,
+   "first_word_heard": "ومثل",
    "segments": [
     410,
     411
    ],
-   "status": "resolved-by-segment",
+   "status": "cut",
    "run": [
     4528.27,
     4529.106
@@ -4185,7 +4435,7 @@
    "last_word": "ٱلْأُمُورُ",
    "first_word": "سَلْ",
    "last_word_heard": "الأمور",
-   "first_word_heard": "إسرائي",
+   "first_word_heard": "سلبني",
    "segments": [
     530,
     531
@@ -5709,7 +5959,7 @@
    "cut_s": 9313.693
   }
  ],
- "read_record": "work/mainread_src/002001.clean.json",
+ "read_record": "./work/mainread_src/002001.restored.json",
  "read_cleaned": {
   "dropped_tokens": 580,
   "reasons": {
@@ -5959,12 +6209,12 @@
  "holes_open": [
   {
    "from_s": 5789.878,
-   "to_s": 5793.58,
-   "seconds": 3.702,
+   "to_s": 5792.04,
+   "seconds": 2.162,
    "peak_rms": 0.63843,
    "note": "voiced stretch inside a segment with no heard word after repair; no cut lies inside it"
   }
  ],
  "holes_open_count": 1,
- "holes_open_seconds": 3.702
+ "holes_open_seconds": 2.162
 }

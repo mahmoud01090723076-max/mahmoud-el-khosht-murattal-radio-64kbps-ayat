@@ -19,8 +19,11 @@ def main():
     s = a.surah.zfill(3)
     root = os.path.abspath(a.root)
     os.makedirs(a.out, exist_ok=True)
-    clean = os.path.join(root, 'work', 'mainread_src', '%s001.clean.json' % s)
-    readp = clean if os.path.exists(clean) else os.path.join(root, 'work', 'mainread_src', '%s001.json' % s)
+    base = os.path.join(root, 'work', 'mainread_src', '%s001' % s)
+    for suf in ('.restored.json', '.clean.json', '.json'):
+        if os.path.exists(base + suf):
+            readp = base + suf
+            break
     read = json.load(open(readp, encoding='utf-8'))
     read.pop('words', None)
     read['words_note'] = 'word list withheld from this archive; it is in the tree'
