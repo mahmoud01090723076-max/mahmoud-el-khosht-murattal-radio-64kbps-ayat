@@ -69,6 +69,7 @@ def main():
     ap.add_argument('--recompute', action='store_true')
     ap.add_argument('--pad', type=float, default=PAD)
     ap.add_argument('--beam', type=int, default=1)
+    ap.add_argument('--minlen', type=float, default=2.0)
     a = ap.parse_args()
     t0 = time.time()
 
@@ -77,7 +78,7 @@ def main():
     if os.path.exists(a.cache) and not a.recompute:
         todo = json.load(open(a.cache, encoding='utf-8'))
     if todo is None:
-        h = FH.holes(a.audio, d['words'])
+        h = FH.holes(a.audio, d['words'], minlen=a.minlen)
         todo = [[x[0], x[1], x[2]] for x in h]
         print('recomputed %d holes, %.1f s total (%.1f s)' % (len(todo), sum(b - s for s, b, _ in todo), time.time() - t0))
         json.dump(todo, open(a.cache, 'w', encoding='utf-8'))
