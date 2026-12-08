@@ -31,7 +31,8 @@ def main():
     zpath = os.path.join(a.out, '%s.zip' % s)
     with zipfile.ZipFile(zpath, 'w', zipfile.ZIP_DEFLATED) as z:
         for rel in ('work/bounds_%s.json' % s, 'work/bounds_%s.preclean.json' % s,
-                    'work/spans_%s.json' % s, 'work/plan_%s.json' % s, 'work/gate_%s.txt' % s):
+                    'work/spans_%s.json' % s, 'work/plan_%s.json' % s, 'work/gate_%s.txt' % s,
+                    'work/notes_%s.md' % s, 'work/COVER-AND-HEAD-NOTES.md'):
             p = os.path.join(root, rel)
             if os.path.exists(p):
                 z.write(p, rel)

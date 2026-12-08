@@ -1,0 +1,51 @@
+# COVER's head gaps, the 000 head, and two named rows (004, and corpus-wide where it says so)
+
+## 1. COVER's head gaps are systematic false positives, on every surah
+
+The recogniser translates the head of the source into English before it starts transcribing: on 004 it
+returned "I seek refuge in Allah from the accursed... In the... of the Gracious, the Merciful, O
+mankind, of Lord who created you from one..." over the isti'adha, the basmala and the first words of
+the ayah. The aligner strips non-Arabic tokens, because a token that normalises to nothing is not a word
+of the text, so those seconds have no heard word in Arabic and COVER reports them as a speech segment
+with no heard word.
+
+004's two lines, which are the whole of its GATE FAIL [50]:
+
+    COVER gap 1.546-5.940 s (4.394 s) peak rms 0.5504 no heard word
+    COVER gap 7.684-11.731 s (4.047 s) peak rms 0.4604 no heard word
+
+Both are voiced and both are the recitation. They are the isti'adha and the basmala. Neither lies
+inside a cut file: the 000 file carries that audio and the first cut is at 12.320.
+
+This is not a property of 004. Every surah has an isti'adha and a basmala at the head of its master, so
+COVER prints the same false positive on all 114, and any coverage number that counts them is wrong by
+the width of the isti'adha and the basmala on every surah. Corpus item for the pusher; no change made
+here.
+
+## 2. The 000 head of 004 was placed from the audio, not from the read
+
+The split sits at 12.320, inside the quiet run 11.731-12.91, which is inside the 12.167-15.971 band of
+the sixteen backfilled surahs, and the isti'adha sits inside the 000 file exactly as in those sixteen.
+It was placed from the audio because the read has no Arabic tokens for that region: an aligner with no
+tokens cannot place a boundary, and the envelope can. Recorded here so nobody later reads the 000 of a
+surah as having been aligned.
+
+## 3. 004092: four consecutive words collapsed into one token
+
+قتل مؤمنا خطأ فتحرير came back as the single heard token فتحري at 3298.45. The other three words are
+nowhere in the read at that position. The ayah's boundary is unaffected, because a word inside an ayah
+is not a locator, but that ayah is thin and this is the same shape as a numeral standing in for a word
+(028), with a fused token instead. Recorded, not fixed.
+
+## 4. 004071: the open hole at 2566.83-2568.95 is WORD-ABSENT
+
+فانفروا is spoken inside that hole. The read carries no token anywhere in the window: the nearest is
+انفروا at 2570.63, which is the ayah's later word (أو انفروا), one edit away but 3.8 s past the hole and
+already paired to its own place. So the hole is a whole word, not the tail of a short span: WORD-ABSENT,
+not SPAN-SHORT. The class matters because the two take different operations.
+
+## 5. The tail sign-off is outside the files
+
+صدق الله العظيم is heard at 5998.89-6001.41. 004176 ends at the measured pause before it, which is the
+convention taken from published 008 (last cut 1899.378, audio 1909.838). The sign-off appears at the end
+of every surah's master, so a file that ends before it is not short.
