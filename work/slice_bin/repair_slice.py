@@ -67,6 +67,8 @@ def main():
     ap.add_argument('--cache', required=True)
     ap.add_argument('--budget', type=float, default=95.0)
     ap.add_argument('--recompute', action='store_true')
+    ap.add_argument('--pad', type=float, default=PAD)
+    ap.add_argument('--beam', type=int, default=1)
     a = ap.parse_args()
     t0 = time.time()
 
@@ -96,12 +98,12 @@ def main():
             print('budget reached with %d holes left' % len(todo))
             break
         a0, b0, _mm = todo[0]
-        w0, w1 = max(0.0, a0 - PAD), b0 + PAD
+        w0, w1 = max(0.0, a0 - a.pad), b0 + a.pad
         tmp = '/tmp/%s_slice_%.1f.wav' % (a.surah, a0)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', a.audio, '-ss', '%.3f' % w0,
                         '-t', '%.3f' % (w1 - w0), '-ac', '1', '-ar', '16000', '-c:a', 'pcm_s16le', tmp],
                        check=True, capture_output=True)
-        segs, _i = m.transcribe(tmp, language='ar', beam_size=1, condition_on_previous_text=False,
+        segs, _i = m.transcribe(tmp, language='ar', beam_size=a.beam, condition_on_previous_text=False,
                                 word_timestamps=True, vad_filter=False)
         got = []
         for sg in segs:
@@ -111,6 +113,16 @@ def main():
                     continue
                 got.append({'w': w.word, 's': round(st, 2), 'e': round(en, 2)})
         os.remove(tmp)
+        if not got:
+            # a window that hears nothing must not take words away: the splice below removes every word
+            # inside the hole and would leave the read worse than it found it, which is how a second
+            # pass at a wider window can grow a hole it was sent to close
+            print('  %.3f-%.3f (%.2f s): 0 words from window %.3f-%.3f, read left untouched  [%.1f s]'
+                  % (a0, b0, b0 - a0, w0, w1, time.time() - t0))
+            todo = todo[1:]
+            json.dump(todo, open(a.cache, 'w', encoding='utf-8'))
+            done += 1
+            continue
         print('  %.3f-%.3f (%.2f s): %d words from window %.3f-%.3f  [%.1f s]'
               % (a0, b0, b0 - a0, len(got), w0, w1, time.time() - t0))
         d['words'] = [w for w in d['words'] if not (a0 - 0.25 <= w['s'] <= b0 + 0.25)] + got

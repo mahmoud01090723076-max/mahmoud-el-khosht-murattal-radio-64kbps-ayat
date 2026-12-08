@@ -2,254 +2,6 @@
  "surah": "002",
  "ayahs": 286,
  "audio_s": 9324.669,
- "stream": true,
- "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
- "reader": "read_source.py",
- "read": "work/mainread_src/002001.clean.json",
- "audio": "src/002.mp3",
- "dropped_heard_words": 0,
- "dropped_heard_mid": [],
- "coverage": {
-  "thr_rms": 0.003,
-  "minlen_s": 0.3,
-  "uncovered_min_s": 2.0,
-  "segments_ge_min": 829,
-  "uncovered": []
- },
- "silence": {
-  "thr_rms": 0.003,
-  "minlen_s": 0.3,
-  "runs": 842,
-  "segments": 841,
-  "gap_merge_s": 0.05,
-  "merged_runs": 8
- },
- "tokens": {
-  "expected": 6126,
-  "heard": 6325,
-  "paired": 6013
- },
- "merges": [
-  {
-   "heard": "مشاوفي",
-   "expected": [
-    "مَّشَوْا۟",
-    "فِيهِ"
-   ]
-  },
-  {
-   "heard": "وأتوبه",
-   "expected": [
-    "وَأُتُوا۟",
-    "بِهِۦ"
-   ]
-  },
-  {
-   "heard": "ماهي",
-   "expected": [
-    "مَا",
-    "هِىَ"
-   ]
-  },
-  {
-   "heard": "دعونا",
-   "expected": [
-    "ٱدْعُ",
-    "لَنَا"
-   ]
-  },
-  {
-   "heard": "وإنهم",
-   "expected": [
-    "وَإِنْ",
-    "هُمْ"
-   ]
-  },
-  {
-   "heard": "النارهم",
-   "expected": [
-    "ٱلنَّارِ",
-    "هُمْ"
-   ]
-  },
-  {
-   "heard": "ولاهم",
-   "expected": [
-    "وَلَا",
-    "هُمْ"
-   ]
-  },
-  {
-   "heard": "بلعنهم",
-   "expected": [
-    "بَل",
-    "لَّعَنَهُمُ"
-   ]
-  },
-  {
-   "heard": "ودكثير",
-   "expected": [
-    "وَدَّ",
-    "كَثِيرٌ"
-   ]
-  },
-  {
-   "heard": "مالك",
-   "expected": [
-    "مَا",
-    "لَكَ"
-   ]
-  },
-  {
-   "heard": "واملله",
-   "expected": [
-    "وَمَا",
-    "ٱللَّهُ"
-   ]
-  },
-  {
-   "heard": "ولاهم",
-   "expected": [
-    "وَلَا",
-    "هُمْ"
-   ]
-  },
-  {
-   "heard": "وفرقاب",
-   "expected": [
-    "وَفِى",
-    "ٱلرِّقَابِ"
-   ]
-  },
-  {
-   "heard": "كاربكم",
-   "expected": [
-    "كَانَ",
-    "مِنكُم"
-   ]
-  },
-  {
-   "heard": "وتدلوبها",
-   "expected": [
-    "وَتُدْلُوا۟",
-    "بِهَآ"
-   ]
-  },
-  {
-   "heard": "فإنزللت",
-   "expected": [
-    "فَإِن",
-    "زَلَلْتُم"
-   ]
-  },
-  {
-   "heard": "ومختلف",
-   "expected": [
-    "ٱلنَّاسِ",
-    "فِيمَا",
-    "ٱخْتَلَفُوا۟",
-    "فِيهِ",
-    "وَمَا",
-    "ٱخْتَلَفَ"
-   ]
-  },
-  {
-   "heard": "متانصر",
-   "expected": [
-    "مَتَىٰ",
-    "نَصْرُ"
-   ]
-  },
-  {
-   "heard": "ألقتال",
-   "expected": [
-    "قُلْ",
-    "قِتَالٌ"
-   ]
-  },
-  {
-   "heard": "النارهم",
-   "expected": [
-    "ٱلنَّارِ",
-    "هُمْ"
-   ]
-  },
-  {
-   "heard": "أوركبانا",
-   "expected": [
-    "أَوْ",
-    "رُكْبَانًا"
-   ]
-  },
-  {
-   "heard": "أنفسه",
-   "expected": [
-    "مَا",
-    "فَعَلْنَ",
-    "فِىٓ",
-    "أَنفُسِهِنَّ"
-   ]
-  },
-  {
-   "heard": "يؤتسعت",
-   "expected": [
-    "يُؤْتَ",
-    "سَعَةً"
-   ]
-  },
-  {
-   "heard": "لهما",
-   "expected": [
-    "لَّهُۥ",
-    "مَا"
-   ]
-  },
-  {
-   "heard": "النارهم",
-   "expected": [
-    "ٱلنَّارِ",
-    "هُمْ"
-   ]
-  },
-  {
-   "heard": "النارهم",
-   "expected": [
-    "ٱلنَّارِ",
-    "هُمْ"
-   ]
-  },
-  {
-   "heard": "الرباء",
-   "expected": [
-    "ٱلرِّبَوٰٓا۟",
-    "إِن"
-   ]
-  },
-  {
-   "heard": "واليتقى",
-   "expected": [
-    "وَلْيَتَّقِ",
-    "ٱللَّهَ"
-   ]
-  },
-  {
-   "heard": "الوليه",
-   "expected": [
-    "هُوَ",
-    "فَلْيُمْلِلْ",
-    "وَلِيُّهُۥ"
-   ]
-  },
-  {
-   "heard": "بهلا",
-   "expected": [
-    "بِهِ",
-    "ٱللَّهُ"
-   ]
-  }
- ],
- "digits_stripped": [],
- "empty_stripped": [],
  "rows": [
   {
    "boundary": 1,
@@ -4433,7 +4185,7 @@
    "last_word": "ٱلْأُمُورُ",
    "first_word": "سَلْ",
    "last_word_heard": "الأمور",
-   "first_word_heard": "لكم",
+   "first_word_heard": "إسرائي",
    "segments": [
     530,
     531
@@ -5956,5 +5708,263 @@
    ],
    "cut_s": 9313.693
   }
- ]
+ ],
+ "read_record": "work/mainread_src/002001.clean.json",
+ "read_cleaned": {
+  "dropped_tokens": 580,
+  "reasons": {
+   "degenerate": 455,
+   "duplicate": 125
+  }
+ },
+ "spliced": [
+  {
+   "gap": [
+    4517.35,
+    4528.27
+   ],
+   "window": [
+    4514.35,
+    4531.27
+   ],
+   "words": 8,
+   "audio": "src/002.mp3",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    5579.07,
+    5593.862
+   ],
+   "window": [
+    5576.07,
+    5596.862
+   ],
+   "words": 11,
+   "audio": "src/002.mp3",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    6895.097,
+    6912.705
+   ],
+   "window": [
+    6892.097,
+    6915.705
+   ],
+   "words": 10,
+   "audio": "src/002.mp3",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    920.05,
+    923.49
+   ],
+   "window": [
+    917.05,
+    926.49
+   ],
+   "words": 3,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    1889.022,
+    1894.51
+   ],
+   "window": [
+    1886.022,
+    1897.51
+   ],
+   "words": 5,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    2024.445,
+    2035.81
+   ],
+   "window": [
+    2021.445,
+    2038.81
+   ],
+   "words": 9,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    2230.17,
+    2233.83
+   ],
+   "window": [
+    2227.17,
+    2236.83
+   ],
+   "words": 4,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    2970.687,
+    2975.35
+   ],
+   "window": [
+    2967.687,
+    2978.35
+   ],
+   "words": 5,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    3979.507,
+    3992.32
+   ],
+   "window": [
+    3976.507,
+    3995.32
+   ],
+   "words": 11,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    4450.74,
+    4462.83
+   ],
+   "window": [
+    4447.74,
+    4465.83
+   ],
+   "words": 11,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    4640.27,
+    4644.713
+   ],
+   "window": [
+    4637.27,
+    4647.713
+   ],
+   "words": 4,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    5789.878,
+    5792.04
+   ],
+   "window": [
+    5786.878,
+    5795.04
+   ],
+   "words": 0,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    6253.269,
+    6261.66
+   ],
+   "window": [
+    6250.269,
+    6264.66
+   ],
+   "words": 5,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    5789.878,
+    5793.44
+   ],
+   "window": [
+    5786.878,
+    5796.44
+   ],
+   "words": 1,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    5789.878,
+    5792.18
+   ],
+   "window": [
+    5786.878,
+    5795.18
+   ],
+   "words": 0,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    5789.878,
+    5794.84
+   ],
+   "window": [
+    5783.878,
+    5800.84
+   ],
+   "words": 2,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  },
+  {
+   "gap": [
+    5789.878,
+    5792.18
+   ],
+   "window": [
+    5779.878,
+    5802.18
+   ],
+   "words": 0,
+   "audio": "src/002.mp3",
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off"
+  }
+ ],
+ "spliced_count": 17,
+ "spliced_words": 89,
+ "holes_open": [
+  {
+   "from_s": 5789.878,
+   "to_s": 5793.58,
+   "seconds": 3.702,
+   "peak_rms": 0.63843,
+   "note": "voiced stretch inside a segment with no heard word after repair; no cut lies inside it"
+  }
+ ],
+ "holes_open_count": 1,
+ "holes_open_seconds": 3.702
 }
