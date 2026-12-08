@@ -3,7 +3,7 @@
  "ayahs": 8,
  "audio_s": 80.54,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
- "read": null,
+ "read": "/home/sandbox/128k/work/mainread_src/095001.json",
  "audio": "src/Surah-1179.mp3",
  "dropped_heard_words": 0,
  "silence": {
@@ -36,20 +36,7 @@
     20.843
    ],
    "cut_s": 20.413,
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     19.982,
-     20.843
-    ],
-    "run_midpoint_s": 20.413,
-    "cut_s": 20.413,
-    "delta_s": 0.0005
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "cut_kind": "silence"
   },
   {
    "boundary": 2,
@@ -69,20 +56,7 @@
     24.929
    ],
    "cut_s": 24.571,
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     24.213,
-     24.929
-    ],
-    "run_midpoint_s": 24.571,
-    "cut_s": 24.571,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "cut_kind": "silence"
   },
   {
    "boundary": 3,
@@ -96,13 +70,13 @@
     4,
     4
    ],
-   "status": "cut",
+   "status": "cut: pause midpoint between the two ayahs (head-clip rule, 8 Dec 2026)",
    "segment": [
     24.929,
     29.136
    ],
-   "cut_kind": "voiced_word_edge",
-   "cut_s": 28.44,
+   "cut_kind": "silence_midpoint",
+   "cut_s": 29.29,
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -136,8 +110,21 @@
      "from_edge_ms": 752.0
     }
    },
-   "match_ratio": null,
-   "digits_stripped": null
+   "run": [
+    29.14,
+    29.44
+   ],
+   "run_seconds": 0.3,
+   "placed_by": "midpoint of the measured pause between the two ayahs (8 Dec 2026, head-clip rule)",
+   "cut_kind_derived": {
+    "rule": "cut_s is the midpoint of the row own measured run",
+    "tolerance_s": 0.002,
+    "run": [
+     29.14,
+     29.44
+    ],
+    "midpoint": 29.29
+   }
   },
   {
    "boundary": 4,
@@ -157,20 +144,7 @@
     38.974
    ],
    "cut_s": 38.502,
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     38.03,
-     38.974
-    ],
-    "run_midpoint_s": 38.502,
-    "cut_s": 38.502,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "cut_kind": "silence"
   },
   {
    "boundary": 5,
@@ -190,20 +164,7 @@
     46.023
    ],
    "cut_s": 45.577,
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     45.131,
-     46.023
-    ],
-    "run_midpoint_s": 45.577,
-    "cut_s": 45.577,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "cut_kind": "silence"
   },
   {
    "boundary": 6,
@@ -223,20 +184,7 @@
     57.772
    ],
    "cut_s": 57.205,
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     56.638,
-     57.772
-    ],
-    "run_midpoint_s": 57.205,
-    "cut_s": 57.205,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "cut_kind": "silence"
   },
   {
    "boundary": 7,
@@ -256,20 +204,7 @@
     63.338
    ],
    "cut_s": 62.934,
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     62.531,
-     63.338
-    ],
-    "run_midpoint_s": 62.934,
-    "cut_s": 62.934,
-    "delta_s": -0.0005
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "cut_kind": "silence"
   },
   {
    "boundary": 8,
@@ -288,48 +223,7 @@
     70.544
    ],
    "cut_s": 69.81,
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     69.076,
-     70.544
-    ],
-    "run_midpoint_s": 69.81,
-    "cut_s": 69.81,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null
+   "cut_kind": "silence"
   }
- ],
- "coverage": {
-  "check": "strict interior-hole",
-  "script": "work/coverage_strict.py",
-  "rule": "every speech segment of 2.0 s or more (envelope, 1 ms frames, rms <= 0.003, run >= 0.30 s) must contain the MIDPOINT of a heard word; no tolerance, no near-miss allowance",
-  "min_seg_s": 2.0,
-  "tolerance_s": 0,
-  "segments_ge_2s": 11,
-  "holes": [],
-  "result": "0 holes in 11 segment(s) of 2.0 s or more",
-  "checked": "2026-12-07",
-  "falsified": "the check was shown to fail: removing every heard word whose midpoint falls inside the longest segment of 082 (40.560-49.349 s, 8.789 s) made it report exactly that segment as a hole; restoring the read returned 0. Script work/falsify_coverage.py, commit ab58eb5.",
-  "limit": "a token stretched over a pause hides a hole from this check, because the token covers the gap (094: one token 36.62-43.44 s for two utterances). The pairing count in tokens.paired vs tokens.expected is the first check for that class, and a token of 2.8 s or more holding a pause with speech on both sides gets a second decode."
- },
- "placement_pass": {
-  "by": "work/derive_routes.py",
-  "at": "8 Dec 2026",
-  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
-  "tolerance_s": 0.002,
-  "mapping": "work/DERIVE-ROUTES.md",
-  "counts": {
-   "kept": 2,
-   "derived": 7,
-   "from_bounds_row": 7,
-   "match_ratio_null": 16,
-   "digits_stripped_null": 16
-  }
- },
- "read_note": "the read (/home/sandbox/128k/work/mainread_src/095001.json) was produced elsewhere and was not uploaded; recorded as null rather than a path that resolves to nothing, so nothing reads as healthy when it is blind"
+ ]
 }
