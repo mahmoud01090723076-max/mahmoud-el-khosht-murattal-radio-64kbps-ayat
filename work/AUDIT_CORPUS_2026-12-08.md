@@ -447,25 +447,33 @@ whose hashes match their rows, so it holds whether or not the absolute times are
 
 ## 12. Every boundary in 019-024 measured for clip, and the closure gate beside it
 
-No key, no flag, no status string. `clip_s` = run start minus published cut, computed on every row that
-records a run anywhere in it - in `run`, in `voiced_seam.run`, or in `voiced_seam.dip_rejected.run_span_s`
-- and measured again on the master for the rows where the sign comes out positive. A positive clip means
-the cut fell before the pause began, and that much of ayah n's last word sits in the next file.
+Two passes over the same 605 boundary rows. The record pass is cheap and is a screen: clip from the
+run the row records, wherever it records one. The audio pass is the measure: for every row, the first
+sustained silence run on the far side of the published cut, measured on the master with
+`work/clip_measure.py`, so a row with no recorded run is measured like any other.
+
+| | record pass | audio pass |
+|---|---|---|
+| clip above 0.02 s | 3 | 4 |
+| clip at or below 0.02 s | 601 | 592 |
+| no run to measure | 1 | 9 |
+| total | 605 | 605 |
 
 Counts over the 605 boundary rows of the six surahs (98 + 135 + 112 + 78 + 118 + 64; a count of 604
-earlier in this session was one short and is corrected here):
+earlier in this session was one short and is corrected here).
 
-| | rows |
-|---|---|
-| clip above 0.02 s | 3 |
-| clip at or below 0.02 s | 601 |
-| no run recorded anywhere | 1 |
-| total | 605 |
+**The divergence is the finding.** The record pass's one row with no run recorded anywhere is 019020, and
+it is a truncation at 0.395 s. A lane that cut at a word edge had no run to write down, so its row carries
+no run, lands in the clean bucket by default and reads clean. A row with no run is the most likely row in
+a range to be broken, and a range whose record pass reports that bucket at zero has either measured
+everything or never cut at a word edge - two different claims.
 
-Every one of the 601 has its published cut strictly inside its recorded run, and none has the cut past
-the run's end, so none cuts into the following word. The single row the record cannot reach is 019020,
-and on the master it measures clip 0.395 s: the arithmetic total is three, the measured total is four,
-and the row with no run is one of the four.
+**The nine the audio pass could not answer** are all `silence_midpoint` rows whose published cut sits 0.22
+to 0.31 s into its recorded run, so less than the instrument's 0.30 s minimum run remains ahead of the cut
+and the forward window cannot see one. Measured backward from the cut instead, each has 0.22 to 0.31 s of
+trailing silence and 0.00000 to 0.00002 RMS in its last 100 ms. All nine end in silence. The audio pass
+therefore answered 596 of 605 rows, four of them truncating, and the nine it could not answer are clean on
+a backward measure and clean on the closure gate below.
 
 Ordered by clip, measured on the master:
 
