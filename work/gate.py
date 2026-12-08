@@ -534,6 +534,13 @@ def main():
     table = json.load(open(os.path.join(ROOT, 'work', 'spans_%s.json' % s), encoding='utf-8'))
     src = table['source']; rows = table['files']
 
+    # THE CORPUS HAS THREE CONVENTIONS FOR RECORDING A HOLE REPAIR, and this header reads two of them:
+    #   (1) a block on the row, carrying the window and the reader - THE CONVENTION GOING FORWARD;
+    #   (2) a range ledger file (holes_<surah>.json or holes_<range>.json) - this range, 033-041, uses this;
+    #   (3) a window record inside a surah's own record (003 in the 002-004 lane: thirty spliced repairs and
+    #       246 dropped artifact tokens) - history, not read here.
+    # The ledger and the window record are history; a row block is what a new lane should write. This header
+    # says which shape it found rather than inferring a clean read from a missing file.
     # gap repairs: counted from the rows the gate already has (a repair block on the row), and, where the
     # range keeps its repairs in a ledger instead, counted from that ledger for this surah. A pass on a
     # read with holes says so on its own first line; a pass on a clean read is distinguishable from it.
@@ -550,16 +557,25 @@ def main():
                 _h = json.load(open(q, encoding='utf-8'))
             except Exception:
                 continue
+            # three states, and the third is the one that matters: a ledger that was never found must not
+            # read as a surah with no holes. Ask what this line prints when its input is missing - if the
+            # answer is the reassuring one, it cannot support a conclusion.
+            if _ledger is None:
+                _ledger = os.path.relpath(q, ROOT)
             _rows_h = [h for h in (_h.get('holes_found') or []) if str(h.get('surah', '')).zfill(3) == s]
             if _rows_h:
-                _ledger, _found = os.path.relpath(q, ROOT), len(_rows_h)
+                _found = len(_rows_h)
                 _closed = sum(1 for h in _rows_h if h.get('closed'))
                 break
     except Exception:
         pass
-    print('GATE-REPAIRS gap repairs recorded on the rows read %d | hole ledger %s'
-          % (_on_rows, 'none for this surah' if not _ledger else
-             '%s: %d found, %d closed' % (_ledger, _found, _closed)))
+    if _found is not None:
+        _led = 'hole ledger %s: %d found, %d closed' % (_ledger, _found, _closed)
+    elif _ledger:
+        _led = 'hole ledger %s: no entry for this surah' % _ledger
+    else:
+        _led = 'no hole ledger found for this surah'
+    print('GATE-REPAIRS gap repairs recorded on the rows read %d | %s' % (_on_rows, _led))
     fails = []
     unverified = []
 
