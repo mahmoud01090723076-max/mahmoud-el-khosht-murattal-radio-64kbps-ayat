@@ -37,12 +37,30 @@ nowhere in the read at that position. The ayah's boundary is unaffected, because
 is not a locator, but that ayah is thin and this is the same shape as a numeral standing in for a word
 (028), with a fused token instead. Recorded, not fixed.
 
-## 4. 004071: the open hole at 2566.83-2568.95 is WORD-ABSENT
+## 4. 004071: the hole at 2566.83-2568.95 was WORD-ABSENT and is now recovered
 
-فانفروا is spoken inside that hole. The read carries no token anywhere in the window: the nearest is
-انفروا at 2570.63, which is the ayah's later word (أو انفروا), one edit away but 3.8 s past the hole and
-already paired to its own place. So the hole is a whole word, not the tail of a short span: WORD-ABSENT,
-not SPAN-SHORT. The class matters because the two take different operations.
+فانفروا is spoken inside that hole and the whole-file read carried no token anywhere in the window. The
+nearest was انفروا at 2570.63, one edit away but 3.8 s past the hole and already paired to its own place
+as the ayah's later أو انفروا. So the class is WORD-ABSENT in the read, not SPAN-SHORT: the hole held a
+whole word the read never heard.
+
+A re-read of the window (2560.83-2574.95, 14.12 s, pad 6 s) heard it: فانفروا at 2566.87-2568.95, at
+beam 5 and again at beam 1. The word is spliced into the read with its window, pad, beam and class, and
+the hole is closed as recovered rather than left open as unknown. There is no numeral or placeholder in
+this one, so that field is empty. The bounds were not re-aligned: the word is interior to its ayah and
+re-aligning a surah whose files are cut risks moving cuts that are already shipped.
+
+The two holes that remain open were looked at, and the record says how hard:
+
+    1036.942-1040.000 (3.06 s, peak rms 0.569)  3 window re-reads: pad 6 s beam 5, pad 6 s beam 1,
+                                                pad 12 s beam 5. No word inside at any of them.
+    3991.376-3994.830 (3.45 s, peak rms 0.517)  the same three re-reads. No word inside at any of them.
+
+Neither can be a missing word of the text: at 1036.942 the words either side are consecutive in 004023
+(...فَلَا جُنَاحَ عَلَيْكُمْ وَحَلَٰٓئِلُ أَبْنَٰٓئِكُمُ...), and at 3991.376 the stretch begins where the
+ayah-108 pause run ends (run 3989.300-3991.376, boundary 108 at 3990.338) and ends at هأنتم, the first
+word of 004109. So both are voiced audio that carries no word of the text, which is why nothing came
+back and why they stay open with the attempts named rather than closed as if answered.
 
 ## 5. The tail sign-off is outside the files
 
