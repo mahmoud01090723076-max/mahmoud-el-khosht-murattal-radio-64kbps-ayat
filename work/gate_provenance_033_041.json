@@ -68,5 +68,12 @@
    "lines": 177
   }
  },
- "what_the_gate_read": "For each surah: the master under src/ (bytes, decoded duration, frame count) for SOURCE; work/spans_<s>.json for the file table, the cut of every row and the coverage fact; the 128/ and 64/ directories for the file count, the basmala 000, the frame counts per edition and the seam measurements; work/tools/quran-uthmani.txt for the reference ayah count; work/bounds_<s>.json for the placement rows, the coverage fact and the voiced placement rules; and the masters again for COVER, which measures the record against the audio instead of printing it back. A pass line that does not name what it read cannot be distinguished from a pass that never looked: 080 and 030 b1 both passed checks that did not look at the field that was wrong."
+ "what_the_gate_read": "For each surah: the master under src/ (bytes, decoded duration, frame count) for SOURCE; work/spans_<s>.json for the file table, the cut of every row and the coverage fact; the 128/ and 64/ directories for the file count, the basmala 000, the frame counts per edition and the seam measurements; work/tools/quran-uthmani.txt for the reference ayah count; work/bounds_<s>.json for the placement rows, the coverage fact and the voiced placement rules; and the masters again for COVER, which measures the record against the audio instead of printing it back. A pass line that does not name what it read cannot be distinguished from a pass that never looked: 080 and 030 b1 both passed checks that did not look at the field that was wrong.",
+ "classification_tool": {
+  "path": "work/boundary_provenance.py",
+  "sha1": "f927eadadd8b1c4cc93aeb05b1bd974e199eea50",
+  "reads_its_output": "no - the gate reads placed_by and placed_by_note from the rows directly and never calls or reads boundary_provenance.py or its output file",
+  "why_recorded": "the classification this tool writes is part of the range's record even though the gate does not read it, so a pass under one vocabulary and a pass under another must not look identical in the provenance file",
+  "vocabulary": "canonical snake_case first (measured_run_midpoint, segment_route with the fact in placed_by_note, voiced_word_edge); the four uppercase tokens are aliases so records written under them still classify"
+ }
 }

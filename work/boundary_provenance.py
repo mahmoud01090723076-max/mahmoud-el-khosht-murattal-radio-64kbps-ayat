@@ -19,9 +19,20 @@ import numpy as np
 SUHAS = ['033', '034', '035', '036', '037', '038', '039', '040', '041']
 SRC = json.load(open('work/src_033_041.json'))
 
+# The canonical vocabulary is snake_case (ROW_SCHEMA), and this tool reads it first. The four uppercase
+# tokens this tool emitted before the corpus migration are kept as aliases so the records written under
+# them still classify instead of landing in UNKNOWN; they are aliases, not a second vocabulary, and a row
+# carrying one is reported under the canonical class it belongs to.
+#   measured_run_midpoint  class 1, the midpoint of a measured silence run
+#   segment_route          class 2 or 3, by the fact in placed_by_note: a paired anchor is class 2, an
+#                          unpaired pause is class 3. SEGMENT_UNPAIRED_PAUSE named a route the canonical
+#                          ten do not have, so it is carried as segment_route plus the fact in the note.
+#   voiced_word_edge       the word edge, never a cut. Zero rows in 033-041.
+CANONICAL = ('measured_run_midpoint', 'segment_route', 'voiced_word_edge')
 ENUM = ('MIDPOINT', 'SEGMENT_ANCHORED', 'SEGMENT_UNPAIRED_PAUSE', 'VOICED_EDGE')
 CLASS_OF = {'MIDPOINT': 'class1_midpoint', 'SEGMENT_ANCHORED': 'class2_segment_anchored',
-            'SEGMENT_UNPAIRED_PAUSE': 'class3_segment_unpaired', 'VOICED_EDGE': 'voiced'}
+            'SEGMENT_UNPAIRED_PAUSE': 'class3_segment_unpaired', 'VOICED_EDGE': 'voiced',
+            'measured_run_midpoint': 'class1_midpoint', 'voiced_word_edge': 'voiced'}
 
 
 def rms_at(path, t, span=0.20):
@@ -39,7 +50,12 @@ def rms_at(path, t, span=0.20):
 
 def cls(r):
     pb = r.get('placed_by')
-    if pb in ENUM:
+    if pb == 'segment_route':
+        note = str(r.get('placed_by_note') or '').lower()
+        if 'unpaired' in note:
+            return 'class3_segment_unpaired'
+        return 'class2_segment_anchored'
+    if pb in CLASS_OF:
         return CLASS_OF[pb]
     return 'UNKNOWN'
 
