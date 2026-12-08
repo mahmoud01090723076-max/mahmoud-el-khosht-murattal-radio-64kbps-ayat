@@ -533,6 +533,33 @@ def main():
         print('TREE %s' % os.environ['TREE'])
     table = json.load(open(os.path.join(ROOT, 'work', 'spans_%s.json' % s), encoding='utf-8'))
     src = table['source']; rows = table['files']
+
+    # gap repairs: counted from the rows the gate already has (a repair block on the row), and, where the
+    # range keeps its repairs in a ledger instead, counted from that ledger for this surah. A pass on a
+    # read with holes says so on its own first line; a pass on a clean read is distinguishable from it.
+    _rep_keys = ('repair', 'repaired', 'hole_repair', 'gap_repair', 'restored', 'restoration',
+                 'window_reread', 'reread')
+    _on_rows = sum(1 for r in rows if any(k in r for k in _rep_keys))
+    _ledger, _found, _closed = None, None, None
+    try:
+        import glob as _glob
+        cands = [q for q in _glob.glob(os.path.join(ROOT, 'work', 'holes_%s.json' % s))] + \
+                [q for q in _glob.glob(os.path.join(ROOT, 'work', 'holes_*.json')) if '033_041' in q or s in os.path.basename(q)]
+        for q in cands:
+            try:
+                _h = json.load(open(q, encoding='utf-8'))
+            except Exception:
+                continue
+            _rows_h = [h for h in (_h.get('holes_found') or []) if str(h.get('surah', '')).zfill(3) == s]
+            if _rows_h:
+                _ledger, _found = os.path.relpath(q, ROOT), len(_rows_h)
+                _closed = sum(1 for h in _rows_h if h.get('closed'))
+                break
+    except Exception:
+        pass
+    print('GATE-REPAIRS gap repairs recorded on the rows read %d | hole ledger %s'
+          % (_on_rows, 'none for this surah' if not _ledger else
+             '%s: %d found, %d closed' % (_ledger, _found, _closed)))
     fails = []
     unverified = []
 
