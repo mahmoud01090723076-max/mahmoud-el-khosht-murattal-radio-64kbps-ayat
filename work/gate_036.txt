@@ -1,12 +1,9 @@
 SOURCE surah_036.mp3 bytes 19569728 declared 19569728 range-total 19569728 -> True | decoded 1223.029 s vs 1223.029 -> True | frames 46822 leftover 0 -> True
 READ read not named | read mode not stated in spans
-COUNT 036 files 128 2, 64 2, in the table 84, reference 83 ayahs, basmala 000 present -> FAIL
-COUNT 128 missing ['036002', '036003', '036004', '036005', '036006'] extra ['036000']
-COUNT 64 missing ['036002', '036003', '036004', '036005', '036006'] extra ['036000']
-SEAM 036000|036001 delta 0 samples
-SEAM worst |delta| 0 samples (tolerance 220)
-CLOSURE 036000 tail silence 0.649 s at thr 0.01808 (relative route: -25 dB of speech 0.3215 = 0.01808; the absolute route measures 0.618 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
-CLOSURE 036001 tail silence 0.491 s at thr 0.01676 (relative route: -25 dB of speech 0.2981 = 0.01676; the absolute route measures 0.475 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+COUNT 036 files 128 0, 64 0, in the table 84, reference 83 ayahs, basmala 000 absent -> FAIL
+COUNT 128 missing ['036001', '036002', '036003', '036004', '036005'] extra []
+COUNT 64 missing ['036001', '036002', '036003', '036004', '036005'] extra []
+COUNT 036 basmala 000 absent -> FAIL (mandatory for this surah)
 VOICED-CUT 036001 cut 18.654 s; no qualifying silence run within 2.0 s (nearest 0.475 s away) -> pass
 VOICED-CUT 036007 cut 68.847 s; no qualifying silence run within 2.0 s (nearest 0.772 s away) -> pass
 VOICED-CUT 036028 cut 413.195 s; no qualifying silence run within 2.0 s (nearest 0.800 s away) -> pass
@@ -20,7 +17,5 @@ PLACE 036 bounds every row carries the current generation and the current values
 PLACE 036 spans rows 84: generation B 84, generation A 0
 PLACE 036 spans not measured: match_ratio null x84, digits_stripped null x84, cut_kind null x0 (a work queue, not a red wall)
 PLACE 036 spans every row carries the current generation and the current values -> pass
-EDITIONS 036000 128 573 frames (660096 samples, header 14.8970 s) 64 573 frames (660096 samples, header 14.8970 s) leftover 0/0 -> pass
-EDITIONS 036001 128 146 frames (168192 samples, header 3.7570 s) 64 146 frames (168192 samples, header 3.7570 s) leftover 0/0 -> pass
 COVER master has 110 speech segments >= 2.0 s at thr 0.003 (112 in all); record says 110 (not stated in all); 0 with no heard word -> pass
-GATE FAIL [15]
+GATE FAIL [15, 16]
