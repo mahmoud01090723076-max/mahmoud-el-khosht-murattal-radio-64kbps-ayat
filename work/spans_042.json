@@ -293,7 +293,7 @@
     "mid_s": 29.288,
     "max_rms_in_run": 0.002928
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "placed_by": "measured_run_midpoint",
    "voiced_seam": null,
    "128": {
@@ -319,7 +319,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 2,
-    "as": "cut at the run midpoint, and one speech segment carries both words"
+    "as": "cut at the run midpoint, and one speech segment carries both words",
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,
@@ -3117,7 +3118,7 @@
     "mid_s": 960.077,
     "max_rms_in_run": 0.002492
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "placed_by": "measured_run_midpoint",
    "voiced_seam": null,
    "128": {
@@ -3143,7 +3144,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 39,
-    "as": "cut at the run midpoint, and one speech segment carries both words"
+    "as": "cut at the run midpoint, and one speech segment carries both words",
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,

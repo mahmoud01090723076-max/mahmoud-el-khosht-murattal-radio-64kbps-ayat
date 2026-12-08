@@ -1060,7 +1060,7 @@
     "mid_s": 236.08,
     "max_rms_in_run": 0.002578
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT-RESOLVE",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1118,7 +1118,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 11,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1168,7 +1169,7 @@
     "mid_s": 258.947,
     "max_rms_in_run": 0.002614
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT-RESOLVE",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1204,7 +1205,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 12,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1406,7 +1408,7 @@
     "mid_s": 307.785,
     "max_rms_in_run": 0.002911
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "placed_by": "RUN-INSIDE-MERGED-TOKEN (window_reread): one run 307.181-308.390, midpoint 307.786 (owner measurement 8 Dec 2026). The earlier word-edge cut at 307.020 was a false voiced cut: the aligner paired one heard token as both the last word of 040015 and the first of 040016, both copies in one segment, so no run existed between them while the master holds 1.209 s of silence 161 ms later.",
    "voiced_seam": null,
    "128": {
@@ -1432,7 +1434,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 15,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3002,7 +3005,7 @@
     "mid_s": 804.803,
     "max_rms_in_run": 0.002945
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT-RESOLVE",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -3038,7 +3041,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 36,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4076,7 +4080,7 @@
     "mid_s": 1138.538,
     "max_rms_in_run": 0.002891
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -4139,7 +4143,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 50,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4493,7 +4498,7 @@
     "mid_s": 1209.7,
     "max_rms_in_run": 0.002807
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -4556,7 +4561,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 55,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -5214,7 +5220,7 @@
     "mid_s": 1398.894,
     "max_rms_in_run": 0.002735
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -5277,7 +5283,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 64,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -5783,7 +5790,7 @@
     "mid_s": 1556.529,
     "max_rms_in_run": 0.002745
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -5846,7 +5853,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 71,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -5972,7 +5980,7 @@
     "mid_s": 1575.004,
     "max_rms_in_run": 0.001575
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -6035,7 +6043,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 73,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

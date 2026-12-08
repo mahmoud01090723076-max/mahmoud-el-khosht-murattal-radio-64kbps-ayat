@@ -309,7 +309,7 @@
     "mid_s": 24.053,
     "max_rms_in_run": 0.002994
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT-RESOLVE",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -367,7 +367,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 2,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

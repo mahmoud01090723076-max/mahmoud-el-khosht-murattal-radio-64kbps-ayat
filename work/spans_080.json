@@ -1789,7 +1789,7 @@
     "dur_s": 4.88
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "stepped_threshold",
+   "cut_kind": "silence_midpoint",
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 1,
@@ -1799,7 +1799,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 36,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'stepped_threshold'; position first: the row said stepped_threshold and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

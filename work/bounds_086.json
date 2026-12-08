@@ -101,7 +101,7 @@
      "from_edge_ms": 1121.0
     }
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "cut_s": 24.053,
    "run": [
     23.698,
@@ -161,7 +161,8 @@
     "run_midpoint_s": 24.053,
     "cut_s": 24.053,
     "delta_s": 0.0005,
-    "numbers_say": "silence_midpoint"
+    "numbers_say": "silence_midpoint",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

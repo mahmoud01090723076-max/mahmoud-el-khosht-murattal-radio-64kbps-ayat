@@ -235,7 +235,7 @@
     "mid_s": 18.544,
     "max_rms_in_run": 0.00277
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT (by hand, my_place.py)",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -307,7 +307,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 1,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1269,7 +1270,7 @@
     "mid_s": 88.198,
     "max_rms_in_run": 0.002717
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT",
    "voiced_seam": null,
    "128": {
@@ -1295,7 +1296,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 14,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1801,7 +1803,7 @@
     "mid_s": 131.424,
     "max_rms_in_run": 0.002926
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT",
    "voiced_seam": null,
    "128": {
@@ -1827,7 +1829,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 21,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

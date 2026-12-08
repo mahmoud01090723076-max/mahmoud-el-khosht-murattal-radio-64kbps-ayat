@@ -2726,7 +2726,7 @@
     "mid_s": 296.506,
     "max_rms_in_run": 0.002667
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "placed_by": "unmapped_family",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -2762,7 +2762,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 33,
-    "as": "cut at the run midpoint, and one speech segment carries both words"
+    "as": "cut at the run midpoint, and one speech segment carries both words",
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,

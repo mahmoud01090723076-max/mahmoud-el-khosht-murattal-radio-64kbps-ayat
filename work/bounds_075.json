@@ -197,7 +197,7 @@
    "cut_s": 43.818,
    "orig_status": "resolved-by-segment",
    "placed_by": "SEGMENT",
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
     "rule": "placed_by mapping",
     "from": "SEGMENT",
@@ -212,7 +212,8 @@
     "run_midpoint_s": 43.818,
     "cut_s": 43.818,
     "delta_s": 0.0005,
-    "numbers_say": "silence_midpoint"
+    "numbers_say": "silence_midpoint",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -517,7 +518,7 @@
    "cut_s": 94.849,
    "orig_status": "resolved-by-segment",
    "placed_by": "SEGMENT",
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
     "rule": "placed_by mapping",
     "from": "SEGMENT",
@@ -532,7 +533,8 @@
     "run_midpoint_s": 94.849,
     "cut_s": 94.849,
     "delta_s": 0.0005,
-    "numbers_say": "silence_midpoint"
+    "numbers_say": "silence_midpoint",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -606,7 +608,7 @@
    "cut_s": 106.889,
    "orig_status": "resolved-by-segment",
    "placed_by": "SEGMENT",
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
     "rule": "placed_by mapping",
     "from": "SEGMENT",
@@ -621,7 +623,8 @@
     "run_midpoint_s": 106.889,
     "cut_s": 106.889,
     "delta_s": -0.0,
-    "numbers_say": "silence_midpoint"
+    "numbers_say": "silence_midpoint",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -662,7 +665,7 @@
    "cut_s": 114.025,
    "orig_status": "resolved-by-segment",
    "placed_by": "SEGMENT",
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
     "rule": "placed_by mapping",
     "from": "SEGMENT",
@@ -677,7 +680,8 @@
     "run_midpoint_s": 114.025,
     "cut_s": 114.025,
     "delta_s": 0.0005,
-    "numbers_say": "silence_midpoint"
+    "numbers_say": "silence_midpoint",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -755,7 +759,7 @@
    "last_word": "بَيَانَهُۥ",
    "first_word": "كَلَّا",
    "status": "cut",
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "cut_s": 134.409,
    "run": [
     134.105,
@@ -815,7 +819,8 @@
     "run_midpoint_s": 134.409,
     "cut_s": 134.409,
     "delta_s": -0.0005,
-    "numbers_say": "silence_midpoint"
+    "numbers_say": "silence_midpoint",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1268,7 +1273,7 @@
     211.726,
     218.997
    ],
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "run": [
     218.997,
     219.776
@@ -1327,7 +1332,8 @@
     "run_midpoint_s": 219.387,
     "cut_s": 219.387,
     "delta_s": 0.0005,
-    "numbers_say": "silence_midpoint"
+    "numbers_say": "silence_midpoint",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1487,7 +1493,7 @@
    "cut_s": 254.298,
    "orig_status": "placed-at-stepped-threshold",
    "placed_by": "run inside the first heard token: run measured at the doubled threshold (LADDER-double)",
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
     "rule": "owner ruling, 8 Dec 2026: a cut with a measured run is run_in_token, not stepped_threshold",
     "from": "stepped_threshold",
@@ -1512,7 +1518,8 @@
       253.1,
       255.5
      ]
-    }
+    },
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

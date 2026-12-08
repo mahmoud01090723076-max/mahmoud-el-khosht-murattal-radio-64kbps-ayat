@@ -287,7 +287,7 @@
     "mid_s": 24.028,
     "max_rms_in_run": 0.00261
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT-RESOLVE",
    "voiced_seam": null,
    "128": {
@@ -313,7 +313,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 2,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1731,7 +1732,7 @@
     "mid_s": 136.443,
     "max_rms_in_run": 0.002842
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT-RESOLVE",
    "voiced_seam": null,
    "128": {
@@ -1757,7 +1758,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 21,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1807,7 +1809,7 @@
     "mid_s": 140.678,
     "max_rms_in_run": 0.00272
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT",
    "voiced_seam": null,
    "128": {
@@ -1833,7 +1835,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 22,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2415,7 +2418,7 @@
     "mid_s": 194.275,
     "max_rms_in_run": 0.002886
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT",
    "voiced_seam": null,
    "128": {
@@ -2441,7 +2444,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 30,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

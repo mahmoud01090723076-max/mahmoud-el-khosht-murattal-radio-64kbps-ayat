@@ -1412,7 +1412,7 @@
     210.27,
     210.97
    ],
-   "cut_kind": "stepped_threshold",
+   "cut_kind": "silence_midpoint",
    "envelope": {
     "cut_s": 210.62,
     "silence_run": [
@@ -1487,7 +1487,8 @@
     "run_midpoint_s": 210.62,
     "cut_s": 210.62,
     "delta_s": 0.0,
-    "numbers_say": "silence_midpoint"
+    "numbers_say": "silence_midpoint",
+    "re_derived": "was 'stepped_threshold'; position first: the row said stepped_threshold and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

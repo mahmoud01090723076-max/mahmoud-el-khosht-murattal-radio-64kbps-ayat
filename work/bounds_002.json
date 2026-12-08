@@ -270,7 +270,7 @@
     12.936,
     19.418
    ],
-   "cut_kind": "measured_muqattaat",
+   "cut_kind": "silence_midpoint",
    "run": [
     19.539,
     20.501
@@ -315,7 +315,11 @@
     ],
     "correction": "the aligner proposed 13.36 for this boundary, inside the continuous voiced run at rms 0.01655, which would cut a letter name in half; the shipped 20.020 is the measured midpoint of the pause that follows. An earlier note calling 002001 truncated was about the aligner's 13.36, not about the shipped file: 002001 is whole.",
     "why": "one continuous voiced run holds ألف, لا and ميم with no measurable pause between them; the ASR puts ميم end at 20.20, 0.78 s past the audio, which is the only reason the letters looked separable"
-   }
+   },
+   "cut_kind_derived": {
+    "re_derived": "was 'measured_muqattaat'; the cut sits at the midpoint of its own measured run (19.539-20.501, midpoint 20.020, cut 20.020)"
+   },
+   "placed_by_note": "the boundary falls between two muqattaat letter names, the read spells them out, and the placement was measured from the audio rather than taken from a word edge"
   },
   {
    "boundary": 2,

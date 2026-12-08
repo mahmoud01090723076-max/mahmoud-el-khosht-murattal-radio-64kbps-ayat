@@ -1627,11 +1627,12 @@
     "dur_s": 7.389
    },
    "placed_by": "run inside the first heard token: same speech segment both sides (segment_resolve, one run between the segments)",
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 37,
-    "as": "copied from the bounds row of the same boundary"
+    "as": "copied from the bounds row of the same boundary",
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1753,11 +1754,12 @@
     "dur_s": 6.598
    },
    "placed_by": "BUILD-THRESHOLD",
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 40,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1963,11 +1965,12 @@
     "dur_s": 7.115
    },
    "placed_by": "run inside the first heard token: same speech segment both sides (segment_resolve, one run between the segments)",
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 45,
-    "as": "copied from the bounds row of the same boundary"
+    "as": "copied from the bounds row of the same boundary",
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

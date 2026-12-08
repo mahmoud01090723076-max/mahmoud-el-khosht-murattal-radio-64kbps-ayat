@@ -1309,7 +1309,7 @@
     685.951,
     698.621
    ],
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "placed_by": "run inside the first heard token: the read stretched the next word back over the pause",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1355,7 +1355,8 @@
     "family": "run inside the first heard token",
     "to": "run_in_token",
     "why": "the cut sits inside the first heard token, at the run found there",
-    "mapping": "work/DERIVE-ROUTES.md"
+    "mapping": "work/DERIVE-ROUTES.md",
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,

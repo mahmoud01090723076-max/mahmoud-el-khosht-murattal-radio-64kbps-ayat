@@ -377,7 +377,7 @@
     185.08
    ],
    "cut_s": 184.613,
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT-RESOLVE",
    "segment_resolve": {
     "rule": "segment-resolve: locate between the segments holding the nearest trusted paired words",
@@ -431,6 +431,9 @@
     "first_heard_start_s": 185.38,
     "last_anchor": "text",
     "first_anchor": "adjacent"
+   },
+   "cut_kind_derived": {
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    }
   },
   {

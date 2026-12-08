@@ -1235,7 +1235,7 @@
      "first_expected": "مُّسَوَّمَةً"
     }
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "run": [
     296.007,
     297.005
@@ -1254,7 +1254,8 @@
     ],
     "run_midpoint_s": 296.506,
     "cut_s": 296.506,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,

@@ -149,7 +149,7 @@
     32.747
    ],
    "cut_s": 32.21,
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -216,6 +216,9 @@
     "first_heard_start_s": 33.04,
     "last_anchor": "text",
     "first_anchor": "adjacent"
+   },
+   "cut_kind_derived": {
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    }
   },
   {

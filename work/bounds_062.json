@@ -311,7 +311,7 @@
     160.103
    ],
    "cut_s": 159.197,
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT-RESOLVE",
    "segment_resolve": {
     "rule": "segment-resolve: locate between the segments holding the nearest trusted paired words",
@@ -365,6 +365,9 @@
     "first_heard_start_s": 160.22,
     "last_anchor": "text",
     "first_anchor": "adjacent"
+   },
+   "cut_kind_derived": {
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    }
   },
   {
@@ -437,7 +440,7 @@
     211.129
    ],
    "cut_s": 210.56,
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "placed_by": "SEGMENT-RESOLVE",
    "segment_resolve": {
     "rule": "segment-resolve: locate between the segments holding the nearest trusted paired words",
@@ -491,6 +494,9 @@
     "first_heard_start_s": 211.71,
     "last_anchor": "text",
     "first_anchor": "adjacent"
+   },
+   "cut_kind_derived": {
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    }
   },
   {

@@ -650,7 +650,7 @@
     118.708
    ],
    "cut_s": 118.283,
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -698,7 +698,8 @@
     ],
     "run_midpoint_s": 118.283,
     "cut_s": 118.283,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,
@@ -1889,7 +1890,7 @@
     394.04,
     395.14
    ],
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "cut_s": 394.59,
    "placed_by": "run_in_token",
    "repeated_word": {
@@ -1979,7 +1980,8 @@
     ],
     "run_midpoint_s": 394.59,
     "cut_s": 394.59,
-    "delta_s": -0.0
+    "delta_s": -0.0,
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,
@@ -2126,7 +2128,7 @@
     425.054,
     437.753
    ],
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "run": [
     437.753,
     439.972
@@ -2145,7 +2147,8 @@
     ],
     "run_midpoint_s": 438.862,
     "cut_s": 438.862,
-    "delta_s": -0.0005
+    "delta_s": -0.0005,
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,

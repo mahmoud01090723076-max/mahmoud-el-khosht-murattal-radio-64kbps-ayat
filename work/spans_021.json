@@ -2686,11 +2686,12 @@
     "sha1_12": "f4277bc585b0"
    },
    "opens_on_own_first_word": true,
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 49,
-    "as": "placed_by mapping"
+    "as": "placed_by mapping",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

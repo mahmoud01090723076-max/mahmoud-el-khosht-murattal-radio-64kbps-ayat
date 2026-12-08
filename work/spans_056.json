@@ -5349,7 +5349,7 @@
     "mid_s": 478.072,
     "max_rms_in_run": 0.002695
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "placed_by": "run_in_token",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -5407,7 +5407,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 65,
-    "as": "cut at the run midpoint, and one speech segment carries both words"
+    "as": "cut at the run midpoint, and one speech segment carries both words",
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,
@@ -5534,7 +5535,7 @@
     "mid_s": 487.526,
     "max_rms_in_run": 0.002667
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "placed_by": "run_in_token",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -5592,7 +5593,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 67,
-    "as": "cut at the run midpoint, and one speech segment carries both words"
+    "as": "cut at the run midpoint, and one speech segment carries both words",
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,
@@ -6935,7 +6937,7 @@
     "mid_s": 628.271,
     "max_rms_in_run": 0.001908
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "placed_by": "stepped_threshold",
    "voiced_seam": null,
    "128": {
@@ -6961,7 +6963,8 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 84,
-    "as": "cut at the run midpoint, and one speech segment carries both words"
+    "as": "cut at the run midpoint, and one speech segment carries both words",
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,

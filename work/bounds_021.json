@@ -2097,7 +2097,7 @@
     "run_len_s": 1.124,
     "unclaimed": true
    },
-   "cut_kind": "segment_route",
+   "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
     "rule": "placed_by mapping",
     "from": "SEGMENT-RESOLVE",
@@ -2112,7 +2112,8 @@
     "run_midpoint_s": 880.734,
     "cut_s": 880.734,
     "delta_s": 0.0,
-    "numbers_say": "silence_midpoint"
+    "numbers_say": "silence_midpoint",
+    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null

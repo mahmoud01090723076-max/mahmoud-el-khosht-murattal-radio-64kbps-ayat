@@ -1860,7 +1860,7 @@
      "first_expected": "إِنَّا"
     }
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "run": [
     524.52,
     526.13
@@ -1879,7 +1879,8 @@
     ],
     "run_midpoint_s": 525.325,
     "cut_s": 525.325,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,

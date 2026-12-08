@@ -2674,7 +2674,7 @@
      "from_edge_ms": 281.0
     }
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "run": [
     477.558,
     478.585
@@ -2698,7 +2698,8 @@
     ],
     "run_midpoint_s": 478.072,
     "cut_s": 478.072,
-    "delta_s": 0.0005
+    "delta_s": 0.0005,
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,
@@ -2789,7 +2790,7 @@
      "from_edge_ms": 1455.0
     }
    },
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "run": [
     487.166,
     487.886
@@ -2813,7 +2814,8 @@
     ],
     "run_midpoint_s": 487.526,
     "cut_s": 487.526,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,
@@ -3480,7 +3482,7 @@
     628.646
    ],
    "cut_s": 628.251,
-   "cut_kind": "run_in_token",
+   "cut_kind": "silence_midpoint",
    "placed_by": "stepped_threshold",
    "evidence": {
     "why": "cut_s 628.251 is the midpoint of the measured run 627.856-628.646; the row carried the stepped-threshold label and no cut status, so build refused it",
@@ -3498,7 +3500,8 @@
     ],
     "run_midpoint_s": 628.251,
     "cut_s": 628.251,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "re_derived": "was 'run_in_token'; position first: the row said run_in_token and the cut sits at its run midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null,
