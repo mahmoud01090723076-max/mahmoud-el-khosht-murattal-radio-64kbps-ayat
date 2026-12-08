@@ -151,7 +151,30 @@
    "match_ratio": 1.0,
    "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "placed_by": "measured-run-midpoint"
+   "placed_by": "measured-run-midpoint",
+   "gap_repairs": [
+    {
+     "gap_s": [
+      28.02,
+      31.3
+     ],
+     "dur_s": 3.28,
+     "window_re_read": [
+      26.02,
+      33.3
+     ],
+     "reader": "faster-whisper small int8, language ar, beam 1, condition_on_previous_text off, word_timestamps on, vad_filter off",
+     "words_heard": [
+      [
+       "ينزل",
+       30.48,
+       31.88
+      ]
+     ],
+     "method": "the gap was re-read on its own window; the words heard inside it are recorded here and tokens_heard is left as the first read produced it",
+     "classification": "bad read - the first read dropped this speech"
+    }
+   ]
   },
   {
    "file": "016002",
@@ -1943,7 +1966,30 @@
    "match_ratio": 1.0,
    "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "placed_by": "measured-run-midpoint"
+   "placed_by": "measured-run-midpoint",
+   "gap_repairs": [
+    {
+     "gap_s": [
+      677.59,
+      680.03
+     ],
+     "dur_s": 2.44,
+     "window_re_read": [
+      675.59,
+      682.03
+     ],
+     "reader": "faster-whisper small int8, language ar, beam 1, condition_on_previous_text off, word_timestamps on, vad_filter off",
+     "words_heard": [
+      [
+       "فأصابهم",
+       677.61,
+       681.21
+      ]
+     ],
+     "method": "the gap was re-read on its own window; the words heard inside it are recorded here and tokens_heard is left as the first read produced it",
+     "classification": "bad read - the first read dropped this speech"
+    }
+   ]
   },
   {
    "file": "016034",
@@ -5247,7 +5293,70 @@
    "match_ratio": 1.0,
    "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "placed_by": "measured-run-midpoint"
+   "placed_by": "measured-run-midpoint",
+   "gap_repairs": [
+    {
+     "gap_s": [
+      2040.81,
+      2051.63
+     ],
+     "dur_s": 10.82,
+     "window_re_read": [
+      2038.81,
+      2053.63
+     ],
+     "reader": "faster-whisper small int8, language ar, beam 1, condition_on_previous_text off, word_timestamps on, vad_filter off",
+     "words_heard": [
+      [
+       "30",
+       2040.63,
+       2042.03
+      ],
+      [
+       "-",
+       2042.03,
+       2042.41
+      ],
+      [
+       "تتخذون",
+       2042.41,
+       2043.93
+      ],
+      [
+       "أيمانكم",
+       2043.93,
+       2045.45
+      ],
+      [
+       "دخل",
+       2045.45,
+       2046.31
+      ],
+      [
+       "بينكم",
+       2046.31,
+       2048.43
+      ],
+      [
+       "أن",
+       2048.43,
+       2049.01
+      ],
+      [
+       "تكون",
+       2049.01,
+       2050.27
+      ],
+      [
+       "أمة",
+       2050.27,
+       2051.79
+      ]
+     ],
+     "method": "the gap was re-read on its own window; the words heard inside it are recorded here and tokens_heard is left as the first read produced it",
+     "classification": "bad read - the first read dropped this speech"
+    }
+   ]
   },
   {
    "file": "016093",
@@ -5303,7 +5412,40 @@
    "match_ratio": 1.0,
    "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "placed_by": "measured-run-midpoint"
+   "placed_by": "measured-run-midpoint",
+   "gap_repairs": [
+    {
+     "gap_s": [
+      2103.59,
+      2105.67
+     ],
+     "dur_s": 2.08,
+     "window_re_read": [
+      2101.59,
+      2107.67
+     ],
+     "reader": "faster-whisper small int8, language ar, beam 1, condition_on_previous_text off, word_timestamps on, vad_filter off",
+     "words_heard": [
+      [
+       "و",
+       2103.47,
+       2104.87
+      ],
+      [
+       "لا",
+       2104.87,
+       2105.11
+      ],
+      [
+       "تسأل",
+       2105.11,
+       2106.09
+      ]
+     ],
+     "method": "the gap was re-read on its own window; the words heard inside it are recorded here and tokens_heard is left as the first read produced it",
+     "classification": "bad read - the first read dropped this speech"
+    }
+   ]
   },
   {
    "file": "016094",
@@ -7265,5 +7407,333 @@
    "cut_kind": "silence_midpoint",
    "placed_by": "measured-run-midpoint"
   }
- ]
+ ],
+ "repairs": [
+  {
+   "gap": [
+    185.039,
+    192.453
+   ],
+   "window": [
+    182.039,
+    195.453
+   ],
+   "words": 6,
+   "chunk": 0
+  },
+  {
+   "gap": [
+    176.453,
+    183.853
+   ],
+   "window": [
+    173.453,
+    186.853
+   ],
+   "words": 5,
+   "chunk": 1
+  },
+  {
+   "gap": [
+    356.083,
+    363.506
+   ],
+   "window": [
+    353.083,
+    366.506
+   ],
+   "words": 5,
+   "chunk": 1
+  },
+  {
+   "gap": [
+    347.506,
+    354.926
+   ],
+   "window": [
+    344.506,
+    357.926
+   ],
+   "words": 0,
+   "chunk": 2
+  },
+  {
+   "gap": [
+    544.229,
+    549.832
+   ],
+   "window": [
+    541.229,
+    552.832
+   ],
+   "words": 3,
+   "chunk": 2
+  },
+  {
+   "gap": [
+    533.832,
+    541.311
+   ],
+   "window": [
+    530.832,
+    544.311
+   ],
+   "words": 6,
+   "chunk": 3
+  },
+  {
+   "gap": [
+    723.226,
+    728.685
+   ],
+   "window": [
+    720.226,
+    731.685
+   ],
+   "words": 5,
+   "chunk": 3
+  },
+  {
+   "gap": [
+    715.013,
+    722.049
+   ],
+   "window": [
+    712.013,
+    725.049
+   ],
+   "words": 6,
+   "chunk": 4
+  },
+  {
+   "gap": [
+    900.904,
+    904.17
+   ],
+   "window": [
+    897.904,
+    907.17
+   ],
+   "words": 2,
+   "chunk": 4
+  },
+  {
+   "gap": [
+    905.168,
+    908.321
+   ],
+   "window": [
+    902.168,
+    911.321
+   ],
+   "words": 2,
+   "chunk": 4
+  },
+  {
+   "gap": [
+    892.321,
+    899.737
+   ],
+   "window": [
+    889.321,
+    902.737
+   ],
+   "words": 6,
+   "chunk": 5
+  },
+  {
+   "gap": [
+    1081.993,
+    1086.503
+   ],
+   "window": [
+    1078.993,
+    1089.503
+   ],
+   "words": 3,
+   "chunk": 5
+  },
+  {
+   "gap": [
+    1257.088,
+    1264.44
+   ],
+   "window": [
+    1254.088,
+    1267.44
+   ],
+   "words": 6,
+   "chunk": 6
+  },
+  {
+   "gap": [
+    1248.44,
+    1255.797
+   ],
+   "window": [
+    1245.44,
+    1258.797
+   ],
+   "words": 5,
+   "chunk": 7
+  },
+  {
+   "gap": [
+    1439.68,
+    1447.066
+   ],
+   "window": [
+    1436.68,
+    1450.066
+   ],
+   "words": 5,
+   "chunk": 7
+  },
+  {
+   "gap": [
+    1618.71,
+    1626.057
+   ],
+   "window": [
+    1615.71,
+    1629.057
+   ],
+   "words": 9,
+   "chunk": 8
+  },
+  {
+   "gap": [
+    1807.8,
+    1815.008
+   ],
+   "window": [
+    1804.8,
+    1818.008
+   ],
+   "words": 5,
+   "chunk": 9
+  },
+  {
+   "gap": [
+    1799.008,
+    1806.207
+   ],
+   "window": [
+    1796.008,
+    1809.207
+   ],
+   "words": 5,
+   "chunk": 10
+  },
+  {
+   "gap": [
+    1840.964,
+    1857.984
+   ],
+   "window": [
+    1837.964,
+    1860.984
+   ],
+   "words": 14,
+   "chunk": 10
+  },
+  {
+   "gap": [
+    1974.94,
+    1982.573
+   ],
+   "window": [
+    1971.94,
+    1985.573
+   ],
+   "words": 6,
+   "chunk": 10
+  },
+  {
+   "gap": [
+    1966.573,
+    1974.205
+   ],
+   "window": [
+    1963.573,
+    1977.205
+   ],
+   "words": 4,
+   "chunk": 11
+  },
+  {
+   "gap": [
+    2159.425,
+    2163.944
+   ],
+   "window": [
+    2156.425,
+    2166.944
+   ],
+   "words": 2,
+   "chunk": 11
+  },
+  {
+   "gap": [
+    2334.632,
+    2342.001
+   ],
+   "window": [
+    2331.632,
+    2345.001
+   ],
+   "words": 7,
+   "chunk": 12
+  },
+  {
+   "gap": [
+    2326.001,
+    2333.354
+   ],
+   "window": [
+    2323.001,
+    2336.354
+   ],
+   "words": 7,
+   "chunk": 13
+  },
+  {
+   "gap": [
+    2519.125,
+    2526.381
+   ],
+   "window": [
+    2516.125,
+    2529.381
+   ],
+   "words": 7,
+   "chunk": 13
+  },
+  {
+   "gap": [
+    2699.048,
+    2701.703
+   ],
+   "window": [
+    2696.048,
+    2704.703
+   ],
+   "words": 2,
+   "chunk": 14
+  },
+  {
+   "gap": [
+    2702.72,
+    2706.502
+   ],
+   "window": [
+    2699.72,
+    2709.502
+   ],
+   "words": 4,
+   "chunk": 14
+  }
+ ],
+ "repairs_count": 27,
+ "repair_note": "transcribed from the read's own spliced list (read_016.json), not re-measured"
 }
