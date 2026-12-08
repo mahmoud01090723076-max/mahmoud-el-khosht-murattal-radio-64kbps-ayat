@@ -3,36 +3,133 @@
  "ayahs": 24,
  "files": [
   {
-   "file": "059001",
-   "master": "Surah-059",
+   "file": "059000",
+   "master": "059.mp3",
    "start_s": 0.0,
-   "end_s": 24.666,
-   "dur_s": 24.666,
-   "plan_span": 1087771,
-   "samples_44100": 1087771,
-   "delta_samples": 0,
-   "cc_128k": 0.9999,
-   "cc_64k": 0.9969,
-   "editions_identical": true,
-   "peak_ratio_128k": 20.249,
-   "search_128k": "full-master chunked",
-   "sha1_12": "ab293844d89b",
-   "bytes": 395851,
-   "head_silence_s": 1.89,
-   "tail_silence_s": 0.714,
-   "peak": 0.8256,
-   "rms": 0.25323,
+   "end_s": 13.004,
+   "plan_span": 573476,
+   "boundary_rule": "cut",
+   "cut_s": 13.004,
+   "last_word": null,
+   "first_word": "بسم",
+   "last_word_heard": null,
+   "first_word_heard": "بسم",
+   "run": [
+    12.365,
+    13.643
+   ],
    "128": {
     "sr": 44100,
     "ch": 2,
     "br": 128000,
-    "dur_s": 24.666
+    "dur_s": 13.003991,
+    "samples": 573476,
+    "bytes": 209023,
+    "sha1_12": "681c33a197ba"
    },
    "64": {
     "sr": 44100,
     "ch": 2,
     "br": 64000,
-    "dur_s": 24.666
+    "dur_s": 13.003991,
+    "bytes": 104533,
+    "sha1_12": "88a99fed8982"
+   },
+   "dur_s": 13.003991,
+   "samples_44100": 573476,
+   "delta_samples": 0,
+   "sha1_12": "681c33a197ba",
+   "bytes": 209023,
+   "head_silence_s": 1.89,
+   "tail_silence_s": 0.639,
+   "editions_identical": true,
+   "first_heard_token": "10",
+   "last_heard_token": "12",
+   "tokens_heard": 12,
+   "match_ratio": null,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "basmala-rule",
+   "note": "basmala file: head through the midpoint of the last silence run before ayah 1's first word (thr 0.003, min 0.30 s), run 12.365-13.643, 4 silence run(s) in the head",
+   "cut_kind_derived": {
+    "rule": "cut at the run midpoint",
+    "tol_s": 0.002,
+    "run": [
+     12.365,
+     13.643
+    ],
+    "run_midpoint_s": 13.004,
+    "cut_s": 13.004,
+    "delta_s": 0.0,
+    "derived_from": "the head run measured on the master, threshold 0.003, min 0.30 s",
+    "head_runs": [
+     0.0,
+     6.533,
+     12.365,
+     23.952
+    ],
+    "head_run_count": 4
+   },
+   "head_end_measured": {
+    "provenance": "measured from the file, not restored",
+    "file": "128/059000.mp3",
+    "git_blob": "b4f4e8af91fa",
+    "blob_identical_at": [],
+    "samples_44100": 573476,
+    "head_end_s": 13.003991,
+    "master_run_at_head_end": [
+     12.365,
+     13.643
+    ],
+    "run_midpoint_s": 13.004,
+    "delta_from_midpoint_ms": -0.009,
+    "rms_200ms_before": 0.0,
+    "rms_200ms_after": 0.0,
+    "encode": {
+     "cc_vs_master": 0.999902,
+     "residual_dB_rel_peak": -35.4,
+     "generation": "first: 128k encode of the master PCM, the same generation as every other file in the build"
+    },
+    "old_row": null,
+    "verdict": "no 000 row existed before this build; the head end is the midpoint of the third head run, cut from the master PCM at 13.004 s"
+   }
+  },
+  {
+   "file": "059001",
+   "master": "Surah-059",
+   "start_s": 13.004,
+   "end_s": 24.666,
+   "dur_s": 11.661995,
+   "plan_span": 514294,
+   "samples_44100": 514294,
+   "delta_samples": 0,
+   "cc_128k": 0.9998,
+   "cc_64k": 0.9969,
+   "editions_identical": true,
+   "peak_ratio_128k": 20.249,
+   "search_128k": "full-master chunked",
+   "sha1_12": "f16cbd1dcf9f",
+   "bytes": 187707,
+   "head_silence_s": 0.637,
+   "tail_silence_s": 0.714,
+   "peak": 0.85098,
+   "rms": 0.265216,
+   "128": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 128000,
+    "dur_s": 11.661995,
+    "samples": 514294,
+    "bytes": 187707,
+    "sha1_12": "f16cbd1dcf9f"
+   },
+   "64": {
+    "sr": 44100,
+    "ch": 2,
+    "br": 64000,
+    "dur_s": 11.661995,
+    "bytes": 93875,
+    "sha1_12": "cfc7c8c240b1"
    },
    "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
@@ -51,6 +148,26 @@
     "first_heard_start_s": 25.3,
     "last_anchor": "text",
     "first_anchor": "text"
+   },
+   "span_correction": {
+    "old_start_s": 0.0,
+    "old_dur_s": 24.666,
+    "old_bytes": 395851,
+    "old_sha1_12": "ab293844d89b",
+    "new_start_s": 13.004,
+    "new_dur_s": 11.662,
+    "why": "the head file was cut out of this span; 001 now starts at the head end"
+   },
+   "reencode_from_master": {
+    "why": "the first cut of this head decoded the existing 128/001 and re-encoded its halves, which put an extra mp3 generation on both files; measured -29.0 dB residual against the master where the build's first-generation files sit at -35 to -37 dB",
+    "what": "both files re-encoded from the master PCM with -ss/-t, the same way build_surah.py does it",
+    "before": {
+     "dur_s": 11.662,
+     "bytes": 187707,
+     "sha1_12": "3372a7f2ce75"
+    },
+    "cc_128k_after": 0.999826,
+    "peak_ratio_128k_note": "peak_ratio_128k is the placement search confidence, carried unchanged; the region is the same master audio"
    }
   },
   {
@@ -1198,7 +1315,7 @@
     "dur_s": 27.665
    },
    "placed_by": "segment route: two distinct segments, exactly one run between them",
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,

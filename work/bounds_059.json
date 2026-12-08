@@ -144,6 +144,36 @@
  ],
  "rows": [
   {
+   "boundary": 0,
+   "after_ayah": "059000",
+   "before_ayah": "059001",
+   "last_word": null,
+   "first_word": "بسم",
+   "last_word_heard": null,
+   "first_word_heard": "بسم",
+   "status": "cut",
+   "run": [
+    12.365,
+    13.643
+   ],
+   "cut_s": 13.004,
+   "cut_kind": "silence_midpoint",
+   "placed_by": "basmala-rule",
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "facts": {
+    "rule": "000 ends at the midpoint of the last silence run before the first word of ayah 1",
+    "run_at_0.003": [
+     12.365,
+     13.643
+    ],
+    "midpoint": 13.004,
+    "basmala_last_word": "الرحيم",
+    "basmala_end_s": 12.06,
+    "positional_cross_check": "third silence run of the head, agrees with the semantic rule"
+   }
+  },
+  {
    "boundary": 1,
    "after_ayah": "059001",
    "before_ayah": "059002",
@@ -1012,7 +1042,7 @@
     766.839
    ],
    "cut_s": 766.091,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "placed_by": "segment route: two distinct segments, exactly one run between them",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
@@ -1079,9 +1109,6 @@
     "first_heard_start_s": 767.06,
     "last_anchor": "text",
     "first_anchor": "adjacent"
-   },
-   "cut_kind_derived": {
-    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
    }
   },
   {
