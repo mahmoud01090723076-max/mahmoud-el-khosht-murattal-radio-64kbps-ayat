@@ -169,12 +169,13 @@
    "peak": 0.814,
    "rms": 0.20776,
    "boundary_run": {
-    "start_s": 13.705,
-    "end_s": 15.11,
-    "dur_s": 1.405,
-    "mid_s": 14.407,
-    "max_rms_in_run": 0.002373
+    "start_s": 16.612,
+    "end_s": 17.125,
+    "dur_s": 0.513,
+    "mid_s": 16.868,
+    "max_rms_in_run": 0.001645
    },
+   "boundary_run_note": "carried over from the pre-split generation: this field named the run at the file's START boundary. Before 093000 was split out, the first file of the surah was 093001 running 0.000-14.407, and 14.407 is the midpoint of 13.705-15.110. When 093000 was inserted as its own file and the old 093001 renumbered to 14.407-16.868, the run was inherited unchanged. Re-derived 2026-12-08 for the file's new end: the cut 16.868 sits inside 16.612-17.125, 0.256 s after its start and 0.257 s before its end, which is its midpoint to 0.5 ms. A split inserts a file and renumbers, so any field naming a boundary run must be re-derived for the file's new end rather than inherited.",
    "cut_kind": "silence_midpoint",
    "voiced_seam": null,
    "128": {
