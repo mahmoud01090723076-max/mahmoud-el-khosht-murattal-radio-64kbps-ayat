@@ -251,16 +251,16 @@
     "note": "the tree instrument (small, beam 1) gave one token for two utterances; small at beam 5 separates them into two tokens with a shared word edge and no silence run between them. The cut is that word edge, the owner ruling for a seam inside voiced audio, and the placement comes from a different decode than the rest of the surah."
    },
    "run": [
-    42.82,
-    43.52
+    42.83,
+    43.51
    ],
-   "run_seconds": 0.7,
+   "run_seconds": 0.68,
    "cut_kind_derived": {
     "rule": "cut_s is the midpoint of the row own measured run",
     "tolerance_s": 0.002,
     "run": [
-     42.82,
-     43.52
+     42.83,
+     43.51
     ],
     "midpoint": 43.17
    }

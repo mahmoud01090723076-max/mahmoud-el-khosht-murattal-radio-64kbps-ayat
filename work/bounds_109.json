@@ -3,7 +3,7 @@
  "ayahs": 6,
  "audio_s": 63.485,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
- "read": null,
+ "read": "/home/sandbox/128k/work/mainread_src/109001.json",
  "audio": "src/Surah-1193.mp3",
  "dropped_heard_words": 0,
  "silence": {
@@ -102,7 +102,7 @@
     32.942
    ],
    "cut_kind": "silence_midpoint",
-   "cut_s": 33.29,
+   "cut_s": 33.33,
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -139,19 +139,19 @@
    "match_ratio": null,
    "digits_stripped": null,
    "run": [
-    32.9,
-    33.68
+    32.95,
+    33.71
    ],
-   "run_seconds": 0.78,
+   "run_seconds": 0.76,
    "placed_by": "midpoint of the measured pause between the two ayahs (8 Dec 2026, head-clip rule)",
    "cut_kind_derived": {
     "rule": "cut_s is the midpoint of the row own measured run",
     "tolerance_s": 0.002,
     "run": [
-     32.9,
-     33.68
+     32.95,
+     33.71
     ],
-    "midpoint": 33.29
+    "midpoint": 33.33
    }
   },
   {
@@ -279,6 +279,5 @@
    "match_ratio_null": 12,
    "digits_stripped_null": 12
   }
- },
- "read_note": "the read (/home/sandbox/128k/work/mainread_src/109001.json) was produced elsewhere and was not uploaded; recorded as null rather than a path that resolves to nothing, so nothing reads as healthy when it is blind"
+ }
 }

@@ -70,7 +70,7 @@
     ]
    },
    "cut_kind": "silence_midpoint",
-   "cut_s": 20.77,
+   "cut_s": 20.88,
    "placed_by": "midpoint of the measured pause between the two ayahs (8 Dec 2026, head-clip rule)",
    "second_decode": {
     "model": "small",
@@ -94,18 +94,18 @@
     "note": "the tree instrument (small, beam 1) gave one token for two utterances; small at beam 5 separates them into two tokens with a shared word edge and no silence run between them. The cut is that word edge, the owner ruling for a seam inside voiced audio, and the placement comes from a different decode than the rest of the surah."
    },
    "run": [
-    20.34,
-    21.2
+    20.35,
+    21.41
    ],
-   "run_seconds": 0.86,
+   "run_seconds": 1.06,
    "cut_kind_derived": {
     "rule": "cut_s is the midpoint of the row own measured run",
     "tolerance_s": 0.002,
     "run": [
-     20.34,
-     21.2
+     20.35,
+     21.41
     ],
-    "midpoint": 20.77
+    "midpoint": 20.88
    }
   },
   {
