@@ -1486,15 +1486,18 @@
    ],
    "cut_s": 254.298,
    "orig_status": "placed-at-stepped-threshold",
-   "placed_by": "LADDER-double",
-   "cut_kind": "stepped_threshold",
+   "placed_by": "run inside the first heard token: run measured at the doubled threshold (LADDER-double)",
+   "cut_kind": "run_in_token",
    "cut_kind_derived": {
-    "rule": "placed_by mapping",
-    "from": "LADDER-double",
-    "family": "LADDER-double",
-    "to": "stepped_threshold",
-    "why": "the cut came from a stepped threshold on the envelope or a ladder step, not from a measured pause",
-    "mapping": "work/DERIVE-ROUTES.md",
+    "rule": "owner ruling, 8 Dec 2026: a cut with a measured run is run_in_token, not stepped_threshold",
+    "from": "stepped_threshold",
+    "to": "run_in_token",
+    "why": "the row carries a measured run and its cut is that run midpoint to 0.0005 s; stepped_threshold is reserved for a cut set by a ladder step where no run was measured. The doubled-threshold provenance stays in placed_by and in thr_step / thr_used / above_build_threshold.",
+    "segments": [
+     40,
+     40
+    ],
+    "segments_note": "the row records both words in segment 40, but the master splits them at this run: 0.862 s below 0.003 RMS from 253.904 to 254.766, segments end 253.904 and resume 254.766. So the same-segment reading does not hold on this row and is not what places it.",
     "run": [
      253.809,
      254.786
@@ -1502,7 +1505,14 @@
     "run_midpoint_s": 254.298,
     "cut_s": 254.298,
     "delta_s": 0.0005,
-    "numbers_say": "silence_midpoint"
+    "thr_used": 0.006,
+    "token": {
+     "heard": "فجعل",
+     "span_s": [
+      253.1,
+      255.5
+     ]
+    }
    },
    "match_ratio": null,
    "digits_stripped": null

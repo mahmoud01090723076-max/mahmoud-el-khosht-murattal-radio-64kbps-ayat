@@ -1626,12 +1626,12 @@
     "br": 64000,
     "dur_s": 7.389
    },
-   "placed_by": "SEGMENT",
-   "cut_kind": "segment_route",
+   "placed_by": "run inside the first heard token: same speech segment both sides (segment_resolve, one run between the segments)",
+   "cut_kind": "run_in_token",
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 37,
-    "as": "placed_by mapping"
+    "as": "copied from the bounds row of the same boundary"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1962,12 +1962,12 @@
     "br": 64000,
     "dur_s": 7.115
    },
-   "placed_by": "SEGMENT",
-   "cut_kind": "segment_route",
+   "placed_by": "run inside the first heard token: same speech segment both sides (segment_resolve, one run between the segments)",
+   "cut_kind": "run_in_token",
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 45,
-    "as": "placed_by mapping"
+    "as": "copied from the bounds row of the same boundary"
    },
    "match_ratio": null,
    "digits_stripped": null

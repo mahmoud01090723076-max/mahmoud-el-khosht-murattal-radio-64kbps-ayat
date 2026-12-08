@@ -3043,8 +3043,8 @@
     "mid_s": 254.335,
     "max_rms_in_run": 0.002913
    },
-   "cut_kind": "stepped_threshold",
-   "placed_by": "LADDER-double",
+   "cut_kind": "run_in_token",
+   "placed_by": "run inside the first heard token: run measured at the doubled threshold (LADDER-double)",
    "voiced_seam": null,
    "128": {
     "sr": 44100,
@@ -3069,7 +3069,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 38,
-    "as": "placed_by mapping"
+    "as": "copied from the bounds row of the same boundary"
    },
    "match_ratio": null,
    "digits_stripped": null
