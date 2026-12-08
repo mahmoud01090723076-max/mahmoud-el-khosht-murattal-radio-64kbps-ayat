@@ -148,7 +148,7 @@
    "tokens_heard": 7,
    "match_ratio": 0.817,
    "digits_stripped": [],
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "placed_by": "segment_resolve"
   },
   {
@@ -260,8 +260,31 @@
    "tokens_heard": 18,
    "match_ratio": 0.8,
    "digits_stripped": [],
-   "cut_kind": "silence_midpoint",
-   "placed_by": "segment_resolve"
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve",
+   "gap_repairs": [
+    {
+     "gap_s": [
+      48.11,
+      50.28
+     ],
+     "dur_s": 2.17,
+     "window_re_read": [
+      46.11,
+      52.28
+     ],
+     "reader": "faster-whisper small int8, language ar, beam 1, condition_on_previous_text off, word_timestamps on, vad_filter off",
+     "words_heard": [
+      [
+       "بما",
+       48.23,
+       50.45
+      ]
+     ],
+     "method": "the gap was re-read on its own window; the words heard inside it are recorded here and tokens_heard is left as the first read produced it",
+     "classification": "bad read - the first read dropped this speech"
+    }
+   ]
   },
   {
    "file": "012004",
@@ -933,7 +956,30 @@
    "match_ratio": 0.871,
    "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "placed_by": "measured-run-midpoint"
+   "placed_by": "measured-run-midpoint",
+   "gap_repairs": [
+    {
+     "gap_s": [
+      306.28,
+      308.34
+     ],
+     "dur_s": 2.06,
+     "window_re_read": [
+      304.28,
+      310.34
+     ],
+     "reader": "faster-whisper small int8, language ar, beam 1, condition_on_previous_text off, word_timestamps on, vad_filter off",
+     "words_heard": [
+      [
+       "وأوحينا",
+       306.3,
+       309.36
+      ]
+     ],
+     "method": "the gap was re-read on its own window; the words heard inside it are recorded here and tokens_heard is left as the first read produced it",
+     "classification": "bad read - the first read dropped this speech"
+    }
+   ]
   },
   {
    "file": "012016",
@@ -1829,7 +1875,30 @@
    "match_ratio": 1.0,
    "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "placed_by": "measured-run-midpoint"
+   "placed_by": "measured-run-midpoint",
+   "gap_repairs": [
+    {
+     "gap_s": [
+      739.77,
+      742.63
+     ],
+     "dur_s": 2.86,
+     "window_re_read": [
+      737.77,
+      744.63
+     ],
+     "reader": "faster-whisper small int8, language ar, beam 1, condition_on_previous_text off, word_timestamps on, vad_filter off",
+     "words_heard": [
+      [
+       "فلما",
+       741.81,
+       743.21
+      ]
+     ],
+     "method": "the gap was re-read on its own window; the words heard inside it are recorded here and tokens_heard is left as the first read produced it",
+     "classification": "bad read - the first read dropped this speech"
+    }
+   ]
   },
   {
    "file": "012032",
@@ -2724,7 +2793,7 @@
    "tokens_heard": 17,
    "match_ratio": 1.0,
    "digits_stripped": [],
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "placed_by": "segment_resolve"
   },
   {
@@ -2893,7 +2962,30 @@
    "match_ratio": 0.944,
    "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "placed_by": "measured-run-midpoint"
+   "placed_by": "measured-run-midpoint",
+   "gap_repairs": [
+    {
+     "gap_s": [
+      1298.28,
+      1300.43
+     ],
+     "dur_s": 2.15,
+     "window_re_read": [
+      1296.28,
+      1302.43
+     ],
+     "reader": "faster-whisper small int8, language ar, beam 1, condition_on_previous_text off, word_timestamps on, vad_filter off",
+     "words_heard": [
+      [
+       "فلما",
+       1299.5,
+       1300.9
+      ]
+     ],
+     "method": "the gap was re-read on its own window; the words heard inside it are recorded here and tokens_heard is left as the first read produced it",
+     "classification": "bad read - the first read dropped this speech"
+    }
+   ]
   },
   {
    "file": "012051",
@@ -5692,7 +5784,7 @@
    "tokens_heard": 46,
    "match_ratio": 0.917,
    "digits_stripped": [],
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "placed_by": "segment_resolve"
   },
   {
