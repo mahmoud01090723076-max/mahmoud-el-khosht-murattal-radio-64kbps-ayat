@@ -1,0 +1,54 @@
+{
+ "surah": "036",
+ "boundary": 1,
+ "was": 14.897,
+ "now": 18.654,
+ "run_before": [
+  14.282,
+  15.512
+ ],
+ "run_after": [
+  18.192,
+  19.117
+ ],
+ "what_was_wrong": "The cut sat in the pause between the basmala and yasin, so 036001 carried the isti'adha and the basmala with no ayah text, and 036002 carried ayah 1 (yasin) and ayah 2 together. COUNT passed because it compares the number of files to the number of ayahs and never looks at what is inside them.",
+ "why_it_happened": "The read carries a numeral token \"10\" at 14.660-15.360 with no speech under it, sitting inside the 1.230 s pause, and it splits yasin into \"يا\" [15.360, 15.920] and \"سيد\" [15.920, 18.080]. The pairing took \"يا\" as the last word of ayah 1 and \"سيد\" as the first word of ayah 2, so it searched between them, found the two tokens adjacent, reported \"no silence between the words\", and then chose run 0, the pause before yasin, instead of run 1, the pause after it.",
+ "measured": {
+  "quiet_runs_ge_0.30s": [
+   [
+    14.282,
+    15.512,
+    1.23
+   ],
+   [
+    18.192,
+    19.117,
+    0.925
+   ],
+   [
+    23.279,
+    24.393,
+    1.114
+   ]
+  ],
+  "thr_rms": 0.003,
+  "frame_ms": 1,
+  "source": "master, work/tools/spans.py envelope"
+ },
+ "rebuilt": "build_surah.py --surah 036 then finish_surah.py --surah 036; both editions re-cut",
+ "after": {
+  "036001": {
+   "dur_s": 18.654,
+   "tail_silence_s": 0.475,
+   "first": "بسم",
+   "last": "يس"
+  },
+  "036002": {
+   "dur_s": 5.182,
+   "tail_silence_s": 0.564,
+   "first": "والقرءان",
+   "last": "الحكيم"
+  }
+ },
+ "gate": "GATE PASS 0 (work/gate_036.txt)"
+}

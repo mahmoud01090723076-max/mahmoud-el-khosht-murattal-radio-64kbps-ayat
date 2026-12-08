@@ -1,0 +1,153 @@
+{
+ "range": "033-041",
+ "tool": "work/clean_read.py",
+ "rule": "zero-length dropped; consecutive same-word tokens with overlapping intervals collapsed to the longer one",
+ "per_surah": {
+  "033": {
+   "dropped": 84,
+   "kinds": {
+    "zero_length": 11,
+    "exact_duplicate_overlapping": 73
+   }
+  },
+  "034": {
+   "dropped": 0,
+   "kinds": {}
+  },
+  "035": {
+   "dropped": 19,
+   "kinds": {
+    "exact_duplicate_overlapping": 19
+   }
+  },
+  "036": {
+   "dropped": 36,
+   "kinds": {
+    "exact_duplicate_overlapping": 35,
+    "zero_length": 1
+   }
+  },
+  "037": {
+   "dropped": 33,
+   "kinds": {
+    "exact_duplicate_overlapping": 33
+   }
+  },
+  "038": {
+   "dropped": 32,
+   "kinds": {
+    "exact_duplicate_overlapping": 31,
+    "zero_length": 1
+   }
+  },
+  "039": {
+   "dropped": 71,
+   "kinds": {
+    "exact_duplicate_overlapping": 59,
+    "zero_length": 12
+   }
+  },
+  "040": {
+   "dropped": 70,
+   "kinds": {
+    "exact_duplicate_overlapping": 61,
+    "zero_length": 9
+   }
+  },
+  "041": {
+   "dropped": 46,
+   "kinds": {
+    "zero_length": 6,
+    "exact_duplicate_overlapping": 40
+   }
+  }
+ },
+ "verdict_changes": [
+  {
+   "surah": "033",
+   "boundary": 8,
+   "after_ayah": "033008",
+   "raw_status": "voiced-cut: no pause at any step, cut at the read word edge",
+   "clean_status": "cut",
+   "raw_cut_s": 237.08,
+   "clean_cut_s": 238.079,
+   "shipped_cut_s": 238.079,
+   "shipped_cut_kind": "silence",
+   "shipped_minus_clean": 0.0
+  },
+  {
+   "surah": "033",
+   "boundary": 27,
+   "after_ayah": "033027",
+   "raw_status": "voiced-cut: no pause at any step, cut at the read word edge",
+   "clean_status": "cut",
+   "raw_cut_s": 722.82,
+   "clean_cut_s": 723.821,
+   "shipped_cut_s": 723.821,
+   "shipped_cut_kind": "silence",
+   "shipped_minus_clean": 0.0
+  },
+  {
+   "surah": "033",
+   "boundary": 54,
+   "after_ayah": "033054",
+   "raw_status": "voiced-cut: no pause at any step, cut at the read word edge",
+   "clean_status": "resolved-by-segment",
+   "raw_cut_s": 1673.66,
+   "clean_cut_s": 1674.465,
+   "shipped_cut_s": 1674.465,
+   "shipped_cut_kind": "silence",
+   "shipped_minus_clean": 0.0
+  },
+  {
+   "surah": "037",
+   "boundary": 52,
+   "after_ayah": "037052",
+   "raw_status": "voiced-cut: no pause at any step, cut at the read word edge",
+   "clean_status": "cut",
+   "raw_cut_s": 491.08,
+   "clean_cut_s": 491.755,
+   "shipped_cut_s": 491.755,
+   "shipped_cut_kind": "silence",
+   "shipped_minus_clean": 0.0
+  },
+  {
+   "surah": "037",
+   "boundary": 79,
+   "after_ayah": "037079",
+   "raw_status": "voiced-cut: no pause at any step, cut at the read word edge",
+   "clean_status": "cut",
+   "raw_cut_s": 727.28,
+   "clean_cut_s": 728.798,
+   "shipped_cut_s": 728.798,
+   "shipped_cut_kind": "silence",
+   "shipped_minus_clean": 0.0
+  },
+  {
+   "surah": "037",
+   "boundary": 165,
+   "after_ayah": "037165",
+   "raw_status": "voiced-cut: no pause at any step, cut at the read word edge",
+   "clean_status": "cut",
+   "raw_cut_s": 1450.24,
+   "clean_cut_s": 1451.514,
+   "shipped_cut_s": 1451.514,
+   "shipped_cut_kind": "silence",
+   "shipped_minus_clean": 0.0
+  },
+  {
+   "surah": "040",
+   "boundary": 11,
+   "after_ayah": "040011",
+   "raw_status": "voiced-cut: no pause at any step, cut at the read word edge",
+   "clean_status": "cut",
+   "raw_cut_s": 235.06,
+   "clean_cut_s": 236.08,
+   "shipped_cut_s": 236.08,
+   "shipped_cut_kind": "silence",
+   "shipped_minus_clean": 0.0
+  }
+ ],
+ "cut_moves": 0,
+ "rows_compared": 638
+}

@@ -240,7 +240,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 2,
@@ -273,7 +274,8 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 3,
@@ -306,7 +308,8 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 4,
@@ -339,7 +342,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 5,
@@ -372,7 +376,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 6,
@@ -405,7 +410,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 7,
@@ -438,7 +444,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 8,
@@ -471,7 +478,8 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 9,
@@ -504,7 +512,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 10,
@@ -537,7 +546,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 11,
@@ -570,7 +580,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 12,
@@ -603,7 +614,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 13,
@@ -636,7 +648,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 14,
@@ -669,7 +682,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 15,
@@ -702,7 +716,8 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 16,
@@ -735,7 +750,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 17,
@@ -768,7 +784,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 18,
@@ -801,7 +818,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 19,
@@ -834,7 +852,8 @@
     "delta_s": -0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 20,
@@ -867,7 +886,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 21,
@@ -900,7 +920,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 22,
@@ -970,7 +991,18 @@
     "mapping": "work/DERIVE-ROUTES.md"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "midpoint of a measured silence run",
+   "run": [
+    608.808,
+    609.479
+   ],
+   "run_measured_after_the_fact": {
+    "why": "the row was recorded as cut with no run field; the pause was measured on the master and the cut is its midpoint to within 1 ms, so this is a missing field, not a moved boundary",
+    "measured_by": "master envelope, 1 ms frames, rms < 0.003, run >= 0.30 s",
+    "midpoint": 609.144,
+    "cut_s": 609.144
+   }
   },
   {
    "boundary": 23,
@@ -1063,7 +1095,8 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "segment route with paired anchors"
   },
   {
    "boundary": 24,
@@ -1156,7 +1189,8 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "segment route with paired anchors"
   },
   {
    "boundary": 25,
@@ -1189,7 +1223,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 26,
@@ -1282,7 +1317,8 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "segment route with paired anchors"
   },
   {
    "boundary": 27,
@@ -1315,7 +1351,8 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 28,
@@ -1348,7 +1385,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 29,
@@ -1381,7 +1419,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 30,
@@ -1414,7 +1453,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 31,
@@ -1447,7 +1487,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 32,
@@ -1480,7 +1521,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 33,
@@ -1513,7 +1555,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 34,
@@ -1629,7 +1672,8 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "segment route with paired anchors"
   },
   {
    "boundary": 35,
@@ -1725,7 +1769,8 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "segment route with paired anchors"
   },
   {
    "boundary": 36,
@@ -1758,7 +1803,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 37,
@@ -1791,7 +1837,8 @@
     "delta_s": -0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 38,
@@ -1884,7 +1931,8 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "segment route with paired anchors"
   },
   {
    "boundary": 39,
@@ -1917,7 +1965,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 40,
@@ -1950,7 +1999,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 41,
@@ -1983,7 +2033,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 42,
@@ -2016,7 +2067,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 43,
@@ -2049,7 +2101,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 44,
@@ -2082,7 +2135,8 @@
     "delta_s": -0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 45,
@@ -2115,7 +2169,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 46,
@@ -2148,7 +2203,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 47,
@@ -2241,7 +2297,8 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "segment route with paired anchors"
   },
   {
    "boundary": 48,
@@ -2334,7 +2391,8 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "segment route with paired anchors"
   },
   {
    "boundary": 49,
@@ -2427,7 +2485,8 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "segment route with paired anchors"
   },
   {
    "boundary": 50,
@@ -2460,7 +2519,8 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 51,
@@ -2493,7 +2553,8 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 52,
@@ -2526,7 +2587,8 @@
     "delta_s": -0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 53,
@@ -2559,7 +2621,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   },
   {
    "boundary": 54,
@@ -2591,7 +2654,8 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placement_class": "unclassified"
   }
  ],
  "placement_pass": {

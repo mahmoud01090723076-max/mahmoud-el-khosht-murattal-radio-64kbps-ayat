@@ -1,0 +1,403 @@
+{
+ "range": "033-041",
+ "checked_at": "2026-12-07T08:47+02:00",
+ "tool": "work/find_holes.py (union of heard-word intervals subtracted from each speech segment; any uncovered stretch >= 2.0 s is a hole)",
+ "holes_found": [
+  {
+   "surah": "033",
+   "gap": [
+    880.74,
+    883.54
+   ],
+   "len_s": 2.8,
+   "peak_rms": 0.619,
+   "closed": true
+  },
+  {
+   "surah": "033",
+   "gap": [
+    1409.55,
+    1413.438
+   ],
+   "len_s": 3.89,
+   "peak_rms": 0.562,
+   "closed": true
+  },
+  {
+   "surah": "033",
+   "gap": [
+    1775.798,
+    1779.86
+   ],
+   "len_s": 4.06,
+   "peak_rms": 0.582,
+   "closed": true
+  },
+  {
+   "surah": "034",
+   "gap": [
+    321.346,
+    325.72
+   ],
+   "len_s": 4.37,
+   "peak_rms": 0.574,
+   "closed": true,
+   "note": "3 words at 10.4 s window, 2 words at 16.0 s window"
+  },
+  {
+   "surah": "034",
+   "gap": [
+    735.864,
+    745.057
+   ],
+   "len_s": 9.19,
+   "peak_rms": 0.536,
+   "closed": true
+  },
+  {
+   "surah": "034",
+   "gap": [
+    972.958,
+    979.76
+   ],
+   "len_s": 6.8,
+   "peak_rms": 0.592,
+   "closed": true
+  },
+  {
+   "surah": "035",
+   "gap": [
+    758.648,
+    767.67
+   ],
+   "len_s": 9.02,
+   "peak_rms": 0.669,
+   "closed": true
+  },
+  {
+   "surah": "036",
+   "gap": [
+    259.67,
+    261.67
+   ],
+   "len_s": 2.0,
+   "peak_rms": 0.742,
+   "closed": true
+  },
+  {
+   "surah": "036",
+   "gap": [
+    432.218,
+    442.59
+   ],
+   "len_s": 10.37,
+   "peak_rms": 0.571,
+   "closed": true
+  },
+  {
+   "surah": "036",
+   "gap": [
+    1184.433,
+    1190.35
+   ],
+   "len_s": 5.92,
+   "peak_rms": 0.67,
+   "closed": true
+  },
+  {
+   "surah": "037",
+   "gap": [
+    15.316,
+    18.22
+   ],
+   "len_s": 2.9,
+   "peak_rms": 0.556,
+   "closed": false
+  },
+  {
+   "surah": "038",
+   "gap": [
+    374.81,
+    378.944
+   ],
+   "len_s": 4.13,
+   "peak_rms": 0.57,
+   "closed": true,
+   "note": "4 words at 10.1 s window, 3 words at 16.0 s window"
+  },
+  {
+   "surah": "038",
+   "gap": [
+    742.458,
+    747.34
+   ],
+   "len_s": 4.88,
+   "peak_rms": 0.568,
+   "closed": true
+  }
+ ],
+ "closed": 12,
+ "still_empty_at_16s_both_beams": 1,
+ "madd_tail_037": {
+  "gap": [
+   15.316,
+   18.2
+  ],
+  "verdict": "MADD-TAIL",
+  "window_16s": {
+   "start": 8.768,
+   "end": 24.768,
+   "words_beam1": 0,
+   "words_beam5": 0
+  },
+  "onsets": {
+   "hole": {
+    "onsets": 5,
+    "frames": 144,
+    "rate_pct": 3.5
+   },
+   "controls_madd": [
+    {
+     "where": "037 basmala tail of الرحيم 12.600-14.340",
+     "onsets": 3,
+     "frames": 87,
+     "rate_pct": 3.4
+    },
+    {
+     "where": "038 basmala tail of الرحيم 12.000-13.520",
+     "onsets": 3,
+     "frames": 76,
+     "rate_pct": 3.9
+    }
+   ],
+   "controls_speech": [
+    {
+     "where": "037 والصافات 18.220-19.620",
+     "onsets": 7,
+     "frames": 70,
+     "rate_pct": 10.0
+    },
+    {
+     "where": "037 فالزاجرات 21.020-23.780",
+     "onsets": 16,
+     "frames": 138,
+     "rate_pct": 11.6
+    }
+   ]
+  },
+  "rule": "main 7 Dec 2026, measured rate: <=5% madd, >=8% dropped speech, between comes to main"
+ },
+ "cuts_moved_by_hole_repair": {
+  "033": 7,
+  "034": 7,
+  "035": 0,
+  "036": 0,
+  "037": 0,
+  "038": 0
+ },
+ "cuts_moved_detail": {
+  "033": [
+   [
+    3,
+    56.56,
+    57.3
+   ],
+   [
+    17,
+    445.46,
+    446.111
+   ],
+   [
+    32,
+    null,
+    884.635
+   ],
+   [
+    34,
+    937.82,
+    938.944
+   ],
+   [
+    35,
+    1018.04,
+    1018.895
+   ],
+   [
+    39,
+    1166.72,
+    1168.237
+   ],
+   [
+    51,
+    1513.14,
+    1514.232
+   ]
+  ],
+  "034_wide_reread": [
+   [
+    23,
+    638.63,
+    639.564
+   ],
+   [
+    24,
+    662.29,
+    663.178
+   ],
+   [
+    26,
+    689.81,
+    690.781
+   ],
+   [
+    38,
+    999.82,
+    1000.624
+   ],
+   [
+    47,
+    1262.91,
+    1263.666
+   ],
+   [
+    48,
+    1272.23,
+    1273.18
+   ],
+   [
+    49,
+    1282.47,
+    1283.195
+   ]
+  ]
+ },
+ "repetition_shapes": [
+  {
+   "name": "boundary repeat belongs to the next ayah's start",
+   "evidence": "owner rule relayed by main 7 Dec 2026; Minshawi 037152 carries the repetition, 151's own ليقولون ends 518.60, pause 519.11-520.35, repeat 519.40-523.78, file begins 519.72 inside that pause",
+   "use": "where a phrase repeats across a boundary, the cut sits in the pause after the original and before the repeat"
+  },
+  {
+   "name": "mid-ayah repeat belongs inside the file it is in",
+   "evidence": "038024: ليبغي بعضهم على twice with a measured pause between; first copy 374.84-378.00 stops before بعض, second 380.19-383.23 completes with بعض 383.23-384.49",
+   "use": "the second, completing copy is the text's own words; a repeat that does not complete is not a duplicated read"
+  },
+  {
+   "name": "master's own repeat",
+   "evidence": "004075 as reported by main",
+   "use": "recorded here so the next lane can tell it apart by evidence"
+  }
+ ],
+ "034_seven_moved_settled_by_run_midpoint": {
+  "rule": "for each moved boundary, measure the silence run in the master and place the cut at its midpoint; compare with the new and the old cut",
+  "rows": [
+   {
+    "boundary": 23,
+    "after_ayah": "034023",
+    "run": [
+     638.742,
+     640.387
+    ],
+    "run_len_s": 1.645,
+    "midpoint": 639.564,
+    "new_cut": 639.564,
+    "old_cut": 638.63,
+    "matches": "new (0.000), old is 0.934 away and 0.112 before the run start"
+   },
+   {
+    "boundary": 24,
+    "after_ayah": "034024",
+    "run": [
+     662.409,
+     663.948
+    ],
+    "run_len_s": 1.539,
+    "midpoint": 663.178,
+    "new_cut": 663.178,
+    "old_cut": 662.29,
+    "matches": "new (0.000), old 0.889 away"
+   },
+   {
+    "boundary": 26,
+    "after_ayah": "034026",
+    "run": [
+     689.86,
+     691.701
+    ],
+    "run_len_s": 1.841,
+    "midpoint": 690.781,
+    "new_cut": 690.781,
+    "old_cut": 689.81,
+    "matches": "new (0.000), old 0.971 away"
+   },
+   {
+    "boundary": 38,
+    "after_ayah": "034038",
+    "run": [
+     999.921,
+     1001.327
+    ],
+    "run_len_s": 1.406,
+    "midpoint": 1000.624,
+    "new_cut": 1000.624,
+    "old_cut": 999.82,
+    "matches": "new (0.000), old 0.804 away"
+   },
+   {
+    "boundary": 47,
+    "after_ayah": "034047",
+    "run": [
+     1263.042,
+     1264.291
+    ],
+    "run_len_s": 1.249,
+    "midpoint": 1263.666,
+    "new_cut": 1263.666,
+    "old_cut": 1262.91,
+    "matches": "new (0.000), old 0.756 away"
+   },
+   {
+    "boundary": 48,
+    "after_ayah": "034048",
+    "run": [
+     1272.359,
+     1274.001
+    ],
+    "run_len_s": 1.642,
+    "midpoint": 1273.18,
+    "new_cut": 1273.18,
+    "old_cut": 1272.23,
+    "matches": "new (0.000), old 0.950 away"
+   },
+   {
+    "boundary": 49,
+    "after_ayah": "034049",
+    "run": [
+     1282.627,
+     1283.762
+    ],
+    "run_len_s": 1.135,
+    "midpoint": 1283.195,
+    "new_cut": 1283.195,
+    "old_cut": 1282.47,
+    "matches": "new (0.000), old 0.725 away"
+   }
+  ],
+  "verdict": "all seven: the new cut is the exact midpoint of a measured run; the old cut sits 0.72-0.97 s earlier and outside that run's start"
+ },
+ "seam_deviations": [
+  {
+   "surah": "033",
+   "seam": "033018|033019",
+   "delta_samples": -11,
+   "ms": 0.25,
+   "tolerance": 220,
+   "rows": "both neighbours are plain words rows",
+   "note": "non-zero but inaudible; counted because the boundary is one shared point. Watch whether a second one lands on a segment-resolved row, which would mean the segment route rounds."
+  }
+ ],
+ "precedence": {
+  "rule": "a row placed by the run-midpoint rule is final; least_voiced may only act on rows no rule placed",
+  "case": "033 b35: window_reread placed 1018.947 (run 1018.570-1019.323 inside the merged token), least_voiced then moved it to 1018.645; restored to 1018.947, both readings kept in the row"
+ }
+}
