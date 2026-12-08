@@ -49,6 +49,13 @@ MAPPING = (
 
 
 def map_rule(pb):
+    full = str(pb)
+    # A rule instance can name two families at once - "segment route: run inside the first token" is a
+    # segment route that ended inside a token. The cut is inside the token, so run_in_token wins; reading
+    # only the head of the string mapped those rows to segment_route.
+    if 'run inside' in full.lower():
+        return 'run_in_token', 'run inside', ('the cut sits inside the first heard token, at the run found '
+                                              'there')
     head = str(pb).split(':')[0].strip()
     for names, val, why in MAPPING:
         for n in names:
@@ -64,6 +71,15 @@ def run_mid(row):
         mid = (float(run[0]) + float(run[1])) / 2.0
         return mid, float(cut) - mid
     return None, None
+
+
+SEGMENT_KEYS = ('resolved_by_segment', 'straddled_locator_first', 'segment_anchor_first',
+                'segment_anchor_last', 'segment_resolve')
+
+
+def segment_keys(r):
+    """The keys in the row itself that say a segment placed this cut, in the order they are read."""
+    return [k for k in SEGMENT_KEYS if r.get(k)]
 
 
 def derive_bounds_row(r):
@@ -83,6 +99,17 @@ def derive_bounds_row(r):
                           'delta_s': round(d, 4),
                           'numbers_say': 'silence_midpoint' if abs(d) <= DERIVE_TOL else 'not the run midpoint'})
             return val, m, 'mapped'
+    keys = segment_keys(r)
+    if keys:
+        mid, d = run_mid(r)
+        m = {'rule': 'segment evidence in the row', 'keys_read': keys,
+             'why': ('the row carries the evidence of a segment placement: the read\'s words were resolved '
+                     'into segments and the cut is the edge of one of them')}
+        if mid is not None:
+            m.update({'run': r['run'], 'run_midpoint_s': round(mid, 3), 'cut_s': r['cut_s'],
+                      'delta_s': round(d, 4),
+                      'numbers_say': 'silence_midpoint' if abs(d) <= DERIVE_TOL else 'not the run midpoint'})
+        return 'segment_route', m, 'segment_evidence'
     mid, d = run_mid(r)
     if mid is not None and abs(d) <= DERIVE_TOL:
         return 'silence_midpoint', {'rule': 'cut at the run midpoint', 'tol_s': DERIVE_TOL,
@@ -96,7 +123,7 @@ def derive_bounds_row(r):
 
 
 def counts():
-    return {'kept': 0, 'mapped': 0, 'derived': 0, 'not_determined': 0, 'from_bounds_row': 0,
+    return {'kept': 0, 'mapped': 0, 'segment_evidence': 0, 'derived': 0, 'not_determined': 0, 'from_bounds_row': 0,
             'no_bounds_row': 0, 'match_ratio_null': 0, 'digits_stripped_null': 0}
 
 
