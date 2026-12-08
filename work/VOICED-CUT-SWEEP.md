@@ -4,8 +4,10 @@ One measurement pass over every bounds file in the tree, 10 rows carrying the ma
 
 ## Coverage
 
-58 surahs have bounds on this box: 002 003 004 from this lane, and 001 008-010 029-032 044 063-114 from the
-published repo. The other 56 - 005 006 007 011-028 033-043 045-062 065-070 - have no bounds in the published repo
+58 surahs have bounds on this box: 002 003 004 from this lane, and 001 008-010 029-032 044 063 064 071-114 from the
+published repo. Correction to an earlier wording of this paragraph, which said 063-114: the reachable set is 063, 064
+and 071-114. bounds_065.json through bounds_070.json are absent from both trees, checked by filename, so 065-070 are
+part of the 56 and not the gap I had implied. The other 56 - 005 006 007 011-028 033-043 045-062 065-070 - have no bounds in the published repo
 either: the local clone is at 8f32eef (094 published) and a fetch from origin fails, so those lanes have not pushed
 them yet. The count below is exact for the 58 and unknown for the 56; those need the lanes that hold them, running
 work/voiced_cut_sweep.py on their own ranges.
