@@ -26,3 +26,20 @@ difference being the muqatta'at row where the aligner proposes 13.36 and the rec
 20.020). The boundary audit in bounds_002.json (270 run midpoints, 15 segment_resolve, 1 measured
 override) was measured on the post-dedupe read, which is the read that ships, so there is no earlier
 dedupe state behind it.
+
+## The property that makes the clean rule safe (002, 003, 004 and every lane using it)
+
+A pair is admitted only when the two copies start within 0.15 s of each other, and a genuine repetition
+cannot start before the first copy ends, so a word the reciter actually says twice is never eligible.
+That is not a sampled reassurance, it is a property of the rule, and it is the difference between "we
+checked and it was fine" and "this class of error cannot happen here". The three words lost tonight
+elsewhere - سلاما at 56:25-26, صال in 055, من at 0.56 s in 007 - were all taken by a rule that did not
+have that property.
+
+## Caution: two duplicate rules, and they must not be merged
+
+The corpus carries two: the 0.15 s start-proximity rule here, and the half-overlap-of-shorter-span rule
+in the seam strip. Chunk-seam doublings are created by the stitching, so their two copies start together
+by construction and 0.15 s is the right test. Source seam duplicates are not created that way, and
+half-overlap is the only thing that separates a copy from a word there. Replacing one rule with the other
+will either leave seam duplicates in place or start deleting words again.
