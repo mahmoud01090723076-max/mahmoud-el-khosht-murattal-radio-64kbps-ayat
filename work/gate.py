@@ -21,7 +21,7 @@ gate instead of being checked under the wrong name.
 Every check prints what it measured. A check is only trusted once it has been shown to fail on a
 broken input; work/negative_controls.txt holds the runs.
 """
-import json, os, re, subprocess, sys
+import hashlib, json, os, re, subprocess, sys
 import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools'))
@@ -515,6 +515,20 @@ def main():
     a = ap.parse_args()
     ROOT = a.root
     s = a.surah.zfill(3)
+    # ---- 00 identity. The gate file is the artefact someone finds first, so it carries its own
+    # identity and what it read. A pass that does not name the tool that produced it cannot be told
+    # apart from a pass produced by another version of this file, and there are now several versions
+    # in flight whose outputs look identical without these two lines.
+    try:
+        print('GATE-IDENTITY gate.py sha1 %s'
+              % hashlib.sha1(open(os.path.abspath(__file__), 'rb').read()).hexdigest())
+    except Exception as e:
+        print('GATE-IDENTITY gate.py sha1 UNKNOWN (%s)' % e)
+    print('GATE-READ master under src/ (bytes, decoded duration, frame count) | work/spans_%s.json (file table, '
+          'every cut, coverage fact) | 128/ and 64/ (file count, basmala 000, frames per edition, seams) | '
+          'work/tools/quran-uthmani.txt (reference ayah count) | work/bounds_%s.json (placement rows, coverage fact, '
+          'voiced rules) | the masters again for COVER, which measures the record instead of printing it back'
+          % (s, s))
     if os.environ.get('TREE'):
         print('TREE %s' % os.environ['TREE'])
     table = json.load(open(os.path.join(ROOT, 'work', 'spans_%s.json' % s), encoding='utf-8'))
