@@ -13,7 +13,7 @@ checks, failure_lines, files_in_edition, files_expected, seconds, note.
 Resumable: a surah already recorded at the same commit is skipped. Writes each
 row the moment it is known, so a kill leaves the ledger usable.
 """
-import argparse, json, os, re, subprocess, sys, time, datetime
+import argparse, json, os, re, resource, subprocess, sys, time, datetime
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--root', required=True)
@@ -64,19 +64,23 @@ for s in recs:
     checks = [c.strip() for c in fm.group(1).split(',')] if fm else []
     if 'GATE PASS' in text:
         status, checks = 'pass', []
-    elif died or (code not in (0,) and not fm and 'Traceback' in text):
+    elif died or code < 0 or (not fm and 'Traceback' in text):
+        # a negative exit is a signal, not a verdict: the gate never reached one. The
+        # file count and the peak RSS go in the same row, because the sizing is the point.
         status = 'died'
     else:
         status = 'fail'
+    peak_kb = resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss
     fail_lines = [l.strip() for l in text.splitlines() if '-> FAIL' in l or l.startswith('Traceback') or 'Error' in l][:6]
     if died:
-        fail_lines = ['killed or timed out after %ss' % secs] + fail_lines
+        fail_lines = ['killed or timed out after %ss (exit %s)' % (secs, code)] + fail_lines
     date = datetime.datetime.now().strftime('%Y-%m-%d')
     for ed, n in (('128', n128), ('64', n64)):
         row = {'date': date, 'commit': a.commit, 'surah': s, 'edition': ed,
                'status': status, 'exit': code, 'checks': checks,
                'failure_lines': fail_lines, 'files_in_edition': n,
                'files_expected': exp, 'seconds': secs,
+               'files_in_surah': exp, 'peak_rss_kb': peak_kb,
                'note': 'one gate run covers both editions'}
         with open(a.ledger, 'a', encoding='utf-8') as fh:
             fh.write(json.dumps(row, ensure_ascii=False) + '\n')
