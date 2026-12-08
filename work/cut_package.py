@@ -452,13 +452,17 @@ def main():
                                 '-of', 'default=nw=1:nk=1', p], capture_output=True, text=True)
             return float(r.stdout.strip())
 
+        old000 = None
         old001 = None
         for l in theirs:
-            if l.startswith('EDITIONS %s001 ' % s):
+            if l.startswith('EDITIONS %s000 ' % s):
                 mm = _re.search(r'header ([0-9.]+) s', l)
                 if mm:
+                    old000 = float(mm.group(1))
+            if l.startswith('EDITIONS %s001 ' % s):
+                mm = _re.search(r'header ([0-9.]+) s', l)
+                if mm and old001 is None:
                     old001 = float(mm.group(1))
-                    break
         d000 = _hdr(os.path.join(work, '128', '%s000.mp3' % s))
         d001 = _hdr(os.path.join(work, '128', '%s001.mp3' % s))
 
@@ -486,6 +490,13 @@ def main():
         if b000 is not None and b001 is not None:
             expected = b000 + b001
             base_note = 'main 000 %.4f + main 001 %.4f = %.4f' % (b000, b001, expected)
+        elif old001 is not None and old000 is not None:
+            # The surah has no audio at main, but the package's own gate already measured a SPLIT 000 and
+            # 001 (COUNT says basmala 000 present, SEAM 000|001 exists). Then the worker's 001 line is the
+            # split 001, not an unsplit one, and the sum must be checked against the worker's own pair -
+            # the same equality the 074 re-issue gets against main's pair.
+            expected = old000 + old001
+            base_note = 'the worker 000 %.4f + worker 001 %.4f = %.4f' % (old000, old001, expected)
         elif old001 is not None:
             expected = old001
             base_note = 'the worker old 001 %.4f' % old001
