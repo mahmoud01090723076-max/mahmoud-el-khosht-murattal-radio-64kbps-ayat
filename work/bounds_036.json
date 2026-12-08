@@ -5,7 +5,7 @@
  "stream": true,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
  "reader": "read_source.py",
- "read": "work/mainread_src/036001.json",
+ "read": null,
  "audio": "src/Surah-32024520195406.mp3",
  "dropped_heard_words": 0,
  "dropped_heard_mid": [],
@@ -2600,5 +2600,6 @@
    "digits_stripped": null
   }
  ],
- "cut_kind_mapping": "cut_kind \"silence\" is the cutter's raw kind; it was mapped to \"silence_midpoint\" on 8 Dec 2026 because the audio pass measured every one of the range's 739 cuts inside a real pause at its midpoint (739/739 contained, 737 within 1 ms of the midpoint, worst 3.5 ms). The mapping is recorded here so no row claims a route it was not measured to have."
+ "cut_kind_mapping": "cut_kind \"silence\" is the cutter's raw kind; it was mapped to \"silence_midpoint\" on 8 Dec 2026 because the audio pass measured every one of the range's 739 cuts inside a real pause at its midpoint (739/739 contained, 737 within 1 ms of the midpoint, worst 3.5 ms). The mapping is recorded here so no row claims a route it was not measured to have.",
+ "read_note": "the read (work/mainread_src/036001.json) was produced elsewhere and was not uploaded; recorded as null rather than a path that resolves to nothing, so nothing reads as healthy when it is blind"
 }

@@ -3,7 +3,7 @@
  "ayahs": 93,
  "audio_s": 1909.171,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
- "read": "work/mainread_src/027001.json",
+ "read": null,
  "audio": "src/Surah-1110.mp3",
  "dropped_heard_words": 0,
  "silence": {
@@ -4362,5 +4362,6 @@
   },
   "refused": 0,
   "note": "generation A package brought to B: cut_kind measured on the master per row, match_ratio and digits_stripped null (unmeasured), 000 row added for the file the cutter wrote, spans times rebuilt from the cut itself, two boundaries overridden by the owner ruling with their measured runs recorded on the rows"
- }
+ },
+ "read_note": "the read (work/mainread_src/027001.json) was produced elsewhere and was not uploaded; recorded as null rather than a path that resolves to nothing, so nothing reads as healthy when it is blind"
 }

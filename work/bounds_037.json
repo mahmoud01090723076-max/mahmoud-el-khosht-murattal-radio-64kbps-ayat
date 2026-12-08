@@ -5,7 +5,7 @@
  "stream": true,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
  "reader": "read_source.py",
- "read": "work/mainread_src/037001.json",
+ "read": null,
  "audio": "src/Surah-320245203423453.mp3",
  "dropped_heard_words": 0,
  "dropped_heard_mid": [],
@@ -7952,5 +7952,6 @@
    "match_ratio_null": 364,
    "digits_stripped_null": 364
   }
- }
+ },
+ "read_note": "the read (work/mainread_src/037001.json) was produced elsewhere and was not uploaded; recorded as null rather than a path that resolves to nothing, so nothing reads as healthy when it is blind"
 }

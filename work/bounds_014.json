@@ -5,7 +5,7 @@
  "stream": true,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded; read in contiguous windows of 1200 s with 30 s overlap because a single whole-file decode of this surah exceeds the box memory, words kept from the window that sees them past its overlap",
  "reader": "read_source.py",
- "read": "work/mainread_src/014001.clean.json",
+ "read": null,
  "audio": "src/014.mp3",
  "dropped_heard_words": 0,
  "dropped_heard_mid": [],
@@ -7250,5 +7250,6 @@
    "match_ratio_null": 106,
    "digits_stripped_null": 106
   }
- }
+ },
+ "read_note": "the read (work/mainread_src/014001.clean.json) was produced elsewhere and was not uploaded; recorded as null rather than a path that resolves to nothing, so nothing reads as healthy when it is blind"
 }

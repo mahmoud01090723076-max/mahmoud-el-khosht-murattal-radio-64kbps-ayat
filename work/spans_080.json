@@ -2106,7 +2106,7 @@
   "bitrate": 128000
  },
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
- "read": "work/mainread_src/080001.json",
+ "read": null,
  "audio": "src/080.mp3",
  "boundaries": [
   0.0,
@@ -2479,5 +2479,6 @@
  },
  "holes_open": [],
  "spliced": [],
- "read_file": "work/mainread_src/080001.json"
+ "read_file": "work/mainread_src/080001.json",
+ "read_note": "the read (work/mainread_src/080001.json) was produced elsewhere and was not uploaded; recorded as null rather than a path that resolves to nothing, so nothing reads as healthy when it is blind"
 }

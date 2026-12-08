@@ -3,7 +3,7 @@
  "ayahs": 77,
  "audio_s": 1419.686,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
- "read": "work/mainread_src/025001.json",
+ "read": null,
  "audio": "src/Surah-1108.mp3",
  "dropped_heard_words": 0,
  "silence": {
@@ -3091,5 +3091,6 @@
    "match_ratio_null": 154,
    "digits_stripped_null": 154
   }
- }
+ },
+ "read_note": "the read (work/mainread_src/025001.json) was produced elsewhere and was not uploaded; recorded as null rather than a path that resolves to nothing, so nothing reads as healthy when it is blind"
 }

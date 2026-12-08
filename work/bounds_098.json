@@ -3,7 +3,7 @@
  "ayahs": 8,
  "audio_s": 152.172,
  "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, one whole-file read per source file",
- "read": "/home/sandbox/128k/work/mainread_src/098001.json",
+ "read": "work/mainread_src/098001.json",
  "audio": "src/Surah-1182.mp3",
  "dropped_heard_words": 0,
  "silence": {
@@ -307,5 +307,6 @@
    "match_ratio_null": 16,
    "digits_stripped_null": 16
   }
- }
+ },
+ "read_note": "pointer made relative: the record named /home/sandbox/128k/work/mainread_src/098001.json, which is not in the repo; the read at work/mainread_src/098001.json is the file that exists here"
 }
