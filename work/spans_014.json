@@ -2941,5 +2941,131 @@
    "match_ratio": null,
    "digits_stripped": null
   }
- ]
+ ],
+ "repairs": [
+  {
+   "gap": [
+    184.403,
+    191.099
+   ],
+   "window": [
+    181.403,
+    194.099
+   ],
+   "words": 5,
+   "chunk": 0
+  },
+  {
+   "gap": [
+    357.664,
+    363.009
+   ],
+   "window": [
+    354.664,
+    366.009
+   ],
+   "words": 4,
+   "chunk": 1
+  },
+  {
+   "gap": [
+    540.842,
+    548.308
+   ],
+   "window": [
+    537.842,
+    551.308
+   ],
+   "words": 7,
+   "chunk": 2
+  },
+  {
+   "gap": [
+    532.308,
+    539.733
+   ],
+   "window": [
+    529.308,
+    542.733
+   ],
+   "words": 0,
+   "chunk": 3
+  },
+  {
+   "gap": [
+    716.4,
+    723.953
+   ],
+   "window": [
+    713.4,
+    726.953
+   ],
+   "words": 8,
+   "chunk": 3
+  },
+  {
+   "gap": [
+    707.953,
+    715.497
+   ],
+   "window": [
+    704.953,
+    718.497
+   ],
+   "words": 8,
+   "chunk": 4
+  },
+  {
+   "gap": [
+    906.351,
+    913.009
+   ],
+   "window": [
+    903.351,
+    916.009
+   ],
+   "words": 5,
+   "chunk": 4
+  },
+  {
+   "gap": [
+    897.781,
+    905.196
+   ],
+   "window": [
+    894.781,
+    908.196
+   ],
+   "words": 5,
+   "chunk": 5
+  },
+  {
+   "gap": [
+    1083.532,
+    1090.894
+   ],
+   "window": [
+    1080.532,
+    1093.894
+   ],
+   "words": 6,
+   "chunk": 5
+  },
+  {
+   "gap": [
+    210.396,
+    221.04
+   ],
+   "window": [
+    204.396,
+    227.04
+   ],
+   "words": 10,
+   "audio": "src/014.mp3",
+   "rule": "hole inside a segment (find_holes.py), pad 6 s, beam 5",
+   "instrument": "faster-whisper small int8, ar, beam 5, word_timestamps, condition_on_previous_text off, vad off"
+  }
+ ],
+ "repairs_count": 10,
+ "repair_note": "transcribed from the read's own spliced list (work/mainread_src/014.json, 10 chunk-seam regions), not re-measured: the record shipped without them"
 }
