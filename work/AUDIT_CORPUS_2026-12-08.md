@@ -429,3 +429,54 @@ lag, which says nothing about the Khosht rows. So: the question is not open here
 raises it in this tree, and it is not closed either - for these rows the timebase is untested. Nothing
 in this section's numbers depends on it: `clip_s` is measured on the seam between two published files
 whose hashes match their rows, so it holds whether or not the absolute times are right.
+
+## 12. Every boundary in 019-024 measured for clip, and the closure gate beside it
+
+No key, no flag, no status string. `clip_s` = run start minus published cut, computed on every row that
+records a run anywhere in it - in `run`, in `voiced_seam.run`, or in `voiced_seam.dip_rejected.run_span_s`
+- and measured again on the master for the rows where the sign comes out positive. A positive clip means
+the cut fell before the pause began, and that much of ayah n's last word sits in the next file.
+
+Counts over the 605 boundary rows of the six surahs (98 + 135 + 112 + 78 + 118 + 64; a count of 604
+earlier in this session was one short and is corrected here):
+
+| | rows |
+|---|---|
+| clip above 0.02 s | 3 |
+| clip at or below 0.02 s | 601 |
+| no run recorded anywhere | 1 |
+| total | 605 |
+
+Every one of the 601 has its published cut strictly inside its recorded run, and none has the cut past
+the run's end, so none cuts into the following word. The single row the record cannot reach is 019020,
+and on the master it measures clip 0.395 s: the arithmetic total is three, the measured total is four,
+and the row with no run is one of the four.
+
+Ordered by clip, measured on the master:
+
+| surah | boundary | published cut | run start | midpoint | clip_s | last word | word duration | fraction lost |
+|---|---|---|---|---|---|---|---|---|
+| 023 | 6 | 54.700 | 55.478 | 55.958 | 0.778 | مَلُومِينَ | 1.538 | 0.51 |
+| 024 | 23 | 573.140 | 573.701 | 574.373 | 0.561 | عَظِيمٌ | 1.442 | 0.39 |
+| 023 | 82 | 1212.630 | 1213.132 | 1213.676 | 0.502 | لَمَبْعُوثُونَ | 2.663 | 0.19 |
+| 019 | 20 | 298.120 | 298.515 | 299.138 | 0.395 | بَغِيًّا | 1.835 | 0.22 |
+
+**The closure gate names the same four files.** The gate reads no clip and no run: it asks whether a file
+ends while audio is still sounding. Over the 611 published file ends of the six surahs (99 + 136 + 113 +
+79 + 119 + 65) it fails exactly 019020, 023006, 023082 and 024023, and nothing else. Each measures zero
+tail silence, 0.18 to 0.34 RMS in its last 200 ms against a relative threshold of 0.011 to 0.017, and the
+next file's first 100 ms carries 0.16 to 0.31 RMS - the same sound continuing across the cut. Two
+instruments with no shared input agree on four rows out of 605, and the row with no recorded run is
+among them.
+
+**019's failure is 019020, not the last file.** The gate census reports 019 failing; the last file of the
+surah is not the cause. It ends in 5.17 s of silence, its last 100 ms measures 0.000012 RMS, and its
+closure passes on both the absolute and the relative route. Exit 30 is right about this surah.
+
+**Limits.** The clip taken from a row's own recorded run and the clip measured on the master differ by up
+to 0.05 s - 023006 records 0.820 and measures 0.778 - and the master number is the one quoted here. The
+fractions are from a fresh read of each published file with the same instrument, in which the read's last
+word ends 0.16 to 0.40 s before the file ends; that unattributed tail plus the heard word is the word's
+full length, so the fraction divides the clip by it and is an order of magnitude rather than a
+measurement. The masters are the build sources at `/downloads/build/src/surah_019.mp3` through
+`surah_024.mp3`, not the catalogue copies used for 003, 011, 029 and 030 in section 11.

@@ -76,3 +76,41 @@ clip_s مأخوذًا من ملف منشور دون تسمية مصدره في �
 الكلمة التالية عند 777.64 وهي تعبر وقفة مقيسة من 778.27 إلى 778.96، وفي هود ٤٩ و٩٩ يضع بداية الكلمة
 داخل الوقفة نفسها. فالقياس المأخوذ على القارئ يبدو كقياس وليس قياسًا على الظاهرة؛ وهي القاعدة نفسها
 التي في MEASURE-01، على مستوى الأداة.
+
+## ٨. الوصل المجهور لا يُجيز القطع عند حدّ الكلمة — VOICED-02
+
+وجود `voiced_seam` يُثبت أن لا وقفة بين الكلمتين عند حدّ الكلمة المقروءة، ولا يُثبت أن القطع في
+موضعه. فإذا وُجدت وقفة مقيسة داخل ثانية من القطع، فالقطع يذهب إلى منتصفها؛ والصفّ الذي يساوي قطعه
+نهاية آخر كلمة في القراءة، ووُجدت وقفة داخل ثانية منه، صفّ يقتطع الكلمة أيًّا كانت حالته وأيًّا كانت
+صيغة حالته.
+
+وهذه ليست تكرارًا لـ VOICED-01: VOICED-01 يطلب القياس، وهذه تقول إن القياس لا يُرخّص الموضع. الصفوف
+السبعة في 019-024 تحمل كلها `voiced_seam` وتمرّ في VOICED-01، وأربعة منها تقتطع.
+
+المثال: ٠٢٣ حدّ ٦، القطع 54.700، الوقفة تبدأ 55.478، وآخر كلمة «ملومين» 53.14-54.70 أي ١.٥٦ ث؛ فالقطع
+يساوي نهاية الكلمة بالمللي ثانية، و٠.٧٧٨ ث من صوتها في الملف التالي: اقتطاع بنصف الكلمة.
+
+```python
+def voiced_seam_verdict(row, clip_s):
+    """VOICED-02: a voiced seam does not license a word-edge cut when a run lies within a second.
+
+    clip_s = run_start - published_cut, so a positive clip means the cut fell before the pause
+    began and that much of the last word sits in the next file. Larger clip is worse, monotonically:
+    0.0 < clip_s <= 1.0  -> "cut_truncates"      this rule's ordinary case
+    clip_s > 1.0         -> "clip_beyond_run"    no clearance: a larger truncation, or the wrong run
+    clip_s <= 0.0        -> "cut_ok"
+    """
+    if row.get("voiced_seam") is None:
+        return "not_applicable"
+    if clip_s is None:
+        return "unmeasured"
+    if clip_s <= 0.0:
+        return "cut_ok"
+    if clip_s <= 1.0:
+        return "cut_truncates"
+    return "clip_beyond_run"
+```
+
+والحالة الثالثة تُقال في النص كما تقولها الدالة: إذا كان القطع أكثر من ثانية قبل أقرب وقفة فليس
+هذا تمريرًا، بل هو `clip_beyond_run` — إمّا أن الاقتطاع أكبر من أن تُنصفه هذه القاعدة، وإمّا أن
+الوقفة ليست وقفة هذا الحدّ؛ وكلاهما يحتاج نظرًا من إنسان، ولا يُبرّأ صفّ لأن وقفته بعيدة.
