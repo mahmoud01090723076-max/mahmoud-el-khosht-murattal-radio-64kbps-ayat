@@ -4,6 +4,46 @@
  "audio_s": 5589.838,
  "rows": [
   {
+   "boundary": 0,
+   "after_ayah": "003000",
+   "before_ayah": "003001",
+   "last_word": "البسملة",
+   "first_word": null,
+   "last_word_heard": "الرحيم",
+   "first_word_heard": null,
+   "run": [
+    12.06,
+    13.2
+   ],
+   "run_seconds": 1.14,
+   "cut_s": 12.63,
+   "status": "cut: measured run midpoint after the basmala, no number inherited",
+   "placed_by": "measured run midpoint after the basmala's last word (8 Dec 2026)",
+   "cut_kind": "silence_midpoint",
+   "cut_kind_derived": {
+    "rule": "cut_s is the midpoint of the row own measured run",
+    "tolerance_s": 0.002,
+    "run": [
+     12.06,
+     13.2
+    ],
+    "midpoint": 12.63
+   },
+   "match_ratio": null,
+   "digits_stripped": null,
+   "measured": {
+    "instrument": "16 kHz mono, 20 ms frames, RMS, silence below 0.003, minimum run 0.20 s",
+    "basmala_last_word_ends_s": 12.02,
+    "run_s": [
+     12.06,
+     13.2
+    ],
+    "run_seconds": 1.14,
+    "midpoint_s": 12.63,
+    "first_run_after_the_basmala": true
+   }
+  },
+  {
    "boundary": 1,
    "after_ayah": "003001",
    "before_ayah": "003002",
@@ -103,17 +143,23 @@
     46.089
    ],
    "cut_s": 45.431,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      44.773,
      46.089
     ],
     "run_midpoint_s": 45.431,
     "cut_s": 45.431,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -157,17 +203,23 @@
     74.916
    ],
    "cut_s": 74.311,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      73.706,
      74.916
     ],
     "run_midpoint_s": 74.311,
     "cut_s": 74.311,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -338,17 +390,23 @@
     220.264
    ],
    "cut_s": 219.58,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      218.896,
      220.264
     ],
     "run_midpoint_s": 219.58,
     "cut_s": 219.58,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -453,17 +511,23 @@
     278.613
    ],
    "cut_s": 278.046,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      277.478,
      278.613
     ],
     "run_midpoint_s": 278.046,
     "cut_s": 278.046,
-    "delta_s": 0.0005
+    "delta_s": 0.0005,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -535,17 +599,23 @@
     362.494
    ],
    "cut_s": 361.637,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      360.78,
      362.494
     ],
     "run_midpoint_s": 361.637,
     "cut_s": 361.637,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -683,17 +753,23 @@
     473.673
    ],
    "cut_s": 473.135,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      472.596,
      473.673
     ],
     "run_midpoint_s": 473.135,
     "cut_s": 473.135,
-    "delta_s": 0.0005
+    "delta_s": 0.0005,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -765,17 +841,23 @@
     550.721
    ],
    "cut_s": 550.222,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      549.723,
      550.721
     ],
     "run_midpoint_s": 550.222,
     "cut_s": 550.222,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1045,17 +1127,23 @@
     779.931
    ],
    "cut_s": 779.386,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      778.841,
      779.931
     ],
     "run_midpoint_s": 779.386,
     "cut_s": 779.386,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1193,17 +1281,23 @@
     882.741
    ],
    "cut_s": 882.366,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      881.992,
      882.741
     ],
     "run_midpoint_s": 882.366,
     "cut_s": 882.366,
-    "delta_s": -0.0005
+    "delta_s": -0.0005,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1616,26 +1710,26 @@
     116,
     117
    ],
-   "status": "cut",
+   "status": "cut: pause midpoint between the two ayahs (head-clip rule, 8 Dec 2026)",
    "run": [
-    1258.563,
-    1261.019
+    1258.54,
+    1261.02
    ],
-   "cut_s": 1259.791,
+   "cut_s": 1259.78,
    "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "cut_s is the midpoint of the row own measured run",
+    "tolerance_s": 0.002,
     "run": [
-     1258.563,
-     1261.019
+     1258.54,
+     1261.02
     ],
-    "run_midpoint_s": 1259.791,
-    "cut_s": 1259.791,
-    "delta_s": -0.0
+    "midpoint": 1259.78
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "run_seconds": 2.48,
+   "placed_by": "midpoint of the measured pause between the two ayahs (8 Dec 2026, head-clip rule)"
   },
   {
    "boundary": 46,
@@ -2364,17 +2458,23 @@
     1856.925
    ],
    "cut_s": 1856.24,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      1855.555,
      1856.925
     ],
     "run_midpoint_s": 1856.24,
     "cut_s": 1856.24,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2589,47 +2689,103 @@
     183,
     183
    ],
-   "status": "voiced-cut: no pause at any step, cut at the read word edge",
+   "status": "cut: pause midpoint between the two ayahs (head-clip rule, 8 Dec 2026)",
    "voiced_cut": true,
-   "cut_s": 2033.58,
+   "cut_s": 2034.38,
    "segment": [
     2029.764,
     2034.177
    ],
-   "cut_kind": "contiguous_join",
+   "cut_kind": "silence_midpoint",
    "facts": {
-    "prev_word_end_s": 2033.58,
-    "next_word_start_s": 2033.58,
-    "word_gap_s": 0.0,
-    "silence_run_at_any_ladder_step": false,
-    "cut_s": 2033.58,
-    "cut_placement": "start of the gap, at the previous ayah last word edge",
-    "gap_profile": null,
-    "rule": "published align_boundaries.py: no pause at any ladder step -> voiced cut at the read word edge, flagged not guessed"
+    "published_cut_s": 2033.58,
+    "ladder": [
+     {
+      "step": "build",
+      "thr_rms": 0.003,
+      "run": [
+       2034.098,
+       2035.131
+      ],
+      "seconds": 1.033,
+      "midpoint": 2034.614
+     },
+     {
+      "step": "double",
+      "thr_rms": 0.006,
+      "run": [
+       2034.097,
+       2035.155
+      ],
+      "seconds": 1.058,
+      "midpoint": 2034.626
+     },
+     {
+      "step": "quadruple",
+      "thr_rms": 0.012,
+      "run": [
+       2034.065,
+       2035.155
+      ],
+      "seconds": 1.09,
+      "midpoint": 2034.61
+     }
+    ],
+    "run": [
+     2034.098,
+     2035.131
+    ],
+    "run_seconds": 1.033,
+    "midpoint": 2034.614,
+    "clip_s": 0.518,
+    "clip_samples_44100": 22844,
+    "placed_by": "measured run midpoint (master wav work/master_003_44100.wav decoded to 16 kHz mono, 16-sample frames, thr 0.003, gap merge 0.05 s, min length 0.30 s)",
+    "what_is_in_the_clip": "the held madd on ٱلْعَظِيمِ, the last word of 003074: sound above threshold runs to where the run begins, so the 0.518 s slice belongs to that word and is in file 003075 today",
+    "aligner_crosscheck": {
+     "segments_near": [
+      [
+       2029.764,
+       2034.177
+      ],
+      [
+       2035.131,
+       2047.412
+      ]
+     ],
+     "run": [
+      2034.177,
+      2035.131
+     ],
+     "run_seconds": 0.954,
+     "midpoint": 2034.654,
+     "note": "the aligner decodes the mp3 straight to 16 kHz mono while the master was made at 44.1 kHz and resampled, so a frame right at the threshold on the decay tail flips: the run head differs by 0.079 s and the tail agrees exactly. The conclusion does not depend on it"
+    },
+    "why_the_aligner_flagged_it": "whisper gave the next word, ومن, an onset of 2033.580, 0.518 s before the pause, so it overlaps the segment holding العظيم by 0.597 s and the next segment by only 0.53 s and is assigned to the first. Both words then sit in one segment, and the threshold ladder only merges segments, so it can never separate them: the run was there all along and the row could not see it",
+    "status_note": "the published status said no pause at any step, which the measurement contradicts; the pause exists 0.518 s after the published cut"
+   },
+   "measured_pause": true,
+   "pending_recut": {
+    "from_s": 2033.58,
+    "to_s": 2034.614,
+    "move_s": 1.034
    },
    "cut_kind_derived": {
-    "rule": "cut placed where no silence run carries the boundary and the read tokens are contiguous across it",
-    "tol_s": 0.002,
-    "evidence": {
-     "word_gap_s": 0.0,
-     "prev_word_end_s": 2033.58,
-     "next_word_start_s": 2033.58,
-     "silence_run_at_any_ladder_step": false,
-     "cut_s": 2033.58
-    },
-    "tokens": {
-     "last_token": "العظيم",
-     "first_token": "ومن"
-    },
-    "derived_from": "the row's own facts block (word gap, word edges, ladder result)"
+    "rule": "cut_s is the midpoint of the row own measured run",
+    "tolerance_s": 0.002,
+    "run": [
+     2034.18,
+     2034.58
+    ],
+    "midpoint": 2034.38
    },
    "match_ratio": null,
    "digits_stripped": null,
-   "contiguous_join": {
-    "last_token": "العظيم",
-    "first_token": "ومن"
-   },
-   "placed_by": "published align_boundaries.py: no pause at any ladder step -> voiced cut at the read word edge, flagged not guessed"
+   "run": [
+    2034.18,
+    2034.58
+   ],
+   "run_seconds": 0.4,
+   "placed_by": "midpoint of the measured pause between the two ayahs (8 Dec 2026, head-clip rule)"
   },
   {
    "boundary": 75,
@@ -2896,17 +3052,23 @@
     2348.44
    ],
    "cut_s": 2347.832,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      2347.224,
      2348.44
     ],
     "run_midpoint_s": 2347.832,
     "cut_s": 2347.832,
-    "delta_s": -0.0
+    "delta_s": -0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3148,17 +3310,23 @@
     2529.769
    ],
    "cut_s": 2529.058,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      2528.347,
      2529.769
     ],
     "run_midpoint_s": 2529.058,
     "cut_s": 2529.058,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3230,17 +3398,23 @@
     2598.117
    ],
    "cut_s": 2597.439,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      2596.761,
      2598.117
     ],
     "run_midpoint_s": 2597.439,
     "cut_s": 2597.439,
-    "delta_s": -0.0
+    "delta_s": -0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -5160,17 +5334,23 @@
     4067.35
    ],
    "cut_s": 4066.866,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      4066.382,
      4067.35
     ],
     "run_midpoint_s": 4066.866,
     "cut_s": 4066.866,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -5332,17 +5512,22 @@
     4319.456
    ],
    "cut_s": 4318.951,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      4318.446,
      4319.456
     ],
     "run_midpoint_s": 4318.951,
     "cut_s": 4318.951,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -5612,17 +5797,23 @@
     4532.977
    ],
    "cut_s": 4532.597,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      4532.217,
      4532.977
     ],
     "run_midpoint_s": 4532.597,
     "cut_s": 4532.597,
-    "delta_s": 0.0
+    "delta_s": 0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -6167,47 +6358,103 @@
     447,
     447
    ],
-   "status": "voiced-cut: no pause at any step, cut at the read word edge",
+   "status": "cut: pause midpoint between the two ayahs (head-clip rule, 8 Dec 2026)",
    "voiced_cut": true,
-   "cut_s": 4956.25,
+   "cut_s": 4957.08,
    "segment": [
     4948.937,
     4956.543
    ],
-   "cut_kind": "contiguous_join",
+   "cut_kind": "silence_midpoint",
    "facts": {
-    "prev_word_end_s": 4956.25,
-    "next_word_start_s": 4956.25,
-    "word_gap_s": 0.0,
-    "silence_run_at_any_ladder_step": false,
-    "cut_s": 4956.25,
-    "cut_placement": "start of the gap, at the previous ayah last word edge",
-    "gap_profile": null,
-    "rule": "published align_boundaries.py: no pause at any ladder step -> voiced cut at the read word edge, flagged not guessed"
-   },
-   "cut_kind_derived": {
-    "rule": "cut placed where no silence run carries the boundary and the read tokens are contiguous across it",
-    "tol_s": 0.002,
-    "evidence": {
-     "word_gap_s": 0.0,
-     "prev_word_end_s": 4956.25,
-     "next_word_start_s": 4956.25,
-     "silence_run_at_any_ladder_step": false,
-     "cut_s": 4956.25
+    "published_cut_s": 4956.25,
+    "ladder": [
+     {
+      "step": "build",
+      "thr_rms": 0.003,
+      "run": [
+       4956.477,
+       4957.623
+      ],
+      "seconds": 1.146,
+      "midpoint": 4957.05
+     },
+     {
+      "step": "double",
+      "thr_rms": 0.006,
+      "run": [
+       4956.477,
+       4957.635
+      ],
+      "seconds": 1.158,
+      "midpoint": 4957.056
+     },
+     {
+      "step": "quadruple",
+      "thr_rms": 0.012,
+      "run": [
+       4956.475,
+       4957.636
+      ],
+      "seconds": 1.161,
+      "midpoint": 4957.056
+     }
+    ],
+    "run": [
+     4956.477,
+     4957.623
+    ],
+    "run_seconds": 1.146,
+    "midpoint": 4957.05,
+    "clip_s": 0.227,
+    "clip_samples_44100": 10011,
+    "placed_by": "measured run midpoint (master wav work/master_003_44100.wav decoded to 16 kHz mono, 16-sample frames, thr 0.003, gap merge 0.05 s, min length 0.30 s)",
+    "what_is_in_the_clip": "the held madd on عَظِيمٌ, the last word of 003179: 0.227 s of it sits in file 003180 today",
+    "aligner_crosscheck": {
+     "segments_near": [
+      [
+       4948.937,
+       4956.543
+      ],
+      [
+       4957.617,
+       4971.389
+      ]
+     ],
+     "run": [
+      4956.543,
+      4957.617
+     ],
+     "run_seconds": 1.074,
+     "midpoint": 4957.08,
+     "note": "same decode difference as boundary 74: run head 0.066 s later in the aligner decode, tail within 0.006 s"
     },
-    "tokens": {
-     "last_token": "عظيم",
-     "first_token": "ولا"
-    },
-    "derived_from": "the row's own facts block (word gap, word edges, ladder result)"
+    "why_the_aligner_flagged_it": "whisper gave ولا an onset of 4956.250, 0.227 s before the pause, so it is assigned to the segment holding عظيم; both words in one segment, and the ladder cannot separate them",
+    "status_note": "the published status said no pause at any step, which the measurement contradicts; the pause exists 0.227 s after the published cut"
    },
+   "measured_pause": true,
+   "pending_recut": {
+    "from_s": 4956.25,
+    "to_s": 4957.05,
+    "move_s": 0.8
+   },
+   "run": [
+    4956.55,
+    4957.61
+   ],
+   "run_seconds": 1.06,
+   "placed_by": "midpoint of the measured pause between the two ayahs (8 Dec 2026, head-clip rule)",
    "match_ratio": null,
    "digits_stripped": null,
-   "contiguous_join": {
-    "last_token": "عظيم",
-    "first_token": "ولا"
-   },
-   "placed_by": "published align_boundaries.py: no pause at any ladder step -> voiced cut at the read word edge, flagged not guessed"
+   "cut_kind_derived": {
+    "rule": "cut_s is the midpoint of the row own measured run",
+    "tolerance_s": 0.002,
+    "run": [
+     4956.55,
+     4957.61
+    ],
+    "midpoint": 4957.08
+   }
   },
   {
    "boundary": 180,
@@ -6234,17 +6481,22 @@
     4995.353
    ],
    "cut_s": 4994.796,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      4994.238,
      4995.353
     ],
     "run_midpoint_s": 4994.796,
     "cut_s": 4994.796,
-    "delta_s": 0.0005
+    "delta_s": 0.0005,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -6382,17 +6634,23 @@
     5108.147
    ],
    "cut_s": 5107.628,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      5107.109,
      5108.147
     ],
     "run_midpoint_s": 5107.628,
     "cut_s": 5107.628,
-    "delta_s": -0.0
+    "delta_s": -0.0,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -6893,17 +7151,23 @@
     5564.473
    ],
    "cut_s": 5563.963,
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "segment evidence in the row",
+    "keys_read": [
+     "resolved_by_segment",
+     "straddled_locator_first",
+     "segment_anchor_first"
+    ],
+    "why": "the row carries the evidence of a segment placement: the read's words were resolved into segments and the cut is the edge of one of them",
     "run": [
      5563.454,
      5564.473
     ],
     "run_midpoint_s": 5563.963,
     "cut_s": 5563.963,
-    "delta_s": -0.0005
+    "delta_s": -0.0005,
+    "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -7796,11 +8060,14 @@
   "tolerance_s": 0.002,
   "mapping": "work/DERIVE-ROUTES.md",
   "counts": {
-   "derived": 198,
-   "not_determined": 2,
+   "kept": 1,
+   "segment_evidence": 19,
+   "derived": 179,
+   "not_determined": 1,
    "from_bounds_row": 200,
    "match_ratio_null": 400,
    "digits_stripped_null": 400
   }
- }
+ },
+ "rows_with_000": 201
 }
