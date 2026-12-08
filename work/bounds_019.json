@@ -991,7 +991,7 @@
     25,
     25
    ],
-   "status": "cut",
+   "status": "cut: pause midpoint between the two ayahs (head-clip rule, 8 Dec 2026)",
    "segment": [
     286.26,
     298.523
@@ -1020,12 +1020,25 @@
      "segment": 25
     }
    },
-   "cut_kind": "voiced_word_edge",
-   "cut_s": 298.12,
-   "run": null,
+   "cut_kind": "silence_midpoint",
+   "cut_s": 298.82,
+   "run": [
+    298.52,
+    299.12
+   ],
    "match_ratio": null,
    "digits_stripped": null,
-   "placed_by": "read word edge: end of the last heard token of ayah 019019 = start of the first token of 020"
+   "placed_by": "midpoint of the measured pause between the two ayahs (8 Dec 2026, head-clip rule)",
+   "run_seconds": 0.6,
+   "cut_kind_derived": {
+    "rule": "cut_s is the midpoint of the row own measured run",
+    "tolerance_s": 0.002,
+    "run": [
+     298.52,
+     299.12
+    ],
+    "midpoint": 298.82
+   }
   },
   {
    "boundary": 21,

@@ -1199,14 +1199,14 @@
     47,
     47
    ],
-   "status": "cut",
+   "status": "cut: pause midpoint between the two ayahs (head-clip rule, 8 Dec 2026)",
    "segment": [
     557.414,
     573.721
    ],
-   "cut_kind": "voiced_word_edge",
-   "cut_s": 573.14,
-   "placed_by": "run inside the first heard token: the read stretched the next word back over the pause",
+   "cut_kind": "silence_midpoint",
+   "cut_s": 573.92,
+   "placed_by": "midpoint of the measured pause between the two ayahs (8 Dec 2026, head-clip rule)",
    "voiced_seam": {
     "placed_at": "read word edge: end of the last heard token of 024023 = start of the first token of 024024",
     "word_edge_s": 573.14,
@@ -1221,9 +1221,22 @@
     "rule": "main ruling 8 December 2026: a quiet moment inside a word is not a boundary",
     "gate_note": "this file ends in sound, so CLOSURE will FAIL and the gate will exit 30 on this row; that is the correct shape of a voiced cut"
    },
-   "run": null,
+   "run": [
+    573.7,
+    574.14
+   ],
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "run_seconds": 0.44,
+   "cut_kind_derived": {
+    "rule": "cut_s is the midpoint of the row own measured run",
+    "tolerance_s": 0.002,
+    "run": [
+     573.7,
+     574.14
+    ],
+    "midpoint": 573.92
+   }
   },
   {
    "boundary": 24,

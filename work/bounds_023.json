@@ -684,14 +684,14 @@
     7,
     7
    ],
-   "status": "cut",
+   "status": "cut: pause midpoint between the two ayahs (head-clip rule, 8 Dec 2026)",
    "segment": [
     42.998,
     55.52
    ],
-   "cut_kind": "voiced_word_edge",
-   "cut_s": 54.7,
-   "placed_by": "run inside the first heard token: the read stretched the next word back over the pause",
+   "cut_kind": "silence_midpoint",
+   "cut_s": 55.58,
+   "placed_by": "midpoint of the measured pause between the two ayahs (8 Dec 2026, head-clip rule)",
    "voiced_seam": {
     "placed_at": "read word edge: end of the last heard token of the ayah = start of the first token of the next",
     "word_edge_s": 54.7,
@@ -717,9 +717,22 @@
     },
     "gate_note": "this file ends in sound, so gate.py reports CLOSURE FAIL and exits 30 on this row; that is the correct shape of a voiced cut, as on 083005 and 083023"
    },
-   "run": null,
+   "run": [
+    55.46,
+    55.7
+   ],
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "run_seconds": 0.24,
+   "cut_kind_derived": {
+    "rule": "cut_s is the midpoint of the row own measured run",
+    "tolerance_s": 0.002,
+    "run": [
+     55.46,
+     55.7
+    ],
+    "midpoint": 55.58
+   }
   },
   {
    "boundary": 7,
@@ -3208,14 +3221,14 @@
     109,
     109
    ],
-   "status": "cut",
+   "status": "cut: pause midpoint between the two ayahs (head-clip rule, 8 Dec 2026)",
    "segment": [
     1199.334,
     1213.177
    ],
-   "cut_kind": "voiced_word_edge",
-   "cut_s": 1212.63,
-   "placed_by": "run inside the first heard token: the read stretched the next word back over the pause",
+   "cut_kind": "silence_midpoint",
+   "cut_s": 1213.39,
+   "placed_by": "midpoint of the measured pause between the two ayahs (8 Dec 2026, head-clip rule)",
    "voiced_seam": {
     "placed_at": "read word edge: end of the last heard token of the ayah = start of the first token of the next",
     "word_edge_s": 1212.63,
@@ -3241,9 +3254,22 @@
     },
     "gate_note": "this file ends in sound, so gate.py reports CLOSURE FAIL and exits 30 on this row; that is the correct shape of a voiced cut, as on 083005 and 083023"
    },
-   "run": null,
+   "run": [
+    1213.15,
+    1213.63
+   ],
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "run_seconds": 0.48,
+   "cut_kind_derived": {
+    "rule": "cut_s is the midpoint of the row own measured run",
+    "tolerance_s": 0.002,
+    "run": [
+     1213.15,
+     1213.63
+    ],
+    "midpoint": 1213.39
+   }
   },
   {
    "boundary": 83,
