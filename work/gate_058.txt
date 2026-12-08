@@ -1,7 +1,5 @@
-SOURCE surah_058.mp3 bytes 13200031 declared 13200031 range-total 13200031 -> True | decoded 824.928 s vs 824.928 -> True | frames 31582 leftover 0 -> True
-READ read not named | read mode not stated in spans
-COUNT 058 files 128 23, 64 23, in the table 23, reference 22 ayahs, basmala 000 present -> pass
-SEAM 058000|058001 delta 0 samples
+SOURCE 058.mp3 bytes 13200031 declared 13200031 range-total 13200031 -> True | decoded 824.928 s vs 824.928 -> True | frames 31582 leftover 0 -> True
+COUNT 058 files 128 22, 64 22, in the table 22, reference 22 ayahs -> pass
 SEAM 058001|058002 delta 0 samples
 SEAM 058002|058003 delta 0 samples
 SEAM 058003|058004 delta 0 samples
@@ -24,7 +22,6 @@ SEAM 058019|058020 delta 0 samples
 SEAM 058020|058021 delta 0 samples
 SEAM 058021|058022 delta 0 samples
 SEAM worst |delta| 0 samples (tolerance 220)
-CLOSURE 058000 tail silence 0.458 s, last-200ms rms 0.00000 -> pass
 CLOSURE 058001 tail silence 0.955 s, last-200ms rms 0.00000 -> pass
 CLOSURE 058002 tail silence 0.488 s, last-200ms rms 0.00000 -> pass
 CLOSURE 058003 tail silence 0.864 s, last-200ms rms 0.00000 -> pass
@@ -47,9 +44,7 @@ CLOSURE 058019 tail silence 1.151 s, last-200ms rms 0.00000 -> pass
 CLOSURE 058020 tail silence 0.673 s, last-200ms rms 0.00000 -> pass
 CLOSURE 058021 tail silence 1.175 s, last-200ms rms 0.00000 -> pass
 CLOSURE 058022 tail silence 0.584 s, last-200ms rms 0.00000 -> pass
-VOICED-CUT 058010 cut 436.268 s; no qualifying silence run within 2.0 s (nearest 0.977 s away) -> pass
-EDITIONS 058000 128 468 frames (539136 samples, header 12.1670 s) 64 468 frames (539136 samples, header 12.1670 s) leftover 0/0 -> pass
-EDITIONS 058001 128 1102 frames (1269504 samples, header 28.7290 s) 64 1102 frames (1269504 samples, header 28.7290 s) leftover 0/0 -> pass
+EDITIONS 058001 128 1568 frames (1806336 samples, header 40.8960 s) 64 1568 frames (1806336 samples, header 40.8960 s) leftover 0/0 -> pass
 EDITIONS 058002 128 1636 frames (1884672 samples, header 42.6660 s) 64 1636 frames (1884672 samples, header 42.6660 s) leftover 0/0 -> pass
 EDITIONS 058003 128 1536 frames (1769472 samples, header 40.0580 s) 64 1536 frames (1769472 samples, header 40.0580 s) leftover 0/0 -> pass
 EDITIONS 058004 128 1559 frames (1795968 samples, header 40.6480 s) 64 1559 frames (1795968 samples, header 40.6480 s) leftover 0/0 -> pass
@@ -71,5 +66,5 @@ EDITIONS 058019 128 1107 frames (1275264 samples, header 28.8460 s) 64 1107 fram
 EDITIONS 058020 128 667 frames (768384 samples, header 17.3690 s) 64 667 frames (768384 samples, header 17.3690 s) leftover 0/0 -> pass
 EDITIONS 058021 128 588 frames (677376 samples, header 15.2950 s) 64 588 frames (677376 samples, header 15.2950 s) leftover 0/0 -> pass
 EDITIONS 058022 128 3273 frames (3770496 samples, header 85.4330 s) 64 3273 frames (3770496 samples, header 85.4330 s) leftover 0/0 -> pass
-COVER master has 75 speech segments >= 2.0 s at thr 0.003 (75 in all); record says 75 (not stated in all); 0 with no heard word -> pass
+COVER 75 speech segments >= 2.0 s at thr 0.003, 0 with no heard word -> pass
 GATE PASS 0

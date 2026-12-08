@@ -246,35 +246,10 @@
    "overlap_samples": 0,
    "overlap_ms": 0,
    "note": "re-cut at the basmala end by backfill_000: was 0.000-19.139 (19.139 s), now 14.8645-19.139 (4.2745 s)",
-   "span_correction": {
-    "by": "pusher",
-    "date": "2026-12-08",
-    "was": {
-     "start_s": 0.0,
-     "dur_s": 19.139
-    },
-    "now": {
-     "start_s": 14.8645,
-     "dur_s": 4.2745
-    },
-    "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
-    "proof": "000 14.8647 + 001 4.2750 = 19.1397 against the recorded old 001 19.1390, within one frame 0.02612",
-    "remeasured": {
-     "was": {
-      "start_s": 14.865,
-      "dur_s": 4.274
-     },
-     "now": {
-      "start_s": 14.8645,
-      "dur_s": 4.2745
-     },
-     "reason": "re-cut measured the same boundary within one frame (0.0261 s); the published audio is this cut, so the record follows it"
-    }
-   },
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 1,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -350,7 +325,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 2,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -426,7 +401,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 3,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -502,7 +477,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 4,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -578,7 +553,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 5,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -654,7 +629,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 6,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -730,7 +705,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 7,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -806,7 +781,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 8,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -882,7 +857,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 9,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -958,7 +933,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 10,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1034,7 +1009,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 11,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1085,7 +1060,7 @@
     "max_rms_in_run": 0.002827
    },
    "cut_kind": "silence_midpoint",
-   "placed_by": "main ruling 7 Dec 2026: pause within 1 s of the word edge, cut at its midpoint",
+   "placed_by": "measured_run_midpoint",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -1142,10 +1117,11 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 12,
-    "as": "placed_by mapping"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placed_by_note": "main ruling 7 Dec 2026: pause within 1 s of the word edge, cut at its midpoint"
   },
   {
    "file": "051013",
@@ -1218,7 +1194,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 13,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1268,8 +1244,8 @@
     "mid_s": 95.638,
     "max_rms_in_run": 0.002451
    },
-   "cut_kind": "segment_route",
-   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "cut_kind": "silence_midpoint",
+   "placed_by": "segment_route",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -1331,10 +1307,11 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 14,
-    "as": "placed_by mapping"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placed_by_note": "segment route: two distinct segments, exactly one run between them"
   },
   {
    "file": "051015",
@@ -1407,7 +1384,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 15,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1483,7 +1460,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 16,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1559,7 +1536,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 17,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1635,7 +1612,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 18,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1711,7 +1688,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 19,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1787,7 +1764,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 20,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1863,7 +1840,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 21,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -1939,7 +1916,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 22,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2015,7 +1992,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 23,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2091,7 +2068,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 24,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2167,7 +2144,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 25,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2243,7 +2220,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 26,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2319,7 +2296,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 27,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2395,7 +2372,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 28,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2471,7 +2448,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 29,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2547,7 +2524,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 30,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2623,7 +2600,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 31,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2699,7 +2676,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 32,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2749,8 +2726,8 @@
     "mid_s": 296.506,
     "max_rms_in_run": 0.002667
    },
-   "cut_kind": "silence_midpoint",
-   "placed_by": "main ruling 7 Dec 2026: pause after the token end",
+   "cut_kind": "run_in_token",
+   "placed_by": "unmapped_family",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -2785,10 +2762,11 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 33,
-    "as": "placed_by mapping"
+    "as": "cut at the run midpoint, and one speech segment carries both words"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placed_by_note": "main ruling 7 Dec 2026: pause after the token end"
   },
   {
    "file": "051034",
@@ -2861,7 +2839,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 34,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -2937,7 +2915,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 35,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3013,7 +2991,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 36,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3089,7 +3067,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 37,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3165,7 +3143,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 38,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3241,7 +3219,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 39,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3317,7 +3295,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 40,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3367,8 +3345,8 @@
     "mid_s": 378.067,
     "max_rms_in_run": 0.002157
    },
-   "cut_kind": "segment_route",
-   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "cut_kind": "silence_midpoint",
+   "placed_by": "segment_route",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -3430,10 +3408,11 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 41,
-    "as": "placed_by mapping"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placed_by_note": "segment route: two distinct segments, exactly one run between them"
   },
   {
    "file": "051042",
@@ -3506,7 +3485,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 42,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3582,7 +3561,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 43,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3658,7 +3637,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 44,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3734,7 +3713,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 45,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3810,7 +3789,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 46,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3886,7 +3865,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 47,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -3962,7 +3941,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 48,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4038,7 +4017,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 49,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4114,7 +4093,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 50,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4190,7 +4169,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 51,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4266,7 +4245,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 52,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4342,7 +4321,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 53,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4418,7 +4397,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 54,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4494,7 +4473,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 55,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4544,8 +4523,8 @@
     "mid_s": 553.6,
     "max_rms_in_run": 0.002883
    },
-   "cut_kind": "segment_route",
-   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "cut_kind": "silence_midpoint",
+   "placed_by": "segment_route",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -4607,10 +4586,11 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 56,
-    "as": "placed_by mapping"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placed_by_note": "segment route: two distinct segments, exactly one run between them"
   },
   {
    "file": "051057",
@@ -4657,8 +4637,8 @@
     "mid_s": 567.456,
     "max_rms_in_run": 0.002856
    },
-   "cut_kind": "segment_route",
-   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "cut_kind": "silence_midpoint",
+   "placed_by": "segment_route",
    "voiced_seam": {
     "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
     "expected": {
@@ -4720,10 +4700,11 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 57,
-    "as": "placed_by mapping"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "placed_by_note": "segment route: two distinct segments, exactly one run between them"
   },
   {
    "file": "051058",
@@ -4796,7 +4777,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 58,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4872,7 +4853,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 59,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -4948,7 +4929,7 @@
    "cut_kind_derived": {
     "rule": "from the bounds row of the same boundary",
     "boundary": 60,
-    "as": "cut at the run midpoint"
+    "as": "cut at the run midpoint (position first)"
    },
    "match_ratio": null,
    "digits_stripped": null
@@ -5575,8 +5556,7 @@
   "tolerance_s": 0.002,
   "mapping": "work/DERIVE-ROUTES.md",
   "counts": {
-   "mapped": 6,
-   "derived": 54,
+   "derived": 60,
    "from_bounds_row": 60,
    "no_bounds_row": 1,
    "match_ratio_null": 121,

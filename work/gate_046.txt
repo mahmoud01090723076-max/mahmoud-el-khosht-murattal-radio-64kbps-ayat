@@ -1,7 +1,5 @@
-SOURCE surah_046.mp3 bytes 16929898 declared 16929898 range-total 16929898 -> True | decoded 1058.056 s vs 1058.056 -> True | frames 40506 leftover 0 -> True
-READ read not named | read mode not stated in spans
-COUNT 046 files 128 36, 64 36, in the table 36, reference 35 ayahs, basmala 000 present -> pass
-SEAM 046000|046001 delta 0 samples
+SOURCE 046.mp3 bytes 16929898 declared 16929898 range-total 16929898 -> True | decoded 1058.056 s vs 1058.056 -> True | frames 40506 leftover 0 -> True
+COUNT 046 files 128 35, 64 35, in the table 35, reference 35 ayahs -> pass
 SEAM 046001|046002 delta 0 samples
 SEAM 046002|046003 delta 0 samples
 SEAM 046003|046004 delta 0 samples
@@ -37,45 +35,42 @@ SEAM 046032|046033 delta 0 samples
 SEAM 046033|046034 delta 0 samples
 SEAM 046034|046035 delta 0 samples
 SEAM worst |delta| 3 samples (tolerance 220)
-CLOSURE 046000 tail silence 0.387 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046001 tail silence 0.457 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046002 tail silence 0.462 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046003 tail silence 1.203 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046004 tail silence 0.700 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046005 tail silence 0.474 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046006 tail silence 0.750 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046007 tail silence 0.899 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046008 tail silence 0.604 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046009 tail silence 0.757 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046010 tail silence 1.112 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046011 tail silence 0.887 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046012 tail silence 0.704 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046013 tail silence 0.505 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046014 tail silence 0.659 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046015 tail silence 0.679 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046016 tail silence 0.695 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046017 tail silence 0.904 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046018 tail silence 0.766 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046019 tail silence 0.586 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046020 tail silence 0.346 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046021 tail silence 0.988 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046022 tail silence 0.744 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046023 tail silence 0.934 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046024 tail silence 0.587 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046025 tail silence 0.770 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046026 tail silence 0.931 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046027 tail silence 0.413 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046028 tail silence 0.558 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046029 tail silence 0.585 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046030 tail silence 0.623 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046031 tail silence 0.648 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046032 tail silence 0.439 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046033 tail silence 0.554 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046034 tail silence 0.991 s, last-200ms rms 0.00000 -> pass
-CLOSURE 046035 tail silence 0.593 s, last-200ms rms 0.00000 -> pass
-VOICED-CUT 046008 cut 201.683 s; no qualifying silence run within 2.0 s (nearest 0.604 s away) -> pass
-EDITIONS 046000 128 532 frames (612864 samples, header 13.8240 s) 64 532 frames (612864 samples, header 13.8240 s) leftover 0/0 -> pass
-EDITIONS 046001 128 122 frames (140544 samples, header 3.1280 s) 64 122 frames (140544 samples, header 3.1280 s) leftover 0/0 -> pass
+CLOSURE 046001 tail silence 0.457 s, last-200ms rms 0.00000, speech rms 0.2261, ratio -99.0 dB, pause 0.842 s -> pass (absolute)
+CLOSURE 046002 tail silence 0.462 s, last-200ms rms 0.00000, speech rms 0.2455, ratio -99.0 dB, pause 0.887 s -> pass (absolute)
+CLOSURE 046003 tail silence 1.203 s, last-200ms rms 0.00000, speech rms 0.2495, ratio -99.0 dB, pause 2.391 s -> pass (absolute)
+CLOSURE 046004 tail silence 0.700 s, last-200ms rms 0.00000, speech rms 0.2360, ratio -99.0 dB, pause 1.345 s -> pass (absolute)
+CLOSURE 046005 tail silence 0.474 s, last-200ms rms 0.00000, speech rms 0.2578, ratio -99.0 dB, pause 0.949 s -> pass (absolute)
+CLOSURE 046006 tail silence 0.750 s, last-200ms rms 0.00000, speech rms 0.2503, ratio -99.0 dB, pause 1.490 s -> pass (absolute)
+CLOSURE 046007 tail silence 0.899 s, last-200ms rms 0.00000, speech rms 0.2479, ratio -99.0 dB, pause 1.716 s -> pass (absolute)
+CLOSURE 046008 tail silence 0.604 s, last-200ms rms 0.00000, speech rms 0.2527, ratio -99.0 dB, pause 1.157 s -> pass (absolute)
+CLOSURE 046009 tail silence 0.757 s, last-200ms rms 0.00000, speech rms 0.2653, ratio -99.0 dB, pause 1.513 s -> pass (absolute)
+CLOSURE 046010 tail silence 1.112 s, last-200ms rms 0.00000, speech rms 0.2423, ratio -99.0 dB, pause 2.210 s -> pass (absolute)
+CLOSURE 046011 tail silence 0.887 s, last-200ms rms 0.00000, speech rms 0.2548, ratio -99.0 dB, pause 1.696 s -> pass (absolute)
+CLOSURE 046012 tail silence 0.704 s, last-200ms rms 0.00000, speech rms 0.2468, ratio -99.0 dB, pause 1.354 s -> pass (absolute)
+CLOSURE 046013 tail silence 0.505 s, last-200ms rms 0.00000, speech rms 0.2332, ratio -99.0 dB, pause 1.009 s -> pass (absolute)
+CLOSURE 046014 tail silence 0.659 s, last-200ms rms 0.00000, speech rms 0.2594, ratio -99.0 dB, pause 1.262 s -> pass (absolute)
+CLOSURE 046015 tail silence 0.679 s, last-200ms rms 0.00000, speech rms 0.2395, ratio -99.0 dB, pause 1.315 s -> pass (absolute)
+CLOSURE 046016 tail silence 0.695 s, last-200ms rms 0.00000, speech rms 0.2415, ratio -99.0 dB, pause 1.338 s -> pass (absolute)
+CLOSURE 046017 tail silence 0.904 s, last-200ms rms 0.00000, speech rms 0.2432, ratio -99.0 dB, pause 1.788 s -> pass (absolute)
+CLOSURE 046018 tail silence 0.766 s, last-200ms rms 0.00000, speech rms 0.2290, ratio -99.0 dB, pause 1.422 s -> pass (absolute)
+CLOSURE 046019 tail silence 0.586 s, last-200ms rms 0.00000, speech rms 0.2390, ratio -99.0 dB, pause 1.154 s -> pass (absolute)
+CLOSURE 046020 tail silence 0.346 s, last-200ms rms 0.00000, speech rms 0.2243, ratio -99.0 dB, pause 0.683 s -> pass (absolute)
+CLOSURE 046021 tail silence 0.988 s, last-200ms rms 0.00000, speech rms 0.2187, ratio -99.0 dB, pause 1.917 s -> pass (absolute)
+CLOSURE 046022 tail silence 0.744 s, last-200ms rms 0.00000, speech rms 0.2476, ratio -99.0 dB, pause 1.485 s -> pass (absolute)
+CLOSURE 046023 tail silence 0.934 s, last-200ms rms 0.00000, speech rms 0.2283, ratio -99.0 dB, pause 1.808 s -> pass (absolute)
+CLOSURE 046024 tail silence 0.587 s, last-200ms rms 0.00000, speech rms 0.2390, ratio -99.0 dB, pause 1.132 s -> pass (absolute)
+CLOSURE 046025 tail silence 0.770 s, last-200ms rms 0.00000, speech rms 0.2340, ratio -99.0 dB, pause 1.467 s -> pass (absolute)
+CLOSURE 046026 tail silence 0.931 s, last-200ms rms 0.00000, speech rms 0.2472, ratio -99.0 dB, pause 1.828 s -> pass (absolute)
+CLOSURE 046027 tail silence 0.413 s, last-200ms rms 0.00000, speech rms 0.2494, ratio -99.0 dB, pause 0.750 s -> pass (absolute)
+CLOSURE 046028 tail silence 0.558 s, last-200ms rms 0.00000, speech rms 0.2485, ratio -99.0 dB, pause 1.087 s -> pass (absolute)
+CLOSURE 046029 tail silence 0.585 s, last-200ms rms 0.00000, speech rms 0.2250, ratio -99.0 dB, pause 1.167 s -> pass (absolute)
+CLOSURE 046030 tail silence 0.623 s, last-200ms rms 0.00000, speech rms 0.2418, ratio -99.0 dB, pause 1.172 s -> pass (absolute)
+CLOSURE 046031 tail silence 0.648 s, last-200ms rms 0.00000, speech rms 0.2284, ratio -99.0 dB, pause 1.293 s -> pass (absolute)
+CLOSURE 046032 tail silence 0.439 s, last-200ms rms 0.00000, speech rms 0.2483, ratio -99.0 dB, pause 0.872 s -> pass (absolute)
+CLOSURE 046033 tail silence 0.554 s, last-200ms rms 0.00000, speech rms 0.2419, ratio -99.0 dB, pause 1.011 s -> pass (absolute)
+CLOSURE 046034 tail silence 0.991 s, last-200ms rms 0.00000, speech rms 0.2545, ratio -99.0 dB, pause 1.968 s -> pass (absolute)
+CLOSURE 046035 tail silence 0.593 s, last-200ms rms 0.00000, speech rms 0.2372, ratio -99.0 dB, pause 1.155 s -> pass (absolute)
+EDITIONS 046001 128 651 frames (749952 samples, header 16.9520 s) 64 651 frames (749952 samples, header 16.9520 s) leftover 0/0 -> pass
 EDITIONS 046002 128 341 frames (392832 samples, header 8.8380 s) 64 341 frames (392832 samples, header 8.8380 s) leftover 0/0 -> pass
 EDITIONS 046003 128 1001 frames (1153152 samples, header 26.0900 s) 64 1001 frames (1153152 samples, header 26.0900 s) leftover 0/0 -> pass
 EDITIONS 046004 128 1669 frames (1922688 samples, header 43.5360 s) 64 1669 frames (1922688 samples, header 43.5360 s) leftover 0/0 -> pass
@@ -110,5 +105,5 @@ EDITIONS 046032 128 960 frames (1105920 samples, header 25.0070 s) 64 960 frames
 EDITIONS 046033 128 1465 frames (1687680 samples, header 38.1930 s) 64 1465 frames (1687680 samples, header 38.1930 s) leftover 0/0 -> pass
 EDITIONS 046034 128 982 frames (1131264 samples, header 25.5980 s) 64 982 frames (1131264 samples, header 25.5980 s) leftover 0/0 -> pass
 EDITIONS 046035 128 1362 frames (1569024 samples, header 35.5060 s) 64 1362 frames (1569024 samples, header 35.5060 s) leftover 0/0 -> pass
-COVER master has 85 speech segments >= 2.0 s at thr 0.003 (88 in all); record says 85 (not stated in all); 0 with no heard word -> pass
+COVER 85 speech segments >= 2.0 s at thr 0.003, 0 with no heard word -> pass
 GATE PASS 0

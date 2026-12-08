@@ -1,7 +1,5 @@
-SOURCE surah_042.mp3 bytes 21975919 declared 21975919 range-total 21975919 -> True | decoded 1373.426 s vs 1373.426 -> True | frames 52579 leftover 0 -> True
-READ read not named | read mode not stated in spans
-COUNT 042 files 128 54, 64 54, in the table 54, reference 53 ayahs, basmala 000 present -> pass
-SEAM 042000|042001 delta 0 samples
+SOURCE 042.mp3 bytes 21975919 declared 21975919 range-total 21975919 -> True | decoded 1373.426 s vs 1373.426 -> True | frames 52579 leftover 0 -> True
+COUNT 042 files 128 53, 64 53, in the table 53, reference 53 ayahs -> pass
 SEAM 042001|042002 delta 0 samples
 SEAM 042002|042003 delta 0 samples
 SEAM 042003|042004 delta 0 samples
@@ -55,7 +53,6 @@ SEAM 042050|042051 delta 0 samples
 SEAM 042051|042052 delta 0 samples
 SEAM 042052|042053 delta 0 samples
 SEAM worst |delta| 33 samples (tolerance 220)
-CLOSURE 042000 tail silence 0.584 s, last-200ms rms 0.00000 -> pass
 CLOSURE 042001 tail silence 0.688 s, last-200ms rms 0.00000 -> pass
 CLOSURE 042002 tail silence 0.753 s, last-200ms rms 0.00000 -> pass
 CLOSURE 042003 tail silence 1.026 s, last-200ms rms 0.00000 -> pass
@@ -109,9 +106,7 @@ CLOSURE 042050 tail silence 0.440 s, last-200ms rms 0.00000 -> pass
 CLOSURE 042051 tail silence 0.389 s, last-200ms rms 0.00000 -> pass
 CLOSURE 042052 tail silence 0.678 s, last-200ms rms 0.00000 -> pass
 CLOSURE 042053 tail silence 0.581 s, last-200ms rms 0.00000 -> pass
-VOICED-CUT 042008 cut 172.827 s; no qualifying silence run within 2.0 s (nearest 0.606 s away) -> pass
-EDITIONS 042000 128 514 frames (592128 samples, header 13.3610 s) 64 514 frames (592128 samples, header 13.3610 s) leftover 0/0 -> pass
-EDITIONS 042001 128 187 frames (215424 samples, header 4.8290 s) 64 187 frames (215424 samples, header 4.8290 s) leftover 0/0 -> pass
+EDITIONS 042001 128 699 frames (805248 samples, header 18.1900 s) 64 699 frames (805248 samples, header 18.1900 s) leftover 0/0 -> pass
 EDITIONS 042002 128 427 frames (491904 samples, header 11.0980 s) 64 427 frames (491904 samples, header 11.0980 s) leftover 0/0 -> pass
 EDITIONS 042003 128 528 frames (608256 samples, header 13.7200 s) 64 528 frames (608256 samples, header 13.7200 s) leftover 0/0 -> pass
 EDITIONS 042004 128 451 frames (519552 samples, header 11.7120 s) 64 451 frames (519552 samples, header 11.7120 s) leftover 0/0 -> pass
@@ -164,10 +159,10 @@ EDITIONS 042050 128 830 frames (956160 samples, header 21.6120 s) 64 830 frames 
 EDITIONS 042051 128 1343 frames (1547136 samples, header 35.0250 s) 64 1343 frames (1547136 samples, header 35.0250 s) leftover 0/0 -> pass
 EDITIONS 042052 128 1769 frames (2037888 samples, header 46.1540 s) 64 1769 frames (2037888 samples, header 46.1540 s) leftover 0/0 -> pass
 EDITIONS 042053 128 645 frames (743040 samples, header 16.7900 s) 64 645 frames (743040 samples, header 16.7900 s) leftover 0/0 -> pass
-COVER master has 119 speech segments >= 2.0 s at thr 0.003 (121 in all); record says 119 (not stated in all); 1 with no heard word -> pass
+COVER 119 speech segments >= 2.0 s at thr 0.003, 1 with no heard word -> FAIL
 COVER-EXEMPT 1 letter-only ayah: 042001 is حم (2 letter name(s)) -> pass
 COVER-EXEMPT 2 measured silence: before 12.804-13.918 (1.114 s), after 17.535-18.844 (1.309 s) -> pass
-COVER-EXEMPT 3 whole segment inside one file: 042001 13.361-18.190 -> pass
+COVER-EXEMPT 3 whole segment inside one file: 042001 0.000-18.190 -> pass
 COVER-EXEMPT 4 rate: 3.617 s voiced for 2 letter name(s) = 1.808 s/letter, band 1.4-3.3 -> pass
 COVER-EXEMPT 042001 13.918-17.535 -> PASS
 GATE PASS 0

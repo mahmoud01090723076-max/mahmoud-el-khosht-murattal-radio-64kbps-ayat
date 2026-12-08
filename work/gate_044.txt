@@ -1,7 +1,6 @@
 SOURCE surah_044.mp3 bytes 9978819 declared 9978819 range-total 9978819 -> True | decoded 623.600 s vs 623.600 -> True | frames 23875 leftover 0 -> True
 READ read not named | read mode not stated in spans
-COUNT 044 files 128 60, 64 60, in the table 60, reference 59 ayahs, basmala 000 present -> pass
-SEAM 044000|044001 delta 0 samples
+COUNT 044 files 128 59, 64 59, in the table 59, reference 59 ayahs -> pass
 SEAM 044001|044002 delta 0 samples
 SEAM 044002|044003 delta 0 samples
 SEAM 044003|044004 delta -6 samples
@@ -61,7 +60,6 @@ SEAM 044056|044057 delta 0 samples
 SEAM 044057|044058 delta 0 samples
 SEAM 044058|044059 delta 0 samples
 SEAM worst |delta| 41 samples (tolerance 220)
-CLOSURE 044000 tail silence 0.424 s, last-200ms rms 0.00000 -> pass
 CLOSURE 044001 tail silence 0.374 s, last-200ms rms 0.00000 -> pass
 CLOSURE 044002 tail silence 0.669 s, last-200ms rms 0.00000 -> pass
 CLOSURE 044003 tail silence 0.592 s, last-200ms rms 0.00000 -> pass
@@ -121,26 +119,7 @@ CLOSURE 044056 tail silence 0.409 s, last-200ms rms 0.00000 -> pass
 CLOSURE 044057 tail silence 0.550 s, last-200ms rms 0.00000 -> pass
 CLOSURE 044058 tail silence 0.505 s, last-200ms rms 0.00000 -> pass
 CLOSURE 044059 tail silence 0.627 s, last-200ms rms 0.00000 -> pass
-VOICED-CUT 044002 cut 21.822 s; no qualifying silence run within 2.0 s (nearest 0.669 s away) -> pass
-VOICED-CUT 044006 cut 69.495 s; no qualifying silence run within 2.0 s (nearest 1.004 s away) -> pass
-VOICED-CUT 044007 cut 83.383 s; no qualifying silence run within 2.0 s (nearest 0.577 s away) -> pass
-VOICED-CUT 044008 cut 101.112 s; no qualifying silence run within 2.0 s (nearest 0.585 s away) -> pass
-VOICED-CUT 044010 cut 118.283 s; no qualifying silence run within 2.0 s (nearest 0.336 s away) -> pass
-VOICED-CUT 044013 cut 147.591 s; no qualifying silence run within 2.0 s (nearest 0.509 s away) -> pass
-VOICED-CUT 044014 cut 157.457 s; no qualifying silence run within 2.0 s (nearest 0.481 s away) -> pass
-VOICED-CUT 044024 cut 273.806 s; no qualifying silence run within 2.0 s (nearest 0.887 s away) -> pass
-VOICED-CUT 044030 cut 330.133 s; no qualifying silence run within 2.0 s (nearest 0.487 s away) -> pass
-VOICED-CUT 044033 cut 362.816 s; no qualifying silence run within 2.0 s (nearest 0.616 s away) -> pass
-VOICED-CUT 044034 cut 371.732 s; no qualifying silence run within 2.0 s (nearest 0.567 s away) -> pass
-VOICED-CUT 044038 cut 424.490 s; no qualifying silence run within 2.0 s (nearest 0.600 s away) -> pass
-VOICED-CUT 044042 cut 472.761 s; no qualifying silence run within 2.0 s (nearest 0.520 s away) -> pass
-VOICED-CUT 044047 cut 500.121 s; no qualifying silence run within 2.0 s (nearest 0.559 s away) -> pass
-VOICED-CUT 044048 cut 509.947 s; no qualifying silence run within 2.0 s (nearest 0.502 s away) -> pass
-VOICED-CUT 044049 cut 518.177 s; no qualifying silence run within 2.0 s (nearest 0.534 s away) -> pass
-VOICED-CUT 044050 cut 527.597 s; no qualifying silence run within 2.0 s (nearest 0.558 s away) -> pass
-VOICED-CUT 044051 cut 535.491 s; no qualifying silence run within 2.0 s (nearest 0.402 s away) -> pass
-EDITIONS 044000 128 504 frames (580608 samples, header 13.1120 s) 64 504 frames (580608 samples, header 13.1120 s) leftover 0/0 -> pass
-EDITIONS 044001 128 143 frames (164736 samples, header 3.6800 s) 64 143 frames (164736 samples, header 3.6800 s) leftover 0/0 -> pass
+EDITIONS 044001 128 645 frames (743040 samples, header 16.7920 s) 64 645 frames (743040 samples, header 16.7920 s) leftover 0/0 -> pass
 EDITIONS 044002 128 195 frames (224640 samples, header 5.0300 s) 64 195 frames (224640 samples, header 5.0300 s) leftover 0/0 -> pass
 EDITIONS 044003 128 673 frames (775296 samples, header 17.5031 s) 64 673 frames (775296 samples, header 17.5031 s) leftover 0/0 -> pass
 EDITIONS 044004 128 269 frames (309888 samples, header 6.9620 s) 64 269 frames (309888 samples, header 6.9620 s) leftover 0/0 -> pass
@@ -199,5 +178,5 @@ EDITIONS 044056 128 506 frames (582912 samples, header 13.1420 s) 64 506 frames 
 EDITIONS 044057 128 390 frames (449280 samples, header 10.1200 s) 64 390 frames (449280 samples, header 10.1200 s) leftover 0/0 -> pass
 EDITIONS 044058 128 438 frames (504576 samples, header 11.3760 s) 64 438 frames (504576 samples, header 11.3760 s) leftover 0/0 -> pass
 EDITIONS 044059 128 305 frames (351360 samples, header 7.8980 s) 64 305 frames (351360 samples, header 7.8980 s) leftover 0/0 -> pass
-COVER master has 74 speech segments >= 2.0 s at thr 0.003 (74 in all); record says 74 (not stated in all); 0 with no heard word -> pass
+COVER 74 speech segments >= 2.0 s at thr 0.003, 0 with no heard word -> pass
 GATE PASS 0
