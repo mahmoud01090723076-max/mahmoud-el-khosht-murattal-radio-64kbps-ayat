@@ -1,0 +1,44 @@
+== 002 uncovered stretches at a 1.0 s floor ==
+27 stretches, 39.79 s total
+  60.486-61.740 (1.25 s) peak rms 0.735
+  408.040-410.000 (1.96 s) peak rms 0.670
+  909.710-911.150 (1.44 s) peak rms 0.832
+  923.890-924.890 (1.00 s) peak rms 0.932
+  1894.260-1895.910 (1.65 s) peak rms 0.673
+  2234.170-2235.230 (1.06 s) peak rms 0.794
+  2432.398-2433.620 (1.22 s) peak rms 0.713
+  2975.090-2976.750 (1.66 s) peak rms 0.579
+  3201.170-3202.483 (1.31 s) peak rms 0.652
+  3992.410-3993.551 (1.14 s) peak rms 0.674
+  4037.970-4039.380 (1.41 s) peak rms 0.691
+  4156.680-4157.795 (1.11 s) peak rms 0.722
+  4350.630-4351.885 (1.26 s) peak rms 0.793
+  4376.990-4378.033 (1.04 s) peak rms 0.635
+  4462.400-4464.050 (1.65 s) peak rms 0.742
+  4643.350-4644.713 (1.36 s) peak rms 0.722
+  5070.610-5071.851 (1.24 s) peak rms 0.599
+  5789.878-5793.580 (3.70 s) peak rms 0.638
+  6124.106-6125.560 (1.45 s) peak rms 0.541
+  6261.210-6263.060 (1.85 s) peak rms 0.682
+  6353.600-6355.000 (1.40 s) peak rms 0.663
+  6500.838-6502.640 (1.80 s) peak rms 0.693
+  7036.317-7037.710 (1.39 s) peak rms 0.700
+  7317.520-7318.553 (1.03 s) peak rms 0.699
+  7899.156-7900.360 (1.20 s) peak rms 0.519
+  8327.040-8328.936 (1.90 s) peak rms 0.594
+  8634.903-8636.180 (1.28 s) peak rms 0.472
+== 002 tokens lost since the pre-repair read ==
+  pre-repair source: ./work/mainread_src/002001.before_gaps.json (6832 words), current 6325 words
+  removed by the read cleaning (recorded): 454
+  LOST, not recorded as a cleaning removal: 11
+    1894.51- 1895.91  فلن           inside repair window [1889.022, 1894.51]
+    2035.81- 2037.21  وانتم         inside repair window [2024.445, 2035.81]
+    2975.35- 2976.75  أن            inside repair window [2970.687, 2975.35]
+    3992.32- 3993.72  185.          inside repair window [3979.507, 3992.32]
+    4462.83- 4464.05  ستبعوا        inside repair window [4450.74, 4462.83]
+    4528.43- 4529.83  ومثل          inside repair window [4517.35, 4528.27]
+    5593.73- 5595.13  182           inside repair window [5579.07, 5593.862]
+    5792.04- 5793.44  سلبني         inside repair window [5789.878, 5792.04]
+    5794.84- 5795.52  لكم           inside repair window [5789.878, 5794.84]
+    6261.66- 6263.06  ولو           inside repair window [6253.269, 6261.66]
+    6912.57- 6913.97  30.           inside repair window [6895.097, 6912.705]
