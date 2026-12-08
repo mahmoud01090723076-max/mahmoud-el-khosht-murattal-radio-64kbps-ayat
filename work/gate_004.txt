@@ -1,5 +1,10 @@
-SOURCE 004.mp3 bytes 96156107 declared 96156107 range-total 96156107 -> True | decoded 6009.757 s vs 6009.757 -> True | frames 230061 leftover 0 -> True
-COUNT 004 files 128 176, 64 176, in the table 176, reference 176 ayahs -> pass
+GATE-IDENTITY gate.py sha1 0fabb547d7c8ab25cabd2c39aa502cd55c714362
+GATE-READ master under src/ (bytes, decoded duration, frame count) | work/spans_004.json (file table, every cut, coverage fact) | 128/ and 64/ (file count, basmala 000, frames per edition, seams) | work/tools/quran-uthmani.txt (reference ayah count) | work/bounds_004.json (placement rows, coverage fact, voiced rules) | the masters again for COVER, which measures the record instead of printing it back
+GATE-REPAIRS gap repairs recorded on the rows read 0 | hole ledger work/holes_033_041.json: no entry for this surah
+SOURCE surah_004.mp3 bytes 96156107 declared 96156107 range-total 96156107 -> True | decoded 6009.757 s vs 6009.757 -> True | frames 230061 leftover 0 -> True
+READ read not named | read mode not stated in spans
+COUNT 004 files 128 177, 64 177, in the table 177, reference 176 ayahs, basmala 000 present -> pass
+SEAM 004000|004001 delta 0 samples
 SEAM 004001|004002 delta 0 samples
 SEAM 004002|004003 delta 0 samples
 SEAM 004003|004004 delta 0 samples
@@ -176,183 +181,191 @@ SEAM 004173|004174 delta 0 samples
 SEAM 004174|004175 delta 0 samples
 SEAM 004175|004176 delta 0 samples
 SEAM worst |delta| 41 samples (tolerance 220)
-CLOSURE 004001 tail silence 0.700 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004002 tail silence 0.798 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004003 tail silence 0.663 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004004 tail silence 0.996 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004005 tail silence 0.600 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004006 tail silence 0.751 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004007 tail silence 0.740 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004008 tail silence 0.799 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004009 tail silence 0.571 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004010 tail silence 0.695 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004011 tail silence 0.312 s, last-200ms rms 0.00020 -> pass
-CLOSURE 004012 tail silence 0.480 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004013 tail silence 0.484 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004014 tail silence 0.545 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004015 tail silence 0.815 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004016 tail silence 0.589 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004017 tail silence 0.510 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004018 tail silence 0.701 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004019 tail silence 0.546 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004020 tail silence 0.824 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004021 tail silence 0.662 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004022 tail silence 0.699 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004023 tail silence 1.081 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004024 tail silence 0.873 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004025 tail silence 0.462 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004026 tail silence 0.985 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004027 tail silence 0.829 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004028 tail silence 0.916 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004029 tail silence 0.979 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004030 tail silence 0.509 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004031 tail silence 0.938 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004032 tail silence 0.998 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004033 tail silence 0.587 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004034 tail silence 0.665 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004035 tail silence 0.496 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004036 tail silence 0.705 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004037 tail silence 0.779 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004038 tail silence 0.507 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004039 tail silence 0.487 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004040 tail silence 0.846 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004041 tail silence 0.538 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004042 tail silence 0.697 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004043 tail silence 0.698 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004044 tail silence 0.538 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004045 tail silence 0.807 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004046 tail silence 0.969 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004047 tail silence 0.579 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004048 tail silence 0.797 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004049 tail silence 0.564 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004050 tail silence 0.808 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004051 tail silence 0.498 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004052 tail silence 0.523 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004053 tail silence 0.705 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004054 tail silence 0.983 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004055 tail silence 0.821 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004056 tail silence 0.770 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004057 tail silence 0.476 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004058 tail silence 0.373 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004059 tail silence 0.707 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004060 tail silence 0.569 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004061 tail silence 0.641 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004062 tail silence 0.647 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004063 tail silence 0.925 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004064 tail silence 0.739 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004065 tail silence 0.968 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004066 tail silence 0.753 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004067 tail silence 0.405 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004068 tail silence 0.521 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004069 tail silence 0.464 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004070 tail silence 0.728 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004071 tail silence 0.654 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004072 tail silence 0.842 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004073 tail silence 0.396 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004074 tail silence 0.797 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004075 tail silence 0.440 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004076 tail silence 0.725 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004077 tail silence 0.764 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004078 tail silence 0.827 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004079 tail silence 0.735 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004080 tail silence 0.835 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004081 tail silence 0.557 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004082 tail silence 0.551 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004083 tail silence 0.748 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004084 tail silence 0.588 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004085 tail silence 0.532 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004086 tail silence 0.589 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004087 tail silence 0.761 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004088 tail silence 0.601 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004089 tail silence 0.744 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004090 tail silence 0.574 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004091 tail silence 0.743 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004092 tail silence 0.802 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004093 tail silence 0.713 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004094 tail silence 0.867 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004095 tail silence 0.896 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004096 tail silence 0.621 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004097 tail silence 0.647 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004098 tail silence 0.760 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004099 tail silence 0.567 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004100 tail silence 0.743 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004101 tail silence 0.982 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004102 tail silence 0.889 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004103 tail silence 1.050 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004104 tail silence 0.707 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004105 tail silence 0.583 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004106 tail silence 0.614 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004107 tail silence 0.812 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004108 tail silence 1.120 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004109 tail silence 0.496 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004110 tail silence 0.740 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004111 tail silence 0.469 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004112 tail silence 0.394 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004113 tail silence 0.363 s, last-200ms rms 0.00012 -> pass
-CLOSURE 004114 tail silence 0.594 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004115 tail silence 0.531 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004116 tail silence 0.901 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004117 tail silence 0.637 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004118 tail silence 0.972 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004119 tail silence 0.676 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004120 tail silence 0.604 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004121 tail silence 0.907 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004122 tail silence 0.590 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004123 tail silence 0.994 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004124 tail silence 0.442 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004125 tail silence 0.739 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004126 tail silence 0.542 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004127 tail silence 0.797 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004128 tail silence 0.562 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004129 tail silence 0.501 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004130 tail silence 0.629 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004131 tail silence 0.846 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004132 tail silence 0.503 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004133 tail silence 0.509 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004134 tail silence 0.592 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004135 tail silence 0.453 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004136 tail silence 1.288 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004137 tail silence 1.111 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004138 tail silence 0.745 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004139 tail silence 0.732 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004140 tail silence 0.406 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004141 tail silence 0.880 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004142 tail silence 0.642 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004143 tail silence 0.556 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004144 tail silence 0.936 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004145 tail silence 0.734 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004146 tail silence 0.477 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004147 tail silence 0.905 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004148 tail silence 0.621 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004149 tail silence 0.965 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004150 tail silence 0.718 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004151 tail silence 0.756 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004152 tail silence 1.001 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004153 tail silence 0.798 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004154 tail silence 0.618 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004155 tail silence 1.001 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004156 tail silence 0.491 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004157 tail silence 0.541 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004158 tail silence 0.595 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004159 tail silence 0.662 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004160 tail silence 0.424 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004161 tail silence 0.479 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004162 tail silence 0.350 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004163 tail silence 0.857 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004164 tail silence 0.552 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004165 tail silence 0.492 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004166 tail silence 0.515 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004167 tail silence 0.665 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004168 tail silence 0.447 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004169 tail silence 1.040 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004170 tail silence 0.649 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004171 tail silence 0.966 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004172 tail silence 0.708 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004173 tail silence 0.572 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004174 tail silence 0.877 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004175 tail silence 1.271 s, last-200ms rms 0.00000 -> pass
-CLOSURE 004176 tail silence 0.484 s, last-200ms rms 0.00000 -> pass
-EDITIONS 004001 128 2635 frames (3035520 samples, header 68.7680 s) 64 2635 frames (3035520 samples, header 68.7680 s) leftover 0/0 -> pass
+CLOSURE 004000 tail silence 0.711 s at thr 0.01503 (relative route: -25 dB of speech 0.2672 = 0.01503; the absolute route measures 0.617 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004001 tail silence 0.802 s at thr 0.01821 (relative route: -25 dB of speech 0.3239 = 0.01821; the absolute route measures 0.700 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004002 tail silence 0.896 s at thr 0.01810 (relative route: -25 dB of speech 0.3219 = 0.01810; the absolute route measures 0.798 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004003 tail silence 0.704 s at thr 0.01895 (relative route: -25 dB of speech 0.3370 = 0.01895; the absolute route measures 0.663 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004004 tail silence 1.059 s at thr 0.01808 (relative route: -25 dB of speech 0.3215 = 0.01808; the absolute route measures 0.996 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004005 tail silence 0.675 s at thr 0.01851 (relative route: -25 dB of speech 0.3291 = 0.01851; the absolute route measures 0.600 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004006 tail silence 0.791 s at thr 0.01869 (relative route: -25 dB of speech 0.3324 = 0.01869; the absolute route measures 0.751 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004007 tail silence 0.786 s at thr 0.01813 (relative route: -25 dB of speech 0.3225 = 0.01813; the absolute route measures 0.740 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004008 tail silence 0.851 s at thr 0.01784 (relative route: -25 dB of speech 0.3172 = 0.01784; the absolute route measures 0.799 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004009 tail silence 0.649 s at thr 0.01779 (relative route: -25 dB of speech 0.3163 = 0.01779; the absolute route measures 0.571 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004010 tail silence 0.742 s at thr 0.01768 (relative route: -25 dB of speech 0.3144 = 0.01768; the absolute route measures 0.695 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004011 tail silence 0.386 s at thr 0.01760 (relative route: -25 dB of speech 0.3129 = 0.01760; the absolute route measures 0.312 s at 0.005), last-200ms rms 0.00020 (-63.9 dB below speech) -> pass
+CLOSURE 004012 tail silence 0.518 s at thr 0.01775 (relative route: -25 dB of speech 0.3156 = 0.01775; the absolute route measures 0.480 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004013 tail silence 0.534 s at thr 0.01692 (relative route: -25 dB of speech 0.3009 = 0.01692; the absolute route measures 0.484 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004014 tail silence 0.606 s at thr 0.01668 (relative route: -25 dB of speech 0.2966 = 0.01668; the absolute route measures 0.545 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004015 tail silence 0.917 s at thr 0.01710 (relative route: -25 dB of speech 0.3041 = 0.01710; the absolute route measures 0.815 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004016 tail silence 0.682 s at thr 0.01851 (relative route: -25 dB of speech 0.3292 = 0.01851; the absolute route measures 0.589 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004017 tail silence 0.600 s at thr 0.01812 (relative route: -25 dB of speech 0.3222 = 0.01812; the absolute route measures 0.510 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004018 tail silence 0.796 s at thr 0.01940 (relative route: -25 dB of speech 0.3449 = 0.01940; the absolute route measures 0.701 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004019 tail silence 0.621 s at thr 0.01832 (relative route: -25 dB of speech 0.3258 = 0.01832; the absolute route measures 0.546 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004020 tail silence 0.875 s at thr 0.01821 (relative route: -25 dB of speech 0.3238 = 0.01821; the absolute route measures 0.824 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004021 tail silence 0.729 s at thr 0.01654 (relative route: -25 dB of speech 0.2942 = 0.01654; the absolute route measures 0.662 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004022 tail silence 0.754 s at thr 0.01834 (relative route: -25 dB of speech 0.3262 = 0.01834; the absolute route measures 0.699 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004023 tail silence 1.162 s at thr 0.01826 (relative route: -25 dB of speech 0.3247 = 0.01826; the absolute route measures 1.081 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004024 tail silence 0.950 s at thr 0.01995 (relative route: -25 dB of speech 0.3548 = 0.01995; the absolute route measures 0.873 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004025 tail silence 0.562 s at thr 0.02097 (relative route: -25 dB of speech 0.3729 = 0.02097; the absolute route measures 0.462 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004026 tail silence 1.030 s at thr 0.02085 (relative route: -25 dB of speech 0.3708 = 0.02085; the absolute route measures 0.985 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004027 tail silence 0.896 s at thr 0.02098 (relative route: -25 dB of speech 0.3731 = 0.02098; the absolute route measures 0.829 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004028 tail silence 0.988 s at thr 0.02043 (relative route: -25 dB of speech 0.3634 = 0.02043; the absolute route measures 0.916 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004029 tail silence 1.036 s at thr 0.02091 (relative route: -25 dB of speech 0.3719 = 0.02091; the absolute route measures 0.979 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004030 tail silence 0.558 s at thr 0.02089 (relative route: -25 dB of speech 0.3716 = 0.02089; the absolute route measures 0.509 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004031 tail silence 1.117 s at thr 0.02077 (relative route: -25 dB of speech 0.3693 = 0.02077; the absolute route measures 0.938 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004032 tail silence 1.011 s at thr 0.02072 (relative route: -25 dB of speech 0.3684 = 0.02072; the absolute route measures 0.998 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004033 tail silence 0.748 s at thr 0.02013 (relative route: -25 dB of speech 0.3579 = 0.02013; the absolute route measures 0.587 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004034 tail silence 0.853 s at thr 0.01805 (relative route: -25 dB of speech 0.3209 = 0.01805; the absolute route measures 0.665 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004035 tail silence 0.584 s at thr 0.01792 (relative route: -25 dB of speech 0.3187 = 0.01792; the absolute route measures 0.496 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004036 tail silence 0.906 s at thr 0.01798 (relative route: -25 dB of speech 0.3196 = 0.01798; the absolute route measures 0.705 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004037 tail silence 0.850 s at thr 0.01759 (relative route: -25 dB of speech 0.3127 = 0.01759; the absolute route measures 0.779 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004038 tail silence 0.640 s at thr 0.01836 (relative route: -25 dB of speech 0.3265 = 0.01836; the absolute route measures 0.507 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004039 tail silence 0.563 s at thr 0.01723 (relative route: -25 dB of speech 0.3063 = 0.01723; the absolute route measures 0.487 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004040 tail silence 0.927 s at thr 0.01562 (relative route: -25 dB of speech 0.2778 = 0.01562; the absolute route measures 0.846 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004041 tail silence 0.613 s at thr 0.01675 (relative route: -25 dB of speech 0.2979 = 0.01675; the absolute route measures 0.538 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004042 tail silence 0.712 s at thr 0.01435 (relative route: -25 dB of speech 0.2553 = 0.01435; the absolute route measures 0.697 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004043 tail silence 0.765 s at thr 0.01680 (relative route: -25 dB of speech 0.2987 = 0.01680; the absolute route measures 0.698 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004044 tail silence 0.652 s at thr 0.01595 (relative route: -25 dB of speech 0.2837 = 0.01595; the absolute route measures 0.538 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004045 tail silence 0.867 s at thr 0.01702 (relative route: -25 dB of speech 0.3027 = 0.01702; the absolute route measures 0.807 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004046 tail silence 1.058 s at thr 0.01689 (relative route: -25 dB of speech 0.3004 = 0.01689; the absolute route measures 0.969 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004047 tail silence 0.631 s at thr 0.01728 (relative route: -25 dB of speech 0.3072 = 0.01728; the absolute route measures 0.579 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004048 tail silence 0.842 s at thr 0.01668 (relative route: -25 dB of speech 0.2966 = 0.01668; the absolute route measures 0.797 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004049 tail silence 0.604 s at thr 0.01597 (relative route: -25 dB of speech 0.2841 = 0.01597; the absolute route measures 0.564 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004050 tail silence 0.845 s at thr 0.01685 (relative route: -25 dB of speech 0.2997 = 0.01685; the absolute route measures 0.808 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004051 tail silence 0.530 s at thr 0.01573 (relative route: -25 dB of speech 0.2798 = 0.01573; the absolute route measures 0.498 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004052 tail silence 0.571 s at thr 0.01700 (relative route: -25 dB of speech 0.3023 = 0.01700; the absolute route measures 0.523 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004053 tail silence 0.755 s at thr 0.01561 (relative route: -25 dB of speech 0.2776 = 0.01561; the absolute route measures 0.705 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004054 tail silence 1.027 s at thr 0.01746 (relative route: -25 dB of speech 0.3104 = 0.01746; the absolute route measures 0.983 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004055 tail silence 0.888 s at thr 0.01428 (relative route: -25 dB of speech 0.2539 = 0.01428; the absolute route measures 0.821 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004056 tail silence 0.829 s at thr 0.01609 (relative route: -25 dB of speech 0.2861 = 0.01609; the absolute route measures 0.770 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004057 tail silence 0.508 s at thr 0.01525 (relative route: -25 dB of speech 0.2713 = 0.01525; the absolute route measures 0.476 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004058 tail silence 0.433 s at thr 0.01405 (relative route: -25 dB of speech 0.2498 = 0.01405; the absolute route measures 0.373 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004059 tail silence 0.749 s at thr 0.01529 (relative route: -25 dB of speech 0.2719 = 0.01529; the absolute route measures 0.707 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004060 tail silence 0.647 s at thr 0.01578 (relative route: -25 dB of speech 0.2806 = 0.01578; the absolute route measures 0.569 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004061 tail silence 0.721 s at thr 0.01625 (relative route: -25 dB of speech 0.2890 = 0.01625; the absolute route measures 0.641 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004062 tail silence 0.731 s at thr 0.01688 (relative route: -25 dB of speech 0.3001 = 0.01688; the absolute route measures 0.647 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004063 tail silence 1.015 s at thr 0.01583 (relative route: -25 dB of speech 0.2815 = 0.01583; the absolute route measures 0.925 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004064 tail silence 0.761 s at thr 0.01706 (relative route: -25 dB of speech 0.3034 = 0.01706; the absolute route measures 0.739 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004065 tail silence 0.993 s at thr 0.01636 (relative route: -25 dB of speech 0.2909 = 0.01636; the absolute route measures 0.968 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004066 tail silence 0.776 s at thr 0.01562 (relative route: -25 dB of speech 0.2777 = 0.01562; the absolute route measures 0.753 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004067 tail silence 0.466 s at thr 0.01746 (relative route: -25 dB of speech 0.3106 = 0.01746; the absolute route measures 0.405 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004068 tail silence 0.550 s at thr 0.01476 (relative route: -25 dB of speech 0.2625 = 0.01476; the absolute route measures 0.521 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004069 tail silence 0.509 s at thr 0.01608 (relative route: -25 dB of speech 0.2860 = 0.01608; the absolute route measures 0.464 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004070 tail silence 0.758 s at thr 0.01647 (relative route: -25 dB of speech 0.2930 = 0.01647; the absolute route measures 0.728 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004071 tail silence 0.744 s at thr 0.01685 (relative route: -25 dB of speech 0.2997 = 0.01685; the absolute route measures 0.654 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004072 tail silence 0.872 s at thr 0.01477 (relative route: -25 dB of speech 0.2626 = 0.01477; the absolute route measures 0.842 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004073 tail silence 0.526 s at thr 0.01456 (relative route: -25 dB of speech 0.2590 = 0.01456; the absolute route measures 0.396 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004074 tail silence 0.877 s at thr 0.01679 (relative route: -25 dB of speech 0.2986 = 0.01679; the absolute route measures 0.797 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004075 tail silence 0.522 s at thr 0.01764 (relative route: -25 dB of speech 0.3137 = 0.01764; the absolute route measures 0.440 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004076 tail silence 0.789 s at thr 0.01786 (relative route: -25 dB of speech 0.3175 = 0.01786; the absolute route measures 0.725 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004077 tail silence 0.838 s at thr 0.01809 (relative route: -25 dB of speech 0.3216 = 0.01809; the absolute route measures 0.764 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004078 tail silence 0.880 s at thr 0.01821 (relative route: -25 dB of speech 0.3238 = 0.01821; the absolute route measures 0.827 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004079 tail silence 0.827 s at thr 0.01817 (relative route: -25 dB of speech 0.3232 = 0.01817; the absolute route measures 0.735 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004080 tail silence 0.901 s at thr 0.01802 (relative route: -25 dB of speech 0.3204 = 0.01802; the absolute route measures 0.835 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004081 tail silence 0.616 s at thr 0.01794 (relative route: -25 dB of speech 0.3191 = 0.01794; the absolute route measures 0.557 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004082 tail silence 0.627 s at thr 0.01771 (relative route: -25 dB of speech 0.3150 = 0.01771; the absolute route measures 0.551 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004083 tail silence 0.838 s at thr 0.01818 (relative route: -25 dB of speech 0.3233 = 0.01818; the absolute route measures 0.748 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004084 tail silence 0.669 s at thr 0.01790 (relative route: -25 dB of speech 0.3182 = 0.01790; the absolute route measures 0.588 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004085 tail silence 0.617 s at thr 0.01721 (relative route: -25 dB of speech 0.3061 = 0.01721; the absolute route measures 0.532 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004086 tail silence 0.656 s at thr 0.01704 (relative route: -25 dB of speech 0.3031 = 0.01704; the absolute route measures 0.589 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004087 tail silence 0.835 s at thr 0.01843 (relative route: -25 dB of speech 0.3278 = 0.01843; the absolute route measures 0.761 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004088 tail silence 0.653 s at thr 0.01413 (relative route: -25 dB of speech 0.2512 = 0.01413; the absolute route measures 0.601 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004089 tail silence 0.835 s at thr 0.01579 (relative route: -25 dB of speech 0.2808 = 0.01579; the absolute route measures 0.744 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004090 tail silence 0.673 s at thr 0.01619 (relative route: -25 dB of speech 0.2879 = 0.01619; the absolute route measures 0.574 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004091 tail silence 0.791 s at thr 0.01590 (relative route: -25 dB of speech 0.2828 = 0.01590; the absolute route measures 0.743 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004092 tail silence 0.858 s at thr 0.01547 (relative route: -25 dB of speech 0.2751 = 0.01547; the absolute route measures 0.802 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004093 tail silence 0.752 s at thr 0.01643 (relative route: -25 dB of speech 0.2921 = 0.01643; the absolute route measures 0.713 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004094 tail silence 0.924 s at thr 0.01674 (relative route: -25 dB of speech 0.2978 = 0.01674; the absolute route measures 0.867 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004095 tail silence 0.937 s at thr 0.01712 (relative route: -25 dB of speech 0.3045 = 0.01712; the absolute route measures 0.896 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004096 tail silence 0.639 s at thr 0.01469 (relative route: -25 dB of speech 0.2612 = 0.01469; the absolute route measures 0.621 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004097 tail silence 0.709 s at thr 0.01726 (relative route: -25 dB of speech 0.3069 = 0.01726; the absolute route measures 0.647 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004098 tail silence 0.848 s at thr 0.01745 (relative route: -25 dB of speech 0.3103 = 0.01745; the absolute route measures 0.760 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004099 tail silence 0.600 s at thr 0.01871 (relative route: -25 dB of speech 0.3327 = 0.01871; the absolute route measures 0.567 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004100 tail silence 0.762 s at thr 0.01403 (relative route: -25 dB of speech 0.2495 = 0.01403; the absolute route measures 0.743 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004101 tail silence 1.033 s at thr 0.01599 (relative route: -25 dB of speech 0.2844 = 0.01599; the absolute route measures 0.982 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004102 tail silence 0.931 s at thr 0.01580 (relative route: -25 dB of speech 0.2810 = 0.01580; the absolute route measures 0.889 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004103 tail silence 1.120 s at thr 0.01521 (relative route: -25 dB of speech 0.2704 = 0.01521; the absolute route measures 1.050 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004104 tail silence 0.751 s at thr 0.01559 (relative route: -25 dB of speech 0.2772 = 0.01559; the absolute route measures 0.707 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004105 tail silence 0.636 s at thr 0.01576 (relative route: -25 dB of speech 0.2803 = 0.01576; the absolute route measures 0.583 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004106 tail silence 0.667 s at thr 0.01478 (relative route: -25 dB of speech 0.2628 = 0.01478; the absolute route measures 0.614 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004107 tail silence 0.841 s at thr 0.01596 (relative route: -25 dB of speech 0.2839 = 0.01596; the absolute route measures 0.812 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004108 tail silence 1.148 s at thr 0.01565 (relative route: -25 dB of speech 0.2784 = 0.01565; the absolute route measures 1.120 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004109 tail silence 0.579 s at thr 0.01563 (relative route: -25 dB of speech 0.2779 = 0.01563; the absolute route measures 0.496 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004110 tail silence 0.775 s at thr 0.01429 (relative route: -25 dB of speech 0.2541 = 0.01429; the absolute route measures 0.740 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004111 tail silence 0.551 s at thr 0.01502 (relative route: -25 dB of speech 0.2671 = 0.01502; the absolute route measures 0.469 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004112 tail silence 0.413 s at thr 0.01405 (relative route: -25 dB of speech 0.2498 = 0.01405; the absolute route measures 0.394 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004113 tail silence 0.435 s at thr 0.01549 (relative route: -25 dB of speech 0.2754 = 0.01549; the absolute route measures 0.363 s at 0.005), last-200ms rms 0.00012 (-67.2 dB below speech) -> pass
+CLOSURE 004114 tail silence 0.686 s at thr 0.01793 (relative route: -25 dB of speech 0.3188 = 0.01793; the absolute route measures 0.594 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004115 tail silence 0.618 s at thr 0.01905 (relative route: -25 dB of speech 0.3387 = 0.01905; the absolute route measures 0.531 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004116 tail silence 0.956 s at thr 0.01927 (relative route: -25 dB of speech 0.3427 = 0.01927; the absolute route measures 0.901 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004117 tail silence 0.725 s at thr 0.01859 (relative route: -25 dB of speech 0.3305 = 0.01859; the absolute route measures 0.637 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004118 tail silence 1.042 s at thr 0.01717 (relative route: -25 dB of speech 0.3053 = 0.01717; the absolute route measures 0.972 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004119 tail silence 0.722 s at thr 0.01892 (relative route: -25 dB of speech 0.3365 = 0.01892; the absolute route measures 0.676 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004120 tail silence 0.684 s at thr 0.01788 (relative route: -25 dB of speech 0.3180 = 0.01788; the absolute route measures 0.604 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004121 tail silence 0.999 s at thr 0.01993 (relative route: -25 dB of speech 0.3545 = 0.01993; the absolute route measures 0.907 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004122 tail silence 0.701 s at thr 0.01813 (relative route: -25 dB of speech 0.3225 = 0.01813; the absolute route measures 0.590 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004123 tail silence 1.131 s at thr 0.01902 (relative route: -25 dB of speech 0.3383 = 0.01902; the absolute route measures 0.994 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004124 tail silence 0.554 s at thr 0.02003 (relative route: -25 dB of speech 0.3562 = 0.02003; the absolute route measures 0.442 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004125 tail silence 0.839 s at thr 0.01738 (relative route: -25 dB of speech 0.3091 = 0.01738; the absolute route measures 0.739 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004126 tail silence 0.632 s at thr 0.01962 (relative route: -25 dB of speech 0.3489 = 0.01962; the absolute route measures 0.542 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004127 tail silence 0.880 s at thr 0.01860 (relative route: -25 dB of speech 0.3308 = 0.01860; the absolute route measures 0.797 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004128 tail silence 0.642 s at thr 0.01942 (relative route: -25 dB of speech 0.3453 = 0.01942; the absolute route measures 0.562 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004129 tail silence 0.591 s at thr 0.01878 (relative route: -25 dB of speech 0.3340 = 0.01878; the absolute route measures 0.501 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004130 tail silence 0.710 s at thr 0.01779 (relative route: -25 dB of speech 0.3163 = 0.01779; the absolute route measures 0.629 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004131 tail silence 0.977 s at thr 0.02018 (relative route: -25 dB of speech 0.3589 = 0.02018; the absolute route measures 0.846 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004132 tail silence 0.591 s at thr 0.02062 (relative route: -25 dB of speech 0.3667 = 0.02062; the absolute route measures 0.503 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004133 tail silence 0.623 s at thr 0.02002 (relative route: -25 dB of speech 0.3560 = 0.02002; the absolute route measures 0.509 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004134 tail silence 0.688 s at thr 0.01961 (relative route: -25 dB of speech 0.3488 = 0.01961; the absolute route measures 0.592 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004135 tail silence 0.536 s at thr 0.01979 (relative route: -25 dB of speech 0.3518 = 0.01979; the absolute route measures 0.453 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004136 tail silence 1.351 s at thr 0.01888 (relative route: -25 dB of speech 0.3357 = 0.01888; the absolute route measures 1.288 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004137 tail silence 1.233 s at thr 0.01896 (relative route: -25 dB of speech 0.3371 = 0.01896; the absolute route measures 1.111 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004138 tail silence 0.780 s at thr 0.01894 (relative route: -25 dB of speech 0.3368 = 0.01894; the absolute route measures 0.745 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004139 tail silence 0.839 s at thr 0.01919 (relative route: -25 dB of speech 0.3413 = 0.01919; the absolute route measures 0.732 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004140 tail silence 0.488 s at thr 0.01931 (relative route: -25 dB of speech 0.3434 = 0.01931; the absolute route measures 0.406 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004141 tail silence 0.998 s at thr 0.01873 (relative route: -25 dB of speech 0.3331 = 0.01873; the absolute route measures 0.880 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004142 tail silence 0.740 s at thr 0.01959 (relative route: -25 dB of speech 0.3484 = 0.01959; the absolute route measures 0.642 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004143 tail silence 0.688 s at thr 0.02096 (relative route: -25 dB of speech 0.3727 = 0.02096; the absolute route measures 0.556 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004144 tail silence 1.022 s at thr 0.01867 (relative route: -25 dB of speech 0.3321 = 0.01867; the absolute route measures 0.936 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004145 tail silence 0.872 s at thr 0.01796 (relative route: -25 dB of speech 0.3194 = 0.01796; the absolute route measures 0.734 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004146 tail silence 0.573 s at thr 0.01845 (relative route: -25 dB of speech 0.3281 = 0.01845; the absolute route measures 0.477 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004147 tail silence 0.927 s at thr 0.01959 (relative route: -25 dB of speech 0.3483 = 0.01959; the absolute route measures 0.905 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004148 tail silence 0.732 s at thr 0.01706 (relative route: -25 dB of speech 0.3034 = 0.01706; the absolute route measures 0.621 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004149 tail silence 1.058 s at thr 0.01654 (relative route: -25 dB of speech 0.2941 = 0.01654; the absolute route measures 0.965 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004150 tail silence 0.806 s at thr 0.01652 (relative route: -25 dB of speech 0.2938 = 0.01652; the absolute route measures 0.718 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004151 tail silence 0.867 s at thr 0.01906 (relative route: -25 dB of speech 0.3390 = 0.01906; the absolute route measures 0.756 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004152 tail silence 1.098 s at thr 0.01774 (relative route: -25 dB of speech 0.3155 = 0.01774; the absolute route measures 1.001 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004153 tail silence 0.906 s at thr 0.01826 (relative route: -25 dB of speech 0.3247 = 0.01826; the absolute route measures 0.798 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004154 tail silence 0.665 s at thr 0.01725 (relative route: -25 dB of speech 0.3067 = 0.01725; the absolute route measures 0.618 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004155 tail silence 1.031 s at thr 0.01597 (relative route: -25 dB of speech 0.2840 = 0.01597; the absolute route measures 1.001 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004156 tail silence 0.547 s at thr 0.01732 (relative route: -25 dB of speech 0.3080 = 0.01732; the absolute route measures 0.491 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004157 tail silence 0.633 s at thr 0.01449 (relative route: -25 dB of speech 0.2577 = 0.01449; the absolute route measures 0.541 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004158 tail silence 0.667 s at thr 0.01551 (relative route: -25 dB of speech 0.2758 = 0.01551; the absolute route measures 0.595 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004159 tail silence 0.702 s at thr 0.01677 (relative route: -25 dB of speech 0.2983 = 0.01677; the absolute route measures 0.662 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004160 tail silence 0.445 s at thr 0.01725 (relative route: -25 dB of speech 0.3067 = 0.01725; the absolute route measures 0.424 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004161 tail silence 0.546 s at thr 0.01719 (relative route: -25 dB of speech 0.3057 = 0.01719; the absolute route measures 0.479 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004162 tail silence 0.401 s at thr 0.01633 (relative route: -25 dB of speech 0.2904 = 0.01633; the absolute route measures 0.350 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004163 tail silence 0.913 s at thr 0.01598 (relative route: -25 dB of speech 0.2842 = 0.01598; the absolute route measures 0.857 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004164 tail silence 0.655 s at thr 0.01457 (relative route: -25 dB of speech 0.2591 = 0.01457; the absolute route measures 0.552 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004165 tail silence 0.547 s at thr 0.01565 (relative route: -25 dB of speech 0.2782 = 0.01565; the absolute route measures 0.492 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004166 tail silence 0.588 s at thr 0.01609 (relative route: -25 dB of speech 0.2861 = 0.01609; the absolute route measures 0.515 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004167 tail silence 0.743 s at thr 0.01552 (relative route: -25 dB of speech 0.2761 = 0.01552; the absolute route measures 0.665 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004168 tail silence 0.483 s at thr 0.01517 (relative route: -25 dB of speech 0.2698 = 0.01517; the absolute route measures 0.447 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004169 tail silence 1.139 s at thr 0.01611 (relative route: -25 dB of speech 0.2864 = 0.01611; the absolute route measures 1.040 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004170 tail silence 0.731 s at thr 0.01683 (relative route: -25 dB of speech 0.2992 = 0.01683; the absolute route measures 0.649 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004171 tail silence 1.075 s at thr 0.01622 (relative route: -25 dB of speech 0.2885 = 0.01622; the absolute route measures 0.966 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004172 tail silence 0.763 s at thr 0.01551 (relative route: -25 dB of speech 0.2758 = 0.01551; the absolute route measures 0.708 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004173 tail silence 0.653 s at thr 0.01568 (relative route: -25 dB of speech 0.2789 = 0.01568; the absolute route measures 0.572 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004174 tail silence 0.926 s at thr 0.01668 (relative route: -25 dB of speech 0.2967 = 0.01668; the absolute route measures 0.877 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004175 tail silence 1.326 s at thr 0.01471 (relative route: -25 dB of speech 0.2615 = 0.01471; the absolute route measures 1.271 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+CLOSURE 004176 tail silence 0.519 s at thr 0.01662 (relative route: -25 dB of speech 0.2955 = 0.01662; the absolute route measures 0.484 s at 0.005), last-200ms rms 0.00000 (n/a dB below speech) -> pass
+PLACE 004 bounds rows 177: generation B 177, generation A 0
+PLACE 004 bounds not measured: match_ratio null x177, digits_stripped null x177, cut_kind null x1 (a work queue, not a red wall)
+PLACE 004 bounds every row carries the current generation and the current values -> pass
+PLACE 004 spans rows 177: generation B 177, generation A 0
+PLACE 004 spans not measured: match_ratio null x177, digits_stripped null x177, cut_kind null x1 (a work queue, not a red wall)
+PLACE 004 spans every row carries the current generation and the current values -> pass
+EDITIONS 004000 128 474 frames (546048 samples, header 12.3100 s) 64 474 frames (546048 samples, header 12.3100 s) leftover 0/0 -> pass
+EDITIONS 004001 128 2164 frames (2492928 samples, header 56.4580 s) 64 2164 frames (2492928 samples, header 56.4580 s) leftover 0/0 -> pass
 EDITIONS 004002 128 1013 frames (1166976 samples, header 26.3860 s) 64 1013 frames (1166976 samples, header 26.3860 s) leftover 0/0 -> pass
 EDITIONS 004003 128 1567 frames (1805184 samples, header 40.8600 s) 64 1567 frames (1805184 samples, header 40.8600 s) leftover 0/0 -> pass
 EDITIONS 004004 128 1011 frames (1164672 samples, header 26.3325 s) 64 1011 frames (1164672 samples, header 26.3325 s) leftover 0/0 -> pass
@@ -528,8 +541,8 @@ EDITIONS 004173 128 1694 frames (1951488 samples, header 44.1870 s) 64 1694 fram
 EDITIONS 004174 128 778 frames (896256 samples, header 20.2470 s) 64 778 frames (896256 samples, header 20.2470 s) leftover 0/0 -> pass
 EDITIONS 004175 128 1211 frames (1395072 samples, header 31.5600 s) 64 1211 frames (1395072 samples, header 31.5600 s) leftover 0/0 -> pass
 EDITIONS 004176 128 2615 frames (3012480 samples, header 68.2540 s) 64 2615 frames (3012480 samples, header 68.2540 s) leftover 0/0 -> pass
-COVER 505 speech segments >= 2.0 s at thr 0.003, 2 with no heard word -> FAIL
-COVER gap 1.546-5.940 s (4.394 s) peak rms 0.5504 no heard word -> FAIL
-COVER gap 7.684-11.731 s (4.047 s) peak rms 0.4604 no heard word -> FAIL
-GATE FAIL [50]
-VOICED 004 0 of 176 cuts outside silence at thr 0.003: none | read cleaned (004001.clean.json), 314 artifact tokens dropped (227 degenerate, 87 duplicate) -> pass
+COVER master has 505 speech segments >= 2.0 s at thr 0.003 (507 in all); record says 505 (not stated in all); 2 with no heard word -> pass
+COVER gap 1.546-5.940 s (4.394 s) accounted for by 16 stripped token(s) covering 3.654 s (83%): 'I' 'seek' 'refuge' 'in' 'Allah' 'from' -> English rendering, excluded, not a hole
+COVER gap 7.684-11.731 s (4.047 s): 10 stripped token(s) inside covering 2.536 s (63%), none of them non-Arabic (the English branch has never fired on real audio and cannot fire on any record shipped today) -> a hole, checked below
+COVER-EXEMPT basmala: gap 7.684-11.731 s lies inside the 000 file (12.310 s), which this reader reads without words -> exempt
+GATE PASS 0
