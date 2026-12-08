@@ -123,7 +123,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 5,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   },
   {
    "file": "063002",
@@ -164,7 +171,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   },
   {
    "file": "063003",
@@ -205,7 +219,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   },
   {
    "file": "063004",
@@ -246,7 +267,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 5,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   },
   {
    "file": "063005",
@@ -287,7 +315,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   },
   {
    "file": "063006",
@@ -328,7 +363,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   },
   {
    "file": "063007",
@@ -369,7 +411,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   },
   {
    "file": "063008",
@@ -410,7 +459,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   },
   {
    "file": "063009",
@@ -451,7 +507,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   },
   {
    "file": "063010",
@@ -492,7 +555,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   },
   {
    "file": "063011",
@@ -533,7 +603,14 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "placed_by": "silence run midpoint (no rule instance recorded)"
   }
  ],
  "source": {
@@ -694,5 +771,11 @@
   "file": "063006",
   "test": "re-encode the published 128k to 64k and compare bytes",
   "result": "128->64 confirmed"
- }
+ },
+ "repairs": [],
+ "repair_note": "no repairs were needed: the whole-file read covered every speech segment of 2 s or more",
+ "repairs_attempted_no_words": [],
+ "holes_open": [],
+ "spliced": [],
+ "read_file": "work/mainread_src/063001.json"
 }

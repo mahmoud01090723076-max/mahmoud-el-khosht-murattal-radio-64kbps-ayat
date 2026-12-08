@@ -1,0 +1,1021 @@
+{
+ "surah": "059",
+ "ayahs": 24,
+ "audio_s": 799.794,
+ "stream": false,
+ "instrument": "faster-whisper 1.2.1, model small, int8, CPU, language ar, beam 1, word_timestamps on, condition_on_previous_text off passed explicitly, vad_filter off passed explicitly, no_speech_threshold and log_prob_threshold at their defaults, unpadded, read in overlapping parts at silence midpoints (see read_parts)",
+ "reader": "read_source.py",
+ "read": "work/mainread_src/059001.json",
+ "audio": "src/059.mp3",
+ "dropped_heard_words": 0,
+ "dropped_heard_mid": [],
+ "coverage": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "uncovered_min_s": 2.0,
+  "segments_ge_min": 62,
+  "uncovered": []
+ },
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 63,
+  "segments": 63,
+  "gap_merge_s": 0.05,
+  "merged_runs": 0
+ },
+ "tokens": {
+  "expected": 454,
+  "heard": 501,
+  "paired": 447
+ },
+ "merges": [
+  {
+   "heard": "وبالأمرهم",
+   "expected": [
+    "وَبَالَ",
+    "أَمْرِهِمْ"
+   ]
+  }
+ ],
+ "digits_stripped": [
+  {
+   "w": "10",
+   "s": 0.0,
+   "e": 1.98
+  },
+  {
+   "w": "11",
+   "s": 7.3,
+   "e": 8.12
+  },
+  {
+   "w": "12",
+   "s": 12.78,
+   "e": 13.48
+  },
+  {
+   "w": "2.",
+   "s": 23.82,
+   "e": 25.3
+  },
+  {
+   "w": "2.",
+   "s": 38.04,
+   "e": 39.34
+  },
+  {
+   "w": "2.",
+   "s": 125.96,
+   "e": 128.06
+  },
+  {
+   "w": "2.",
+   "s": 147.48,
+   "e": 149.32
+  },
+  {
+   "w": "2.",
+   "s": 190.4,
+   "e": 191.08
+  },
+  {
+   "w": "8.",
+   "s": 270.3,
+   "e": 271.62
+  },
+  {
+   "w": "2.",
+   "s": 290.26,
+   "e": 290.26
+  },
+  {
+   "w": "2.",
+   "s": 352.1,
+   "e": 353.58
+  },
+  {
+   "w": "8.",
+   "s": 370.76,
+   "e": 372.04
+  },
+  {
+   "w": "9.",
+   "s": 388.78,
+   "e": 389.88
+  },
+  {
+   "w": "2.",
+   "s": 396.78,
+   "e": 398.12
+  },
+  {
+   "w": "122",
+   "s": 453.3,
+   "e": 454.68
+  },
+  {
+   "w": "2.",
+   "s": 553.28,
+   "e": 555.3
+  },
+  {
+   "w": "2.",
+   "s": 670.28,
+   "e": 672.02
+  },
+  {
+   "w": "2.",
+   "s": 690.78,
+   "e": 692.24
+  },
+  {
+   "w": "2.",
+   "s": 721.24,
+   "e": 722.9
+  }
+ ],
+ "empty_stripped": [
+  {
+   "w": "-",
+   "s": 454.68,
+   "e": 454.68
+  }
+ ],
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "059001",
+   "before_ayah": "059002",
+   "last_word": "ٱلْحَكِيمُ",
+   "first_word": "هُوَ",
+   "last_word_heard": "الحكيم",
+   "first_word_heard": "هو",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    23.952,
+    25.38
+   ],
+   "cut_s": 24.666,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "059002",
+   "before_ayah": "059003",
+   "last_word": "ٱلْأَبْصَٰرِ",
+   "first_word": "وَلَوْلَآ",
+   "last_word_heard": "الأبصار",
+   "first_word_heard": "ولولا",
+   "segments": [
+    6,
+    7
+   ],
+   "status": "cut",
+   "run": [
+    81.952,
+    83.423
+   ],
+   "cut_s": 82.688,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 4,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "059003",
+   "before_ayah": "059004",
+   "last_word": "ٱلنَّارِ",
+   "first_word": "ذَٰلِكَ",
+   "last_word_heard": "النار",
+   "first_word_heard": "ذلك",
+   "segments": [
+    8,
+    9
+   ],
+   "status": "cut",
+   "run": [
+    103.45,
+    104.388
+   ],
+   "cut_s": 103.919,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "059004",
+   "before_ayah": "059005",
+   "last_word": "ٱلْعِقَابِ",
+   "first_word": "مَا",
+   "last_word_heard": "العقاب",
+   "first_word_heard": "ما",
+   "segments": [
+    10,
+    11
+   ],
+   "status": "cut",
+   "run": [
+    126.204,
+    128.525
+   ],
+   "cut_s": 127.364,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "059005",
+   "before_ayah": "059006",
+   "last_word": "ٱلْفَٰسِقِينَ",
+   "first_word": "وَمَآ",
+   "last_word_heard": "الفاسقين",
+   "first_word_heard": "وما",
+   "segments": [
+    11,
+    12
+   ],
+   "status": "cut",
+   "run": [
+    147.51,
+    149.596
+   ],
+   "cut_s": 148.553,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 6,
+   "after_ayah": "059006",
+   "before_ayah": "059007",
+   "last_word": "قَدِيرٌ",
+   "first_word": "مَّآ",
+   "last_word_heard": "قدير",
+   "first_word_heard": "ما",
+   "segments": [
+    14,
+    15
+   ],
+   "status": "cut",
+   "run": [
+    190.571,
+    192.51
+   ],
+   "cut_s": 191.541,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 7,
+   "after_ayah": "059007",
+   "before_ayah": "059008",
+   "last_word": "ٱلْعِقَابِ",
+   "first_word": "لِلْفُقَرَآءِ",
+   "last_word_heard": "لايقاب",
+   "first_word_heard": "للفقراء",
+   "segments": [
+    19,
+    20
+   ],
+   "status": "cut",
+   "run": [
+    250.855,
+    251.826
+   ],
+   "cut_s": 251.34,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 5,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 8,
+   "after_ayah": "059008",
+   "before_ayah": "059009",
+   "last_word": "ٱلصَّٰدِقُونَ",
+   "first_word": "وَٱلَّذِينَ",
+   "last_word_heard": "الصادقون",
+   "first_word_heard": "والذين",
+   "segments": [
+    22,
+    23
+   ],
+   "status": "cut",
+   "run": [
+    290.308,
+    292.088
+   ],
+   "cut_s": 291.198,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 9,
+   "after_ayah": "059009",
+   "before_ayah": "059010",
+   "last_word": "ٱلْمُفْلِحُونَ",
+   "first_word": "وَٱلَّذِينَ",
+   "last_word_heard": "المفلحون",
+   "first_word_heard": "والذين",
+   "segments": [
+    26,
+    27
+   ],
+   "status": "cut",
+   "run": [
+    352.261,
+    353.661
+   ],
+   "cut_s": 352.961,
+   "cut_kind": "silence_midpoint",
+   "repairs": [
+    {
+     "hole_s": [
+      321.624,
+      330.0
+     ],
+     "window_s": [
+      318.624,
+      333.0
+     ],
+     "words_added": 7,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "059009"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 352.961,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 4,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 10,
+   "after_ayah": "059010",
+   "before_ayah": "059011",
+   "last_word": "رَّحِيمٌ",
+   "first_word": "أَلَمْ",
+   "last_word_heard": "رحيم",
+   "first_word_heard": "ألم",
+   "segments": [
+    29,
+    30
+   ],
+   "status": "cut",
+   "run": [
+    397.272,
+    398.277
+   ],
+   "cut_s": 397.774,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 11,
+   "after_ayah": "059011",
+   "before_ayah": "059012",
+   "last_word": "لَكَٰذِبُونَ",
+   "first_word": "لَئِنْ",
+   "last_word_heard": "لكاذبون",
+   "first_word_heard": "لإن",
+   "segments": [
+    33,
+    34
+   ],
+   "status": "cut",
+   "run": [
+    453.446,
+    454.738
+   ],
+   "cut_s": 454.092,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 4,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 12,
+   "after_ayah": "059012",
+   "before_ayah": "059013",
+   "last_word": "يُنصَرُونَ",
+   "first_word": "لَأَنتُمْ",
+   "last_word_heard": "ينصرون",
+   "first_word_heard": "لأنتم",
+   "segments": [
+    36,
+    37
+   ],
+   "status": "cut",
+   "run": [
+    495.67,
+    497.806
+   ],
+   "cut_s": 496.738,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 13,
+   "after_ayah": "059013",
+   "before_ayah": "059014",
+   "last_word": "يَفْقَهُونَ",
+   "first_word": "لَا",
+   "last_word_heard": "يفقهون",
+   "first_word_heard": "لا",
+   "segments": [
+    38,
+    39
+   ],
+   "status": "cut",
+   "run": [
+    516.035,
+    517.512
+   ],
+   "cut_s": 516.774,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 14,
+   "after_ayah": "059014",
+   "before_ayah": "059015",
+   "last_word": "يَعْقِلُونَ",
+   "first_word": "كَمَثَلِ",
+   "last_word_heard": "يعقلون",
+   "first_word_heard": "كمثل",
+   "segments": [
+    42,
+    43
+   ],
+   "status": "cut",
+   "run": [
+    553.463,
+    555.442
+   ],
+   "cut_s": 554.452,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 4,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 15,
+   "after_ayah": "059015",
+   "before_ayah": "059016",
+   "last_word": "أَلِيمٌ",
+   "first_word": "كَمَثَلِ",
+   "last_word_heard": "أليم",
+   "first_word_heard": "كمثل",
+   "segments": [
+    43,
+    44
+   ],
+   "status": "cut",
+   "run": [
+    568.934,
+    570.603
+   ],
+   "cut_s": 569.768,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 16,
+   "after_ayah": "059016",
+   "before_ayah": "059017",
+   "last_word": "ٱلْعَٰلَمِينَ",
+   "first_word": "فَكَانَ",
+   "last_word_heard": "العالمين",
+   "first_word_heard": "فكان",
+   "segments": [
+    45,
+    46
+   ],
+   "status": "cut",
+   "run": [
+    603.878,
+    604.822
+   ],
+   "cut_s": 604.35,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 17,
+   "after_ayah": "059017",
+   "before_ayah": "059018",
+   "last_word": "ٱلظَّٰلِمِينَ",
+   "first_word": "يَٰٓأَيُّهَا",
+   "last_word_heard": "الظالمين",
+   "first_word_heard": "يا",
+   "segments": [
+    47,
+    48
+   ],
+   "status": "cut",
+   "run": [
+    623.184,
+    624.893
+   ],
+   "cut_s": 624.038,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 18,
+   "after_ayah": "059018",
+   "before_ayah": "059019",
+   "last_word": "تَعْمَلُونَ",
+   "first_word": "وَلَا",
+   "last_word_heard": "تعملون",
+   "first_word_heard": "و",
+   "segments": [
+    49,
+    50
+   ],
+   "status": "cut",
+   "run": [
+    650.91,
+    652.97
+   ],
+   "cut_s": 651.94,
+   "cut_kind": "silence_midpoint",
+   "repairs": [
+    {
+     "hole_s": [
+      624.893,
+      641.841
+     ],
+     "window_s": [
+      621.893,
+      644.841
+     ],
+     "words_added": 13,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "059018"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    },
+    {
+     "hole_s": [
+      643.469,
+      650.91
+     ],
+     "window_s": [
+      640.469,
+      653.91
+     ],
+     "words_added": 5,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "059018"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 651.94,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 19,
+   "after_ayah": "059019",
+   "before_ayah": "059020",
+   "last_word": "ٱلْفَٰسِقُونَ",
+   "first_word": "لَا",
+   "last_word_heard": "الفاسقون",
+   "first_word_heard": "لا",
+   "segments": [
+    51,
+    52
+   ],
+   "status": "cut",
+   "run": [
+    670.444,
+    672.107
+   ],
+   "cut_s": 671.275,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 20,
+   "after_ayah": "059020",
+   "before_ayah": "059021",
+   "last_word": "ٱلْفَآئِزُونَ",
+   "first_word": "لَوْ",
+   "last_word_heard": "الفائزون",
+   "first_word_heard": "لو",
+   "segments": [
+    53,
+    54
+   ],
+   "status": "cut",
+   "run": [
+    690.973,
+    692.492
+   ],
+   "cut_s": 691.732,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 21,
+   "after_ayah": "059021",
+   "before_ayah": "059022",
+   "last_word": "يَتَفَكَّرُونَ",
+   "first_word": "هُوَ",
+   "last_word_heard": "يتفكرون",
+   "first_word_heard": "هو",
+   "segments": [
+    55,
+    56
+   ],
+   "status": "cut",
+   "run": [
+    721.293,
+    723.038
+   ],
+   "cut_s": 722.166,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 22,
+   "after_ayah": "059022",
+   "before_ayah": "059023",
+   "last_word": "ٱلرَّحِيمُ",
+   "first_word": "هُوَ",
+   "last_word_heard": "الرحيب",
+   "first_word_heard": "هو",
+   "segments": [
+    56,
+    57
+   ],
+   "status": "cut",
+   "run": [
+    737.564,
+    739.287
+   ],
+   "cut_s": 738.426,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  },
+  {
+   "boundary": 23,
+   "after_ayah": "059023",
+   "before_ayah": "059024",
+   "last_word": "يُشْرِكُونَ",
+   "first_word": "هُوَ",
+   "straddled_locator_first": {
+    "heard": "هو",
+    "s": 764.78,
+    "e": 767.06,
+    "segments": [
+     58,
+     59
+    ]
+   },
+   "segment_anchor_first": {
+    "expected": "ٱللَّهُ",
+    "heard": "الله",
+    "segment": 59,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
+   "last_word_heard": "يشركون",
+   "first_word_heard": "هو",
+   "segments": [
+    58,
+    59
+   ],
+   "status": "cut",
+   "run": [
+    765.344,
+    766.839
+   ],
+   "cut_s": 766.091,
+   "cut_kind": "segment_route",
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
+   "voiced_seam": {
+    "rule": "owner ruling 7 Dec 2026: no silence between the words, cut at the read's word edge",
+    "expected": {
+     "last": "يُشْرِكُونَ",
+     "first": "هُوَ"
+    },
+    "heard": {
+     "last": [
+      "يشركون",
+      762.74,
+      764.78
+     ],
+     "first": [
+      "هو",
+      764.78,
+      767.06
+     ]
+    },
+    "match_ratio": {
+     "last": 1.0,
+     "first": 1.0
+    },
+    "word_edge_s": 764.78,
+    "segment_covered": [
+     762.74,
+     767.06
+    ],
+    "quietest_frame": {
+     "at_s": 765.467,
+     "rms": 0.0,
+     "from_edge_ms": 687.0
+    },
+    "run_midpoint_s": 766.091,
+    "run": [
+     765.344,
+     766.839
+    ]
+   },
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 23,
+    "cut_s": 766.091,
+    "run": [
+     765.344,
+     766.839
+    ],
+    "midpoint": 766.091,
+    "delta_s": 0.0,
+    "run_rms": 0.00012,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
+  },
+  {
+   "boundary": 24,
+   "after_ayah": "059024",
+   "before_ayah": null,
+   "last_word": "ٱلْحَكِيمُ",
+   "closing": true,
+   "last_word_heard": "الحكيم",
+   "segment": [
+    778.575,
+    788.442
+   ],
+   "status": "cut",
+   "run": [
+    788.442,
+    789.611
+   ],
+   "cut_s": 789.026,
+   "cut_kind": "silence_midpoint",
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
+  }
+ ],
+ "spliced": [
+  {
+   "hole_s": [
+    321.624,
+    330.0
+   ],
+   "window_s": [
+    318.624,
+    333.0
+   ],
+   "words_added": 7,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "059009"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    624.893,
+    641.841
+   ],
+   "window_s": [
+    621.893,
+    644.841
+   ],
+   "words_added": 13,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "059018"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    643.469,
+    650.91
+   ],
+   "window_s": [
+    640.469,
+    653.91
+   ],
+   "words_added": 5,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "059018"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  }
+ ],
+ "repairs": [
+  {
+   "hole_s": [
+    321.624,
+    330.0
+   ],
+   "window_s": [
+    318.624,
+    333.0
+   ],
+   "words_added": 7,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "059009"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    624.893,
+    641.841
+   ],
+   "window_s": [
+    621.893,
+    644.841
+   ],
+   "words_added": 13,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "059018"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    643.469,
+    650.91
+   ],
+   "window_s": [
+    640.469,
+    653.91
+   ],
+   "words_added": 5,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "059018"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  }
+ ],
+ "repair_note": "The boundary envelope comes from the original published file in every case. Only the word pairing for these stretches comes from the targeted second read. 3 region(s), 25 words recovered."
+}

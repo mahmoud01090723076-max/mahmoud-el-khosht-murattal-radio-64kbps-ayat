@@ -108,7 +108,35 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      14.419,
+      18.229
+     ],
+     "window_s": [
+      11.419,
+      21.229
+     ],
+     "words_added": 1,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "069001"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 18.698
   },
   {
    "boundary": 2,
@@ -169,7 +197,49 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 2,
+    "cut_s": 23.818,
+    "run": [
+     23.364,
+     24.271
+    ],
+    "midpoint": 23.818,
+    "delta_s": 0.0,
+    "run_rms": 0.00019,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      19.168,
+      23.364
+     ],
+     "window_s": [
+      16.168,
+      26.364
+     ],
+     "words_added": 1,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "069002"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 23.818
   },
   {
    "boundary": 3,
@@ -230,7 +300,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 3,
+    "cut_s": 31.887,
+    "run": [
+     31.281,
+     32.494
+    ],
+    "midpoint": 31.887,
+    "delta_s": 0.0,
+    "run_rms": 0.00025,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 4,
@@ -263,7 +353,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 5,
@@ -296,7 +392,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 6,
@@ -329,7 +431,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 7,
@@ -362,7 +470,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 8,
@@ -395,7 +509,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 9,
@@ -428,7 +548,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 10,
@@ -521,7 +647,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 10,
+    "cut_s": 112.344,
+    "run": [
+     111.826,
+     112.861
+    ],
+    "midpoint": 112.344,
+    "delta_s": 0.0,
+    "run_rms": 0.0002,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 11,
@@ -554,7 +700,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 12,
@@ -587,7 +739,13 @@
     "delta_s": -0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 13,
@@ -620,7 +778,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 14,
@@ -653,7 +817,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 15,
@@ -686,7 +856,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 16,
@@ -719,7 +895,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 17,
@@ -752,7 +934,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 18,
@@ -785,7 +973,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 19,
@@ -818,7 +1012,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 20,
@@ -851,7 +1051,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 21,
@@ -944,7 +1150,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 21,
+    "cut_s": 229.708,
+    "run": [
+     229.314,
+     230.102
+    ],
+    "midpoint": 229.708,
+    "delta_s": 0.0,
+    "run_rms": 0.00023,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 22,
@@ -977,7 +1203,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 23,
@@ -1010,7 +1242,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 24,
@@ -1043,7 +1281,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 25,
@@ -1076,7 +1320,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 26,
@@ -1169,7 +1419,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 26,
+    "cut_s": 274.004,
+    "run": [
+     273.559,
+     274.449
+    ],
+    "midpoint": 274.004,
+    "delta_s": 0.0,
+    "run_rms": 0.00023,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 27,
@@ -1202,7 +1472,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 28,
@@ -1235,7 +1511,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 29,
@@ -1268,7 +1550,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 30,
@@ -1301,7 +1589,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 31,
@@ -1334,7 +1628,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 32,
@@ -1367,7 +1667,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 33,
@@ -1478,7 +1784,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 33,
+    "cut_s": 327.188,
+    "run": [
+     326.716,
+     327.66
+    ],
+    "midpoint": 327.188,
+    "delta_s": 0.0,
+    "run_rms": 0.00018,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 34,
@@ -1511,7 +1837,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 35,
@@ -1544,7 +1876,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 36,
@@ -1637,7 +1975,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 36,
+    "cut_s": 349.099,
+    "run": [
+     348.652,
+     349.546
+    ],
+    "midpoint": 349.099,
+    "delta_s": 0.0,
+    "run_rms": 0.00014,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 37,
@@ -1670,7 +2028,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 38,
@@ -1703,7 +2067,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 39,
@@ -1736,7 +2106,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 40,
@@ -1769,7 +2145,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 41,
@@ -1802,7 +2184,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 42,
@@ -1835,7 +2223,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 43,
@@ -1868,7 +2262,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 44,
@@ -1961,7 +2361,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 44,
+    "cut_s": 416.1,
+    "run": [
+     415.653,
+     416.547
+    ],
+    "midpoint": 416.1,
+    "delta_s": 0.0,
+    "run_rms": 0.00028,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 45,
@@ -1994,7 +2414,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 46,
@@ -2027,7 +2453,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 47,
@@ -2060,7 +2492,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 48,
@@ -2093,7 +2531,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 49,
@@ -2126,7 +2570,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 50,
@@ -2159,7 +2609,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 51,
@@ -2192,7 +2648,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 52,
@@ -2224,7 +2686,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   }
  ],
  "placement_pass": {
@@ -2240,5 +2708,86 @@
    "match_ratio_null": 104,
    "digits_stripped_null": 104
   }
- }
+ },
+ "spliced": [
+  {
+   "hole_s": [
+    14.419,
+    18.229
+   ],
+   "window_s": [
+    11.419,
+    21.229
+   ],
+   "words_added": 1,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "069001"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    19.168,
+    23.364
+   ],
+   "window_s": [
+    16.168,
+    26.364
+   ],
+   "words_added": 1,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "069002"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  }
+ ],
+ "repairs": [
+  {
+   "hole_s": [
+    14.419,
+    18.229
+   ],
+   "window_s": [
+    11.419,
+    21.229
+   ],
+   "words_added": 1,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "069001"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    19.168,
+    23.364
+   ],
+   "window_s": [
+    16.168,
+    26.364
+   ],
+   "words_added": 1,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "069002"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  }
+ ],
+ "repair_note": "The boundary envelope comes from the original published file in every case. Only the word pairing for these stretches comes from the targeted second read. 2 region(s), 2 words recovered."
 }

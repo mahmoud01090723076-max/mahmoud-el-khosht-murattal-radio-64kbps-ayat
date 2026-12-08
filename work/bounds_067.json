@@ -20,7 +20,15 @@
     "start_s": 7.952,
     "end_s": 12.373,
     "dur_s": 4.421,
-    "peak_rms": 0.6444
+    "peak_rms": 0.6444,
+    "resolution": "RESOLVED: this stretch is the basmala. Pad 6 s re-read of 001.952-018.373, same instrument, at beam 1 and beam 5, returns clean Arabic over it: بسم الله الرحمن الرحيم at 7.592-12.332, with أعوذ بالله من الشيطان الرجيم before it and تبارك الذي بيده الملك وهو على after it. The audio is intact and both beams hear it. The read of 067001 carries English tokens over this same window (the 7.440, name 8.220, of 8.220, Allah, 8.900, the 9.760, Gracious, 9.760, the 9.940, Merciful 10.700, You 11.300, are 12.900), a translation hallucination, so the Arabic pairing could not use them and the segment computed uncovered. A non-Arabic read over an intact stretch is a reader artifact, not a hole: nothing is missing from the audio and no cut moves.",
+    "phrase": "بسم الله الرحمن الرحيم",
+    "status": "resolved_reader_artifact",
+    "re_read_pad_s": 6.0,
+    "re_read_beams": [
+     1,
+     5
+    ]
    }
   ]
  },
@@ -308,7 +316,62 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": false,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 1,
+    "uncovered_s": [
+     {
+      "segment": 1,
+      "start_s": 7.952,
+      "end_s": 12.373,
+      "dur_s": 4.421,
+      "peak_rms": 0.6444
+     }
+    ]
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      4.44,
+      6.883
+     ],
+     "window_s": [
+      1.44,
+      9.883
+     ],
+     "words_added": 2,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "067001"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    },
+    {
+     "hole_s": [
+      19.68,
+      22.831
+     ],
+     "window_s": [
+      16.68,
+      25.831
+     ],
+     "words_added": 2,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "067001"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 23.544
   },
   {
    "boundary": 2,
@@ -366,7 +429,68 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 2,
+    "cut_s": 38.76,
+    "run": [
+     38.239,
+     39.282
+    ],
+    "midpoint": 38.76,
+    "delta_s": 0.0,
+    "run_rms": 0.00027,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      24.258,
+      33.24
+     ],
+     "window_s": [
+      21.258,
+      36.24
+     ],
+     "words_added": 9,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "067002"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    },
+    {
+     "hole_s": [
+      34.371,
+      38.239
+     ],
+     "window_s": [
+      31.371,
+      41.239
+     ],
+     "words_added": 3,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "067002"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 38.76
   },
   {
    "boundary": 3,
@@ -459,7 +583,68 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 3,
+    "cut_s": 60.599,
+    "run": [
+     60.342,
+     60.855
+    ],
+    "midpoint": 60.599,
+    "delta_s": 0.0,
+    "run_rms": 0.0006,
+    "rms_before_cut": 0.00029,
+    "rms_after_cut": 9e-05,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      39.282,
+      45.946
+     ],
+     "window_s": [
+      36.282,
+      48.946
+     ],
+     "words_added": 4,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "067003"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    },
+    {
+     "hole_s": [
+      46.745,
+      53.079
+     ],
+     "window_s": [
+      43.745,
+      56.079
+     ],
+     "words_added": 7,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "067003"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 60.599
   },
   {
    "boundary": 4,
@@ -492,7 +677,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 5,
@@ -525,7 +716,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 6,
@@ -558,7 +755,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 7,
@@ -630,7 +833,13 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 8,
@@ -663,7 +872,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 9,
@@ -696,7 +911,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 10,
@@ -729,7 +950,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 11,
@@ -822,7 +1049,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 11,
+    "cut_s": 190.577,
+    "run": [
+     190.24,
+     190.913
+    ],
+    "midpoint": 190.577,
+    "delta_s": 0.0,
+    "run_rms": 0.00018,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 12,
@@ -855,7 +1102,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 13,
@@ -888,7 +1141,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 14,
@@ -921,7 +1180,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 15,
@@ -954,7 +1219,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 16,
@@ -987,7 +1258,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 17,
@@ -1020,7 +1297,35 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      263.192,
+      275.9
+     ],
+     "window_s": [
+      260.192,
+      278.9
+     ],
+     "words_added": 10,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "067017"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 280.563
   },
   {
    "boundary": 18,
@@ -1053,7 +1358,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 19,
@@ -1086,7 +1397,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 20,
@@ -1119,7 +1436,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 21,
@@ -1152,7 +1475,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 22,
@@ -1245,7 +1574,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 22,
+    "cut_s": 373.173,
+    "run": [
+     372.288,
+     374.058
+    ],
+    "midpoint": 373.173,
+    "delta_s": 0.0,
+    "run_rms": 0.00013,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 23,
@@ -1338,7 +1687,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 23,
+    "cut_s": 392.498,
+    "run": [
+     391.948,
+     393.047
+    ],
+    "midpoint": 392.498,
+    "delta_s": 0.0,
+    "run_rms": 0.0002,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 24,
@@ -1371,7 +1740,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 25,
@@ -1464,7 +1839,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 25,
+    "cut_s": 413.082,
+    "run": [
+     412.492,
+     413.671
+    ],
+    "midpoint": 413.082,
+    "delta_s": 0.0,
+    "run_rms": 0.00022,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 26,
@@ -1497,7 +1892,13 @@
     "delta_s": -0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 27,
@@ -1530,7 +1931,35 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      428.784,
+      442.38
+     ],
+     "window_s": [
+      425.784,
+      445.38
+     ],
+     "words_added": 11,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "067027"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 447.858
   },
   {
    "boundary": 28,
@@ -1563,7 +1992,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 29,
@@ -1656,7 +2091,27 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "voiced_seam_outcome": {
+    "boundary": 29,
+    "cut_s": 485.504,
+    "run": [
+     484.929,
+     486.079
+    ],
+    "midpoint": 485.504,
+    "delta_s": 0.0,
+    "run_rms": 0.00026,
+    "rms_before_cut": 0.0,
+    "rms_after_cut": 0.0,
+    "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   }
   },
   {
    "boundary": 30,
@@ -1688,7 +2143,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   }
  ],
  "placement_pass": {
@@ -1704,5 +2165,336 @@
    "match_ratio_null": 60,
    "digits_stripped_null": 60
   }
- }
+ },
+ "spliced": [
+  {
+   "hole_s": [
+    4.44,
+    6.883
+   ],
+   "window_s": [
+    1.44,
+    9.883
+   ],
+   "words_added": 2,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067001"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    19.68,
+    22.831
+   ],
+   "window_s": [
+    16.68,
+    25.831
+   ],
+   "words_added": 2,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067001"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    24.258,
+    33.24
+   ],
+   "window_s": [
+    21.258,
+    36.24
+   ],
+   "words_added": 9,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067002"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    34.371,
+    38.239
+   ],
+   "window_s": [
+    31.371,
+    41.239
+   ],
+   "words_added": 3,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067002"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    39.282,
+    45.946
+   ],
+   "window_s": [
+    36.282,
+    48.946
+   ],
+   "words_added": 4,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067003"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    46.745,
+    53.079
+   ],
+   "window_s": [
+    43.745,
+    56.079
+   ],
+   "words_added": 7,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067003"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    263.192,
+    275.9
+   ],
+   "window_s": [
+    260.192,
+    278.9
+   ],
+   "words_added": 10,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067017"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    428.784,
+    442.38
+   ],
+   "window_s": [
+    425.784,
+    445.38
+   ],
+   "words_added": 11,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067027"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  }
+ ],
+ "repairs": [
+  {
+   "hole_s": [
+    4.44,
+    6.883
+   ],
+   "window_s": [
+    1.44,
+    9.883
+   ],
+   "words_added": 2,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067001"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    19.68,
+    22.831
+   ],
+   "window_s": [
+    16.68,
+    25.831
+   ],
+   "words_added": 2,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067001"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    24.258,
+    33.24
+   ],
+   "window_s": [
+    21.258,
+    36.24
+   ],
+   "words_added": 9,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067002"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    34.371,
+    38.239
+   ],
+   "window_s": [
+    31.371,
+    41.239
+   ],
+   "words_added": 3,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067002"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    39.282,
+    45.946
+   ],
+   "window_s": [
+    36.282,
+    48.946
+   ],
+   "words_added": 4,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067003"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    46.745,
+    53.079
+   ],
+   "window_s": [
+    43.745,
+    56.079
+   ],
+   "words_added": 7,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067003"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    263.192,
+    275.9
+   ],
+   "window_s": [
+    260.192,
+    278.9
+   ],
+   "words_added": 10,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067017"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    428.784,
+    442.38
+   ],
+   "window_s": [
+    425.784,
+    445.38
+   ],
+   "words_added": 11,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "067027"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  }
+ ],
+ "repair_note": "The boundary envelope comes from the original published file in every case. Only the word pairing for these stretches comes from the targeted second read. 8 region(s), 48 words recovered.",
+ "resolved_segments": [
+  {
+   "s": 7.952,
+   "e": 12.373,
+   "dur_s": 4.421,
+   "peak_rms": 0.6444,
+   "phrase": "بسم الله الرحمن الرحيم",
+   "status": "resolved_reader_artifact",
+   "resolution": "The basmala, present and correct in the source. Pad 6 s re-read of 001.952-018.373 at beam 1 and beam 5 returns clean Arabic: بسم الله الرحمن الرحيم 7.592-12.332. The read of 067001 carries English tokens over the same window (the/name/of/Allah,/the/Gracious,/the/Merciful/You/are), a translation hallucination, so the Arabic pairing could not use them and the segment computed uncovered. A non-Arabic read over an intact stretch is a reader artifact, not a hole. Nothing missing from the audio, no cut moves.",
+   "re_read": {
+    "window_s": [
+     1.952,
+     18.373
+    ],
+    "pad_s": 6.0,
+    "beams": [
+     1,
+     5
+    ]
+   }
+  }
+ ]
 }

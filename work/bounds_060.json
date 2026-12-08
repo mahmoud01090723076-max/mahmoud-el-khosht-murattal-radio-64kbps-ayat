@@ -210,7 +210,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 10,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 2,
@@ -243,7 +249,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 3,
@@ -276,7 +288,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 4,
@@ -309,7 +327,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 7,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 5,
@@ -342,7 +366,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 6,
@@ -375,7 +405,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 7,
@@ -408,7 +444,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 8,
@@ -441,7 +483,13 @@
     "delta_s": -0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 9,
@@ -474,7 +522,13 @@
     "delta_s": 0.0005
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 10,
@@ -507,7 +561,54 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 9,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      437.345,
+      454.053
+     ],
+     "window_s": [
+      434.345,
+      457.053
+     ],
+     "words_added": 9,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "060010"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    },
+    {
+     "hole_s": [
+      484.767,
+      488.55
+     ],
+     "window_s": [
+      481.767,
+      491.55
+     ],
+     "words_added": 2,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "060010"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 538.003
   },
   {
    "boundary": 11,
@@ -540,7 +641,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "boundary": 12,
@@ -630,7 +737,35 @@
     "numbers_say": "silence_midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 5,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      578.921,
+      596.276
+     ],
+     "window_s": [
+      575.921,
+      599.276
+     ],
+     "words_added": 13,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "060012"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ],
+   "cut_s_after_repair": 655.512
   },
   {
    "boundary": 13,
@@ -662,7 +797,13 @@
     "delta_s": 0.0
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   }
  ],
  "placement_pass": {
@@ -678,5 +819,158 @@
    "match_ratio_null": 26,
    "digits_stripped_null": 26
   }
- }
+ },
+ "spliced": [
+  {
+   "hole_s": [
+    437.345,
+    454.053
+   ],
+   "window_s": [
+    434.345,
+    457.053
+   ],
+   "words_added": 9,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "060010"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    484.767,
+    488.55
+   ],
+   "window_s": [
+    481.767,
+    491.55
+   ],
+   "words_added": 2,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "060010"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    578.921,
+    596.276
+   ],
+   "window_s": [
+    575.921,
+    599.276
+   ],
+   "words_added": 13,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "060012"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    684.366,
+    688.9
+   ],
+   "window_s": [
+    681.366,
+    691.9
+   ],
+   "words_added": 3,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  }
+ ],
+ "repairs": [
+  {
+   "hole_s": [
+    437.345,
+    454.053
+   ],
+   "window_s": [
+    434.345,
+    457.053
+   ],
+   "words_added": 9,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "060010"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    484.767,
+    488.55
+   ],
+   "window_s": [
+    481.767,
+    491.55
+   ],
+   "words_added": 2,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "060010"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    578.921,
+    596.276
+   ],
+   "window_s": [
+    575.921,
+    599.276
+   ],
+   "words_added": 13,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "060012"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    684.366,
+    688.9
+   ],
+   "window_s": [
+    681.366,
+    691.9
+   ],
+   "words_added": 3,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  }
+ ],
+ "repair_note": "The boundary envelope comes from the original published file in every case. Only the word pairing for these stretches comes from the targeted second read. 4 region(s), 27 words recovered."
 }

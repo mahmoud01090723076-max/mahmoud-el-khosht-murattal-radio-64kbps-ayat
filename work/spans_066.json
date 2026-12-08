@@ -123,7 +123,13 @@
     "as": "placed_by mapping"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 4,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "file": "066002",
@@ -165,7 +171,13 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 1,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "file": "066003",
@@ -207,7 +219,13 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 4,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "file": "066004",
@@ -249,7 +267,13 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "file": "066005",
@@ -291,7 +315,13 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "file": "066006",
@@ -333,7 +363,13 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 3,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "file": "066007",
@@ -375,7 +411,13 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "file": "066008",
@@ -417,7 +459,13 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 7,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   },
   {
    "file": "066009",
@@ -459,7 +507,34 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      333.187,
+      344.277
+     ],
+     "window_s": [
+      330.187,
+      347.277
+     ],
+     "words_added": 8,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "066009"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ]
   },
   {
    "file": "066010",
@@ -501,7 +576,34 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 4,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      387.6,
+      398.567
+     ],
+     "window_s": [
+      384.6,
+      401.567
+     ],
+     "words_added": 10,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "066010"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ]
   },
   {
    "file": "066011",
@@ -543,7 +645,34 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "repairs": [
+    {
+     "hole_s": [
+      418.426,
+      424.9
+     ],
+     "window_s": [
+      415.426,
+      427.9
+     ],
+     "words_added": 7,
+     "recovered": null,
+     "text": "",
+     "ayahs_touched": [
+      "066011"
+     ],
+     "rule": "hole inside a segment (find_holes.py)",
+     "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+     "read": "targeted re-read of this window only, same instrument"
+    }
+   ]
   },
   {
    "file": "066012",
@@ -585,7 +714,13 @@
     "as": "cut at the run midpoint"
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   }
   }
  ],
  "source": {
@@ -755,5 +890,104 @@
   "file": "066007",
   "test": "re-encode the published 128k to 64k and compare bytes",
   "result": "128->64 confirmed"
- }
+ },
+ "repairs_attempted_no_words": [
+  {
+   "hole_s": [
+    148.398,
+    150.76
+   ],
+   "window_s": [
+    145.398,
+    153.76
+   ],
+   "result": "re-read returned no words: the stretch is silent or is a held madd with no word to hear, so it is not a repair",
+   "peak_rms": null
+  }
+ ],
+ "holes_open": [
+  {
+   "s": 148.398,
+   "e": 152.16,
+   "dur_s": 3.762,
+   "peak_rms": 0.0,
+   "result": "looked at, not repaired: re-read returns no words, so the stretch is silent or a held madd with no word to hear"
+  }
+ ],
+ "spliced": [
+  {
+   "hole_s": [
+    333.187,
+    344.277
+   ],
+   "window_s": [
+    330.187,
+    347.277
+   ],
+   "words_added": 8,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "066009"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    387.6,
+    398.567
+   ],
+   "window_s": [
+    384.6,
+    401.567
+   ],
+   "words_added": 10,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "066010"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    418.426,
+    424.9
+   ],
+   "window_s": [
+    415.426,
+    427.9
+   ],
+   "words_added": 7,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "066011"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  }
+ ],
+ "read_file": "work/mainread_src/066001.json",
+ "voiced_seam_outcomes": [
+  {
+   "boundary": 1,
+   "cut_s": 32.21,
+   "run": [
+    31.673,
+    32.747
+   ],
+   "midpoint": 32.21,
+   "delta_s": 0.0,
+   "run_rms": 0.00018,
+   "rms_before_cut": 0.0,
+   "rms_after_cut": 0.0,
+   "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+  }
+ ]
 }
