@@ -630,11 +630,8 @@
    "cut_s": 409.172,
    "match_ratio": 0.917,
    "digits_stripped": [],
-   "cut_kind": "silence_midpoint",
-   "placed_by": "segment_resolve",
-   "cut_kind_derived": {
-    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
-   }
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
   },
   {
    "boundary": 14,
@@ -672,11 +669,8 @@
    "cut_s": 448.679,
    "match_ratio": 0.486,
    "digits_stripped": [],
-   "cut_kind": "silence_midpoint",
-   "placed_by": "segment_resolve",
-   "cut_kind_derived": {
-    "re_derived": "was 'segment_route'; position first: the row said segment_route and the cut sits at its run midpoint"
-   }
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
   },
   {
    "boundary": 15,
@@ -1344,5 +1338,6 @@
    "cut_kind": "silence_midpoint",
    "placed_by": "measured-run-midpoint"
   }
- ]
+ ],
+ "read_note": "the package shipped the read as read_013.json; it is committed at work/mainread_src/013.json and the pointer now names the file that exists"
 }

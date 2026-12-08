@@ -413,7 +413,30 @@
    "match_ratio": 0.905,
    "digits_stripped": [],
    "cut_kind": "silence_midpoint",
-   "placed_by": "measured-run-midpoint"
+   "placed_by": "measured-run-midpoint",
+   "gap_repairs": [
+    {
+     "gap_s": [
+      212.38,
+      214.8
+     ],
+     "dur_s": 2.42,
+     "window_re_read": [
+      210.38,
+      216.8
+     ],
+     "reader": "faster-whisper small int8, language ar, beam 1, condition_on_previous_text off, word_timestamps on, vad_filter off",
+     "words_heard": [
+      [
+       "ويستعدلونك",
+       212.4,
+       215.94
+      ]
+     ],
+     "method": "the gap was re-read on its own window; the words heard inside it are recorded here and tokens_heard is left as the first read produced it",
+     "classification": "bad read - the first read dropped this speech"
+    }
+   ]
   },
   {
    "file": "013006",
@@ -888,7 +911,7 @@
    "tokens_heard": 20,
    "match_ratio": 0.917,
    "digits_stripped": [],
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "placed_by": "segment_resolve"
   },
   {
@@ -944,7 +967,7 @@
    "tokens_heard": 26,
    "match_ratio": 0.486,
    "digits_stripped": [],
-   "cut_kind": "silence_midpoint",
+   "cut_kind": "segment_route",
    "placed_by": "segment_resolve"
   },
   {
@@ -2616,5 +2639,129 @@
   "note": "count_distinct 7: every floor stretch found, at the 1.0 s floor. count_2s 1 is the subset of those that are also >= 2.0 s long, not a separate population. routes recovered 0, not-a-hole 7, split 0, open 0, and they sum to count_distinct.",
   "count_distinct": 7,
   "count_at_2s_is_subset": true
- }
+ },
+ "repairs": [
+  {
+   "gap": [
+    187.969,
+    193.764
+   ],
+   "window": [
+    184.969,
+    196.764
+   ],
+   "words": 4,
+   "chunk": 0
+  },
+  {
+   "gap": [
+    179.22,
+    186.459
+   ],
+   "window": [
+    176.22,
+    189.459
+   ],
+   "words": 5,
+   "chunk": 1
+  },
+  {
+   "gap": [
+    358.168,
+    364.795
+   ],
+   "window": [
+    355.168,
+    367.795
+   ],
+   "words": 6,
+   "chunk": 1
+  },
+  {
+   "gap": [
+    540.361,
+    547.727
+   ],
+   "window": [
+    537.361,
+    550.727
+   ],
+   "words": 7,
+   "chunk": 2
+  },
+  {
+   "gap": [
+    531.727,
+    539.047
+   ],
+   "window": [
+    528.727,
+    542.047
+   ],
+   "words": 6,
+   "chunk": 3
+  },
+  {
+   "gap": [
+    725.192,
+    732.504
+   ],
+   "window": [
+    722.192,
+    735.504
+   ],
+   "words": 5,
+   "chunk": 3
+  },
+  {
+   "gap": [
+    716.504,
+    723.804
+   ],
+   "window": [
+    713.504,
+    726.804
+   ],
+   "words": 4,
+   "chunk": 4
+  },
+  {
+   "gap": [
+    897.169,
+    904.222
+   ],
+   "window": [
+    894.169,
+    907.222
+   ],
+   "words": 7,
+   "chunk": 4
+  },
+  {
+   "gap": [
+    888.222,
+    895.227
+   ],
+   "window": [
+    885.222,
+    898.227
+   ],
+   "words": 6,
+   "chunk": 5
+  },
+  {
+   "gap": [
+    1076.58,
+    1083.844
+   ],
+   "window": [
+    1073.58,
+    1086.844
+   ],
+   "words": 5,
+   "chunk": 5
+  }
+ ],
+ "repairs_count": 10,
+ "repair_note": "transcribed from the read's own spliced list (read_013.json, 10 chunk-seam regions), not re-measured: the package shipped them in the read and carried none in the record"
 }
