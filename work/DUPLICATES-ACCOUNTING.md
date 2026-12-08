@@ -15,6 +15,11 @@ carries an adjacent same-word pair with overlapping intervals: 0 in 002, 0 in 00
 ## 003 آل عمران
 - 66 seam duplicates removed by the clean pass, 11 splice copies removed after the fix, 0 kept.
 
+## The chain the boundary audit was measured on
+Clean pass, then restore and splice-copy removal, then the alignment that produced the 270 rows, then the
+package. The 270-of-286 run-midpoint figure was measured on the post-dedupe read, which is the read that
+ships, so there is no earlier dedupe state behind it.
+
 ## Why this is not record-only, and why it is here
 Stripping seam duplicates moved no cuts in either surah: 003 0 of 200, 002 0 of 286 real (the single
 difference being the muqatta'at row where the aligner proposes 13.36 and the record keeps the measured
