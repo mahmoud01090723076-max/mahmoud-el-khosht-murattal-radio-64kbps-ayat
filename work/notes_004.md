@@ -63,12 +63,23 @@ word of 004109. So both are voiced audio that carries no word of the text, which
 back. They close as not-a-hole, because the text either side is consecutive and there is nothing between
 those words for the recitation to be carrying; the re-reads are the corroboration and not the reason.
 
-Hole accounting has three routes and 004 used two of them, with nothing open:
+Hole accounting has four routes. 004 uses three of them and the fourth never arose here:
 
-    recovered    1   2566.830-2568.950   a pad-6 window heard فانفروا at both beams
+    recovered    1   2566.830-2568.950   a pad-6 window heard فانفروا at 2566.87-2568.95, at beam 5 and beam 1
     not-a-hole   2   1036.942-1040.000   text-consecutive: words 36 and 37 of 004023
                      3991.376-3994.830   text-consecutive: last word of 004108, first word of 004109
-    open         0
+    split        0   not met in 004
+    open         0   nothing left open in 004
+
+The four are: recovered, where a window heard a word; not-a-hole, where the text either side is
+consecutive so nothing belongs in the gap; split, where the hole sits inside a single word the read wrote
+as several tokens; and open, where none of those holds. Only open is a real gap.
+
+Split closes on the record by naming the split, and never by removing or merging anything. Its example is
+028: ربنا heard once across 6.9 s and written as three tokens, ربنا then رقم then ربنا, so the hole
+appears to sit between two words when it actually sits inside one. A lane that meets a hole whose two
+neighbouring tokens are the same word has met split, and without the route in the list it will try to
+force the hole into open.
 
 ## 5. The tail sign-off is outside the files
 
