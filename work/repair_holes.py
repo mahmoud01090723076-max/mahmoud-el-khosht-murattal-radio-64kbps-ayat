@@ -7,6 +7,7 @@ spliced region is written into the read with its window, so the record shows wha
 """
 import json, os, subprocess, sys
 sys.path.insert(0, 'work')
+from splice_rule import in_window, splice_words
 from find_holes import holes
 import numpy as np
 
@@ -44,7 +45,13 @@ for a0, b0, _m in h:
             break
     os.remove(tmp)
     print('  %.3f-%.3f (%.2f s): %d words from window %.3f-%.3f at beam %d' % (a0, b0, b0 - a0, len(got), w0, w1, used_beam))
-    d['words'] = [w for w in d['words'] if not (a0 - 0.25 <= w['s'] <= b0 + 0.25)] + got
+    if not got:
+        print('  EMPTY pass at %.3f-%.3f: read left untouched, pass logged' % (a0, b0))
+        spliced.append({'gap': [round(a0, 3), round(b0, 3)], 'window': [round(w0, 3), round(w1, 3)],
+                        'words': 0, 'audio': audio, 'empty_pass': True, 'beam': used_beam,
+                        'rule': 'empty re-read: nothing heard, nothing written'})
+        continue
+    d['words'], wrote = splice_words(d['words'], a0, b0, got)
     spliced.append({'gap': [round(a0, 3), round(b0, 3)], 'window': [round(w0, 3), round(w1, 3)],
                     'words': len(got), 'audio': audio, 'rule': 'hole inside a segment (find_holes.py)',
                     'beam': used_beam,
