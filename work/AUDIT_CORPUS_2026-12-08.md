@@ -291,6 +291,10 @@ at the cut carries 0.70 s of sound before its pause, so if that sound is the end
 001 is short by 0.70 s of its own last letter. That is a content question about whether the 000 split
 at commit `838dfaa` took too much, and it needs the master, not the seam.
 
+Five of the nine rows in section 11 have since been fixed on main; the note at the end of section 11
+names the commit and the four that still stand. This section's table is what the published files
+measured when it was taken and is not rewritten.
+
 ## 10. Attribution audit of this report
 
 Every surah named above was re-checked against the table path it came from: the 94 bounds files and
@@ -387,6 +391,17 @@ at the head of ayah n+1's file. The fix is the run's midpoint, which moves each 
 Limit: the runs and edges above are measured on the master at the published cut time. The re-cut
 still has to be applied by the lane that owns the master, and the file cross-check is only a
 cross-check.
+
+**Five of these nine were fixed on main after this measurement, and the table above is the record of
+what was published then.** Commit `a64d10a` ("011: إعادة إصدار - خمسة حدود صارت في منتصف مجراها،
+وعشرة ملفات تحركت في كل نسخة") reissued هود and replaced `011019`, `011029`, `011049`, `011085` and
+`011099`; their durations moved from 15.01, 30.60, 26.86, 19.64 and 13.76 s to 15.974, 31.618, 27.656,
+20.578 and 14.447 s. Measured on the current tree, all five end in silence - last 50 ms and last 200 ms
+both 0.000000 - and their cuts sit inside their recorded runs, so those five rows no longer truncate.
+
+Four of the nine still stand on the current tree, measured at the published file's own end: آل عمران 74
+(last 50 ms 0.108), آل عمران 179 (0.232), العنكبوت 61 (0.178), الروم 19 (0.276). الروم 1 is unaffected
+either way and remains the separate content question below.
 
 ### 11a. How each file was selected, and that it is the record's file
 
