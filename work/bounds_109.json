@@ -231,26 +231,26 @@
     53.489,
     58.017
    ],
-   "status": "cut",
+   "status": "cut: pause midpoint after the last ayah; the sadaqa is not part of the surah (8 Dec 2026)",
    "run": [
-    58.017,
-    63.485
+    52.045,
+    53.505
    ],
-   "cut_s": 60.751,
+   "cut_s": 52.775,
    "cut_kind": "silence_midpoint",
    "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
+    "rule": "cut_s is the midpoint of the row own measured run",
+    "tolerance_s": 0.002,
     "run": [
-     58.017,
-     63.485
+     52.045,
+     53.505
     ],
-    "run_midpoint_s": 60.751,
-    "cut_s": 60.751,
-    "delta_s": -0.0
+    "midpoint": 52.775
    },
    "match_ratio": null,
-   "digits_stripped": null
+   "digits_stripped": null,
+   "run_seconds": 1.46,
+   "placed_by": "midpoint of the measured pause between the last ayah and the sadaqa (8 Dec 2026)"
   }
  ],
  "coverage": {
