@@ -240,6 +240,14 @@ def main():
 
     # 3. cut both editions, exactly as work/build001.py does
     rows = sorted(bounds['rows'], key=lambda r: r['boundary'])
+    # A package built after the 000 convention places the basmala boundary itself: its bounds carries a
+    # row whose after_ayah is NNN000 (059's does, at 13.004). The 000 rule below then computed the same
+    # instant a second time and refused the surah for a collision the tool had created, not the package.
+    # When the package carries that row, its cut IS the 000 boundary: take it, and keep the row out of
+    # the ayah cut table so 001 starts where the package says it does.
+    pkg000 = [r for r in rows if str(r.get('after_ayah', '')) == s + '000']
+    if pkg000:
+        rows = [r for r in rows if r is not pkg000[0]]
     cuts = [r.get('cut_s') for r in rows]
     if any(c is None for c in cuts):
         bad = [r for r in rows if r.get('cut_s') is None]
@@ -254,6 +262,10 @@ def main():
     # is the third silence run of the master head (lead silence, isti'adha, basmala); checked on 055,
     # 063, 072 and 094, where it lands at 13.585, 14.690, 13.580 and 13.870 s.
     cut000 = None
+    if pkg000:
+        cut000 = round(float(pkg000[0]['cut_s']), 3)
+        print('000 boundary shipped by the package: bounds row after_ayah %s000 cuts at %.3f s; the 000 '
+              'rule is not applied a second time' % (s, cut000))
     if not a.no_000 and int(s) not in (1, 9):
         import numpy as np
         sys.path.insert(0, os.path.join(SRC, 'work'))
@@ -270,6 +282,11 @@ def main():
                   'last one (%.3f-%.3f) -> %.3f' % (len(head_runs), a0, b0, cut000))
         if cut000 is None:
             raise SystemExit('000: no silence run before ayah 1; refusing to place the basmala file')
+        if pkg000:
+            pk = round(float(pkg000[0]['cut_s']), 3)
+            print('000 cross-check: the third head silence run gives %.3f s, the package cuts at %.3f s '
+                  '(delta %+.3f s); the package value stands' % (cut000, pk, pk - cut000))
+            cut000 = pk
         print('000 basmala file: 0.000 .. %.3f s (%.3f s), 001 starts there; %d files this edition, 6,348 '
               'expected for the whole mushaf' % (cut000, cut000, len(cuts) + 1))
         edges = [0.0, cut000] + cuts
