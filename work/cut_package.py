@@ -196,7 +196,12 @@ def main():
         for e in (d if isinstance(d, list) else []):
             if not isinstance(e, dict):
                 continue
-            r = e.get('region') or e.get('gap')
+            # hole_s is the name find_holes.py gives the region it repaired, and two packages
+            # (059 among them) ship their repairs under it in both spans and bounds while the read
+            # calls the same region a gap. Reading only region/gap made regions() return nothing for
+            # those packages and held them for repairs they do carry: 059's three holes are in its
+            # spans and bounds, word counts and rule included, and the check called all three missing.
+            r = e.get('region') or e.get('gap') or e.get('hole_s')
             added = e.get('words_added', e.get('words'))
             if r and (added is None or added > 0):
                 out.add((round(float(r[0]), 2), round(float(r[1]), 2)))
