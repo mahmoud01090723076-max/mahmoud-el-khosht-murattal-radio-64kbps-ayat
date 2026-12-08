@@ -5,53 +5,83 @@
   "after_ayah": "003074",
   "status_as_published": "voiced-cut measured: the pause is real, 0.518 s after the published cut, run 2034.098-2035.131 (1.033 s), midpoint 2034.614; the published cut truncates the last word's madd and the re-cut to the midpoint is pending in the batch",
   "cut_s": 2033.58,
-  "source": "master (work/master_003_44100.wav), cross-checked on the published 128 and 64 files",
-  "ladder": [
-   {
-    "step": "build",
-    "run": [
-     [
-      2034.098,
-      2035.131
-     ]
+  "source": "master",
+  "ladder": {
+   "build": [
+    [
+     2021.58,
+     2022.328
+    ],
+    [
+     2028.737,
+     2029.801
+    ],
+    [
+     2034.098,
+     2035.131
     ]
-   },
-   {
-    "step": "double",
-    "run": [
-     [
-      2034.097,
-      2035.155
-     ]
+   ],
+   "double": [
+    [
+     2021.58,
+     2022.328
+    ],
+    [
+     2028.706,
+     2029.801
+    ],
+    [
+     2034.097,
+     2035.155
     ]
-   },
-   {
-    "step": "quadruple",
-    "run": [
-     [
-      2034.065,
-      2035.155
-     ]
+   ],
+   "quadruple": [
+    [
+     2021.58,
+     2022.329
+    ],
+    [
+     2028.695,
+     2029.814
+    ],
+    [
+     2034.065,
+     2035.155
     ]
-   }
-  ],
+   ]
+  },
+  "truncated_word": {
+   "heard": "العظيم",
+   "s": 2032.08,
+   "e": 2033.58,
+   "seconds": 1.5
+  },
+  "clip_fraction": 0.345,
   "run": [
    2034.098,
    2035.131
   ],
   "run_seconds": 1.033,
   "midpoint": 2034.615,
-  "offset_cut_minus_midpoint": -1.035,
-  "clip_s": 0.518,
-  "clip_direction": "previous word's tail is in the next file",
-  "run_position": "nearest run after the cut (0.518 s)",
-  "verdict": "cut_truncates",
-  "correct_pause": [
-   2034.098,
-   2035.131
-  ],
   "correct_cut": 2034.615,
-  "move_s": 1.035
+  "move_s": 1.035,
+  "clip_s": 0.518,
+  "verdict": "cut_truncates",
+  "clip_direction": "previous ayah's word tail is in the next file",
+  "runs_in_window": [
+   [
+    2021.58,
+    2022.328
+   ],
+   [
+    2028.737,
+    2029.801
+   ],
+   [
+    2034.098,
+    2035.131
+   ]
+  ]
  },
  {
   "surah": "003",
@@ -59,53 +89,67 @@
   "after_ayah": "003179",
   "status_as_published": "voiced-cut measured: the pause is real, 0.227 s after the published cut, run 4956.477-4957.623 (1.146 s), midpoint 4957.050; the published cut truncates the last word's madd and the re-cut to the midpoint is pending in the batch",
   "cut_s": 4956.25,
-  "source": "master (work/master_003_44100.wav), cross-checked on the published 128 and 64 files",
-  "ladder": [
-   {
-    "step": "build",
-    "run": [
-     [
-      4956.477,
-      4957.623
-     ]
+  "source": "master",
+  "ladder": {
+   "build": [
+    [
+     4947.729,
+     4948.937
+    ],
+    [
+     4956.477,
+     4957.623
     ]
-   },
-   {
-    "step": "double",
-    "run": [
-     [
-      4956.477,
-      4957.635
-     ]
+   ],
+   "double": [
+    [
+     4947.708,
+     4948.938
+    ],
+    [
+     4956.477,
+     4957.635
     ]
-   },
-   {
-    "step": "quadruple",
-    "run": [
-     [
-      4956.475,
-      4957.636
-     ]
+   ],
+   "quadruple": [
+    [
+     4947.708,
+     4948.952
+    ],
+    [
+     4956.475,
+     4957.636
     ]
-   }
-  ],
+   ]
+  },
+  "truncated_word": {
+   "heard": "عظيم",
+   "s": 4954.63,
+   "e": 4956.25,
+   "seconds": 1.62
+  },
+  "clip_fraction": 0.14,
   "run": [
    4956.477,
    4957.623
   ],
   "run_seconds": 1.146,
   "midpoint": 4957.05,
-  "offset_cut_minus_midpoint": -0.8,
-  "clip_s": 0.227,
-  "clip_direction": "previous word's tail is in the next file",
-  "run_position": "nearest run after the cut (0.227 s)",
-  "verdict": "cut_truncates",
-  "correct_pause": [
-   4956.477,
-   4957.623
-  ],
   "correct_cut": 4957.05,
-  "move_s": 0.8
+  "move_s": 0.8,
+  "clip_s": 0.227,
+  "verdict": "cut_truncates",
+  "clip_direction": "previous ayah's word tail is in the next file",
+  "runs_in_window": [
+   [
+    4947.729,
+    4948.937
+   ],
+   [
+    4956.477,
+    4957.623
+   ]
+  ]
  },
  {
   "surah": "009",
@@ -113,53 +157,67 @@
   "after_ayah": "009023",
   "status_as_published": "voiced-cut: no pause at any step, cut at the read word edge",
   "cut_s": 620.08,
-  "source": "published 128 kbps files across the cut; method validated against the master on 003074 and 003179 to the millisecond in both editions",
-  "ladder": [
-   {
-    "step": "build",
-    "run": [
-     [
-      620.155,
-      622.318
-     ]
+  "source": "published files across the cut",
+  "ladder": {
+   "build": [
+    [
+     608.548,
+     609.849
+    ],
+    [
+     620.155,
+     622.318
     ]
-   },
-   {
-    "step": "double",
-    "run": [
-     [
-      620.138,
-      622.319
-     ]
+   ],
+   "double": [
+    [
+     608.531,
+     609.86
+    ],
+    [
+     620.138,
+     622.319
     ]
-   },
-   {
-    "step": "quadruple",
-    "run": [
-     [
-      620.132,
-      622.319
-     ]
+   ],
+   "quadruple": [
+    [
+     608.486,
+     609.86
+    ],
+    [
+     620.132,
+     622.319
     ]
-   }
-  ],
+   ]
+  },
+  "truncated_word": {
+   "heard": "الظالمون",
+   "s": 617.86,
+   "e": 620.08,
+   "seconds": 2.22
+  },
+  "clip_fraction": 0.034,
   "run": [
    620.155,
    622.318
   ],
   "run_seconds": 2.163,
   "midpoint": 621.236,
-  "offset_cut_minus_midpoint": -1.156,
-  "clip_s": 0.075,
-  "clip_direction": "previous word's tail is in the next file",
-  "run_position": "nearest run after the cut (0.075 s)",
-  "verdict": "cut_truncates",
-  "correct_pause": [
-   620.155,
-   622.318
-  ],
   "correct_cut": 621.236,
-  "move_s": 1.156
+  "move_s": 1.156,
+  "clip_s": 0.075,
+  "verdict": "cut_truncates",
+  "clip_direction": "previous ayah's word tail is in the next file",
+  "runs_in_window": [
+   [
+    608.548,
+    609.849
+   ],
+   [
+    620.155,
+    622.318
+   ]
+  ]
  },
  {
   "surah": "029",
@@ -167,65 +225,76 @@
   "after_ayah": "029061",
   "status_as_published": "voiced-cut: no pause at any step, cut at the read word edge",
   "cut_s": 1430.21,
-  "source": "published 128 kbps files across the cut; method validated against the master on 003074 and 003179 to the millisecond in both editions",
-  "ladder": [
-   {
-    "step": "build",
-    "run": [
-     [
-      1425.739,
-      1426.929
-     ],
-     [
-      1430.952,
-      1431.864
-     ]
+  "source": "published files across the cut",
+  "ladder": {
+   "build": [
+    [
+     1425.739,
+     1426.929
+    ],
+    [
+     1430.952,
+     1431.864
+    ],
+    [
+     1441.802,
+     1442.21
     ]
-   },
-   {
-    "step": "double",
-    "run": [
-     [
-      1425.68,
-      1426.93
-     ],
-     [
-      1430.952,
-      1431.865
-     ]
+   ],
+   "double": [
+    [
+     1425.68,
+     1426.93
+    ],
+    [
+     1430.952,
+     1431.865
+    ],
+    [
+     1441.727,
+     1442.21
     ]
-   },
-   {
-    "step": "quadruple",
-    "run": [
-     [
-      1425.68,
-      1426.944
-     ],
-     [
-      1430.95,
-      1431.868
-     ]
+   ],
+   "quadruple": [
+    [
+     1425.68,
+     1426.944
+    ],
+    [
+     1430.95,
+     1431.868
+    ],
+    [
+     1441.726,
+     1442.21
     ]
-   }
-  ],
+   ]
+  },
   "run": [
    1430.952,
    1431.864
   ],
   "run_seconds": 0.912,
   "midpoint": 1431.408,
-  "offset_cut_minus_midpoint": -1.198,
-  "clip_s": 0.742,
-  "clip_direction": "previous word's tail is in the next file",
-  "run_position": "nearest run after the cut (0.742 s)",
-  "verdict": "cut_truncates",
-  "correct_pause": [
-   1430.952,
-   1431.864
-  ],
   "correct_cut": 1431.408,
-  "move_s": 1.198
+  "move_s": 1.198,
+  "clip_s": 0.742,
+  "verdict": "cut_truncates",
+  "clip_direction": "previous ayah's word tail is in the next file",
+  "runs_in_window": [
+   [
+    1425.739,
+    1426.929
+   ],
+   [
+    1430.952,
+    1431.864
+   ],
+   [
+    1441.802,
+    1442.21
+   ]
+  ]
  },
  {
   "surah": "030",
@@ -233,46 +302,61 @@
   "after_ayah": "030001",
   "status_as_published": "voiced-cut: no pause at any step, cut at the read word edge",
   "cut_s": 14.26,
-  "source": "published 128 kbps files across the cut; method validated against the master on 003074 and 003179 to the millisecond in both editions",
-  "ladder": [
-   {
-    "step": "build",
-    "run": [
-     [
-      6.624,
-      8.483
-     ],
-     [
-      12.906,
-      13.829
-     ]
+  "source": "published files across the cut",
+  "ladder": {
+   "build": [
+    [
+     6.624,
+     8.483
+    ],
+    [
+     12.906,
+     13.829
+    ],
+    [
+     20.208,
+     20.659
     ]
+   ],
+   "double": [
+    [
+     6.624,
+     8.507
+    ],
+    [
+     12.903,
+     13.832
+    ],
+    [
+     20.185,
+     20.659
+    ]
+   ],
+   "quadruple": [
+    [
+     6.575,
+     8.507
+    ],
+    [
+     12.808,
+     13.84
+    ],
+    [
+     20.185,
+     20.659
+    ]
+   ]
+  },
+  "tokens_before_any_pause": [
+   {
+    "heard": "لا",
+    "s": 14.26,
+    "e": 15.34
    },
    {
-    "step": "double",
-    "run": [
-     [
-      6.624,
-      8.507
-     ],
-     [
-      12.903,
-      13.832
-     ]
-    ]
-   },
-   {
-    "step": "quadruple",
-    "run": [
-     [
-      6.575,
-      8.507
-     ],
-     [
-      12.808,
-      13.84
-     ]
-    ]
+    "heard": "ميم",
+    "s": 15.34,
+    "e": 20.18
    }
   ],
   "run": [
@@ -281,18 +365,25 @@
   ],
   "run_seconds": 0.923,
   "midpoint": 13.367,
-  "offset_cut_minus_midpoint": 0.893,
-  "clip_s": 5.948,
-  "clip_direction": "the rest of الم, from the cut to the pause, sits in the next file",
-  "run_position": "the ayah-1/2 pause is after the cut; the nearest run before it (12.906-13.829) is the basmala pause",
-  "verdict": "cut_truncates",
-  "correct_pause": [
-   20.208,
-   21.072
-  ],
-  "correct_cut": 20.64,
-  "move_s": 6.38,
-  "finding": "the published cut at 14.260 is inside الم: the read splits the muqatta'at into ألف 13.50-14.26, لا 14.26-15.34, ميم 15.34-20.18, and the cut falls between the first two letters. The ayah-1/2 pause is 20.208-21.072 (midpoint 20.640). The published boundary 2 at 20.659 is that midpoint, i.e. it is where boundary 1 belongs, and boundary 3 at 34.872 is not the غلبت الروم pause either (that is 23.956-24.960, midpoint 24.458), so file 030003 holds ayahs 2 and 3 and one boundary is missing"
+  "correct_cut": 13.367,
+  "move_s": -0.893,
+  "clip_s": -0.431,
+  "verdict": "plan_defect",
+  "clip_direction": "next ayah's head is in the previous file",
+  "runs_in_window": [
+   [
+    6.624,
+    8.483
+   ],
+   [
+    12.906,
+    13.829
+   ],
+   [
+    20.208,
+    20.659
+   ]
+  ]
  },
  {
   "surah": "030",
@@ -300,65 +391,60 @@
   "after_ayah": "030019",
   "status_as_published": "voiced-cut: no pause at any step, cut at the read word edge",
   "cut_s": 316.55,
-  "source": "published 128 kbps files across the cut; method validated against the master on 003074 and 003179 to the millisecond in both editions",
-  "ladder": [
-   {
-    "step": "build",
-    "run": [
-     [
-      312.564,
-      313.534
-     ],
-     [
-      317.235,
-      318.001
-     ]
+  "source": "published files across the cut",
+  "ladder": {
+   "build": [
+    [
+     312.564,
+     313.534
+    ],
+    [
+     317.235,
+     318.001
     ]
-   },
-   {
-    "step": "double",
-    "run": [
-     [
-      312.525,
-      313.535
-     ],
-     [
-      317.215,
-      318.001
-     ]
+   ],
+   "double": [
+    [
+     312.525,
+     313.535
+    ],
+    [
+     317.215,
+     318.001
     ]
-   },
-   {
-    "step": "quadruple",
-    "run": [
-     [
-      312.505,
-      313.541
-     ],
-     [
-      317.198,
-      318.007
-     ]
+   ],
+   "quadruple": [
+    [
+     312.505,
+     313.541
+    ],
+    [
+     317.198,
+     318.007
     ]
-   }
-  ],
+   ]
+  },
   "run": [
    317.235,
    318.001
   ],
   "run_seconds": 0.766,
   "midpoint": 317.618,
-  "offset_cut_minus_midpoint": -1.068,
-  "clip_s": 0.685,
-  "clip_direction": "previous word's tail is in the next file",
-  "run_position": "nearest run after the cut (0.685 s)",
-  "verdict": "cut_truncates",
-  "correct_pause": [
-   317.235,
-   318.001
-  ],
   "correct_cut": 317.618,
-  "move_s": 1.068
+  "move_s": 1.068,
+  "clip_s": 0.685,
+  "verdict": "cut_truncates",
+  "clip_direction": "previous ayah's word tail is in the next file",
+  "runs_in_window": [
+   [
+    312.564,
+    313.534
+   ],
+   [
+    317.235,
+    318.001
+   ]
+  ]
  },
  {
   "surah": "077",
@@ -366,65 +452,76 @@
   "after_ayah": "077037",
   "status_as_published": "cut",
   "cut_s": 239.529,
-  "source": "published 128 kbps files across the cut; method validated against the master on 003074 and 003179 to the millisecond in both editions",
-  "ladder": [
-   {
-    "step": "build",
-    "run": [
-     [
-      232.14,
-      232.572
-     ],
-     [
-      239.023,
-      239.997
-     ]
+  "source": "published files across the cut",
+  "ladder": {
+   "build": [
+    [
+     232.14,
+     232.572
+    ],
+    [
+     239.023,
+     239.997
+    ],
+    [
+     247.478,
+     248.038
     ]
-   },
-   {
-    "step": "double",
-    "run": [
-     [
-      232.14,
-      232.572
-     ],
-     [
-      239.023,
-      240.004
-     ]
+   ],
+   "double": [
+    [
+     232.14,
+     232.572
+    ],
+    [
+     239.023,
+     240.004
+    ],
+    [
+     247.476,
+     248.038
     ]
-   },
-   {
-    "step": "quadruple",
-    "run": [
-     [
-      232.14,
-      232.574
-     ],
-     [
-      239.023,
-      240.01
-     ]
+   ],
+   "quadruple": [
+    [
+     232.14,
+     232.574
+    ],
+    [
+     239.023,
+     240.01
+    ],
+    [
+     247.474,
+     248.038
     ]
-   }
-  ],
+   ]
+  },
   "run": [
    239.023,
    239.997
   ],
   "run_seconds": 0.974,
   "midpoint": 239.51,
-  "offset_cut_minus_midpoint": 0.019,
-  "clip_s": 0.0,
-  "clip_direction": "none, the cut is inside the pause",
-  "run_position": "contains the cut",
-  "verdict": "cut_ok",
-  "correct_pause": [
-   239.023,
-   239.997
-  ],
   "correct_cut": 239.51,
-  "move_s": -0.019
+  "move_s": -0.019,
+  "clip_s": 0.0,
+  "verdict": "cut_ok",
+  "clip_direction": "none, the cut is inside the pause",
+  "runs_in_window": [
+   [
+    232.14,
+    232.572
+   ],
+   [
+    239.023,
+    239.997
+   ],
+   [
+    247.478,
+    248.038
+   ]
+  ]
  },
  {
   "surah": "077",
@@ -432,69 +529,80 @@
   "after_ayah": "077045",
   "status_as_published": "cut",
   "cut_s": 303.595,
-  "source": "published 128 kbps files across the cut; method validated against the master on 003074 and 003179 to the millisecond in both editions",
-  "ladder": [
-   {
-    "step": "build",
-    "run": [
-     [
-      296.48,
-      296.867
-     ],
-     [
-      303.351,
-      303.855
-     ]
+  "source": "published files across the cut",
+  "ladder": {
+   "build": [
+    [
+     296.48,
+     296.867
+    ],
+    [
+     303.351,
+     303.855
+    ],
+    [
+     312.973,
+     313.395
     ]
-   },
-   {
-    "step": "double",
-    "run": [
-     [
-      296.48,
-      296.867
-     ],
-     [
-      303.325,
-      303.857
-     ]
+   ],
+   "double": [
+    [
+     296.48,
+     296.867
+    ],
+    [
+     303.325,
+     303.857
+    ],
+    [
+     312.945,
+     313.395
     ]
-   },
-   {
-    "step": "quadruple",
-    "run": [
-     [
-      296.48,
-      296.89
-     ],
-     [
-      303.316,
-      303.859
-     ],
-     [
-      305.454,
-      305.756
-     ]
+   ],
+   "quadruple": [
+    [
+     296.48,
+     296.89
+    ],
+    [
+     303.316,
+     303.859
+    ],
+    [
+     305.454,
+     305.756
+    ],
+    [
+     312.914,
+     313.395
     ]
-   }
-  ],
+   ]
+  },
   "run": [
    303.351,
    303.855
   ],
   "run_seconds": 0.504,
   "midpoint": 303.603,
-  "offset_cut_minus_midpoint": -0.008,
-  "clip_s": 0.0,
-  "clip_direction": "none, the cut is inside the pause",
-  "run_position": "contains the cut",
-  "verdict": "cut_ok",
-  "correct_pause": [
-   303.351,
-   303.855
-  ],
   "correct_cut": 303.603,
-  "move_s": 0.008
+  "move_s": 0.008,
+  "clip_s": 0.0,
+  "verdict": "cut_ok",
+  "clip_direction": "none, the cut is inside the pause",
+  "runs_in_window": [
+   [
+    296.48,
+    296.867
+   ],
+   [
+    303.351,
+    303.855
+   ],
+   [
+    312.973,
+    313.395
+   ]
+  ]
  },
  {
   "surah": "078",
@@ -502,65 +610,76 @@
   "after_ayah": "078020",
   "status_as_published": "cut",
   "cut_s": 129.221,
-  "source": "published 128 kbps files across the cut; method validated against the master on 003074 and 003179 to the millisecond in both editions",
-  "ladder": [
-   {
-    "step": "build",
-    "run": [
-     [
-      122.252,
-      122.665
-     ],
-     [
-      128.618,
-      129.796
-     ]
+  "source": "published files across the cut",
+  "ladder": {
+   "build": [
+    [
+     122.252,
+     122.665
+    ],
+    [
+     128.618,
+     129.796
+    ],
+    [
+     135.94,
+     136.443
     ]
-   },
-   {
-    "step": "double",
-    "run": [
-     [
-      122.252,
-      122.665
-     ],
-     [
-      128.534,
-      129.799
-     ]
+   ],
+   "double": [
+    [
+     122.252,
+     122.665
+    ],
+    [
+     128.534,
+     129.799
+    ],
+    [
+     135.921,
+     136.443
     ]
-   },
-   {
-    "step": "quadruple",
-    "run": [
-     [
-      122.252,
-      122.665
-     ],
-     [
-      128.517,
-      129.801
-     ]
+   ],
+   "quadruple": [
+    [
+     122.252,
+     122.665
+    ],
+    [
+     128.517,
+     129.801
+    ],
+    [
+     135.906,
+     136.443
     ]
-   }
-  ],
+   ]
+  },
   "run": [
    128.618,
    129.796
   ],
   "run_seconds": 1.178,
   "midpoint": 129.207,
-  "offset_cut_minus_midpoint": 0.014,
-  "clip_s": 0.0,
-  "clip_direction": "none, the cut is inside the pause",
-  "run_position": "contains the cut",
-  "verdict": "cut_ok",
-  "correct_pause": [
-   128.618,
-   129.796
-  ],
   "correct_cut": 129.207,
-  "move_s": -0.014
+  "move_s": -0.014,
+  "clip_s": 0.0,
+  "verdict": "cut_ok",
+  "clip_direction": "none, the cut is inside the pause",
+  "runs_in_window": [
+   [
+    122.252,
+    122.665
+   ],
+   [
+    128.618,
+    129.796
+   ],
+   [
+    135.94,
+    136.443
+   ]
+  ]
  },
  {
   "surah": "079",
@@ -568,64 +687,91 @@
   "after_ayah": "079001",
   "status_as_published": "cut",
   "cut_s": 18.545,
-  "source": "published 128 kbps files across the cut; method validated against the master on 003074 and 003179 to the millisecond in both editions",
-  "ladder": [
-   {
-    "step": "build",
-    "run": [
-     [
-      12.528,
-      14.237
-     ],
-     [
-      18.219,
-      18.812
-     ]
+  "source": "published files across the cut",
+  "ladder": {
+   "build": [
+    [
+     6.606,
+     8.675
+    ],
+    [
+     12.528,
+     14.237
+    ],
+    [
+     18.219,
+     18.812
+    ],
+    [
+     22.88,
+     23.214
     ]
-   },
-   {
-    "step": "double",
-    "run": [
-     [
-      12.498,
-      14.237
-     ],
-     [
-      18.14,
-      18.822
-     ]
+   ],
+   "double": [
+    [
+     6.545,
+     8.676
+    ],
+    [
+     12.498,
+     14.237
+    ],
+    [
+     18.14,
+     18.822
+    ],
+    [
+     22.842,
+     23.214
     ]
-   },
-   {
-    "step": "quadruple",
-    "run": [
-     [
-      12.429,
-      14.237
-     ],
-     [
-      18.135,
-      18.856
-     ]
+   ],
+   "quadruple": [
+    [
+     6.545,
+     8.676
+    ],
+    [
+     12.429,
+     14.237
+    ],
+    [
+     18.135,
+     18.856
+    ],
+    [
+     22.809,
+     23.214
     ]
-   }
-  ],
+   ]
+  },
   "run": [
    18.219,
    18.812
   ],
   "run_seconds": 0.593,
   "midpoint": 18.516,
-  "offset_cut_minus_midpoint": 0.029,
-  "clip_s": 0.0,
-  "clip_direction": "none, the cut is inside the pause",
-  "run_position": "contains the cut",
-  "verdict": "cut_ok",
-  "correct_pause": [
-   18.219,
-   18.812
-  ],
   "correct_cut": 18.516,
-  "move_s": -0.029
+  "move_s": -0.029,
+  "clip_s": 0.0,
+  "verdict": "cut_ok",
+  "clip_direction": "none, the cut is inside the pause",
+  "runs_in_window": [
+   [
+    6.606,
+    8.675
+   ],
+   [
+    12.528,
+    14.237
+   ],
+   [
+    18.219,
+    18.812
+   ],
+   [
+    22.88,
+    23.214
+   ]
+  ]
  }
 ]
