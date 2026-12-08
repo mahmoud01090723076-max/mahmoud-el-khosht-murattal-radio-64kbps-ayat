@@ -1,0 +1,6404 @@
+{
+ "surah": "007",
+ "ayahs": 206,
+ "audio_s": 5342.929,
+ "stream": false,
+ "instrument": "faster-whisper small int8 ar beam 1 (corrected reader e45e96c)",
+ "reader": "read_source.py",
+ "read": "work/mainread_src/007.json",
+ "audio": "src/007.mp3",
+ "dropped_heard_words": 0,
+ "dropped_heard_mid": [],
+ "coverage": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "uncovered_min_s": 2.0,
+  "segments_ge_min": 452,
+  "uncovered": []
+ },
+ "silence": {
+  "thr_rms": 0.003,
+  "minlen_s": 0.3,
+  "runs": 461,
+  "segments": 460,
+  "gap_merge_s": 0.05,
+  "merged_runs": 3
+ },
+ "tokens": {
+  "expected": 3329,
+  "heard": 3473,
+  "paired": 3282
+ },
+ "merges": [
+  {
+   "heard": "أوهم",
+   "expected": [
+    "أَوْ",
+    "هُمْ"
+   ]
+  },
+  {
+   "heard": "وَالَخْرُجِ",
+   "expected": [
+    "قَالَ",
+    "ٱخْرُجْ"
+   ]
+  },
+  {
+   "heard": "مانهاكما",
+   "expected": [
+    "مَا",
+    "نَهَىٰكُمَا"
+   ]
+  },
+  {
+   "heard": "النارهم",
+   "expected": [
+    "ٱلنَّارِ",
+    "هُمْ"
+   ]
+  },
+  {
+   "heard": "فألنا",
+   "expected": [
+    "فَهَل",
+    "لَّنَا"
+   ]
+  },
+  {
+   "heard": "ألاله",
+   "expected": [
+    "أَلَا",
+    "لَهُ"
+   ]
+  },
+  {
+   "heard": "كألم",
+   "expected": [
+    "كَأَن",
+    "لَّمْ"
+   ]
+  },
+  {
+   "heard": "القراء",
+   "expected": [
+    "ٱلْقُرَىٰٓ",
+    "أَن"
+   ]
+  },
+  {
+   "heard": "فأتبها",
+   "expected": [
+    "فَأْتِ",
+    "بِهَآ"
+   ]
+  },
+  {
+   "heard": "فألقاصاه",
+   "expected": [
+    "فَأَلْقَىٰ",
+    "عَصَاهُ"
+   ]
+  },
+  {
+   "heard": "أنك",
+   "expected": [
+    "أَن",
+    "نَّكُونَ"
+   ]
+  },
+  {
+   "heard": "إذاهم",
+   "expected": [
+    "إِذَا",
+    "هُمْ"
+   ]
+  },
+  {
+   "heard": "فتمميقات",
+   "expected": [
+    "فَتَمَّ",
+    "مِيقَٰتُ"
+   ]
+  },
+  {
+   "heard": "إنتحمل",
+   "expected": [
+    "إِن",
+    "تَحْمِلْ"
+   ]
+  }
+ ],
+ "digits_stripped": [
+  {
+   "w": "7.",
+   "s": 25.5,
+   "e": 25.64
+  },
+  {
+   "w": "8.",
+   "s": 46.48,
+   "e": 47.88
+  },
+  {
+   "w": "2.",
+   "s": 86.02,
+   "e": 87.64
+  },
+  {
+   "w": "5",
+   "s": 112.02,
+   "e": 113.3
+  },
+  {
+   "w": "6",
+   "s": 123.82,
+   "e": 125.08
+  },
+  {
+   "w": "121",
+   "s": 137.16,
+   "e": 138.62
+  },
+  {
+   "w": "122",
+   "s": 142.44,
+   "e": 142.98
+  },
+  {
+   "w": "2.",
+   "s": 153.54,
+   "e": 155.74
+  },
+  {
+   "w": "181",
+   "s": 183.22,
+   "e": 184.74
+  },
+  {
+   "w": "181",
+   "s": 199.52,
+   "e": 200.88
+  },
+  {
+   "w": "122.",
+   "s": 227.76,
+   "e": 229.36
+  },
+  {
+   "w": "133.",
+   "s": 235.32,
+   "e": 235.76
+  },
+  {
+   "w": "129.",
+   "s": 248.53,
+   "e": 249.89
+  },
+  {
+   "w": "129.",
+   "s": 264.83,
+   "e": 266.35
+  },
+  {
+   "w": "138.",
+   "s": 273.07,
+   "e": 274.13
+  },
+  {
+   "w": "139.",
+   "s": 279.91,
+   "e": 279.99
+  },
+  {
+   "w": "122.",
+   "s": 316.71,
+   "e": 318.93
+  },
+  {
+   "w": "133.",
+   "s": 325.87,
+   "e": 327.05
+  },
+  {
+   "w": "20.",
+   "s": 338.89,
+   "e": 340.73
+  },
+  {
+   "w": "5.",
+   "s": 365.93,
+   "e": 366.49
+  },
+  {
+   "w": "2.",
+   "s": 423.89,
+   "e": 425.05
+  },
+  {
+   "w": "122.",
+   "s": 500.6,
+   "e": 502.34
+  },
+  {
+   "w": "2.",
+   "s": 511.52,
+   "e": 514.08
+  },
+  {
+   "w": "102.",
+   "s": 561.58,
+   "e": 562.98
+  },
+  {
+   "w": "2.",
+   "s": 574.8,
+   "e": 575.94
+  },
+  {
+   "w": "3.",
+   "s": 584.4,
+   "e": 585.78
+  },
+  {
+   "w": "5.",
+   "s": 596.44,
+   "e": 597.9
+  },
+  {
+   "w": "129.",
+   "s": 612.36,
+   "e": 613.9
+  },
+  {
+   "w": "129.",
+   "s": 621.3,
+   "e": 622.0
+  },
+  {
+   "w": "121.",
+   "s": 628.96,
+   "e": 630.3
+  },
+  {
+   "w": "122.",
+   "s": 633.86,
+   "e": 634.4
+  },
+  {
+   "w": "123.",
+   "s": 646.62,
+   "e": 646.76
+  },
+  {
+   "w": "2.",
+   "s": 678.5,
+   "e": 679.16
+  },
+  {
+   "w": "122.",
+   "s": 699.48,
+   "e": 701.02
+  },
+  {
+   "w": "133.",
+   "s": 712.8,
+   "e": 713.52
+  },
+  {
+   "w": "7.",
+   "s": 724.92,
+   "e": 726.0
+  },
+  {
+   "w": "129.",
+   "s": 735.1,
+   "e": 736.18
+  },
+  {
+   "w": "2.",
+   "s": 749.72,
+   "e": 751.68
+  },
+  {
+   "w": "2.",
+   "s": 797.46,
+   "e": 798.86
+  },
+  {
+   "w": "122.",
+   "s": 881.08,
+   "e": 883.58
+  },
+  {
+   "w": "133.",
+   "s": 893.08,
+   "e": 893.82
+  },
+  {
+   "w": "129.",
+   "s": 908.1,
+   "e": 910.08
+  },
+  {
+   "w": "1",
+   "s": 926.88,
+   "e": 929.18
+  },
+  {
+   "w": "121",
+   "s": 975.3,
+   "e": 976.36
+  },
+  {
+   "w": "2.",
+   "s": 994.04,
+   "e": 996.32
+  },
+  {
+   "w": "185.",
+   "s": 1048.1,
+   "e": 1050.02
+  },
+  {
+   "w": "2.",
+   "s": 1084.5,
+   "e": 1085.92
+  },
+  {
+   "w": "3.",
+   "s": 1093.08,
+   "e": 1093.88
+  },
+  {
+   "w": "4.",
+   "s": 1102.5,
+   "e": 1103.5
+  },
+  {
+   "w": "2.",
+   "s": 1124.86,
+   "e": 1126.18
+  },
+  {
+   "w": "182.",
+   "s": 1161.06,
+   "e": 1162.48
+  },
+  {
+   "w": "129.",
+   "s": 1221.31,
+   "e": 1222.65
+  },
+  {
+   "w": "185.",
+   "s": 1230.31,
+   "e": 1232.03
+  },
+  {
+   "w": "186.",
+   "s": 1243.01,
+   "e": 1243.85
+  },
+  {
+   "w": "182",
+   "s": 1255.81,
+   "e": 1257.19
+  },
+  {
+   "w": "183",
+   "s": 1268.11,
+   "e": 1268.11
+  },
+  {
+   "w": "2.",
+   "s": 1279.71,
+   "e": 1281.27
+  },
+  {
+   "w": "122.",
+   "s": 1298.97,
+   "e": 1301.41
+  },
+  {
+   "w": "189",
+   "s": 1323.31,
+   "e": 1323.49
+  },
+  {
+   "w": "129.",
+   "s": 1376.87,
+   "e": 1378.03
+  },
+  {
+   "w": "8.",
+   "s": 1423.35,
+   "e": 1424.65
+  },
+  {
+   "w": "2.",
+   "s": 1462.6,
+   "e": 1462.86
+  },
+  {
+   "w": "3.",
+   "s": 1467.32,
+   "e": 1468.54
+  },
+  {
+   "w": "4.",
+   "s": 1473.8,
+   "e": 1474.22
+  },
+  {
+   "w": "5.",
+   "s": 1480.2,
+   "e": 1480.5
+  },
+  {
+   "w": "122.",
+   "s": 1506.48,
+   "e": 1508.26
+  },
+  {
+   "w": "7.",
+   "s": 1516.86,
+   "e": 1518.0
+  },
+  {
+   "w": "181",
+   "s": 1566.54,
+   "e": 1567.48
+  },
+  {
+   "w": "152",
+   "s": 1614.56,
+   "e": 1615.96
+  },
+  {
+   "w": "129.",
+   "s": 1627.68,
+   "e": 1628.76
+  },
+  {
+   "w": "138.",
+   "s": 1642.18,
+   "e": 1642.48
+  },
+  {
+   "w": "2.",
+   "s": 1656.3,
+   "e": 1658.34
+  },
+  {
+   "w": "2.",
+   "s": 1723.18,
+   "e": 1724.28
+  },
+  {
+   "w": "3.",
+   "s": 1727.72,
+   "e": 1728.42
+  },
+  {
+   "w": "122",
+   "s": 1746.62,
+   "e": 1748.24
+  },
+  {
+   "w": "133",
+   "s": 1760.92,
+   "e": 1761.08
+  },
+  {
+   "w": "8.",
+   "s": 1771.5,
+   "e": 1773.22
+  },
+  {
+   "w": "5.",
+   "s": 1788.62,
+   "e": 1789.7
+  },
+  {
+   "w": "122",
+   "s": 1814.64,
+   "e": 1816.7
+  },
+  {
+   "w": "122.",
+   "s": 1841.76,
+   "e": 1843.16
+  },
+  {
+   "w": "8.",
+   "s": 1851.96,
+   "e": 1853.02
+  },
+  {
+   "w": "5",
+   "s": 1892.16,
+   "e": 1893.96
+  },
+  {
+   "w": "3.",
+   "s": 1929.24,
+   "e": 1930.04
+  },
+  {
+   "w": "4.",
+   "s": 1939.02,
+   "e": 1940.28
+  },
+  {
+   "w": "7.",
+   "s": 1948.22,
+   "e": 1948.64
+  },
+  {
+   "w": "5.",
+   "s": 1973.84,
+   "e": 1975.26
+  },
+  {
+   "w": "7.",
+   "s": 1995.19,
+   "e": 1995.26
+  },
+  {
+   "w": "129.",
+   "s": 2019.46,
+   "e": 2020.04
+  },
+  {
+   "w": "185",
+   "s": 2038.41,
+   "e": 2040.26
+  },
+  {
+   "w": "186",
+   "s": 2051.31,
+   "e": 2051.56
+  },
+  {
+   "w": "129.",
+   "s": 2061.18,
+   "e": 2062.33
+  },
+  {
+   "w": "5",
+   "s": 2075.56,
+   "e": 2075.81
+  },
+  {
+   "w": "5",
+   "s": 2097.93,
+   "e": 2099.74
+  },
+  {
+   "w": "185",
+   "s": 2108.26,
+   "e": 2109.91
+  },
+  {
+   "w": "121",
+   "s": 2132.02,
+   "e": 2133.64
+  },
+  {
+   "w": "10.",
+   "s": 2150.62,
+   "e": 2151.85
+  },
+  {
+   "w": "8.",
+   "s": 2209.43,
+   "e": 2211.15
+  },
+  {
+   "w": "2.",
+   "s": 2224.55,
+   "e": 2226.57
+  },
+  {
+   "w": "3.",
+   "s": 2231.43,
+   "e": 2232.01
+  },
+  {
+   "w": "4.",
+   "s": 2241.33,
+   "e": 2242.69
+  },
+  {
+   "w": "2.",
+   "s": 2250.25,
+   "e": 2251.65
+  },
+  {
+   "w": "121",
+   "s": 2287.51,
+   "e": 2289.03
+  },
+  {
+   "w": "5.",
+   "s": 2306.33,
+   "e": 2308.05
+  },
+  {
+   "w": "5",
+   "s": 2325.13,
+   "e": 2326.07
+  },
+  {
+   "w": "185",
+   "s": 2352.53,
+   "e": 2354.03
+  },
+  {
+   "w": "186",
+   "s": 2357.95,
+   "e": 2358.47
+  },
+  {
+   "w": "129.",
+   "s": 2380.25,
+   "e": 2381.85
+  },
+  {
+   "w": "181",
+   "s": 2387.01,
+   "e": 2387.79
+  },
+  {
+   "w": "182",
+   "s": 2400.21,
+   "e": 2400.43
+  },
+  {
+   "w": "185",
+   "s": 2416.24,
+   "e": 2417.4
+  },
+  {
+   "w": "186",
+   "s": 2422.42,
+   "e": 2422.44
+  },
+  {
+   "w": "187",
+   "s": 2426.7,
+   "e": 2427.4
+  },
+  {
+   "w": "129.",
+   "s": 2438.64,
+   "e": 2439.18
+  },
+  {
+   "w": "138.",
+   "s": 2453.82,
+   "e": 2454.96
+  },
+  {
+   "w": "2.",
+   "s": 2462.94,
+   "e": 2464.0
+  },
+  {
+   "w": "122",
+   "s": 2480.78,
+   "e": 2481.88
+  },
+  {
+   "w": "2.",
+   "s": 2500.9,
+   "e": 2502.44
+  },
+  {
+   "w": "2.",
+   "s": 2587.06,
+   "e": 2588.8
+  },
+  {
+   "w": "2.",
+   "s": 2612.06,
+   "e": 2613.36
+  },
+  {
+   "w": "2.",
+   "s": 2628.04,
+   "e": 2628.46
+  },
+  {
+   "w": "3.",
+   "s": 2642.3,
+   "e": 2643.46
+  },
+  {
+   "w": "102.",
+   "s": 2685.04,
+   "e": 2686.56
+  },
+  {
+   "w": "113.",
+   "s": 2695.84,
+   "e": 2697.2
+  },
+  {
+   "w": "2.",
+   "s": 2763.94,
+   "e": 2765.66
+  },
+  {
+   "w": "1",
+   "s": 2777.02,
+   "e": 2778.62
+  },
+  {
+   "w": "2",
+   "s": 2788.5,
+   "e": 2789.2
+  },
+  {
+   "w": "129.",
+   "s": 2803.24,
+   "e": 2804.32
+  },
+  {
+   "w": "138.",
+   "s": 2818.56,
+   "e": 2819.4
+  },
+  {
+   "w": "2.",
+   "s": 2878.9,
+   "e": 2878.9
+  },
+  {
+   "w": "129.",
+   "s": 2895.2,
+   "e": 2896.31
+  },
+  {
+   "w": "139.",
+   "s": 2903.2,
+   "e": 2903.66
+  },
+  {
+   "w": "129.",
+   "s": 2919.73,
+   "e": 2921.42
+  },
+  {
+   "w": "138.",
+   "s": 2923.5,
+   "e": 2924.96
+  },
+  {
+   "w": "129.",
+   "s": 2993.0,
+   "e": 2994.6
+  },
+  {
+   "w": "129.",
+   "s": 3020.4,
+   "e": 3021.46
+  },
+  {
+   "w": "138.",
+   "s": 3037.12,
+   "e": 3037.81
+  },
+  {
+   "w": "129.",
+   "s": 3075.48,
+   "e": 3076.56
+  },
+  {
+   "w": "129.",
+   "s": 3092.96,
+   "e": 3094.04
+  },
+  {
+   "w": "122.",
+   "s": 3109.04,
+   "e": 3110.66
+  },
+  {
+   "w": "133.",
+   "s": 3117.68,
+   "e": 3118.56
+  },
+  {
+   "w": "139.",
+   "s": 3118.49,
+   "e": 3119.19
+  },
+  {
+   "w": "2.",
+   "s": 3135.03,
+   "e": 3136.09
+  },
+  {
+   "w": "20.",
+   "s": 3148.07,
+   "e": 3149.55
+  },
+  {
+   "w": "5.",
+   "s": 3184.55,
+   "e": 3186.59
+  },
+  {
+   "w": "189",
+   "s": 3206.55,
+   "e": 3206.97
+  },
+  {
+   "w": "2.",
+   "s": 3222.07,
+   "e": 3223.59
+  },
+  {
+   "w": "8.",
+   "s": 3236.65,
+   "e": 3237.73
+  },
+  {
+   "w": "121.",
+   "s": 3263.13,
+   "e": 3264.55
+  },
+  {
+   "w": "8.",
+   "s": 3290.91,
+   "e": 3292.07
+  },
+  {
+   "w": "9.",
+   "s": 3303.71,
+   "e": 3304.39
+  },
+  {
+   "w": "2.",
+   "s": 3319.13,
+   "e": 3320.51
+  },
+  {
+   "w": "2.",
+   "s": 3345.45,
+   "e": 3345.77
+  },
+  {
+   "w": "3.",
+   "s": 3361.25,
+   "e": 3361.45
+  },
+  {
+   "w": "5",
+   "s": 3375.27,
+   "e": 3375.27
+  },
+  {
+   "w": "122.",
+   "s": 3405.15,
+   "e": 3406.79
+  },
+  {
+   "w": "5.",
+   "s": 3453.27,
+   "e": 3454.79
+  },
+  {
+   "w": "2.",
+   "s": 3471.11,
+   "e": 3472.67
+  },
+  {
+   "w": "20.",
+   "s": 3492.93,
+   "e": 3492.93
+  },
+  {
+   "w": "129.",
+   "s": 3511.23,
+   "e": 3512.29
+  },
+  {
+   "w": "122.",
+   "s": 3525.99,
+   "e": 3527.65
+  },
+  {
+   "w": "2.",
+   "s": 3584.21,
+   "e": 3585.61
+  },
+  {
+   "w": "121",
+   "s": 3712.73,
+   "e": 3713.79
+  },
+  {
+   "w": "122",
+   "s": 3726.33,
+   "e": 3727.21
+  },
+  {
+   "w": "129.",
+   "s": 3803.25,
+   "e": 3805.29
+  },
+  {
+   "w": "122.",
+   "s": 3830.71,
+   "e": 3831.77
+  },
+  {
+   "w": "133.",
+   "s": 3843.85,
+   "e": 3844.31
+  },
+  {
+   "w": "181",
+   "s": 3865.44,
+   "e": 3867.24
+  },
+  {
+   "w": "182",
+   "s": 3878.06,
+   "e": 3878.08
+  },
+  {
+   "w": "2.",
+   "s": 3893.54,
+   "e": 3895.2
+  },
+  {
+   "w": "7.",
+   "s": 3919.42,
+   "e": 3921.52
+  },
+  {
+   "w": "8.",
+   "s": 3929.32,
+   "e": 3930.64
+  },
+  {
+   "w": "8.",
+   "s": 3945.4,
+   "e": 3946.76
+  },
+  {
+   "w": "9.",
+   "s": 3954.02,
+   "e": 3955.0
+  },
+  {
+   "w": "122",
+   "s": 3968.32,
+   "e": 3969.8
+  },
+  {
+   "w": "133",
+   "s": 3981.66,
+   "e": 3981.88
+  },
+  {
+   "w": "129.",
+   "s": 3995.16,
+   "e": 3996.02
+  },
+  {
+   "w": "138.",
+   "s": 4008.0,
+   "e": 4008.7
+  },
+  {
+   "w": "182",
+   "s": 4023.26,
+   "e": 4024.3
+  },
+  {
+   "w": "5",
+   "s": 4080.98,
+   "e": 4081.64
+  },
+  {
+   "w": "129.",
+   "s": 4094.94,
+   "e": 4096.04
+  },
+  {
+   "w": "121.",
+   "s": 4108.94,
+   "e": 4110.76
+  },
+  {
+   "w": "2.",
+   "s": 4133.66,
+   "e": 4134.92
+  },
+  {
+   "w": "2.",
+   "s": 4153.2,
+   "e": 4154.28
+  },
+  {
+   "w": "122",
+   "s": 4166.9,
+   "e": 4167.58
+  },
+  {
+   "w": "122",
+   "s": 4174.72,
+   "e": 4175.42
+  },
+  {
+   "w": "8.",
+   "s": 4198.86,
+   "e": 4200.68
+  },
+  {
+   "w": "129.",
+   "s": 4217.34,
+   "e": 4218.36
+  },
+  {
+   "w": "8.",
+   "s": 4234.6,
+   "e": 4235.76
+  },
+  {
+   "w": "10.",
+   "s": 4286.38,
+   "e": 4287.14
+  },
+  {
+   "w": "7.",
+   "s": 4314.32,
+   "e": 4314.32
+  },
+  {
+   "w": "8.",
+   "s": 4322.74,
+   "e": 4323.08
+  },
+  {
+   "w": "122.",
+   "s": 4339.04,
+   "e": 4340.66
+  },
+  {
+   "w": "5.",
+   "s": 4393.12,
+   "e": 4393.7
+  },
+  {
+   "w": "6.",
+   "s": 4409.38,
+   "e": 4410.8
+  },
+  {
+   "w": "2.",
+   "s": 4444.06,
+   "e": 4445.26
+  },
+  {
+   "w": "5.",
+   "s": 4515.54,
+   "e": 4516.44
+  },
+  {
+   "w": "5.",
+   "s": 4531.32,
+   "e": 4532.38
+  },
+  {
+   "w": "2.",
+   "s": 4545.8,
+   "e": 4548.0
+  },
+  {
+   "w": "10.",
+   "s": 4573.4,
+   "e": 4574.62
+  },
+  {
+   "w": "2.",
+   "s": 4590.82,
+   "e": 4592.56
+  },
+  {
+   "w": "6.",
+   "s": 4706.24,
+   "e": 4707.6
+  },
+  {
+   "w": "121",
+   "s": 4722.26,
+   "e": 4723.86
+  },
+  {
+   "w": "5",
+   "s": 4789.96,
+   "e": 4790.82
+  },
+  {
+   "w": "6",
+   "s": 4803.32,
+   "e": 4804.12
+  },
+  {
+   "w": "2.",
+   "s": 4822.66,
+   "e": 4823.14
+  },
+  {
+   "w": "2.",
+   "s": 4838.74,
+   "e": 4839.78
+  },
+  {
+   "w": "129.",
+   "s": 4891.72,
+   "e": 4892.82
+  },
+  {
+   "w": "30.",
+   "s": 4906.24,
+   "e": 4907.8
+  },
+  {
+   "w": "31.",
+   "s": 4916.3,
+   "e": 4917.38
+  },
+  {
+   "w": "129.",
+   "s": 4923.44,
+   "e": 4924.72
+  },
+  {
+   "w": "129.",
+   "s": 4938.24,
+   "e": 4939.08
+  },
+  {
+   "w": "138.",
+   "s": 4951.64,
+   "e": 4952.34
+  },
+  {
+   "w": "5.",
+   "s": 4963.68,
+   "e": 4965.22
+  },
+  {
+   "w": "129.",
+   "s": 5055.22,
+   "e": 5056.24
+  },
+  {
+   "w": "129.",
+   "s": 5067.5,
+   "e": 5067.7
+  },
+  {
+   "w": "2.",
+   "s": 5086.36,
+   "e": 5087.4
+  },
+  {
+   "w": "8.",
+   "s": 5106.96,
+   "e": 5108.78
+  },
+  {
+   "w": "2.",
+   "s": 5125.84,
+   "e": 5127.44
+  },
+  {
+   "w": "3.",
+   "s": 5138.94,
+   "e": 5139.58
+  },
+  {
+   "w": "2.",
+   "s": 5150.58,
+   "e": 5152.8
+  },
+  {
+   "w": "3.",
+   "s": 5163.38,
+   "e": 5164.54
+  },
+  {
+   "w": "2.",
+   "s": 5221.26,
+   "e": 5222.44
+  },
+  {
+   "w": "3.",
+   "s": 5238.64,
+   "e": 5239.98
+  },
+  {
+   "w": "5.",
+   "s": 5283.86,
+   "e": 5284.32
+  },
+  {
+   "w": "10.",
+   "s": 5296.1,
+   "e": 5297.06
+  },
+  {
+   "w": "2.",
+   "s": 5316.08,
+   "e": 5317.16
+  },
+  {
+   "w": "3.",
+   "s": 5332.1,
+   "e": 5332.88
+  }
+ ],
+ "empty_stripped": [
+  {
+   "w": "-",
+   "s": 138.62,
+   "e": 138.62
+  },
+  {
+   "w": "-",
+   "s": 142.98,
+   "e": 143.54
+  },
+  {
+   "w": "-",
+   "s": 184.74,
+   "e": 184.74
+  },
+  {
+   "w": "-",
+   "s": 200.88,
+   "e": 200.88
+  },
+  {
+   "w": "-",
+   "s": 442.54,
+   "e": 442.54
+  },
+  {
+   "w": "-",
+   "s": 929.18,
+   "e": 929.18
+  },
+  {
+   "w": "-",
+   "s": 976.36,
+   "e": 976.36
+  },
+  {
+   "w": "-",
+   "s": 1257.19,
+   "e": 1257.19
+  },
+  {
+   "w": "-",
+   "s": 1268.11,
+   "e": 1269.17
+  },
+  {
+   "w": "-",
+   "s": 1567.48,
+   "e": 1567.48
+  },
+  {
+   "w": "-",
+   "s": 1615.96,
+   "e": 1615.96
+  },
+  {
+   "w": "-",
+   "s": 1748.24,
+   "e": 1748.26
+  },
+  {
+   "w": "-",
+   "s": 1761.08,
+   "e": 1763.46
+  },
+  {
+   "w": "-",
+   "s": 1816.7,
+   "e": 1816.7
+  },
+  {
+   "w": "-",
+   "s": 2040.26,
+   "e": 2040.26
+  },
+  {
+   "w": "-",
+   "s": 2051.56,
+   "e": 2052.46
+  },
+  {
+   "w": "-",
+   "s": 2109.91,
+   "e": 2109.91
+  },
+  {
+   "w": "-",
+   "s": 2133.64,
+   "e": 2133.64
+  },
+  {
+   "w": "-",
+   "s": 2289.03,
+   "e": 2289.03
+  },
+  {
+   "w": "-",
+   "s": 2354.03,
+   "e": 2354.03
+  },
+  {
+   "w": "-",
+   "s": 2358.47,
+   "e": 2360.07
+  },
+  {
+   "w": "-",
+   "s": 2387.79,
+   "e": 2388.09
+  },
+  {
+   "w": "-",
+   "s": 2400.43,
+   "e": 2401.73
+  },
+  {
+   "w": "-",
+   "s": 2417.4,
+   "e": 2417.4
+  },
+  {
+   "w": "-",
+   "s": 2422.44,
+   "e": 2423.54
+  },
+  {
+   "w": "-",
+   "s": 2427.4,
+   "e": 2427.8
+  },
+  {
+   "w": "-",
+   "s": 2481.88,
+   "e": 2481.88
+  },
+  {
+   "w": "-",
+   "s": 2778.62,
+   "e": 2778.62
+  },
+  {
+   "w": "-",
+   "s": 2789.2,
+   "e": 2789.52
+  },
+  {
+   "w": "-",
+   "s": 3206.97,
+   "e": 3207.63
+  },
+  {
+   "w": "-",
+   "s": 3713.79,
+   "e": 3713.79
+  },
+  {
+   "w": "-",
+   "s": 3727.21,
+   "e": 3727.77
+  },
+  {
+   "w": "-",
+   "s": 3867.24,
+   "e": 3867.24
+  },
+  {
+   "w": "-",
+   "s": 3878.08,
+   "e": 3879.08
+  },
+  {
+   "w": "-",
+   "s": 3969.8,
+   "e": 3969.8
+  },
+  {
+   "w": "-",
+   "s": 3981.88,
+   "e": 3982.44
+  },
+  {
+   "w": "-",
+   "s": 4024.3,
+   "e": 4024.54
+  },
+  {
+   "w": "-",
+   "s": 4167.58,
+   "e": 4167.58
+  },
+  {
+   "w": "-",
+   "s": 4175.42,
+   "e": 4175.42
+  },
+  {
+   "w": "-",
+   "s": 4349.76,
+   "e": 4349.76
+  },
+  {
+   "w": "-",
+   "s": 4723.86,
+   "e": 4723.86
+  }
+ ],
+ "rows": [
+  {
+   "boundary": 1,
+   "after_ayah": "007001",
+   "before_ayah": "007002",
+   "last_word": "الٓمٓصٓ",
+   "first_word": "كِتَٰبٌ",
+   "last_word_heard": "ألف",
+   "first_word_heard": "كتابٌ",
+   "segments": [
+    2,
+    3
+   ],
+   "status": "cut",
+   "run": [
+    25.714,
+    27.032
+   ],
+   "cut_s": 26.373,
+   "match_ratio": 0.5714,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 2,
+   "after_ayah": "007002",
+   "before_ayah": "007003",
+   "last_word": "لِلْمُؤْمِنِينَ",
+   "first_word": "ٱتَّبِعُوا۟",
+   "last_word_heard": "للمؤمنين",
+   "first_word_heard": "اتبعوا",
+   "segments": [
+    4,
+    5
+   ],
+   "status": "cut",
+   "run": [
+    46.624,
+    47.933
+   ],
+   "cut_s": 47.279,
+   "match_ratio": 0.9167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 3,
+   "after_ayah": "007003",
+   "before_ayah": "007004",
+   "last_word": "تَذَكَّرُونَ",
+   "first_word": "وَكَم",
+   "last_word_heard": "تذكرون",
+   "first_word_heard": "وكم",
+   "segments": [
+    6,
+    7
+   ],
+   "status": "cut",
+   "run": [
+    69.881,
+    71.032
+   ],
+   "cut_s": 70.457,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 4,
+   "after_ayah": "007004",
+   "before_ayah": "007005",
+   "last_word": "قَآئِلُونَ",
+   "first_word": "فَمَا",
+   "last_word_heard": "قائلون",
+   "first_word_heard": "فما",
+   "segments": [
+    7,
+    8
+   ],
+   "status": "cut",
+   "run": [
+    86.21,
+    87.681
+   ],
+   "cut_s": 86.945,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 5,
+   "after_ayah": "007005",
+   "before_ayah": "007006",
+   "last_word": "ظَٰلِمِينَ",
+   "first_word": "فَلَنَسْـَٔلَنَّ",
+   "last_word_heard": "ظالمين",
+   "first_word_heard": "فلنسألن",
+   "segments": [
+    9,
+    10
+   ],
+   "status": "cut",
+   "run": [
+    112.169,
+    113.244
+   ],
+   "cut_s": 112.707,
+   "match_ratio": 0.9161,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 6,
+   "after_ayah": "007006",
+   "before_ayah": "007007",
+   "last_word": "ٱلْمُرْسَلِينَ",
+   "first_word": "فَلَنَقُصَّنَّ",
+   "last_word_heard": "المرسلين",
+   "first_word_heard": "فلنقصنا",
+   "segments": [
+    10,
+    11
+   ],
+   "status": "cut",
+   "run": [
+    124.04,
+    125.115
+   ],
+   "cut_s": 124.578,
+   "match_ratio": 0.899,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 7,
+   "after_ayah": "007007",
+   "before_ayah": "007008",
+   "last_word": "غَآئِبِينَ",
+   "first_word": "وَٱلْوَزْنُ",
+   "last_word_heard": "غائبين",
+   "first_word_heard": "والوزن",
+   "segments": [
+    11,
+    12
+   ],
+   "status": "cut",
+   "run": [
+    137.285,
+    138.784
+   ],
+   "cut_s": 138.034,
+   "match_ratio": 0.9167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 8,
+   "after_ayah": "007008",
+   "before_ayah": "007009",
+   "last_word": "ٱلْمُفْلِحُونَ",
+   "first_word": "وَمَنْ",
+   "last_word_heard": "المفلحون",
+   "first_word_heard": "ومن",
+   "segments": [
+    14,
+    15
+   ],
+   "status": "cut",
+   "run": [
+    153.794,
+    155.792
+   ],
+   "cut_s": 154.793,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 9,
+   "after_ayah": "007009",
+   "before_ayah": "007010",
+   "last_word": "يَظْلِمُونَ",
+   "first_word": "وَلَقَدْ",
+   "last_word_heard": "يظلمون",
+   "first_word_heard": "ولقد",
+   "segments": [
+    16,
+    17
+   ],
+   "status": "cut",
+   "run": [
+    183.441,
+    184.822
+   ],
+   "cut_s": 184.132,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 10,
+   "after_ayah": "007010",
+   "before_ayah": "007011",
+   "last_word": "تَشْكُرُونَ",
+   "first_word": "وَلَقَدْ",
+   "last_word_heard": "تشكرون",
+   "first_word_heard": "ولقد",
+   "segments": [
+    18,
+    19
+   ],
+   "status": "cut",
+   "run": [
+    199.75,
+    200.904
+   ],
+   "cut_s": 200.327,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 11,
+   "after_ayah": "007011",
+   "before_ayah": "007012",
+   "last_word": "ٱلسَّٰجِدِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "السجدين",
+   "first_word_heard": "ولما",
+   "segments": [
+    20,
+    21
+   ],
+   "status": "cut",
+   "run": [
+    227.895,
+    229.449
+   ],
+   "cut_s": 228.672,
+   "match_ratio": 0.5714,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 12,
+   "after_ayah": "007012",
+   "before_ayah": "007013",
+   "last_word": "طِينٍ",
+   "first_word": "قَالَ",
+   "last_word_heard": "طين",
+   "first_word_heard": "قال",
+   "segments": [
+    22,
+    23
+   ],
+   "status": "cut",
+   "run": [
+    248.758,
+    250.746
+   ],
+   "cut_s": 249.752,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 13,
+   "after_ayah": "007013",
+   "before_ayah": "007014",
+   "last_word": "ٱلصَّٰغِرِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "الصادرين",
+   "first_word_heard": "قال",
+   "segments": [
+    23,
+    24
+   ],
+   "status": "cut",
+   "run": [
+    265.011,
+    266.432
+   ],
+   "cut_s": 265.721,
+   "match_ratio": 0.8333,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 14,
+   "after_ayah": "007014",
+   "before_ayah": "007015",
+   "last_word": "يُبْعَثُونَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "يبعثون",
+   "first_word_heard": "قال",
+   "segments": [
+    24,
+    25
+   ],
+   "status": "cut",
+   "run": [
+    273.33,
+    274.207
+   ],
+   "cut_s": 273.769,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 15,
+   "after_ayah": "007015",
+   "before_ayah": "007016",
+   "last_word": "ٱلْمُنظَرِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "الموظرين",
+   "first_word_heard": "قال",
+   "segments": [
+    25,
+    26
+   ],
+   "status": "cut",
+   "run": [
+    280.048,
+    280.97
+   ],
+   "cut_s": 280.509,
+   "match_ratio": 0.875,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 16,
+   "after_ayah": "007016",
+   "before_ayah": "007017",
+   "last_word": "ٱلْمُسْتَقِيمَ",
+   "first_word": "ثُمَّ",
+   "straddled_locator_first": {
+    "heard": "ثم",
+    "s": 292.09,
+    "e": 294.35,
+    "segments": [
+     26,
+     27
+    ]
+   },
+   "segment_anchor_first": {
+    "expected": "لَـَٔاتِيَنَّهُم",
+    "heard": "لااتينهم",
+    "segment": 27,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
+   "last_word_heard": "المستقيم",
+   "first_word_heard": "ثم",
+   "segments": [
+    26,
+    27
+   ],
+   "status": "resolved-by-segment",
+   "run": [
+    292.261,
+    293.691
+   ],
+   "cut_s": 292.976,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
+  },
+  {
+   "boundary": 17,
+   "after_ayah": "007017",
+   "before_ayah": "007018",
+   "last_word": "شَٰكِرِينَ",
+   "first_word": "قَالَ",
+   "merged_token_next": "وَالَخْرُجِ",
+   "merged_expected_next": [
+    "قَالَ",
+    "ٱخْرُجْ"
+   ],
+   "last_word_heard": "شاكرين",
+   "first_word_heard": "وَالَخْرُجِ",
+   "segments": [
+    28,
+    29
+   ],
+   "status": "cut",
+   "run": [
+    316.949,
+    319.203
+   ],
+   "cut_s": 318.076,
+   "match_ratio": 0.6768,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 18,
+   "after_ayah": "007018",
+   "before_ayah": "007019",
+   "last_word": "أَجْمَعِينَ",
+   "first_word": "وَيَٰٓـَٔادَمُ",
+   "last_word_heard": "أَجْمَعِين",
+   "first_word_heard": "ويا",
+   "segments": [
+    30,
+    31
+   ],
+   "status": "cut",
+   "run": [
+    339.038,
+    340.791
+   ],
+   "cut_s": 339.914,
+   "match_ratio": 0.875,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 19,
+   "after_ayah": "007019",
+   "before_ayah": "007020",
+   "last_word": "ٱلظَّٰلِمِينَ",
+   "first_word": "فَوَسْوَسَ",
+   "last_word_heard": "الظالمين",
+   "first_word_heard": "فوسوس",
+   "segments": [
+    32,
+    33
+   ],
+   "status": "cut",
+   "run": [
+    366.156,
+    367.448
+   ],
+   "cut_s": 366.802,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 20,
+   "after_ayah": "007020",
+   "before_ayah": "007021",
+   "last_word": "ٱلْخَٰلِدِينَ",
+   "first_word": "وَقَاسَمَهُمَآ",
+   "last_word_heard": "الخالدين",
+   "first_word_heard": "وقاسمهما",
+   "segments": [
+    35,
+    36
+   ],
+   "status": "cut",
+   "run": [
+    407.512,
+    409.479
+   ],
+   "cut_s": 408.495,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 21,
+   "after_ayah": "007021",
+   "before_ayah": "007022",
+   "last_word": "ٱلنَّٰصِحِينَ",
+   "first_word": "فَدَلَّىٰهُمَا",
+   "last_word_heard": "صحين",
+   "first_word_heard": "فدلهم",
+   "segments": [
+    36,
+    37
+   ],
+   "status": "cut",
+   "run": [
+    418.968,
+    420.021
+   ],
+   "cut_s": 419.495,
+   "match_ratio": 0.7803,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 22,
+   "after_ayah": "007022",
+   "before_ayah": "007023",
+   "last_word": "مُّبِينٌ",
+   "first_word": "قَالَا",
+   "last_word_heard": "مبين",
+   "first_word_heard": "وعلى",
+   "segments": [
+    40,
+    41
+   ],
+   "status": "cut",
+   "run": [
+    466.639,
+    468.855
+   ],
+   "cut_s": 467.747,
+   "match_ratio": 0.625,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 23,
+   "after_ayah": "007023",
+   "before_ayah": "007024",
+   "last_word": "ٱلْخَٰسِرِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "الخاسرين",
+   "first_word_heard": "قال",
+   "segments": [
+    41,
+    42
+   ],
+   "status": "cut",
+   "run": [
+    484.914,
+    486.53
+   ],
+   "cut_s": 485.722,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 24,
+   "after_ayah": "007024",
+   "before_ayah": "007025",
+   "last_word": "حِينٍ",
+   "first_word": "قَالَ",
+   "last_word_heard": "حين",
+   "first_word_heard": "قال",
+   "segments": [
+    43,
+    44
+   ],
+   "status": "cut",
+   "run": [
+    501.09,
+    502.415
+   ],
+   "cut_s": 501.752,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 25,
+   "after_ayah": "007025",
+   "before_ayah": "007026",
+   "last_word": "تُخْرَجُونَ",
+   "first_word": "يَٰبَنِىٓ",
+   "last_word_heard": "تخرجون",
+   "first_word_heard": "يا",
+   "segments": [
+    44,
+    45
+   ],
+   "status": "cut",
+   "run": [
+    511.652,
+    514.184
+   ],
+   "cut_s": 512.918,
+   "match_ratio": 0.6667,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 26,
+   "after_ayah": "007026",
+   "before_ayah": "007027",
+   "last_word": "يَذَّكَّرُونَ",
+   "first_word": "يَٰبَنِىٓ",
+   "last_word_heard": "يذكرون",
+   "first_word_heard": "يا",
+   "segments": [
+    47,
+    48
+   ],
+   "status": "cut",
+   "run": [
+    543.461,
+    545.489
+   ],
+   "cut_s": 544.475,
+   "match_ratio": 0.6667,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 27,
+   "after_ayah": "007027",
+   "before_ayah": "007028",
+   "last_word": "يُؤْمِنُونَ",
+   "first_word": "وَإِذَا",
+   "last_word_heard": "يؤمنون",
+   "first_word_heard": "وإذا",
+   "segments": [
+    51,
+    52
+   ],
+   "status": "cut",
+   "run": [
+    596.648,
+    598.35
+   ],
+   "cut_s": 597.499,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 28,
+   "after_ayah": "007028",
+   "before_ayah": "007029",
+   "last_word": "تَعْلَمُونَ",
+   "first_word": "قُلْ",
+   "last_word_heard": "تعلمون",
+   "first_word_heard": "قل",
+   "segments": [
+    54,
+    55
+   ],
+   "status": "cut",
+   "run": [
+    629.125,
+    630.394
+   ],
+   "cut_s": 629.76,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 29,
+   "after_ayah": "007029",
+   "before_ayah": "007030",
+   "last_word": "تَعُودُونَ",
+   "first_word": "فَرِيقًا",
+   "last_word_heard": "تعودون",
+   "first_word_heard": "فريقا",
+   "segments": [
+    57,
+    58
+   ],
+   "status": "cut",
+   "run": [
+    652.177,
+    653.258
+   ],
+   "cut_s": 652.717,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 30,
+   "after_ayah": "007030",
+   "before_ayah": "007031",
+   "last_word": "مُّهْتَدُونَ",
+   "first_word": "يَٰبَنِىٓ",
+   "last_word_heard": "مهتدون",
+   "first_word_heard": "يا",
+   "segments": [
+    59,
+    60
+   ],
+   "status": "cut",
+   "run": [
+    678.783,
+    679.676
+   ],
+   "cut_s": 679.23,
+   "match_ratio": 0.6667,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 31,
+   "after_ayah": "007031",
+   "before_ayah": "007032",
+   "last_word": "ٱلْمُسْرِفِينَ",
+   "first_word": "قُلْ",
+   "last_word_heard": "المسرفين",
+   "first_word_heard": "قل",
+   "segments": [
+    61,
+    62
+   ],
+   "status": "cut",
+   "run": [
+    699.619,
+    701.117
+   ],
+   "cut_s": 700.368,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 32,
+   "after_ayah": "007032",
+   "before_ayah": "007033",
+   "last_word": "يَعْلَمُونَ",
+   "first_word": "قُلْ",
+   "last_word_heard": "يعلمون",
+   "first_word_heard": "قل",
+   "segments": [
+    64,
+    65
+   ],
+   "status": "cut",
+   "run": [
+    735.318,
+    736.556
+   ],
+   "cut_s": 735.937,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 33,
+   "after_ayah": "007033",
+   "before_ayah": "007034",
+   "last_word": "تَعْلَمُونَ",
+   "first_word": "وَلِكُلِّ",
+   "last_word_heard": "تعلمون",
+   "first_word_heard": "ولكل",
+   "segments": [
+    68,
+    69
+   ],
+   "status": "cut",
+   "run": [
+    776.823,
+    778.963
+   ],
+   "cut_s": 777.893,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 34,
+   "after_ayah": "007034",
+   "before_ayah": "007035",
+   "last_word": "يَسْتَقْدِمُونَ",
+   "first_word": "يَٰبَنِىٓ",
+   "last_word_heard": "يستقدمون",
+   "first_word_heard": "يا",
+   "segments": [
+    70,
+    71
+   ],
+   "status": "cut",
+   "run": [
+    796.252,
+    799.144
+   ],
+   "cut_s": 797.698,
+   "match_ratio": 0.6667,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 35,
+   "after_ayah": "007035",
+   "before_ayah": "007036",
+   "last_word": "يَحْزَنُونَ",
+   "first_word": "وَٱلَّذِينَ",
+   "last_word_heard": "يحزنون",
+   "first_word_heard": "والذين",
+   "segments": [
+    72,
+    73
+   ],
+   "status": "cut",
+   "run": [
+    829.321,
+    829.928
+   ],
+   "cut_s": 829.625,
+   "match_ratio": 0.9167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 36,
+   "after_ayah": "007036",
+   "before_ayah": "007037",
+   "last_word": "خَٰلِدُونَ",
+   "first_word": "فَمَنْ",
+   "last_word_heard": "خالدون",
+   "first_word_heard": "فمن",
+   "segments": [
+    73,
+    74
+   ],
+   "status": "cut",
+   "run": [
+    847.412,
+    848.272
+   ],
+   "cut_s": 847.842,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 37,
+   "after_ayah": "007037",
+   "before_ayah": "007038",
+   "last_word": "كَٰفِرِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "كافرين",
+   "first_word_heard": "قول",
+   "segments": [
+    78,
+    79
+   ],
+   "status": "cut",
+   "run": [
+    908.31,
+    910.612
+   ],
+   "cut_s": 909.461,
+   "match_ratio": 0.7879,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 38,
+   "after_ayah": "007038",
+   "before_ayah": "007039",
+   "last_word": "تَعْلَمُونَ",
+   "first_word": "وَقَالَتْ",
+   "last_word_heard": "تعلمون",
+   "first_word_heard": "وقالت",
+   "segments": [
+    83,
+    84
+   ],
+   "status": "cut",
+   "run": [
+    975.538,
+    976.503
+   ],
+   "cut_s": 976.021,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 39,
+   "after_ayah": "007039",
+   "before_ayah": "007040",
+   "last_word": "تَكْسِبُونَ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "تكسبون",
+   "first_word_heard": "إن",
+   "segments": [
+    84,
+    85
+   ],
+   "status": "cut",
+   "run": [
+    994.239,
+    996.416
+   ],
+   "cut_s": 995.328,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 40,
+   "after_ayah": "007040",
+   "before_ayah": "007041",
+   "last_word": "ٱلْمُجْرِمِينَ",
+   "first_word": "لَهُم",
+   "last_word_heard": "المجرمين",
+   "first_word_heard": "لهم",
+   "segments": [
+    87,
+    88
+   ],
+   "status": "cut",
+   "run": [
+    1031.577,
+    1032.682
+   ],
+   "cut_s": 1032.13,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 41,
+   "after_ayah": "007041",
+   "before_ayah": "007042",
+   "last_word": "ٱلظَّٰلِمِينَ",
+   "first_word": "وَٱلَّذِينَ",
+   "last_word_heard": "الظالمين",
+   "first_word_heard": "والذين",
+   "segments": [
+    89,
+    90
+   ],
+   "status": "cut",
+   "run": [
+    1048.474,
+    1050.202
+   ],
+   "cut_s": 1049.338,
+   "match_ratio": 0.8167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 42,
+   "after_ayah": "007042",
+   "before_ayah": "007043",
+   "last_word": "خَٰلِدُونَ",
+   "first_word": "وَنَزَعْنَا",
+   "last_word_heard": "خالدون",
+   "first_word_heard": "ونزعنا",
+   "segments": [
+    91,
+    92
+   ],
+   "status": "cut",
+   "run": [
+    1071.602,
+    1072.716
+   ],
+   "cut_s": 1072.159,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 43,
+   "after_ayah": "007043",
+   "before_ayah": "007044",
+   "last_word": "تَعْمَلُونَ",
+   "first_word": "وَنَادَىٰٓ",
+   "last_word_heard": "تعملون",
+   "first_word_heard": "ونادأ",
+   "segments": [
+    97,
+    98
+   ],
+   "status": "cut",
+   "run": [
+    1125.046,
+    1126.277
+   ],
+   "cut_s": 1125.662,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 44,
+   "after_ayah": "007044",
+   "before_ayah": "007045",
+   "last_word": "ٱلظَّٰلِمِينَ",
+   "first_word": "ٱلَّذِينَ",
+   "last_word_heard": "الظالمين",
+   "first_word_heard": "الذين",
+   "segments": [
+    100,
+    101
+   ],
+   "status": "cut",
+   "run": [
+    1161.303,
+    1162.572
+   ],
+   "cut_s": 1161.938,
+   "match_ratio": 0.8,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 45,
+   "after_ayah": "007045",
+   "before_ayah": "007046",
+   "last_word": "كَٰفِرُونَ",
+   "first_word": "وَبَيْنَهُمَا",
+   "last_word_heard": "كافرون",
+   "first_word_heard": "وبينوما",
+   "segments": [
+    102,
+    103
+   ],
+   "status": "cut",
+   "run": [
+    1181.237,
+    1182.105
+   ],
+   "cut_s": 1181.671,
+   "match_ratio": 0.8831,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 46,
+   "after_ayah": "007046",
+   "before_ayah": "007047",
+   "last_word": "يَطْمَعُونَ",
+   "first_word": "وَإِذَا",
+   "last_word_heard": "يطمعون",
+   "first_word_heard": "وإذا",
+   "segments": [
+    105,
+    106
+   ],
+   "status": "cut",
+   "run": [
+    1210.501,
+    1211.377
+   ],
+   "cut_s": 1210.939,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 47,
+   "after_ayah": "007047",
+   "before_ayah": "007048",
+   "last_word": "ٱلظَّٰلِمِينَ",
+   "first_word": "وَنَادَىٰٓ",
+   "last_word_heard": "الظالمين",
+   "first_word_heard": "ونادأ",
+   "segments": [
+    107,
+    108
+   ],
+   "status": "cut",
+   "run": [
+    1230.474,
+    1232.037
+   ],
+   "cut_s": 1231.255,
+   "match_ratio": 0.8,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 48,
+   "after_ayah": "007048",
+   "before_ayah": "007049",
+   "last_word": "تَسْتَكْبِرُونَ",
+   "first_word": "أَهَٰٓؤُلَآءِ",
+   "last_word_heard": "تستكبرون",
+   "first_word_heard": "أهاء",
+   "segments": [
+    109,
+    110
+   ],
+   "status": "cut",
+   "run": [
+    1255.957,
+    1257.217
+   ],
+   "cut_s": 1256.587,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 49,
+   "after_ayah": "007049",
+   "before_ayah": "007050",
+   "last_word": "تَحْزَنُونَ",
+   "first_word": "وَنَادَىٰٓ",
+   "last_word_heard": "تحزنون",
+   "first_word_heard": "ونادأ",
+   "segments": [
+    111,
+    112
+   ],
+   "status": "cut",
+   "run": [
+    1279.811,
+    1281.364
+   ],
+   "cut_s": 1280.588,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 50,
+   "after_ayah": "007050",
+   "before_ayah": "007051",
+   "last_word": "ٱلْكَٰفِرِينَ",
+   "first_word": "ٱلَّذِينَ",
+   "last_word_heard": "الكافرين",
+   "first_word_heard": "الذين",
+   "segments": [
+    113,
+    114
+   ],
+   "status": "cut",
+   "run": [
+    1310.16,
+    1311.544
+   ],
+   "cut_s": 1310.852,
+   "match_ratio": 0.8,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 51,
+   "after_ayah": "007051",
+   "before_ayah": "007052",
+   "last_word": "يَجْحَدُونَ",
+   "first_word": "وَلَقَدْ",
+   "last_word_heard": "يجحدون",
+   "first_word_heard": "ولقد",
+   "segments": [
+    115,
+    116
+   ],
+   "status": "cut",
+   "run": [
+    1339.554,
+    1341.312
+   ],
+   "cut_s": 1340.433,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 52,
+   "after_ayah": "007052",
+   "before_ayah": "007053",
+   "last_word": "يُؤْمِنُونَ",
+   "first_word": "هَلْ",
+   "straddled_locator_first": {
+    "heard": "هل",
+    "s": 1357.69,
+    "e": 1359.27,
+    "segments": [
+     117,
+     118
+    ]
+   },
+   "segment_anchor_first": {
+    "expected": "يَنظُرُونَ",
+    "heard": "ينظرون",
+    "segment": 118,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
+   "last_word_heard": "يؤمنون",
+   "first_word_heard": "هل",
+   "segments": [
+    117,
+    118
+   ],
+   "status": "resolved-by-segment",
+   "run": [
+    1358.023,
+    1358.846
+   ],
+   "cut_s": 1358.434,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
+  },
+  {
+   "boundary": 53,
+   "after_ayah": "007053",
+   "before_ayah": "007054",
+   "last_word": "يَفْتَرُونَ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "يفترون",
+   "first_word_heard": "إن",
+   "segments": [
+    122,
+    123
+   ],
+   "status": "cut",
+   "run": [
+    1423.535,
+    1425.146
+   ],
+   "cut_s": 1424.341,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 54,
+   "after_ayah": "007054",
+   "before_ayah": "007055",
+   "last_word": "ٱلْعَٰلَمِينَ",
+   "first_word": "ٱدْعُوا۟",
+   "last_word_heard": "العالمين",
+   "first_word_heard": "ادعوا",
+   "segments": [
+    127,
+    128
+   ],
+   "status": "cut",
+   "run": [
+    1473.843,
+    1474.47
+   ],
+   "cut_s": 1474.157,
+   "match_ratio": 0.8,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 55,
+   "after_ayah": "007055",
+   "before_ayah": "007056",
+   "last_word": "ٱلْمُعْتَدِينَ",
+   "first_word": "وَلَا",
+   "last_word_heard": "المعتدين",
+   "first_word_heard": "ولا",
+   "segments": [
+    129,
+    130
+   ],
+   "status": "cut",
+   "run": [
+    1486.562,
+    1487.36
+   ],
+   "cut_s": 1486.961,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 56,
+   "after_ayah": "007056",
+   "before_ayah": "007057",
+   "last_word": "ٱلْمُحْسِنِينَ",
+   "first_word": "وَهُوَ",
+   "last_word_heard": "المحسنين",
+   "first_word_heard": "وهو",
+   "segments": [
+    131,
+    132
+   ],
+   "status": "cut",
+   "run": [
+    1506.684,
+    1508.416
+   ],
+   "cut_s": 1507.55,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 57,
+   "after_ayah": "007057",
+   "before_ayah": "007058",
+   "last_word": "تَذَكَّرُونَ",
+   "first_word": "وَٱلْبَلَدُ",
+   "last_word_heard": "تذكرون",
+   "first_word_heard": "والبلد",
+   "segments": [
+    135,
+    136
+   ],
+   "status": "cut",
+   "run": [
+    1558.389,
+    1559.817
+   ],
+   "cut_s": 1559.103,
+   "match_ratio": 0.9167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 58,
+   "after_ayah": "007058",
+   "before_ayah": "007059",
+   "last_word": "يَشْكُرُونَ",
+   "first_word": "لَقَدْ",
+   "last_word_heard": "يشكرون",
+   "first_word_heard": "لقد",
+   "segments": [
+    138,
+    139
+   ],
+   "status": "cut",
+   "run": [
+    1582.396,
+    1583.859
+   ],
+   "cut_s": 1583.128,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 59,
+   "after_ayah": "007059",
+   "before_ayah": "007060",
+   "last_word": "عَظِيمٍ",
+   "first_word": "قَالَ",
+   "last_word_heard": "عظيم",
+   "first_word_heard": "قال",
+   "segments": [
+    140,
+    141
+   ],
+   "status": "cut",
+   "run": [
+    1613.667,
+    1616.208
+   ],
+   "cut_s": 1614.938,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 60,
+   "after_ayah": "007060",
+   "before_ayah": "007061",
+   "last_word": "مُّبِينٍ",
+   "first_word": "قَالَ",
+   "last_word_heard": "مبين",
+   "first_word_heard": "قال",
+   "segments": [
+    141,
+    142
+   ],
+   "status": "cut",
+   "run": [
+    1628.096,
+    1629.403
+   ],
+   "cut_s": 1628.749,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 61,
+   "after_ayah": "007061",
+   "before_ayah": "007062",
+   "last_word": "ٱلْعَٰلَمِينَ",
+   "first_word": "أُبَلِّغُكُمْ",
+   "last_word_heard": "العالمين",
+   "first_word_heard": "أبلغكم",
+   "segments": [
+    142,
+    143
+   ],
+   "status": "cut",
+   "run": [
+    1642.307,
+    1643.861
+   ],
+   "cut_s": 1643.084,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 62,
+   "after_ayah": "007062",
+   "before_ayah": "007063",
+   "last_word": "تَعْلَمُونَ",
+   "first_word": "أَوَعَجِبْتُمْ",
+   "last_word_heard": "تعلمون",
+   "first_word_heard": "أو",
+   "segments": [
+    143,
+    144
+   ],
+   "status": "cut",
+   "run": [
+    1656.519,
+    1658.927
+   ],
+   "cut_s": 1657.723,
+   "match_ratio": 0.7222,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 63,
+   "after_ayah": "007063",
+   "before_ayah": "007064",
+   "last_word": "تُرْحَمُونَ",
+   "first_word": "فَكَذَّبُوهُ",
+   "last_word_heard": "ترحمون",
+   "first_word_heard": "فكذبوه",
+   "segments": [
+    145,
+    146
+   ],
+   "status": "cut",
+   "run": [
+    1684.845,
+    1687.894
+   ],
+   "cut_s": 1686.37,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 64,
+   "after_ayah": "007064",
+   "before_ayah": "007065",
+   "last_word": "عَمِينَ",
+   "first_word": "وَإِلَىٰ",
+   "last_word_heard": "عمين",
+   "first_word_heard": "وإلى",
+   "segments": [
+    147,
+    148
+   ],
+   "status": "cut",
+   "run": [
+    1709.148,
+    1710.211
+   ],
+   "cut_s": 1709.679,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 65,
+   "after_ayah": "007065",
+   "before_ayah": "007066",
+   "last_word": "تَتَّقُونَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "تتقون",
+   "first_word_heard": "قال",
+   "segments": [
+    150,
+    151
+   ],
+   "status": "cut",
+   "run": [
+    1727.556,
+    1728.754
+   ],
+   "cut_s": 1728.155,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 66,
+   "after_ayah": "007066",
+   "before_ayah": "007067",
+   "last_word": "ٱلْكَٰذِبِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "الكاذبين",
+   "first_word_heard": "قال",
+   "segments": [
+    151,
+    152
+   ],
+   "status": "cut",
+   "run": [
+    1746.772,
+    1748.438
+   ],
+   "cut_s": 1747.605,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 67,
+   "after_ayah": "007067",
+   "before_ayah": "007068",
+   "last_word": "ٱلْعَٰلَمِينَ",
+   "first_word": "أُبَلِّغُكُمْ",
+   "last_word_heard": "العالمين",
+   "first_word_heard": "أبلغكم",
+   "segments": [
+    152,
+    153
+   ],
+   "status": "cut",
+   "run": [
+    1760.993,
+    1763.498
+   ],
+   "cut_s": 1762.245,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 68,
+   "after_ayah": "007068",
+   "before_ayah": "007069",
+   "last_word": "أَمِينٌ",
+   "first_word": "أَوَعَجِبْتُمْ",
+   "last_word_heard": "أمين",
+   "first_word_heard": "أعجبتم",
+   "segments": [
+    153,
+    154
+   ],
+   "status": "cut",
+   "run": [
+    1771.726,
+    1773.252
+   ],
+   "cut_s": 1772.489,
+   "match_ratio": 0.9615,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 69,
+   "after_ayah": "007069",
+   "before_ayah": "007070",
+   "last_word": "تُفْلِحُونَ",
+   "first_word": "قَالُوٓا۟",
+   "last_word_heard": "تفلحون",
+   "first_word_heard": "قالوا",
+   "segments": [
+    156,
+    157
+   ],
+   "status": "cut",
+   "run": [
+    1814.875,
+    1816.767
+   ],
+   "cut_s": 1815.821,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 70,
+   "after_ayah": "007070",
+   "before_ayah": "007071",
+   "last_word": "ٱلصَّٰدِقِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "الصادقين",
+   "first_word_heard": "قال",
+   "segments": [
+    158,
+    159
+   ],
+   "status": "cut",
+   "run": [
+    1841.964,
+    1843.189
+   ],
+   "cut_s": 1842.577,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 71,
+   "after_ayah": "007071",
+   "before_ayah": "007072",
+   "last_word": "ٱلْمُنتَظِرِينَ",
+   "first_word": "فَأَنجَيْنَٰهُ",
+   "last_word_heard": "المنتظرين",
+   "first_word_heard": "فأنجينا",
+   "segments": [
+    162,
+    163
+   ],
+   "status": "cut",
+   "run": [
+    1892.305,
+    1893.824
+   ],
+   "cut_s": 1893.064,
+   "match_ratio": 0.873,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 72,
+   "after_ayah": "007072",
+   "before_ayah": "007073",
+   "last_word": "مُؤْمِنِينَ",
+   "first_word": "وَإِلَىٰ",
+   "last_word_heard": "مؤمنين",
+   "first_word_heard": "وإلى",
+   "segments": [
+    164,
+    165
+   ],
+   "status": "cut",
+   "run": [
+    1922.86,
+    1924.71
+   ],
+   "cut_s": 1923.785,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 73,
+   "after_ayah": "007073",
+   "before_ayah": "007074",
+   "last_word": "أَلِيمٌ",
+   "first_word": "وَٱذْكُرُوٓا۟",
+   "last_word_heard": "أليم",
+   "first_word_heard": "وذكروا",
+   "segments": [
+    169,
+    170
+   ],
+   "status": "cut",
+   "run": [
+    1973.963,
+    1975.601
+   ],
+   "cut_s": 1974.782,
+   "match_ratio": 0.9615,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 74,
+   "after_ayah": "007074",
+   "before_ayah": "007075",
+   "last_word": "مُفْسِدِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "مفسدين",
+   "first_word_heard": "قال",
+   "segments": [
+    172,
+    173
+   ],
+   "status": "cut",
+   "run": [
+    2019.588,
+    2021.796
+   ],
+   "cut_s": 2020.692,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 75,
+   "after_ayah": "007075",
+   "before_ayah": "007076",
+   "last_word": "مُؤْمِنُونَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "مؤمنون",
+   "first_word_heard": "قال",
+   "segments": [
+    175,
+    176
+   ],
+   "status": "cut",
+   "run": [
+    2061.394,
+    2062.393
+   ],
+   "cut_s": 2061.894,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 76,
+   "after_ayah": "007076",
+   "before_ayah": "007077",
+   "last_word": "كَٰفِرُونَ",
+   "first_word": "فَعَقَرُوا۟",
+   "last_word_heard": "كافرون",
+   "first_word_heard": "فاقروا",
+   "segments": [
+    176,
+    177
+   ],
+   "status": "cut",
+   "run": [
+    2075.737,
+    2076.719
+   ],
+   "cut_s": 2076.228,
+   "match_ratio": 0.8712,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 77,
+   "after_ayah": "007077",
+   "before_ayah": "007078",
+   "last_word": "ٱلْمُرْسَلِينَ",
+   "first_word": "فَأَخَذَتْهُمُ",
+   "last_word_heard": "المرسلين",
+   "first_word_heard": "فأخذتهم",
+   "segments": [
+    178,
+    179
+   ],
+   "status": "cut",
+   "run": [
+    2098.07,
+    2099.648
+   ],
+   "cut_s": 2098.859,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 78,
+   "after_ayah": "007078",
+   "before_ayah": "007079",
+   "last_word": "جَٰثِمِينَ",
+   "first_word": "فَتَوَلَّىٰ",
+   "last_word_heard": "جاثمين",
+   "first_word_heard": "فتولى",
+   "segments": [
+    179,
+    180
+   ],
+   "status": "cut",
+   "run": [
+    2108.475,
+    2109.948
+   ],
+   "cut_s": 2109.211,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 79,
+   "after_ayah": "007079",
+   "before_ayah": "007080",
+   "last_word": "ٱلنَّٰصِحِينَ",
+   "first_word": "وَلُوطًا",
+   "last_word_heard": "الناسحين",
+   "first_word_heard": "ولوطا",
+   "segments": [
+    181,
+    182
+   ],
+   "status": "cut",
+   "run": [
+    2132.249,
+    2133.649
+   ],
+   "cut_s": 2132.949,
+   "match_ratio": 0.8333,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 80,
+   "after_ayah": "007080",
+   "before_ayah": "007081",
+   "last_word": "ٱلْعَٰلَمِينَ",
+   "first_word": "إِنَّكُمْ",
+   "last_word_heard": "العالمين",
+   "first_word_heard": "إنكم",
+   "segments": [
+    182,
+    183
+   ],
+   "status": "cut",
+   "run": [
+    2150.752,
+    2152.353
+   ],
+   "cut_s": 2151.552,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 81,
+   "after_ayah": "007081",
+   "before_ayah": "007082",
+   "last_word": "مُّسْرِفُونَ",
+   "first_word": "وَمَا",
+   "last_word_heard": "مصرفون",
+   "first_word_heard": "وما",
+   "segments": [
+    184,
+    185
+   ],
+   "status": "cut",
+   "run": [
+    2171.939,
+    2173.222
+   ],
+   "cut_s": 2172.581,
+   "match_ratio": 0.9167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 82,
+   "after_ayah": "007082",
+   "before_ayah": "007083",
+   "last_word": "يَتَطَهَّرُونَ",
+   "first_word": "فَأَنجَيْنَٰهُ",
+   "last_word_heard": "يتطهرون",
+   "first_word_heard": "فانجيناه",
+   "segments": [
+    186,
+    187
+   ],
+   "status": "cut",
+   "run": [
+    2196.737,
+    2198.458
+   ],
+   "cut_s": 2197.597,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 83,
+   "after_ayah": "007083",
+   "before_ayah": "007084",
+   "last_word": "ٱلْغَٰبِرِينَ",
+   "first_word": "وَأَمْطَرْنَا",
+   "last_word_heard": "الغابرين",
+   "first_word_heard": "وأمقرنا",
+   "segments": [
+    187,
+    188
+   ],
+   "status": "cut",
+   "run": [
+    2209.618,
+    2211.196
+   ],
+   "cut_s": 2210.407,
+   "match_ratio": 0.8286,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 84,
+   "after_ayah": "007084",
+   "before_ayah": "007085",
+   "last_word": "ٱلْمُجْرِمِينَ",
+   "first_word": "وَإِلَىٰ",
+   "last_word_heard": "المجرمين",
+   "first_word_heard": "وإلى",
+   "segments": [
+    189,
+    190
+   ],
+   "status": "cut",
+   "run": [
+    2224.712,
+    2226.737
+   ],
+   "cut_s": 2225.725,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 85,
+   "after_ayah": "007085",
+   "before_ayah": "007086",
+   "last_word": "مُّؤْمِنِينَ",
+   "first_word": "وَلَا",
+   "last_word_heard": "مؤمنين",
+   "first_word_heard": "ولا",
+   "segments": [
+    195,
+    196
+   ],
+   "status": "cut",
+   "run": [
+    2287.648,
+    2289.082
+   ],
+   "cut_s": 2288.365,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 86,
+   "after_ayah": "007086",
+   "before_ayah": "007087",
+   "last_word": "ٱلْمُفْسِدِينَ",
+   "first_word": "وَإِن",
+   "last_word_heard": "المفسدين",
+   "first_word_heard": "وإن",
+   "segments": [
+    198,
+    199
+   ],
+   "status": "cut",
+   "run": [
+    2325.39,
+    2325.95
+   ],
+   "cut_s": 2325.67,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 87,
+   "after_ayah": "007087",
+   "before_ayah": "007088",
+   "last_word": "ٱلْحَٰكِمِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "الحاكمين",
+   "first_word_heard": "قال",
+   "segments": [
+    201,
+    202
+   ],
+   "status": "cut",
+   "run": [
+    2358.1,
+    2360.132
+   ],
+   "cut_s": 2359.116,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 88,
+   "after_ayah": "007088",
+   "before_ayah": "007089",
+   "last_word": "كَٰرِهِينَ",
+   "first_word": "قَدِ",
+   "last_word_heard": "كارهين",
+   "first_word_heard": "قد",
+   "segments": [
+    203,
+    204
+   ],
+   "status": "cut",
+   "run": [
+    2387.004,
+    2388.12
+   ],
+   "cut_s": 2387.562,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 89,
+   "after_ayah": "007089",
+   "before_ayah": "007090",
+   "last_word": "ٱلْفَٰتِحِينَ",
+   "first_word": "وَقَالَ",
+   "last_word_heard": "الفاتحين",
+   "first_word_heard": "وقال",
+   "segments": [
+    208,
+    209
+   ],
+   "status": "cut",
+   "run": [
+    2438.742,
+    2439.458
+   ],
+   "cut_s": 2439.1,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 90,
+   "after_ayah": "007090",
+   "before_ayah": "007091",
+   "last_word": "لَّخَٰسِرُونَ",
+   "first_word": "فَأَخَذَتْهُمُ",
+   "last_word_heard": "لخاسرون",
+   "first_word_heard": "فأخذتهم",
+   "segments": [
+    209,
+    210
+   ],
+   "status": "cut",
+   "run": [
+    2453.957,
+    2455.099
+   ],
+   "cut_s": 2454.528,
+   "match_ratio": 0.9615,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 91,
+   "after_ayah": "007091",
+   "before_ayah": "007092",
+   "last_word": "جَٰثِمِينَ",
+   "first_word": "ٱلَّذِينَ",
+   "last_word_heard": "جاثمين",
+   "first_word_heard": "الذين",
+   "segments": [
+    210,
+    211
+   ],
+   "status": "cut",
+   "run": [
+    2463.098,
+    2464.166
+   ],
+   "cut_s": 2463.632,
+   "match_ratio": 0.8545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 92,
+   "after_ayah": "007092",
+   "before_ayah": "007093",
+   "last_word": "ٱلْخَٰسِرِينَ",
+   "first_word": "فَتَوَلَّىٰ",
+   "last_word_heard": "الخاسرين",
+   "first_word_heard": "فتغلع",
+   "segments": [
+    212,
+    213
+   ],
+   "status": "cut",
+   "run": [
+    2480.964,
+    2482.129
+   ],
+   "cut_s": 2481.546,
+   "match_ratio": 0.7,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 93,
+   "after_ayah": "007093",
+   "before_ayah": "007094",
+   "last_word": "كَٰفِرِينَ",
+   "first_word": "وَمَآ",
+   "last_word_heard": "كافرين",
+   "first_word_heard": "وما",
+   "segments": [
+    214,
+    215
+   ],
+   "status": "cut",
+   "run": [
+    2501.224,
+    2502.884
+   ],
+   "cut_s": 2502.054,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 94,
+   "after_ayah": "007094",
+   "before_ayah": "007095",
+   "last_word": "يَضَّرَّعُونَ",
+   "first_word": "ثُمَّ",
+   "straddled_locator_first": {
+    "heard": "ثم",
+    "s": 2537.42,
+    "e": 2540.22,
+    "segments": [
+     216,
+     217
+    ]
+   },
+   "segment_anchor_first": {
+    "expected": "بَدَّلْنَا",
+    "heard": "بدلنا",
+    "segment": 217,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
+   "last_word_heard": "يضرعون",
+   "first_word_heard": "ثم",
+   "segments": [
+    216,
+    217
+   ],
+   "status": "resolved-by-segment",
+   "run": [
+    2537.588,
+    2539.224
+   ],
+   "cut_s": 2538.406,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
+  },
+  {
+   "boundary": 95,
+   "after_ayah": "007095",
+   "before_ayah": "007096",
+   "last_word": "يَشْعُرُونَ",
+   "first_word": "وَلَوْ",
+   "last_word_heard": "يشعرون",
+   "first_word_heard": "ولو",
+   "segments": [
+    218,
+    219
+   ],
+   "status": "cut",
+   "run": [
+    2569.495,
+    2570.731
+   ],
+   "cut_s": 2570.113,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 96,
+   "after_ayah": "007096",
+   "before_ayah": "007097",
+   "last_word": "يَكْسِبُونَ",
+   "first_word": "أَفَأَمِنَ",
+   "last_word_heard": "يكسبون",
+   "first_word_heard": "أفأمنا",
+   "segments": [
+    221,
+    222
+   ],
+   "status": "cut",
+   "run": [
+    2612.263,
+    2613.767
+   ],
+   "cut_s": 2613.015,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 97,
+   "after_ayah": "007097",
+   "before_ayah": "007098",
+   "last_word": "نَآئِمُونَ",
+   "first_word": "أَوَأَمِنَ",
+   "last_word_heard": "نائمون",
+   "first_word_heard": "أو",
+   "segments": [
+    222,
+    223
+   ],
+   "status": "cut",
+   "run": [
+    2628.251,
+    2629.264
+   ],
+   "cut_s": 2628.758,
+   "match_ratio": 0.7857,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 98,
+   "after_ayah": "007098",
+   "before_ayah": "007099",
+   "last_word": "يَلْعَبُونَ",
+   "first_word": "أَفَأَمِنُوا۟",
+   "last_word_heard": "يلعبون",
+   "first_word_heard": "أفأمن",
+   "segments": [
+    223,
+    224
+   ],
+   "status": "cut",
+   "run": [
+    2642.514,
+    2644.964
+   ],
+   "cut_s": 2643.739,
+   "match_ratio": 0.9167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 99,
+   "after_ayah": "007099",
+   "before_ayah": "007100",
+   "last_word": "ٱلْخَٰسِرُونَ",
+   "first_word": "أَوَلَمْ",
+   "last_word_heard": "خاسرون",
+   "first_word_heard": "لم",
+   "segments": [
+    225,
+    226
+   ],
+   "status": "cut",
+   "run": [
+    2657.761,
+    2659.655
+   ],
+   "cut_s": 2658.708,
+   "match_ratio": 0.7179,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 100,
+   "after_ayah": "007100",
+   "before_ayah": "007101",
+   "last_word": "يَسْمَعُونَ",
+   "first_word": "تِلْكَ",
+   "last_word_heard": "يسمعون",
+   "first_word_heard": "تلك",
+   "segments": [
+    227,
+    228
+   ],
+   "status": "cut",
+   "run": [
+    2685.185,
+    2686.948
+   ],
+   "cut_s": 2686.066,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 101,
+   "after_ayah": "007101",
+   "before_ayah": "007102",
+   "last_word": "ٱلْكَٰفِرِينَ",
+   "first_word": "وَمَا",
+   "last_word_heard": "الكافرين",
+   "first_word_heard": "وما",
+   "segments": [
+    230,
+    231
+   ],
+   "status": "cut",
+   "run": [
+    2722.561,
+    2724.177
+   ],
+   "cut_s": 2723.369,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 102,
+   "after_ayah": "007102",
+   "before_ayah": "007103",
+   "last_word": "لَفَٰسِقِينَ",
+   "first_word": "ثُمَّ",
+   "straddled_locator_first": {
+    "heard": "ثم",
+    "s": 2737.88,
+    "e": 2740.32,
+    "segments": [
+     231,
+     232
+    ]
+   },
+   "segment_anchor_first": {
+    "expected": "بَعَثْنَا",
+    "heard": "بعثنا",
+    "segment": 232,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
+   "last_word_heard": "لفاسقين",
+   "first_word_heard": "ثم",
+   "segments": [
+    231,
+    232
+   ],
+   "status": "resolved-by-segment",
+   "run": [
+    2737.983,
+    2739.537
+   ],
+   "cut_s": 2738.76,
+   "match_ratio": 0.9615,
+   "digits_stripped": [],
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
+  },
+  {
+   "boundary": 103,
+   "after_ayah": "007103",
+   "before_ayah": "007104",
+   "last_word": "ٱلْمُفْسِدِينَ",
+   "first_word": "وَقَالَ",
+   "last_word_heard": "المفسدين",
+   "first_word_heard": "وقال",
+   "segments": [
+    233,
+    234
+   ],
+   "status": "cut",
+   "run": [
+    2764.123,
+    2765.694
+   ],
+   "cut_s": 2764.909,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 104,
+   "after_ayah": "007104",
+   "before_ayah": "007105",
+   "last_word": "ٱلْعَٰلَمِينَ",
+   "first_word": "حَقِيقٌ",
+   "last_word_heard": "العالمين",
+   "first_word_heard": "حقيق",
+   "segments": [
+    234,
+    235
+   ],
+   "status": "cut",
+   "run": [
+    2777.146,
+    2778.643
+   ],
+   "cut_s": 2777.895,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 105,
+   "after_ayah": "007105",
+   "before_ayah": "007106",
+   "last_word": "إِسْرَٰٓءِيلَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "إسرائيل",
+   "first_word_heard": "قال",
+   "segments": [
+    237,
+    238
+   ],
+   "status": "cut",
+   "run": [
+    2803.454,
+    2804.57
+   ],
+   "cut_s": 2804.012,
+   "match_ratio": 0.8846,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 106,
+   "after_ayah": "007106",
+   "before_ayah": "007107",
+   "last_word": "ٱلصَّٰدِقِينَ",
+   "first_word": "فَأَلْقَىٰ",
+   "merged_token_next": "فألقاصاه",
+   "merged_expected_next": [
+    "فَأَلْقَىٰ",
+    "عَصَاهُ"
+   ],
+   "last_word_heard": "الصادقين",
+   "first_word_heard": "فألقاصاه",
+   "segments": [
+    238,
+    239
+   ],
+   "status": "cut",
+   "run": [
+    2818.754,
+    2820.028
+   ],
+   "cut_s": 2819.391,
+   "match_ratio": 0.7077,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 107,
+   "after_ayah": "007107",
+   "before_ayah": "007108",
+   "last_word": "مُّبِينٌ",
+   "first_word": "وَنَزَعَ",
+   "last_word_heard": "مبين",
+   "first_word_heard": "ونزع",
+   "segments": [
+    239,
+    240
+   ],
+   "status": "cut",
+   "run": [
+    2827.864,
+    2828.675
+   ],
+   "cut_s": 2828.27,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 108,
+   "after_ayah": "007108",
+   "before_ayah": "007109",
+   "last_word": "لِلنَّٰظِرِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "للناظرين",
+   "first_word_heard": "قال",
+   "segments": [
+    240,
+    241
+   ],
+   "status": "cut",
+   "run": [
+    2838.065,
+    2839.26
+   ],
+   "cut_s": 2838.663,
+   "match_ratio": 0.9667,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 109,
+   "after_ayah": "007109",
+   "before_ayah": "007110",
+   "last_word": "عَلِيمٌ",
+   "first_word": "يُرِيدُ",
+   "last_word_heard": "عليم",
+   "first_word_heard": "يريد",
+   "segments": [
+    241,
+    242
+   ],
+   "status": "cut",
+   "run": [
+    2849.886,
+    2852.059
+   ],
+   "cut_s": 2850.972,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 110,
+   "after_ayah": "007110",
+   "before_ayah": "007111",
+   "last_word": "تَأْمُرُونَ",
+   "first_word": "قَالُوٓا۟",
+   "last_word_heard": "تأمرون",
+   "first_word_heard": "قالوا",
+   "segments": [
+    242,
+    243
+   ],
+   "status": "cut",
+   "run": [
+    2861.208,
+    2862.448
+   ],
+   "cut_s": 2861.828,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 111,
+   "after_ayah": "007111",
+   "before_ayah": "007112",
+   "last_word": "حَٰشِرِينَ",
+   "first_word": "يَأْتُوكَ",
+   "last_word_heard": "نحاشرين",
+   "first_word_heard": "يأتوك",
+   "segments": [
+    243,
+    244
+   ],
+   "status": "cut",
+   "run": [
+    2872.897,
+    2873.928
+   ],
+   "cut_s": 2873.412,
+   "match_ratio": 0.9167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 112,
+   "after_ayah": "007112",
+   "before_ayah": "007113",
+   "last_word": "عَلِيمٍ",
+   "first_word": "وَجَآءَ",
+   "last_word_heard": "عليم",
+   "first_word_heard": "وجاء",
+   "segments": [
+    244,
+    245
+   ],
+   "status": "cut",
+   "run": [
+    2879.113,
+    2880.117
+   ],
+   "cut_s": 2879.615,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 113,
+   "after_ayah": "007113",
+   "before_ayah": "007114",
+   "last_word": "ٱلْغَٰلِبِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "الغالبين",
+   "first_word_heard": "قال",
+   "segments": [
+    245,
+    246
+   ],
+   "status": "cut",
+   "run": [
+    2895.297,
+    2896.364
+   ],
+   "cut_s": 2895.831,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 114,
+   "after_ayah": "007114",
+   "before_ayah": "007115",
+   "last_word": "ٱلْمُقَرَّبِينَ",
+   "first_word": "قَالُوا۟",
+   "last_word_heard": "المقربين",
+   "first_word_heard": "قالوا",
+   "segments": [
+    246,
+    247
+   ],
+   "status": "cut",
+   "run": [
+    2903.411,
+    2904.201
+   ],
+   "cut_s": 2903.806,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 115,
+   "after_ayah": "007115",
+   "before_ayah": "007116",
+   "last_word": "ٱلْمُلْقِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "الملقين",
+   "first_word_heard": "قال",
+   "segments": [
+    247,
+    248
+   ],
+   "status": "cut",
+   "run": [
+    2919.893,
+    2921.446
+   ],
+   "cut_s": 2920.669,
+   "match_ratio": 0.9286,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 116,
+   "after_ayah": "007116",
+   "before_ayah": "007117",
+   "last_word": "عَظِيمٍ",
+   "first_word": "وَأَوْحَيْنَآ",
+   "last_word_heard": "عظيم",
+   "first_word_heard": "وأوحينا",
+   "segments": [
+    250,
+    251
+   ],
+   "status": "cut",
+   "run": [
+    2944.899,
+    2946.155
+   ],
+   "cut_s": 2945.527,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 117,
+   "after_ayah": "007117",
+   "before_ayah": "007118",
+   "last_word": "يَأْفِكُونَ",
+   "first_word": "فَوَقَعَ",
+   "last_word_heard": "يأفكون",
+   "first_word_heard": "فوقع",
+   "segments": [
+    252,
+    253
+   ],
+   "status": "cut",
+   "run": [
+    2959.999,
+    2960.788
+   ],
+   "cut_s": 2960.394,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 118,
+   "after_ayah": "007118",
+   "before_ayah": "007119",
+   "last_word": "يَعْمَلُونَ",
+   "first_word": "فَغُلِبُوا۟",
+   "last_word_heard": "يعملون",
+   "first_word_heard": "فغلبوا",
+   "segments": [
+    253,
+    254
+   ],
+   "status": "cut",
+   "run": [
+    2967.218,
+    2968.194
+   ],
+   "cut_s": 2967.706,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 119,
+   "after_ayah": "007119",
+   "before_ayah": "007120",
+   "last_word": "صَٰغِرِينَ",
+   "first_word": "وَأُلْقِىَ",
+   "last_word_heard": "صادرين",
+   "first_word_heard": "وألقي",
+   "segments": [
+    254,
+    255
+   ],
+   "status": "cut",
+   "run": [
+    2974.921,
+    2975.604
+   ],
+   "cut_s": 2975.262,
+   "match_ratio": 0.7636,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 120,
+   "after_ayah": "007120",
+   "before_ayah": "007121",
+   "last_word": "سَٰجِدِينَ",
+   "first_word": "قَالُوٓا۟",
+   "last_word_heard": "ساجدين",
+   "first_word_heard": "قالوا",
+   "segments": [
+    255,
+    256
+   ],
+   "status": "cut",
+   "run": [
+    2980.637,
+    2981.675
+   ],
+   "cut_s": 2981.156,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 121,
+   "after_ayah": "007121",
+   "before_ayah": "007122",
+   "last_word": "ٱلْعَٰلَمِينَ",
+   "first_word": "رَبِّ",
+   "last_word_heard": "العالمين",
+   "first_word_heard": "رب",
+   "segments": [
+    256,
+    257
+   ],
+   "status": "cut",
+   "run": [
+    2988.596,
+    2989.251
+   ],
+   "cut_s": 2988.923,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 122,
+   "after_ayah": "007122",
+   "before_ayah": "007123",
+   "last_word": "وَهَٰرُونَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "وهارون",
+   "first_word_heard": "قال",
+   "segments": [
+    257,
+    258
+   ],
+   "status": "cut",
+   "run": [
+    2993.154,
+    2994.682
+   ],
+   "cut_s": 2993.918,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 123,
+   "after_ayah": "007123",
+   "before_ayah": "007124",
+   "last_word": "تَعْلَمُونَ",
+   "first_word": "لَأُقَطِّعَنَّ",
+   "last_word_heard": "تعلمون",
+   "first_word_heard": "لأقطعن",
+   "segments": [
+    260,
+    261
+   ],
+   "status": "cut",
+   "run": [
+    3020.421,
+    3021.526
+   ],
+   "cut_s": 3020.974,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 124,
+   "after_ayah": "007124",
+   "before_ayah": "007125",
+   "last_word": "أَجْمَعِينَ",
+   "first_word": "قَالُوٓا۟",
+   "last_word_heard": "أجمعين",
+   "first_word_heard": "قالوا",
+   "segments": [
+    261,
+    262
+   ],
+   "status": "cut",
+   "run": [
+    3037.156,
+    3038.55
+   ],
+   "cut_s": 3037.853,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 125,
+   "after_ayah": "007125",
+   "before_ayah": "007126",
+   "last_word": "مُنقَلِبُونَ",
+   "first_word": "وَمَا",
+   "last_word_heard": "مقلبون",
+   "first_word_heard": "وما",
+   "segments": [
+    262,
+    262
+   ],
+   "status": "cut",
+   "cut_s": 3048.33,
+   "segment": [
+    3038.55,
+    3047.893
+   ],
+   "cut_kind": "silence_midpoint",
+   "match_ratio": 0.9615,
+   "digits_stripped": [],
+   "placed_by": "measured-run-midpoint",
+   "run": [
+    3047.82,
+    3048.84
+   ],
+   "repairs": [
+    {
+     "what": "cut moved from the read word edge into the measured silence run that the ladder missed",
+     "previous_cut_s": 3047.02,
+     "cut_s": 3048.33,
+     "move_s": 1.31,
+     "evidence": {
+      "measured_on": "src/007.mp3",
+      "threshold_rms": 0.003,
+      "min_run_s": 0.3,
+      "run": [
+       3047.82,
+       3048.84
+      ],
+      "clip_before_s": 0.8,
+      "rms_50ms_after_old_cut": 0.31729,
+      "word_at_old_cut": "مقلبون",
+      "word_duration_s": 2.32,
+      "fraction_of_word_lost": 0.345
+     },
+     "ruling": "a voiced seam does not license a word-edge cut when a run lies within a second"
+    }
+   ]
+  },
+  {
+   "boundary": 126,
+   "after_ayah": "007126",
+   "before_ayah": "007127",
+   "last_word": "مُسْلِمِينَ",
+   "first_word": "وَقَالَ",
+   "last_word_heard": "مسلمين",
+   "first_word_heard": "وقال",
+   "segments": [
+    264,
+    265
+   ],
+   "status": "cut",
+   "run": [
+    3075.698,
+    3078.411
+   ],
+   "cut_s": 3077.055,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 127,
+   "after_ayah": "007127",
+   "before_ayah": "007128",
+   "last_word": "قَٰهِرُونَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "قاهرون",
+   "first_word_heard": "قال",
+   "segments": [
+    266,
+    267
+   ],
+   "status": "cut",
+   "run": [
+    3109.254,
+    3110.738
+   ],
+   "cut_s": 3109.996,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 128,
+   "after_ayah": "007128",
+   "before_ayah": "007129",
+   "last_word": "لِلْمُتَّقِينَ",
+   "first_word": "قَالُوٓا۟",
+   "last_word_heard": "للمتقين",
+   "first_word_heard": "قالوا",
+   "segments": [
+    269,
+    270
+   ],
+   "status": "cut",
+   "run": [
+    3135.236,
+    3136.225
+   ],
+   "cut_s": 3135.73,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 129,
+   "after_ayah": "007129",
+   "before_ayah": "007130",
+   "last_word": "تَعْمَلُونَ",
+   "first_word": "وَلَقَدْ",
+   "last_word_heard": "تعملون",
+   "first_word_heard": "ولقد",
+   "segments": [
+    272,
+    273
+   ],
+   "status": "cut",
+   "run": [
+    3168.688,
+    3169.726
+   ],
+   "cut_s": 3169.207,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 130,
+   "after_ayah": "007130",
+   "before_ayah": "007131",
+   "last_word": "يَذَّكَّرُونَ",
+   "first_word": "فَإِذَا",
+   "last_word_heard": "يذكرون",
+   "first_word_heard": "فإذا",
+   "segments": [
+    273,
+    274
+   ],
+   "status": "cut",
+   "run": [
+    3184.829,
+    3186.937
+   ],
+   "cut_s": 3185.883,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 131,
+   "after_ayah": "007131",
+   "before_ayah": "007132",
+   "last_word": "يَعْلَمُونَ",
+   "first_word": "وَقَالُوا۟",
+   "last_word_heard": "يعلمون",
+   "first_word_heard": "وقالوا",
+   "segments": [
+    276,
+    277
+   ],
+   "status": "cut",
+   "run": [
+    3222.262,
+    3223.639
+   ],
+   "cut_s": 3222.95,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 132,
+   "after_ayah": "007132",
+   "before_ayah": "007133",
+   "last_word": "بِمُؤْمِنِينَ",
+   "first_word": "فَأَرْسَلْنَا",
+   "last_word_heard": "بمؤمنين",
+   "first_word_heard": "فأرسلنا",
+   "segments": [
+    277,
+    278
+   ],
+   "status": "cut",
+   "run": [
+    3236.796,
+    3238.042
+   ],
+   "cut_s": 3237.419,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 133,
+   "after_ayah": "007133",
+   "before_ayah": "007134",
+   "last_word": "مُّجْرِمِينَ",
+   "first_word": "وَلَمَّا",
+   "last_word_heard": "مجرمين",
+   "first_word_heard": "ولما",
+   "segments": [
+    279,
+    280
+   ],
+   "status": "cut",
+   "run": [
+    3263.431,
+    3264.677
+   ],
+   "cut_s": 3264.054,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 134,
+   "after_ayah": "007134",
+   "before_ayah": "007135",
+   "last_word": "إِسْرَٰٓءِيلَ",
+   "first_word": "فَلَمَّا",
+   "last_word_heard": "إسرائيل",
+   "first_word_heard": "فلما",
+   "segments": [
+    282,
+    283
+   ],
+   "status": "cut",
+   "run": [
+    3303.966,
+    3304.48
+   ],
+   "cut_s": 3304.223,
+   "match_ratio": 0.8846,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 135,
+   "after_ayah": "007135",
+   "before_ayah": "007136",
+   "last_word": "يَنكُثُونَ",
+   "first_word": "فَٱنتَقَمْنَا",
+   "last_word_heard": "ينكثون",
+   "first_word_heard": "فانتقمنا",
+   "segments": [
+    283,
+    284
+   ],
+   "status": "cut",
+   "run": [
+    3319.286,
+    3320.576
+   ],
+   "cut_s": 3319.931,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 136,
+   "after_ayah": "007136",
+   "before_ayah": "007137",
+   "last_word": "غَٰفِلِينَ",
+   "first_word": "وَأَوْرَثْنَا",
+   "last_word_heard": "غافلين",
+   "first_word_heard": "وأورثنا",
+   "segments": [
+    285,
+    286
+   ],
+   "status": "cut",
+   "run": [
+    3345.729,
+    3346.481
+   ],
+   "cut_s": 3346.105,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 137,
+   "after_ayah": "007137",
+   "before_ayah": "007138",
+   "last_word": "يَعْرِشُونَ",
+   "first_word": "وَجَٰوَزْنَا",
+   "last_word_heard": "يحرشون",
+   "first_word_heard": "وجاوزنا",
+   "segments": [
+    288,
+    289
+   ],
+   "status": "cut",
+   "run": [
+    3388.118,
+    3389.153
+   ],
+   "cut_s": 3388.635,
+   "match_ratio": 0.8782,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 138,
+   "after_ayah": "007138",
+   "before_ayah": "007139",
+   "last_word": "تَجْهَلُونَ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "تجهلون",
+   "first_word_heard": "هؤلاء",
+   "segments": [
+    291,
+    292
+   ],
+   "status": "cut",
+   "run": [
+    3424.534,
+    3425.776
+   ],
+   "cut_s": 3425.155,
+   "match_ratio": 0.5,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 139,
+   "after_ayah": "007139",
+   "before_ayah": "007140",
+   "last_word": "يَعْمَلُونَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "يعملون",
+   "first_word_heard": "قال",
+   "segments": [
+    292,
+    293
+   ],
+   "status": "cut",
+   "run": [
+    3441.026,
+    3442.507
+   ],
+   "cut_s": 3441.766,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 140,
+   "after_ayah": "007140",
+   "before_ayah": "007141",
+   "last_word": "ٱلْعَٰلَمِينَ",
+   "first_word": "وَإِذْ",
+   "last_word_heard": "العالمين",
+   "first_word_heard": "وإذ",
+   "segments": [
+    293,
+    294
+   ],
+   "status": "cut",
+   "run": [
+    3453.457,
+    3455.32
+   ],
+   "cut_s": 3454.389,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 141,
+   "after_ayah": "007141",
+   "before_ayah": "007142",
+   "last_word": "عَظِيمٌ",
+   "first_word": "وَوَٰعَدْنَا",
+   "last_word_heard": "عظيم",
+   "first_word_heard": "وواعدنا",
+   "segments": [
+    296,
+    297
+   ],
+   "status": "cut",
+   "run": [
+    3493.398,
+    3494.336
+   ],
+   "cut_s": 3493.867,
+   "match_ratio": 0.9615,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 142,
+   "after_ayah": "007142",
+   "before_ayah": "007143",
+   "last_word": "ٱلْمُفْسِدِينَ",
+   "first_word": "وَلَمَّا",
+   "last_word_heard": "المفسدين",
+   "first_word_heard": "ولما",
+   "segments": [
+    298,
+    299
+   ],
+   "status": "cut",
+   "run": [
+    3526.096,
+    3527.844
+   ],
+   "cut_s": 3526.97,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 143,
+   "after_ayah": "007143",
+   "before_ayah": "007144",
+   "last_word": "ٱلْمُؤْمِنِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "المؤمنين",
+   "first_word_heard": "قول",
+   "segments": [
+    302,
+    303
+   ],
+   "status": "cut",
+   "run": [
+    3584.448,
+    3585.82
+   ],
+   "cut_s": 3585.134,
+   "match_ratio": 0.7708,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 144,
+   "after_ayah": "007144",
+   "before_ayah": "007145",
+   "last_word": "ٱلشَّٰكِرِينَ",
+   "first_word": "وَكَتَبْنَا",
+   "last_word_heard": "الشاكرين",
+   "first_word_heard": "وكتبنا",
+   "segments": [
+    304,
+    305
+   ],
+   "status": "cut",
+   "run": [
+    3610.637,
+    3612.401
+   ],
+   "cut_s": 3611.519,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 145,
+   "after_ayah": "007145",
+   "before_ayah": "007146",
+   "last_word": "ٱلْفَٰسِقِينَ",
+   "first_word": "سَأَصْرِفُ",
+   "last_word_heard": "الفاسقين",
+   "first_word_heard": "سأصرف",
+   "segments": [
+    307,
+    308
+   ],
+   "status": "cut",
+   "run": [
+    3644.858,
+    3646.042
+   ],
+   "cut_s": 3645.45,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 146,
+   "after_ayah": "007146",
+   "before_ayah": "007147",
+   "last_word": "غَٰفِلِينَ",
+   "first_word": "وَٱلَّذِينَ",
+   "last_word_heard": "غافلين",
+   "first_word_heard": "والذين",
+   "segments": [
+    311,
+    312
+   ],
+   "status": "cut",
+   "run": [
+    3692.029,
+    3693.614
+   ],
+   "cut_s": 3692.822,
+   "match_ratio": 0.8712,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 147,
+   "after_ayah": "007147",
+   "before_ayah": "007148",
+   "last_word": "يَعْمَلُونَ",
+   "first_word": "وَٱتَّخَذَ",
+   "last_word_heard": "يعملون",
+   "first_word_heard": "والتخذ",
+   "segments": [
+    313,
+    314
+   ],
+   "status": "cut",
+   "run": [
+    3713.105,
+    3713.935
+   ],
+   "cut_s": 3713.52,
+   "match_ratio": 0.8636,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 148,
+   "after_ayah": "007148",
+   "before_ayah": "007149",
+   "last_word": "ظَٰلِمِينَ",
+   "first_word": "وَلَمَّا",
+   "last_word_heard": "ظالمين",
+   "first_word_heard": "ولما",
+   "segments": [
+    316,
+    317
+   ],
+   "status": "cut",
+   "run": [
+    3743.34,
+    3744.903
+   ],
+   "cut_s": 3744.122,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 149,
+   "after_ayah": "007149",
+   "before_ayah": "007150",
+   "last_word": "ٱلْخَٰسِرِينَ",
+   "first_word": "وَلَمَّا",
+   "last_word_heard": "الخاسرين",
+   "first_word_heard": "ولما",
+   "segments": [
+    318,
+    319
+   ],
+   "status": "cut",
+   "run": [
+    3770.289,
+    3771.998
+   ],
+   "cut_s": 3771.144,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 150,
+   "after_ayah": "007150",
+   "before_ayah": "007151",
+   "last_word": "ٱلظَّٰلِمِينَ",
+   "first_word": "قَالَ",
+   "last_word_heard": "الظالمين",
+   "first_word_heard": "قال",
+   "segments": [
+    324,
+    325
+   ],
+   "status": "cut",
+   "run": [
+    3830.902,
+    3831.851
+   ],
+   "cut_s": 3831.377,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 151,
+   "after_ayah": "007151",
+   "before_ayah": "007152",
+   "last_word": "ٱلرَّٰحِمِينَ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "الراحمين",
+   "first_word_heard": "إن",
+   "segments": [
+    325,
+    326
+   ],
+   "status": "cut",
+   "run": [
+    3844.043,
+    3845.31
+   ],
+   "cut_s": 3844.677,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 152,
+   "after_ayah": "007152",
+   "before_ayah": "007153",
+   "last_word": "ٱلْمُفْتَرِينَ",
+   "first_word": "وَٱلَّذِينَ",
+   "last_word_heard": "المفترين",
+   "first_word_heard": "والذين",
+   "segments": [
+    327,
+    328
+   ],
+   "status": "cut",
+   "run": [
+    3865.58,
+    3867.207
+   ],
+   "cut_s": 3866.394,
+   "match_ratio": 0.8542,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 153,
+   "after_ayah": "007153",
+   "before_ayah": "007154",
+   "last_word": "رَّحِيمٌ",
+   "first_word": "وَلَمَّا",
+   "last_word_heard": "الرحيم",
+   "first_word_heard": "ولما",
+   "segments": [
+    329,
+    330
+   ],
+   "status": "cut",
+   "run": [
+    3893.742,
+    3895.26
+   ],
+   "cut_s": 3894.501,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 154,
+   "after_ayah": "007154",
+   "before_ayah": "007155",
+   "last_word": "يَرْهَبُونَ",
+   "first_word": "وَٱخْتَارَ",
+   "last_word_heard": "يرهبون",
+   "first_word_heard": "واختار",
+   "segments": [
+    331,
+    332
+   ],
+   "status": "cut",
+   "run": [
+    3919.64,
+    3921.623
+   ],
+   "cut_s": 3920.631,
+   "match_ratio": 0.9167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 155,
+   "after_ayah": "007155",
+   "before_ayah": "007156",
+   "last_word": "ٱلْغَٰفِرِينَ",
+   "first_word": "وَٱكْتُبْ",
+   "last_word_heard": "الغافرين",
+   "first_word_heard": "وكتب",
+   "segments": [
+    337,
+    338
+   ],
+   "status": "cut",
+   "run": [
+    3981.746,
+    3982.473
+   ],
+   "cut_s": 3982.11,
+   "match_ratio": 0.8444,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 156,
+   "after_ayah": "007156",
+   "before_ayah": "007157",
+   "last_word": "يُؤْمِنُونَ",
+   "first_word": "ٱلَّذِينَ",
+   "last_word_heard": "يؤمنون",
+   "first_word_heard": "الذين",
+   "segments": [
+    340,
+    341
+   ],
+   "status": "cut",
+   "run": [
+    4023.391,
+    4024.668
+   ],
+   "cut_s": 4024.03,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 157,
+   "after_ayah": "007157",
+   "before_ayah": "007158",
+   "last_word": "ٱلْمُفْلِحُونَ",
+   "first_word": "قُلْ",
+   "last_word_heard": "المفلحون",
+   "first_word_heard": "قل",
+   "segments": [
+    346,
+    347
+   ],
+   "status": "cut",
+   "run": [
+    4109.058,
+    4110.849
+   ],
+   "cut_s": 4109.953,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 158,
+   "after_ayah": "007158",
+   "before_ayah": "007159",
+   "last_word": "تَهْتَدُونَ",
+   "first_word": "وَمِن",
+   "last_word_heard": "تهتدون",
+   "first_word_heard": "ومن",
+   "segments": [
+    350,
+    351
+   ],
+   "status": "cut",
+   "run": [
+    4153.298,
+    4154.441
+   ],
+   "cut_s": 4153.869,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 159,
+   "after_ayah": "007159",
+   "before_ayah": "007160",
+   "last_word": "يَعْدِلُونَ",
+   "first_word": "وَقَطَّعْنَٰهُمُ",
+   "last_word_heard": "وقطعناه",
+   "first_word_heard": "مثنتايا",
+   "segments": [
+    352,
+    352
+   ],
+   "status": "voiced-cut: no pause at any step, cut at the read word edge",
+   "voiced_cut": true,
+   "cut_s": 4167.376,
+   "segment": [
+    4167.782,
+    4174.895
+   ],
+   "cut_kind": "silence_midpoint",
+   "cut_kind_rule": "no silence run carries this boundary and the read tokens are contiguous across it, so the boundary is carried by the word edges",
+   "match_ratio": 0.2253,
+   "digits_stripped": [],
+   "placed_by": "midpoint of the measured pause 4166.970-4167.782, the ayah gap the reference requires",
+   "cut_kind_derived": {
+    "rule": "owner ruling, contiguous_join is a placement kind outside the six-value set",
+    "evidence": {
+     "no_run_within_s": 5.06,
+     "rms_50ms_after_cut": 0.18193,
+     "word_at_cut": "وقطعناه"
+    },
+    "restored_by": "lane 005-009 after work/derive_routes.py nulled it"
+   },
+   "contiguous_join": {
+    "last_token": "وقطعناه",
+    "first_token": "مثنتايا",
+    "cut_s": 4169.8,
+    "no_run_within_s": 5.06,
+    "rms_50ms_after_cut": 0.18193,
+    "abut_gap_s": 0.0
+   },
+   "clip01_exempt": {
+    "class": "contiguous_join",
+    "ruling": "main, 8 Dec 2026: contiguous_join is exempt from CLIP-01 by construction, because the test measures audio after a cut a pause was supposed to carry and this class asserts there is no pause",
+    "sentence": "this row reads truncates under clip_measure.py and must not be cut to fix it: the measure is restating its own premise, not finding a defect",
+    "still_bound_by": "the two named tokens abut to the millisecond",
+    "abut_gap_s": 0.0,
+    "clip_measure_result": {
+     "clip_s": 5.095,
+     "verdict": "truncates",
+     "max_frame_rms_200": 0.429872
+    }
+   },
+   "run": [
+    4166.97,
+    4167.782
+   ],
+   "boundary_correction": {
+    "from_s": 4169.8,
+    "to_s": 4167.376,
+    "rule": "nearest-pause / reference word order",
+    "evidence": "the read put the last word of ayah 159 at 4167.58-4169.80 and the next word at 4169.80, but the reference ends 159 with يَعْدِلُونَ and starts 160 with وَقَطَّعْنَٰهُمُ, and the master carries a measured pause 4166.970-4167.782 (0.81 s, quietest frame rms 0.0 at 4167.097) immediately before that word. The boundary is that pause's midpoint; the lane's cut at 4169.800 fell inside ayah 160's first word and made 007160 open in speech (head test 5733.8)."
+   }
+  },
+  {
+   "boundary": 160,
+   "after_ayah": "007160",
+   "before_ayah": "007161",
+   "last_word": "يَظْلِمُونَ",
+   "first_word": "وَإِذْ",
+   "last_word_heard": "يظلمون",
+   "first_word_heard": "وإذ",
+   "segments": [
+    358,
+    359
+   ],
+   "status": "cut",
+   "run": [
+    4234.674,
+    4235.84
+   ],
+   "cut_s": 4235.257,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 161,
+   "after_ayah": "007161",
+   "before_ayah": "007162",
+   "last_word": "ٱلْمُحْسِنِينَ",
+   "first_word": "فَبَدَّلَ",
+   "last_word_heard": "المحسنين",
+   "first_word_heard": "فبدل",
+   "segments": [
+    361,
+    362
+   ],
+   "status": "cut",
+   "run": [
+    4266.382,
+    4267.01
+   ],
+   "cut_s": 4266.696,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 162,
+   "after_ayah": "007162",
+   "before_ayah": "007163",
+   "last_word": "يَظْلِمُونَ",
+   "first_word": "وَسْـَٔلْهُمْ",
+   "last_word_heard": "يظلمون",
+   "first_word_heard": "وسألهم",
+   "segments": [
+    363,
+    364
+   ],
+   "status": "cut",
+   "run": [
+    4286.598,
+    4287.207
+   ],
+   "cut_s": 4286.903,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 163,
+   "after_ayah": "007163",
+   "before_ayah": "007164",
+   "last_word": "يَفْسُقُونَ",
+   "first_word": "وَإِذْ",
+   "last_word_heard": "يفسقون",
+   "first_word_heard": "وإذ",
+   "segments": [
+    366,
+    367
+   ],
+   "status": "cut",
+   "run": [
+    4322.875,
+    4323.523
+   ],
+   "cut_s": 4323.199,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 164,
+   "after_ayah": "007164",
+   "before_ayah": "007165",
+   "last_word": "يَتَّقُونَ",
+   "first_word": "فَلَمَّا",
+   "last_word_heard": "يتقون",
+   "first_word_heard": "فلما",
+   "segments": [
+    368,
+    369
+   ],
+   "status": "cut",
+   "run": [
+    4349.073,
+    4349.798
+   ],
+   "cut_s": 4349.435,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 165,
+   "after_ayah": "007165",
+   "before_ayah": "007166",
+   "last_word": "يَفْسُقُونَ",
+   "first_word": "فَلَمَّا",
+   "last_word_heard": "يفسقون",
+   "first_word_heard": "فلما",
+   "segments": [
+    370,
+    371
+   ],
+   "status": "cut",
+   "run": [
+    4380.173,
+    4381.584
+   ],
+   "cut_s": 4380.878,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 166,
+   "after_ayah": "007166",
+   "before_ayah": "007167",
+   "last_word": "خَٰسِـِٔينَ",
+   "first_word": "وَإِذْ",
+   "last_word_heard": "خاسئين",
+   "first_word_heard": "وإذ",
+   "segments": [
+    371,
+    372
+   ],
+   "status": "cut",
+   "run": [
+    4393.26,
+    4393.969
+   ],
+   "cut_s": 4393.614,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 167,
+   "after_ayah": "007167",
+   "before_ayah": "007168",
+   "last_word": "رَّحِيمٌ",
+   "first_word": "وَقَطَّعْنَٰهُمْ",
+   "last_word_heard": "الرحيم",
+   "first_word_heard": "وقطعناهم",
+   "segments": [
+    373,
+    374
+   ],
+   "status": "cut",
+   "run": [
+    4421.008,
+    4422.275
+   ],
+   "cut_s": 4421.641,
+   "match_ratio": 0.8667,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 168,
+   "after_ayah": "007168",
+   "before_ayah": "007169",
+   "last_word": "يَرْجِعُونَ",
+   "first_word": "فَخَلَفَ",
+   "last_word_heard": "يرجعون",
+   "first_word_heard": "فخلف",
+   "segments": [
+    376,
+    377
+   ],
+   "status": "cut",
+   "run": [
+    4444.204,
+    4445.333
+   ],
+   "cut_s": 4444.769,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 169,
+   "after_ayah": "007169",
+   "before_ayah": "007170",
+   "last_word": "تَعْقِلُونَ",
+   "first_word": "وَٱلَّذِينَ",
+   "last_word_heard": "تعقلوا",
+   "first_word_heard": "والذين",
+   "segments": [
+    381,
+    382
+   ],
+   "status": "cut",
+   "run": [
+    4501.317,
+    4502.461
+   ],
+   "cut_s": 4501.889,
+   "match_ratio": 0.8333,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 170,
+   "after_ayah": "007170",
+   "before_ayah": "007171",
+   "last_word": "ٱلْمُصْلِحِينَ",
+   "first_word": "وَإِذْ",
+   "last_word_heard": "المصلحين",
+   "first_word_heard": "وإذ",
+   "segments": [
+    382,
+    384
+   ],
+   "runs_between": 2,
+   "status": "cut",
+   "run": [
+    4515.7,
+    4516.58
+   ],
+   "cut_s": 4516.14,
+   "run_choice": "first run after the read word edge",
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 171,
+   "after_ayah": "007171",
+   "before_ayah": "007172",
+   "last_word": "تَتَّقُونَ",
+   "first_word": "وَإِذْ",
+   "last_word_heard": "تتقون",
+   "first_word_heard": "وإذ",
+   "segments": [
+    385,
+    386
+   ],
+   "status": "cut",
+   "run": [
+    4545.997,
+    4548.03
+   ],
+   "cut_s": 4547.014,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 172,
+   "after_ayah": "007172",
+   "before_ayah": "007173",
+   "last_word": "غَٰفِلِينَ",
+   "first_word": "أَوْ",
+   "last_word_heard": "غافلين",
+   "first_word_heard": "أو",
+   "segments": [
+    389,
+    390
+   ],
+   "status": "cut",
+   "run": [
+    4591.003,
+    4592.594
+   ],
+   "cut_s": 4591.798,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 173,
+   "after_ayah": "007173",
+   "before_ayah": "007174",
+   "last_word": "ٱلْمُبْطِلُونَ",
+   "first_word": "وَكَذَٰلِكَ",
+   "last_word_heard": "المبطلون",
+   "first_word_heard": "وكذلك",
+   "segments": [
+    391,
+    392
+   ],
+   "status": "cut",
+   "run": [
+    4617.364,
+    4618.615
+   ],
+   "cut_s": 4617.989,
+   "match_ratio": 0.9375,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 174,
+   "after_ayah": "007174",
+   "before_ayah": "007175",
+   "last_word": "يَرْجِعُونَ",
+   "first_word": "وَٱتْلُ",
+   "last_word_heard": "يرجعون",
+   "first_word_heard": "واتل",
+   "segments": [
+    392,
+    393
+   ],
+   "status": "cut",
+   "run": [
+    4626.518,
+    4627.932
+   ],
+   "cut_s": 4627.225,
+   "match_ratio": 0.875,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 175,
+   "after_ayah": "007175",
+   "before_ayah": "007176",
+   "last_word": "ٱلْغَاوِينَ",
+   "first_word": "وَلَوْ",
+   "last_word_heard": "الغارين",
+   "first_word_heard": "ولو",
+   "segments": [
+    394,
+    395
+   ],
+   "status": "cut",
+   "run": [
+    4650.092,
+    4650.986
+   ],
+   "cut_s": 4650.539,
+   "match_ratio": 0.8571,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 176,
+   "after_ayah": "007176",
+   "before_ayah": "007177",
+   "last_word": "يَتَفَكَّرُونَ",
+   "first_word": "سَآءَ",
+   "last_word_heard": "يتفكرون",
+   "first_word_heard": "ساء",
+   "segments": [
+    398,
+    399
+   ],
+   "status": "cut",
+   "run": [
+    4690.846,
+    4692.354
+   ],
+   "cut_s": 4691.6,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 177,
+   "after_ayah": "007177",
+   "before_ayah": "007178",
+   "last_word": "يَظْلِمُونَ",
+   "first_word": "مَن",
+   "last_word_heard": "يظلمون",
+   "first_word_heard": "من",
+   "segments": [
+    399,
+    400
+   ],
+   "status": "cut",
+   "run": [
+    4706.354,
+    4707.624
+   ],
+   "cut_s": 4706.989,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 178,
+   "after_ayah": "007178",
+   "before_ayah": "007179",
+   "last_word": "ٱلْخَٰسِرُونَ",
+   "first_word": "وَلَقَدْ",
+   "last_word_heard": "الخاسرون",
+   "first_word_heard": "ولقد",
+   "segments": [
+    401,
+    402
+   ],
+   "status": "cut",
+   "run": [
+    4722.316,
+    4724.02
+   ],
+   "cut_s": 4723.168,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 179,
+   "after_ayah": "007179",
+   "before_ayah": "007180",
+   "last_word": "ٱلْغَٰفِلُونَ",
+   "first_word": "وَلِلَّهِ",
+   "last_word_heard": "الغافلون",
+   "first_word_heard": "ولله",
+   "segments": [
+    405,
+    406
+   ],
+   "status": "cut",
+   "run": [
+    4769.133,
+    4770.158
+   ],
+   "cut_s": 4769.646,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 180,
+   "after_ayah": "007180",
+   "before_ayah": "007181",
+   "last_word": "يَعْمَلُونَ",
+   "first_word": "وَمِمَّنْ",
+   "last_word_heard": "يعملون",
+   "first_word_heard": "ومن",
+   "segments": [
+    407,
+    408
+   ],
+   "status": "cut",
+   "run": [
+    4790.072,
+    4791.507
+   ],
+   "cut_s": 4790.789,
+   "match_ratio": 0.9286,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 181,
+   "after_ayah": "007181",
+   "before_ayah": "007182",
+   "last_word": "يَعْدِلُونَ",
+   "first_word": "وَٱلَّذِينَ",
+   "last_word_heard": "يعدلون",
+   "first_word_heard": "والذين",
+   "segments": [
+    408,
+    409
+   ],
+   "status": "cut",
+   "run": [
+    4803.405,
+    4804.282
+   ],
+   "cut_s": 4803.843,
+   "match_ratio": 0.9167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 182,
+   "after_ayah": "007182",
+   "before_ayah": "007183",
+   "last_word": "يَعْلَمُونَ",
+   "first_word": "وَأُمْلِى",
+   "last_word_heard": "يعلمون",
+   "first_word_heard": "وأملي",
+   "segments": [
+    409,
+    410
+   ],
+   "status": "cut",
+   "run": [
+    4815.238,
+    4816.028
+   ],
+   "cut_s": 4815.633,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 183,
+   "after_ayah": "007183",
+   "before_ayah": "007184",
+   "last_word": "مَتِينٌ",
+   "first_word": "أَوَلَمْ",
+   "last_word_heard": "متين",
+   "first_word_heard": "أولم",
+   "segments": [
+    411,
+    412
+   ],
+   "status": "cut",
+   "run": [
+    4822.831,
+    4823.622
+   ],
+   "cut_s": 4823.227,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 184,
+   "after_ayah": "007184",
+   "before_ayah": "007185",
+   "last_word": "مُّبِينٌ",
+   "first_word": "أَوَلَمْ",
+   "last_word_heard": "مبين",
+   "first_word_heard": "أولم",
+   "segments": [
+    414,
+    415
+   ],
+   "status": "cut",
+   "run": [
+    4839.054,
+    4840.247
+   ],
+   "cut_s": 4839.65,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 185,
+   "after_ayah": "007185",
+   "before_ayah": "007186",
+   "last_word": "يُؤْمِنُونَ",
+   "first_word": "مَن",
+   "last_word_heard": "يؤمنون",
+   "first_word_heard": "من",
+   "segments": [
+    417,
+    418
+   ],
+   "status": "cut",
+   "run": [
+    4870.975,
+    4872.256
+   ],
+   "cut_s": 4871.615,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 186,
+   "after_ayah": "007186",
+   "before_ayah": "007187",
+   "last_word": "يَعْمَهُونَ",
+   "first_word": "يَسْـَٔلُونَكَ",
+   "last_word_heard": "يعمهون",
+   "first_word_heard": "يسألونك",
+   "segments": [
+    419,
+    420
+   ],
+   "status": "cut",
+   "run": [
+    4884.408,
+    4885.6
+   ],
+   "cut_s": 4885.004,
+   "match_ratio": 0.9615,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 187,
+   "after_ayah": "007187",
+   "before_ayah": "007188",
+   "last_word": "يَعْلَمُونَ",
+   "first_word": "قُل",
+   "last_word_heard": "يعلمون",
+   "first_word_heard": "قل",
+   "segments": [
+    425,
+    426
+   ],
+   "status": "cut",
+   "run": [
+    4938.321,
+    4939.137
+   ],
+   "cut_s": 4938.729,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 188,
+   "after_ayah": "007188",
+   "before_ayah": "007189",
+   "last_word": "يُؤْمِنُونَ",
+   "first_word": "هُوَ",
+   "segment_anchor_first": {
+    "expected": "ٱلَّذِى",
+    "heard": "الذي",
+    "segment": 429,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
+   "last_word_heard": "يؤمنون",
+   "first_word_heard": null,
+   "segments": [
+    428,
+    429
+   ],
+   "status": "resolved-by-segment",
+   "run": [
+    4975.136,
+    4975.842
+   ],
+   "cut_s": 4975.489,
+   "match_ratio": 0.5,
+   "digits_stripped": [],
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
+  },
+  {
+   "boundary": 189,
+   "after_ayah": "007189",
+   "before_ayah": "007190",
+   "last_word": "ٱلشَّٰكِرِينَ",
+   "first_word": "فَلَمَّآ",
+   "last_word_heard": "الشاكريد",
+   "first_word_heard": "فلما",
+   "segments": [
+    432,
+    433
+   ],
+   "status": "cut",
+   "run": [
+    5024.409,
+    5026.046
+   ],
+   "cut_s": 5025.227,
+   "match_ratio": 0.8333,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 190,
+   "after_ayah": "007190",
+   "before_ayah": "007191",
+   "last_word": "يُشْرِكُونَ",
+   "first_word": "أَيُشْرِكُونَ",
+   "segment_anchor_first": {
+    "expected": "مَا",
+    "heard": "ما",
+    "segment": 435,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
+   "last_word_heard": "يشركون",
+   "first_word_heard": null,
+   "segments": [
+    434,
+    435
+   ],
+   "status": "resolved-by-segment",
+   "run": [
+    5046.556,
+    5047.404
+   ],
+   "cut_s": 5046.98,
+   "match_ratio": 0.5,
+   "digits_stripped": [],
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
+  },
+  {
+   "boundary": 191,
+   "after_ayah": "007191",
+   "before_ayah": "007192",
+   "last_word": "يُخْلَقُونَ",
+   "first_word": "وَلَا",
+   "last_word_heard": "يخلقون",
+   "first_word_heard": "ولا",
+   "segments": [
+    435,
+    436
+   ],
+   "status": "cut",
+   "run": [
+    5055.35,
+    5056.298
+   ],
+   "cut_s": 5055.824,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 192,
+   "after_ayah": "007192",
+   "before_ayah": "007193",
+   "last_word": "يَنصُرُونَ",
+   "first_word": "وَإِن",
+   "last_word_heard": "ينصرون",
+   "first_word_heard": "وإن",
+   "segments": [
+    436,
+    437
+   ],
+   "status": "cut",
+   "run": [
+    5067.538,
+    5068.602
+   ],
+   "cut_s": 5068.07,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 193,
+   "after_ayah": "007193",
+   "before_ayah": "007194",
+   "last_word": "صَٰمِتُونَ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "صامتون",
+   "first_word_heard": "إن",
+   "segments": [
+    438,
+    439
+   ],
+   "status": "cut",
+   "run": [
+    5086.506,
+    5087.435
+   ],
+   "cut_s": 5086.971,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 194,
+   "after_ayah": "007194",
+   "before_ayah": "007195",
+   "last_word": "صَٰدِقِينَ",
+   "first_word": "أَلَهُمْ",
+   "last_word_heard": "صادقين",
+   "first_word_heard": "ألهم",
+   "segments": [
+    440,
+    441
+   ],
+   "status": "cut",
+   "run": [
+    5107.049,
+    5108.933
+   ],
+   "cut_s": 5107.991,
+   "match_ratio": 0.9545,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 195,
+   "after_ayah": "007195",
+   "before_ayah": "007196",
+   "last_word": "تُنظِرُونِ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "تنظرون",
+   "first_word_heard": "إن",
+   "segments": [
+    443,
+    444
+   ],
+   "status": "cut",
+   "run": [
+    5150.674,
+    5152.854
+   ],
+   "cut_s": 5151.764,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 196,
+   "after_ayah": "007196",
+   "before_ayah": "007197",
+   "last_word": "ٱلصَّٰلِحِينَ",
+   "first_word": "وَٱلَّذِينَ",
+   "last_word_heard": "الصالحين",
+   "first_word_heard": "والذين",
+   "segments": [
+    444,
+    445
+   ],
+   "status": "cut",
+   "run": [
+    5163.477,
+    5164.589
+   ],
+   "cut_s": 5164.033,
+   "match_ratio": 0.8167,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 197,
+   "after_ayah": "007197",
+   "before_ayah": "007198",
+   "last_word": "يَنصُرُونَ",
+   "first_word": "وَإِن",
+   "last_word_heard": "ينصرون",
+   "first_word_heard": "وإن",
+   "segments": [
+    445,
+    446
+   ],
+   "status": "cut",
+   "run": [
+    5179.327,
+    5180.665
+   ],
+   "cut_s": 5179.996,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 198,
+   "after_ayah": "007198",
+   "before_ayah": "007199",
+   "last_word": "يُبْصِرُونَ",
+   "first_word": "خُذِ",
+   "straddled_locator_first": {
+    "heard": "خذ",
+    "s": 5195.42,
+    "e": 5196.46,
+    "segments": [
+     447,
+     448
+    ]
+   },
+   "segment_anchor_first": {
+    "expected": "ٱلْعَفْوَ",
+    "heard": "العفوة",
+    "segment": 448,
+    "why": "adjacent word stands in for the unpaired first word"
+   },
+   "resolved_by_segment": true,
+   "last_word_heard": "يبصرون",
+   "first_word_heard": "خذ",
+   "segments": [
+    447,
+    448
+   ],
+   "status": "resolved-by-segment",
+   "run": [
+    5195.505,
+    5196.181
+   ],
+   "cut_s": 5195.843,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "segment_route",
+   "placed_by": "segment_resolve"
+  },
+  {
+   "boundary": 199,
+   "after_ayah": "007199",
+   "before_ayah": "007200",
+   "last_word": "ٱلْجَٰهِلِينَ",
+   "first_word": "وَإِمَّا",
+   "last_word_heard": "الجاهلين",
+   "first_word_heard": "وإما",
+   "segments": [
+    448,
+    449
+   ],
+   "status": "cut",
+   "run": [
+    5203.71,
+    5204.717
+   ],
+   "cut_s": 5204.213,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 200,
+   "after_ayah": "007200",
+   "before_ayah": "007201",
+   "last_word": "عَلِيمٌ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "عليم",
+   "first_word_heard": "إن",
+   "segments": [
+    450,
+    451
+   ],
+   "status": "cut",
+   "run": [
+    5221.368,
+    5222.503
+   ],
+   "cut_s": 5221.935,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 201,
+   "after_ayah": "007201",
+   "before_ayah": "007202",
+   "last_word": "مُّبْصِرُونَ",
+   "first_word": "وَإِخْوَٰنُهُمْ",
+   "last_word_heard": "مبصرون",
+   "first_word_heard": "وإخوانهم",
+   "segments": [
+    451,
+    452
+   ],
+   "status": "cut",
+   "run": [
+    5238.645,
+    5240.034
+   ],
+   "cut_s": 5239.34,
+   "match_ratio": 0.9667,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 202,
+   "after_ayah": "007202",
+   "before_ayah": "007203",
+   "last_word": "يُقْصِرُونَ",
+   "first_word": "وَإِذَا",
+   "last_word_heard": "يقصرون",
+   "first_word_heard": "وإذا",
+   "segments": [
+    452,
+    453
+   ],
+   "status": "cut",
+   "run": [
+    5249.3,
+    5250.763
+   ],
+   "cut_s": 5250.032,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 203,
+   "after_ayah": "007203",
+   "before_ayah": "007204",
+   "last_word": "يُؤْمِنُونَ",
+   "first_word": "وَإِذَا",
+   "last_word_heard": "يؤمنون",
+   "first_word_heard": "وإذا",
+   "segments": [
+    455,
+    456
+   ],
+   "status": "cut",
+   "run": [
+    5283.965,
+    5285.037
+   ],
+   "cut_s": 5284.501,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 204,
+   "after_ayah": "007204",
+   "before_ayah": "007205",
+   "last_word": "تُرْحَمُونَ",
+   "first_word": "وَٱذْكُر",
+   "last_word_heard": "ترحمون",
+   "first_word_heard": "وذكر",
+   "segments": [
+    456,
+    457
+   ],
+   "status": "cut",
+   "run": [
+    5296.176,
+    5297.126
+   ],
+   "cut_s": 5296.651,
+   "match_ratio": 0.9444,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 205,
+   "after_ayah": "007205",
+   "before_ayah": "007206",
+   "last_word": "ٱلْغَٰفِلِينَ",
+   "first_word": "إِنَّ",
+   "last_word_heard": "الغافلين",
+   "first_word_heard": "إن",
+   "segments": [
+    457,
+    458
+   ],
+   "status": "cut",
+   "run": [
+    5316.15,
+    5317.475
+   ],
+   "cut_s": 5316.812,
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  },
+  {
+   "boundary": 206,
+   "after_ayah": "007206",
+   "before_ayah": null,
+   "last_word": "يَسْجُدُونَ",
+   "closing": true,
+   "last_word_heard": "يسجدون",
+   "segment": [
+    5317.475,
+    5332.168
+   ],
+   "status": "cut",
+   "run": [
+    5332.168,
+    5333.415
+   ],
+   "cut_s": 5332.791,
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "cut_kind": "silence_midpoint",
+   "placed_by": "measured-run-midpoint"
+  }
+ ],
+ "placement_pass": {
+  "by": "work/derive_routes.py",
+  "at": "8 Dec 2026",
+  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
+  "tolerance_s": 0.002,
+  "mapping": "work/DERIVE-ROUTES.md",
+  "counts": {
+   "kept": 205,
+   "not_determined": 1,
+   "from_bounds_row": 206,
+   "match_ratio_null": 206,
+   "digits_stripped_null": 206
+  }
+ },
+ "read_note": "the package shipped the read as 007.json; it is committed at work/mainread_src/007.json and the pointer names the file that exists"
+}
