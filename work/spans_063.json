@@ -3,79 +3,11 @@
  "ayahs": 11,
  "files": [
   {
-   "file": "063000",
-   "master": "063.mp3",
-   "start_s": 0.0,
-   "end_s": 14.709002,
-   "dur_s": 14.709002,
-   "plan_span": 648667,
-   "samples_44100": 648667,
-   "delta_samples": 0,
-   "cc_128k": null,
-   "cc_64k": null,
-   "editions_identical": true,
-   "reference_first_word": "أعوذ",
-   "reference_last_word": "الرحيم",
-   "note": "basmala file: head through the midpoint of the last silence run before ayah 1's first word (thr 0.003, min 0.30 s), run 13.734-15.684, 6 silence run(s) in the head",
-   "bytes": 236608,
-   "sha1_12": "f3a85fe8cbc2",
-   "assertion": {
-    "128": true,
-    "64": true
-   },
-   "dur_check": {
-    "128": {
-     "000": 14.709002,
-     "001": 29.892993,
-     "old001": 44.602
-    },
-    "64": {
-     "000": 14.709002,
-     "001": 29.892993,
-     "old001": 44.602
-    }
-   },
-   "frames": {
-    "128": [
-     563,
-     1144
-    ],
-    "64": [
-     563,
-     1144
-    ]
-   },
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     13.734,
-     15.684
-    ],
-    "run_midpoint_s": 14.709,
-    "cut_s": 14.709002,
-    "delta_s": 0.0,
-    "derived_from": "the published 000 file duration against the master head runs",
-    "head_runs": [
-     0.0,
-     7.185,
-     13.734,
-     27.546,
-     34.358,
-     43.899
-    ],
-    "head_run_count": 6
-   },
-   "match_ratio": null,
-   "digits_stripped": null
-  },
-  {
    "file": "063001",
    "master": "Surah-063",
-   "start_s": 14.709,
+   "start_s": 0.0,
    "end_s": 44.602,
-   "dur_s": 29.893,
+   "dur_s": 44.602,
    "plan_span": 1966948,
    "samples_44100": 1966948,
    "delta_samples": 0,
@@ -102,35 +34,24 @@
     "br": 64000,
     "dur_s": 44.602
    },
-   "span_correction": {
-    "by": "pusher",
-    "date": "2026-12-08",
-    "was": {
-     "start_s": 0.0,
-     "dur_s": 44.602
-    },
-    "now": {
-     "start_s": 14.709,
-     "dur_s": 29.893
-    },
-    "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
-    "proof": "000 14.7090 + 001 29.8930 = 44.6020 against the recorded old 001 44.6020, within one frame 0.02612"
-   },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 1,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 5,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 1.0,
+   "digits_stripped": [
+    "8."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 43.74,
+    "first_heard_start_s": 46.08,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "file": "063002",
@@ -164,21 +85,24 @@
     "br": 64000,
     "dur_s": 22.593
    },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 2,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 0.9285,
+   "digits_stripped": [
+    "2."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 66.58,
+    "first_heard_start_s": 67.62,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "file": "063003",
@@ -212,21 +136,24 @@
     "br": 64000,
     "dur_s": 15.842
    },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 3,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 1,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 1.0,
+   "digits_stripped": [
+    "5."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 82.3,
+    "first_heard_start_s": 83.66,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "file": "063004",
@@ -260,21 +187,22 @@
     "br": 64000,
     "dur_s": 38.929
    },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 4,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 5,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 120.26,
+    "first_heard_start_s": 122.3,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "file": "063005",
@@ -308,21 +236,22 @@
     "br": 64000,
     "dur_s": 24.083
    },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 5,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 0.875,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 145.34,
+    "first_heard_start_s": 147.42,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "file": "063006",
@@ -356,21 +285,24 @@
     "br": 64000,
     "dur_s": 24.139
    },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 6,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 1.0,
+   "digits_stripped": [
+    "2."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 169.56,
+    "first_heard_start_s": 170.6,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "file": "063007",
@@ -404,21 +336,24 @@
     "br": 64000,
     "dur_s": 31.528
    },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 7,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 1.0,
+   "digits_stripped": [
+    "129."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 200.66,
+    "first_heard_start_s": 202.64,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "file": "063008",
@@ -452,21 +387,24 @@
     "br": 64000,
     "dur_s": 39.107
    },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 8,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 3,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 0.75,
+   "digits_stripped": [
+    "2."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 239.76,
+    "first_heard_start_s": 241.74,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "file": "063009",
@@ -500,21 +438,24 @@
     "br": 64000,
     "dur_s": 28.413
    },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 9,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 0.9375,
+   "digits_stripped": [
+    "129."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 268.24,
+    "first_heard_start_s": 270.78,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "file": "063010",
@@ -548,21 +489,22 @@
     "br": 64000,
     "dur_s": 35.611
    },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 10,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 0.8334,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 304.08,
+    "first_heard_start_s": 306.0,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
+   }
   },
   {
    "file": "063011",
@@ -596,21 +538,22 @@
     "br": 64000,
     "dur_s": 17.893
    },
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 11,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
    },
-   "placed_by": "silence run midpoint (no rule instance recorded)"
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 321.94,
+    "first_heard_start_s": 324.08,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
+   }
   }
  ],
  "source": {
@@ -712,66 +655,6 @@
   "below_0.99": []
  },
  "read_parts": null,
- "placement_pass": {
-  "by": "work/derive_routes.py",
-  "at": "8 Dec 2026",
-  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
-  "tolerance_s": 0.002,
-  "mapping": "work/DERIVE-ROUTES.md",
-  "counts": {
-   "derived": 11,
-   "from_bounds_row": 11,
-   "match_ratio_null": 22,
-   "digits_stripped_null": 22
-  }
- },
- "basmala_000": {
-  "rule": "000 is the head through the midpoint of the last silence run before the first word of ayah 1, threshold 0.003, minimum 0.30 s",
-  "split_s": 14.709002,
-  "head_runs": [
-   0.0,
-   7.185,
-   13.734,
-   27.546,
-   34.358,
-   43.899
-  ],
-  "head_run_count": 6,
-  "assertion": {
-   "128": true,
-   "64": true
-  },
-  "dur": {
-   "128": {
-    "000": 14.709002,
-    "001": 29.892993,
-    "old001": 44.602
-   },
-   "64": {
-    "000": 14.709002,
-    "001": 29.892993,
-    "old001": 44.602
-   }
-  },
-  "frames": {
-   "128": [
-    563,
-    1144
-   ],
-   "64": [
-    563,
-    1144
-   ]
-  },
-  "provenance": "derived 8 Dec 2026 from the published 000 file and the master head: the split is the file's own duration, it equals the run midpoint to 0.0000 s, and 000 + 001 equals the published cut 44.602 s to 0.0000 s"
- },
- "editions": "128 kbps cut from the master; 64 kbps re-encoded from the 128 kbps file (measured 8 Dec 2026: re-encoding 063006 from its 128k file to 64k reproduces the published 64k byte for byte)",
- "editions_route_measured": {
-  "date": "8 Dec 2026",
-  "file": "063006",
-  "test": "re-encode the published 128k to 64k and compare bytes",
-  "result": "128->64 confirmed"
- },
  "repairs": [],
  "repair_note": "no repairs were needed: the whole-file read covered every speech segment of 2 s or more",
  "repairs_attempted_no_words": [],

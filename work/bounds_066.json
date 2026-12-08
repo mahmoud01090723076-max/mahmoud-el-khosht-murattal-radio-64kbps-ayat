@@ -26,7 +26,7 @@
  },
  "tokens": {
   "expected": 258,
-  "heard": 288,
+  "heard": 289,
   "paired": 258
  },
  "merges": [],
@@ -189,24 +189,6 @@
      32.747
     ]
    },
-   "cut_kind_derived": {
-    "rule": "placed_by mapping",
-    "from": "segment route",
-    "family": "segment route",
-    "to": "segment_route",
-    "why": "the cut was placed by the segment route: the read's words were resolved into a segment and the cut is that segment's edge",
-    "mapping": "work/DERIVE-ROUTES.md",
-    "run": [
-     31.673,
-     32.747
-    ],
-    "run_midpoint_s": 32.21,
-    "cut_s": 32.21,
-    "delta_s": 0.0,
-    "numbers_say": "silence_midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 4,
@@ -226,6 +208,14 @@
     "rms_before_cut": 0.0,
     "rms_after_cut": 0.0,
     "outcome": "silence placement, not a voiced one: the row stores the run it was cut in and the cut is that run's midpoint, with the measured rms at or below 0.001 on both sides. The voiced_seam dict records the seam being voiced and the rule that would have applied; it was not used for this cut."
+   },
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 31.38,
+    "first_heard_start_s": 33.04,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
    }
   },
   {
@@ -247,24 +237,19 @@
    ],
    "cut_s": 45.768,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     45.102,
-     46.434
-    ],
-    "run_midpoint_s": 45.768,
-    "cut_s": 45.768,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 1,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 45.0,
+    "first_heard_start_s": 47.04,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
    }
   },
   {
@@ -286,24 +271,21 @@
    ],
    "cut_s": 86.278,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     85.399,
-     87.156
-    ],
-    "run_midpoint_s": 86.278,
-    "cut_s": 86.278,
-    "delta_s": 0.0005
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 4,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [
+    "5."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 85.24,
+    "first_heard_start_s": 87.1,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -325,24 +307,21 @@
    ],
    "cut_s": 118.764,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     118.351,
-     119.177
-    ],
-    "run_midpoint_s": 118.764,
-    "cut_s": 118.764,
-    "delta_s": -0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 3,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 0.9285,
+   "digits_stripped": [
+    "8."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 118.22,
+    "first_heard_start_s": 119.1,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -364,24 +343,21 @@
    ],
    "cut_s": 165.256,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     164.441,
-     166.071
-    ],
-    "run_midpoint_s": 165.256,
-    "cut_s": 165.256,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 3,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 0.6785,
+   "digits_stripped": [
+    "2."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 164.38,
+    "first_heard_start_s": 165.92,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -403,24 +379,21 @@
    ],
    "cut_s": 216.86,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     215.983,
-     217.737
-    ],
-    "run_midpoint_s": 216.86,
-    "cut_s": 216.86,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 3,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 0.75,
+   "digits_stripped": [
+    "2."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 215.84,
+    "first_heard_start_s": 217.72,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -442,24 +415,21 @@
    ],
    "cut_s": 236.322,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     235.29,
-     237.354
-    ],
-    "run_midpoint_s": 236.322,
-    "cut_s": 236.322,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 0.75,
+   "digits_stripped": [
+    "2."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 235.16,
+    "first_heard_start_s": 237.2,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -481,24 +451,19 @@
    ],
    "cut_s": 332.445,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     331.702,
-     333.187
-    ],
-    "run_midpoint_s": 332.445,
-    "cut_s": 332.445,
-    "delta_s": 0.0005
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 7,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 0.75,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 331.1,
+    "first_heard_start_s": 332.69,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -520,25 +485,6 @@
    ],
    "cut_s": 352.821,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     352.237,
-     353.405
-    ],
-    "run_midpoint_s": 352.821,
-    "cut_s": 352.821,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
-   "coverage": {
-    "read_covered": true,
-    "speech_segments_ge_2s": 2,
-    "segments_uncovered": 0,
-    "uncovered_s": []
-   },
    "repairs": [
     {
      "hole_s": [
@@ -560,7 +506,21 @@
      "read": "targeted re-read of this window only, same instrument"
     }
    ],
-   "cut_s_after_repair": 352.821
+   "cut_s_after_repair": 352.821,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 352.04,
+    "first_heard_start_s": 353.86,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
+   }
   },
   {
    "boundary": 10,
@@ -581,25 +541,6 @@
    ],
    "cut_s": 399.509,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     398.567,
-     400.451
-    ],
-    "run_midpoint_s": 399.509,
-    "cut_s": 399.509,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
-   "coverage": {
-    "read_covered": true,
-    "speech_segments_ge_2s": 4,
-    "segments_uncovered": 0,
-    "uncovered_s": []
-   },
    "repairs": [
     {
      "hole_s": [
@@ -621,7 +562,21 @@
      "read": "targeted re-read of this window only, same instrument"
     }
    ],
-   "cut_s_after_repair": 399.509
+   "cut_s_after_repair": 399.509,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 4,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 398.46,
+    "first_heard_start_s": 399.78,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "boundary": 11,
@@ -642,25 +597,6 @@
    ],
    "cut_s": 436.02,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     435.475,
-     436.566
-    ],
-    "run_midpoint_s": 436.02,
-    "cut_s": 436.02,
-    "delta_s": -0.0005
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
-   "coverage": {
-    "read_covered": true,
-    "speech_segments_ge_2s": 2,
-    "segments_uncovered": 0,
-    "uncovered_s": []
-   },
    "repairs": [
     {
      "hole_s": [
@@ -682,7 +618,21 @@
      "read": "targeted re-read of this window only, same instrument"
     }
    ],
-   "cut_s_after_repair": 436.02
+   "cut_s_after_repair": 436.02,
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 435.22,
+    "first_heard_start_s": 437.48,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
+   }
   },
   {
    "boundary": 12,
@@ -702,41 +652,22 @@
    ],
    "cut_s": 465.031,
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     464.238,
-     465.824
-    ],
-    "run_midpoint_s": 465.031,
-    "cut_s": 465.031,
-    "delta_s": 0.0
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 463.9,
+    "first_heard_start_s": 465.22,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
    }
   }
  ],
- "placement_pass": {
-  "by": "work/derive_routes.py",
-  "at": "8 Dec 2026",
-  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
-  "tolerance_s": 0.002,
-  "mapping": "work/DERIVE-ROUTES.md",
-  "counts": {
-   "mapped": 1,
-   "derived": 11,
-   "from_bounds_row": 12,
-   "match_ratio_null": 24,
-   "digits_stripped_null": 24
-  }
- },
  "spliced": [
   {
    "hole_s": [

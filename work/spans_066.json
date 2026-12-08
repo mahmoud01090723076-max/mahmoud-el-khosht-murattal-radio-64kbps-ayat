@@ -3,78 +3,11 @@
  "ayahs": 12,
  "files": [
   {
-   "file": "066000",
-   "master": "066.mp3",
-   "start_s": 0.0,
-   "end_s": 12.749002,
-   "dur_s": 12.749002,
-   "plan_span": 562231,
-   "samples_44100": 562231,
-   "delta_samples": 0,
-   "cc_128k": null,
-   "cc_64k": null,
-   "editions_identical": true,
-   "reference_first_word": "أعوذ",
-   "reference_last_word": "الرحيم",
-   "note": "basmala file: head through the midpoint of the last silence run before ayah 1's first word (thr 0.003, min 0.30 s), run 12.148-13.350, 5 silence run(s) in the head",
-   "bytes": 205262,
-   "sha1_12": "3826ebc50579",
-   "assertion": {
-    "128": true,
-    "64": true
-   },
-   "dur_check": {
-    "128": {
-     "000": 12.749002,
-     "001": 19.460998,
-     "old001": 32.21
-    },
-    "64": {
-     "000": 12.749002,
-     "001": 19.460998,
-     "old001": 32.21
-    }
-   },
-   "frames": {
-    "128": [
-     488,
-     745
-    ],
-    "64": [
-     488,
-     745
-    ]
-   },
-   "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "cut at the run midpoint",
-    "tol_s": 0.002,
-    "run": [
-     12.148,
-     13.35
-    ],
-    "run_midpoint_s": 12.749,
-    "cut_s": 12.749002,
-    "delta_s": 0.0,
-    "derived_from": "the published 000 file duration against the master head runs",
-    "head_runs": [
-     0.0,
-     7.185,
-     12.148,
-     26.859,
-     31.673
-    ],
-    "head_run_count": 5
-   },
-   "match_ratio": null,
-   "digits_stripped": null
-  },
-  {
    "file": "066001",
    "master": "Surah-066",
-   "start_s": 12.749,
+   "start_s": 0.0,
    "end_s": 32.21,
-   "dur_s": 19.461,
+   "dur_s": 32.21,
    "plan_span": 1420461,
    "samples_44100": 1420461,
    "delta_samples": 0,
@@ -101,34 +34,21 @@
     "br": 64000,
     "dur_s": 32.21
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "segment route: two distinct segments, exactly one run between them",
    "cut_kind": "segment_route",
-   "span_correction": {
-    "by": "pusher",
-    "date": "2026-12-08",
-    "was": {
-     "start_s": 0.0,
-     "dur_s": 32.21
-    },
-    "now": {
-     "start_s": 12.749,
-     "dur_s": 19.461
-    },
-    "reason": "001 begins at the 000 boundary, so its span runs from the end of 000 to the first cut; the row still described the pre-000 span",
-    "proof": "000 12.7490 + 001 19.4610 = 32.2100 against the recorded old 001 32.2100, within one frame 0.02612"
-   },
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 1,
-    "as": "placed_by mapping"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 4,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 0.9,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 31.38,
+    "first_heard_start_s": 33.04,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
    }
   },
   {
@@ -163,20 +83,21 @@
     "br": 64000,
     "dur_s": 13.5586
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 2,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 1,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 45.0,
+    "first_heard_start_s": 47.04,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
    }
   },
   {
@@ -211,20 +132,23 @@
     "br": 64000,
     "dur_s": 40.51
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 3,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 4,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [
+    "5."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 85.24,
+    "first_heard_start_s": 87.1,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -259,20 +183,23 @@
     "br": 64000,
     "dur_s": 32.486
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 4,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 3,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 0.9285,
+   "digits_stripped": [
+    "8."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 118.22,
+    "first_heard_start_s": 119.1,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -307,20 +234,32 @@
     "br": 64000,
     "dur_s": 46.492
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 5,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 3,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "holes_open": [
+    {
+     "s": 148.398,
+     "e": 152.16,
+     "dur_s": 3.762,
+     "peak_rms": 0.0,
+     "result": "looked at, not repaired: re-read returns no words, so the stretch is silent or a held madd with no word to hear"
+    }
+   ],
+   "match_ratio": 0.6785,
+   "digits_stripped": [
+    "2."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 164.38,
+    "first_heard_start_s": 165.92,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -355,20 +294,23 @@
     "br": 64000,
     "dur_s": 51.604
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 6,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 3,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 0.75,
+   "digits_stripped": [
+    "2."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 215.84,
+    "first_heard_start_s": 217.72,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -403,20 +345,23 @@
     "br": 64000,
     "dur_s": 19.4623
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 7,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 0.75,
+   "digits_stripped": [
+    "2."
+   ],
+   "seam_anchors": {
+    "last_heard_end_s": 235.16,
+    "first_heard_start_s": 237.2,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -451,20 +396,21 @@
     "br": 64000,
     "dur_s": 96.123
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 8,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 7,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 0.75,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 331.1,
+    "first_heard_start_s": 332.69,
+    "last_anchor": "text",
+    "first_anchor": "text"
    }
   },
   {
@@ -499,21 +445,8 @@
     "br": 64000,
     "dur_s": 20.3766
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 9,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
-   "coverage": {
-    "read_covered": true,
-    "speech_segments_ge_2s": 2,
-    "segments_uncovered": 0,
-    "uncovered_s": []
-   },
    "repairs": [
     {
      "hole_s": [
@@ -534,7 +467,21 @@
      "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
      "read": "targeted re-read of this window only, same instrument"
     }
-   ]
+   ],
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 352.04,
+    "first_heard_start_s": 353.86,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
+   }
   },
   {
    "file": "066010",
@@ -568,21 +515,8 @@
     "br": 64000,
     "dur_s": 46.688
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 10,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
-   "coverage": {
-    "read_covered": true,
-    "speech_segments_ge_2s": 4,
-    "segments_uncovered": 0,
-    "uncovered_s": []
-   },
    "repairs": [
     {
      "hole_s": [
@@ -603,7 +537,21 @@
      "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
      "read": "targeted re-read of this window only, same instrument"
     }
-   ]
+   ],
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 4,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 398.46,
+    "first_heard_start_s": 399.78,
+    "last_anchor": "text",
+    "first_anchor": "text"
+   }
   },
   {
    "file": "066011",
@@ -637,21 +585,8 @@
     "br": 64000,
     "dur_s": 36.511
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 11,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
-   "coverage": {
-    "read_covered": true,
-    "speech_segments_ge_2s": 2,
-    "segments_uncovered": 0,
-    "uncovered_s": []
-   },
    "repairs": [
     {
      "hole_s": [
@@ -672,7 +607,21 @@
      "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
      "read": "targeted re-read of this window only, same instrument"
     }
-   ]
+   ],
+   "coverage": {
+    "read_covered": true,
+    "speech_segments_ge_2s": 2,
+    "segments_uncovered": 0,
+    "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 435.22,
+    "first_heard_start_s": 437.48,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
+   }
   },
   {
    "file": "066012",
@@ -706,20 +655,21 @@
     "br": 64000,
     "dur_s": 29.011
    },
-   "placed_by": "BUILD-THRESHOLD",
+   "placed_by": "silence run midpoint (no rule instance recorded)",
    "cut_kind": "silence_midpoint",
-   "cut_kind_derived": {
-    "rule": "from the bounds row of the same boundary",
-    "boundary": 12,
-    "as": "cut at the run midpoint"
-   },
-   "match_ratio": null,
-   "digits_stripped": null,
    "coverage": {
     "read_covered": true,
     "speech_segments_ge_2s": 2,
     "segments_uncovered": 0,
     "uncovered_s": []
+   },
+   "match_ratio": 1.0,
+   "digits_stripped": [],
+   "seam_anchors": {
+    "last_heard_end_s": 463.9,
+    "first_heard_start_s": 465.22,
+    "last_anchor": "text",
+    "first_anchor": "adjacent"
    }
   }
  ],
@@ -829,68 +779,66 @@
   "below_0.99": []
  },
  "read_parts": null,
- "repairs": [],
- "repair_note": "no repairs were needed: the whole-file read covered every speech segment of 2 s or more",
- "placement_pass": {
-  "by": "work/derive_routes.py",
-  "at": "8 Dec 2026",
-  "what": "cut_kind filled from the row own numbers or the mapped rule, null where nothing determined it; match_ratio and digits_stripped null because this pass measured neither",
-  "tolerance_s": 0.002,
-  "mapping": "work/DERIVE-ROUTES.md",
-  "counts": {
-   "mapped": 1,
-   "derived": 11,
-   "from_bounds_row": 12,
-   "match_ratio_null": 24,
-   "digits_stripped_null": 24
-  }
- },
- "basmala_000": {
-  "rule": "000 is the head through the midpoint of the last silence run before the first word of ayah 1, threshold 0.003, minimum 0.30 s",
-  "split_s": 12.749002,
-  "head_runs": [
-   0.0,
-   7.185,
-   12.148,
-   26.859,
-   31.673
-  ],
-  "head_run_count": 5,
-  "assertion": {
-   "128": true,
-   "64": true
-  },
-  "dur": {
-   "128": {
-    "000": 12.749002,
-    "001": 19.460998,
-    "old001": 32.21
-   },
-   "64": {
-    "000": 12.749002,
-    "001": 19.460998,
-    "old001": 32.21
-   }
-  },
-  "frames": {
-   "128": [
-    488,
-    745
+ "repairs": [
+  {
+   "hole_s": [
+    333.187,
+    344.277
    ],
-   "64": [
-    488,
-    745
-   ]
+   "window_s": [
+    330.187,
+    347.277
+   ],
+   "words_added": 8,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "066009"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
   },
-  "provenance": "derived 8 Dec 2026 from the published 000 file and the master head: the split is the file's own duration, it equals the run midpoint to 0.0000 s, and 000 + 001 equals the published cut 32.210 s to 0.0000 s"
- },
- "editions": "128 kbps cut from the master; 64 kbps re-encoded from the 128 kbps file (measured 8 Dec 2026: re-encoding 066007 from its 128k file to 64k reproduces the published 64k byte for byte)",
- "editions_route_measured": {
-  "date": "8 Dec 2026",
-  "file": "066007",
-  "test": "re-encode the published 128k to 64k and compare bytes",
-  "result": "128->64 confirmed"
- },
+  {
+   "hole_s": [
+    387.6,
+    398.567
+   ],
+   "window_s": [
+    384.6,
+    401.567
+   ],
+   "words_added": 10,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "066010"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  },
+  {
+   "hole_s": [
+    418.426,
+    424.9
+   ],
+   "window_s": [
+    415.426,
+    427.9
+   ],
+   "words_added": 7,
+   "recovered": null,
+   "text": "",
+   "ayahs_touched": [
+    "066011"
+   ],
+   "rule": "hole inside a segment (find_holes.py)",
+   "instrument": "same as the read: faster-whisper small int8, ar, beam 1, word_timestamps, condition_on_previous_text off, vad off",
+   "read": "targeted re-read of this window only, same instrument"
+  }
+ ],
+ "repair_note": "The boundary envelope comes from the original published file in every case. Only the word pairing for these stretches comes from the targeted second read. 3 region(s), 25 words recovered.",
  "repairs_attempted_no_words": [
   {
    "hole_s": [

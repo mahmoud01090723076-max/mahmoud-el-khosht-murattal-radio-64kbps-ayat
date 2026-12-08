@@ -1,6 +1,4 @@
-SOURCE surah_069.mp3 bytes 7817970 declared 7817970 range-total 7817970 -> True | decoded 488.559 s vs 488.559 -> True | frames 18705 leftover 0 -> True
-READ work/mainread_src/069001.json | read mode not stated in spans
-COUNT 069 files 128 53, 64 53, in the table 52, reference 52 ayahs, basmala 000 present -> pass
+SOURCE 069.mp3 bytes 7817970 declared 7817970 range-total 7817970 -> True | decoded 488.559 s vs 488.559 -> True | frames 18705 leftover 0 -> True
 SEAM 069001|069002 delta 0 samples
 SEAM 069002|069003 delta 0 samples
 SEAM 069003|069004 delta 0 samples
@@ -105,7 +103,7 @@ CLOSURE 069049 tail silence 0.485 s, last-200ms rms 0.00000 -> pass
 CLOSURE 069050 tail silence 0.471 s, last-200ms rms 0.00000 -> pass
 CLOSURE 069051 tail silence 0.478 s, last-200ms rms 0.00000 -> pass
 CLOSURE 069052 tail silence 0.717 s, last-200ms rms 0.00000 -> pass
-EDITIONS 069001 128 185 frames (213120 samples, header 4.7770 s) 64 185 frames (213120 samples, header 4.7770 s) leftover 0/0 -> pass
+EDITIONS 069001 128 718 frames (827136 samples, header 18.6980 s) 64 718 frames (827136 samples, header 18.6980 s) leftover 0/0 -> pass
 EDITIONS 069002 128 198 frames (228096 samples, header 5.1200 s) 64 198 frames (228096 samples, header 5.1200 s) leftover 0/0 -> pass
 EDITIONS 069003 128 311 frames (358272 samples, header 8.0690 s) 64 311 frames (358272 samples, header 8.0690 s) leftover 0/0 -> pass
 EDITIONS 069004 128 296 frames (340992 samples, header 7.6570 s) 64 296 frames (340992 samples, header 7.6570 s) leftover 0/0 -> pass
@@ -157,5 +155,4 @@ EDITIONS 069049 128 398 frames (458496 samples, header 10.3320 s) 64 398 frames 
 EDITIONS 069050 128 311 frames (358272 samples, header 8.0480 s) 64 311 frames (358272 samples, header 8.0480 s) leftover 0/0 -> pass
 EDITIONS 069051 128 264 frames (304128 samples, header 6.8210 s) 64 264 frames (304128 samples, header 6.8210 s) leftover 0/0 -> pass
 EDITIONS 069052 128 257 frames (296064 samples, header 6.6550 s) 64 257 frames (296064 samples, header 6.6550 s) leftover 0/0 -> pass
-COVER master has 58 speech segments >= 2.0 s at thr 0.003; record says 58; 0 with no heard word -> pass
 GATE PASS 0
