@@ -633,6 +633,7 @@ def main():
 
     # ---- 20 seam gate
     meas = {}; cursor = None
+    master = None
     if master_path:
         master = load(master_path)
         for r in rows:
@@ -713,7 +714,7 @@ def main():
     except Exception:
         pass
     if _vc_files and master_path:
-        _mx = load(master_path)
+        _mx = master if master is not None else load(master_path)
         _MR, _ = runs(_mx, TAIL_THR, 0.30)
         for _f in sorted(_vc_files):
             _cut = None
@@ -885,7 +886,7 @@ def main():
                 # prints its numbers and any test that cannot be measured fails.
                 ex = {'ok': False, 'lines': []}
                 try:
-                    ex = letter_ayah_exemption(ROOT, s, u, load(master_path) if master_path else None)
+                    ex = letter_ayah_exemption(ROOT, s, u, master if master is not None else (load(master_path) if master_path else None))
                 except Exception as e:
                     ex = {'ok': False, 'lines': ['COVER-EXEMPT could not run: %s' % e]}
                 for l in ex['lines']:
