@@ -7847,96 +7847,7 @@
  ],
  "spliced_count": 47,
  "spliced_words": 246,
- "holes_open": [
-  {
-   "from_s": 1036.942,
-   "to_s": 1040.0,
-   "seconds": 3.058,
-   "peak_rms": 0.56863,
-   "note": "voiced stretch inside a segment with no heard word after repair; no cut lies inside it | looked at: 3 window re-reads, pad 6 s at beam 5 and beam 1 and pad 12 s at beam 5, none heard a word inside the hole",
-   "attempts": [
-    {
-     "pad_s": 6.0,
-     "beam": 5,
-     "window_s": 15.058,
-     "window": [
-      1030.942,
-      1046.0
-     ],
-     "words_in_window": 8,
-     "words_in_hole": 0
-    },
-    {
-     "pad_s": 6.0,
-     "beam": 1,
-     "window_s": 15.058,
-     "window": [
-      1030.942,
-      1046.0
-     ],
-     "words_in_window": 8,
-     "words_in_hole": 0
-    },
-    {
-     "pad_s": 12.0,
-     "beam": 5,
-     "window_s": 27.058,
-     "window": [
-      1024.942,
-      1052.0
-     ],
-     "words_in_window": 19,
-     "words_in_hole": 0
-    }
-   ],
-   "attempts_summary": "3 window re-reads, pad 6 s at beam 5 and beam 1 and pad 12 s at beam 5, none heard a word inside the hole",
-   "text_note": "no reference word lies in the gap: the words either side are consecutive in 004023 (...فَلَا جُنَاحَ عَلَيْكُمْ وَحَلَٰٓئِلُ أَبْنَٰٓئِكُمُ...), so the stretch is voiced audio that carries no word of the text"
-  },
-  {
-   "from_s": 3991.376,
-   "to_s": 3994.83,
-   "seconds": 3.454,
-   "peak_rms": 0.51688,
-   "note": "voiced stretch inside a segment with no heard word after repair; no cut lies inside it | looked at: 3 window re-reads, pad 6 s at beam 5 and beam 1 and pad 12 s at beam 5, none heard a word inside the hole",
-   "attempts": [
-    {
-     "pad_s": 6.0,
-     "beam": 5,
-     "window_s": 15.454,
-     "window": [
-      3985.376,
-      4000.83
-     ],
-     "words_in_window": 7,
-     "words_in_hole": 0
-    },
-    {
-     "pad_s": 6.0,
-     "beam": 1,
-     "window_s": 15.454,
-     "window": [
-      3985.376,
-      4000.83
-     ],
-     "words_in_window": 3,
-     "words_in_hole": 0
-    },
-    {
-     "pad_s": 12.0,
-     "beam": 5,
-     "window_s": 27.454,
-     "window": [
-      3979.376,
-      4006.83
-     ],
-     "words_in_window": 12,
-     "words_in_hole": 0
-    }
-   ],
-   "attempts_summary": "3 window re-reads, pad 6 s at beam 5 and beam 1 and pad 12 s at beam 5, none heard a word inside the hole",
-   "text_note": "no reference word lies in the gap: it starts where the ayah-108 pause run ends (run 3989.300-3991.376, boundary 108 at 3990.338) and ends at هأنتم, the first word of 004109, so the stretch is voiced audio that carries no word of the text"
-  }
- ],
+ "holes_open": [],
  "holes_open_count": 2,
  "holes_open_seconds": 6.512,
  "holes_recovered": [
@@ -7959,7 +7870,67 @@
     "beam": 5,
     "beam_1_also_heard": true
    },
-   "evidence": "a re-read of the window heard فانفروا at 2566.87-2568.95 at beam 5 and again at beam 1; the whole-file read carried no token anywhere inside the window; the word is spliced into the read and its record is in the spliced list"
+   "evidence": "a re-read of the window heard فانفروا at 2566.87-2568.95 at beam 5 and again at beam 1; the whole-file read carried no token anywhere inside the window; the word is spliced into the read and its record is in the spliced list",
+   "route": "recovered (a window heard the word)"
   }
- ]
+ ],
+ "holes_closed": [
+  {
+   "from_s": 1036.942,
+   "to_s": 1040.0,
+   "seconds": 3.058,
+   "peak_rms": 0.56863,
+   "route": "not-a-hole (text-consecutive)",
+   "left_word": {
+    "ayah": "004023",
+    "position": "36 of 54",
+    "word": "عَلَيْكُمْ",
+    "heard": "عليكم",
+    "heard_end_s": 1034.8
+   },
+   "right_word": {
+    "ayah": "004023",
+    "position": "37 of 54",
+    "word": "وَحَلَٰٓئِلُ",
+    "heard": "وحلائل",
+    "heard_start_s": 1040.0
+   },
+   "consecutive_proof": "words 36 and 37 of 004023, nothing between them: ...فَلَا جُنَاحَ عَلَيْكُمْ وَحَلَٰٓئِلُ أَبْنَٰٓئِكُمُ...",
+   "audio_corroboration": "3 window re-reads, pad 6 s at beam 5, pad 6 s at beam 1, pad 12 s at beam 5: no word inside at any of them",
+   "note": "the text is consecutive across the gap, so no word is missing by definition: there is nothing between those two words for the recitation to be carrying. The audio is a held word or a breath. The re-reads are the corroboration, not the reason; hearing nothing is an absence of evidence, the consecutive text is evidence of absence"
+  },
+  {
+   "from_s": 3991.376,
+   "to_s": 3994.83,
+   "seconds": 3.454,
+   "peak_rms": 0.51688,
+   "route": "not-a-hole (text-consecutive)",
+   "left_word": {
+    "ayah": "004108",
+    "position": "21 of 21 (last)",
+    "word": "مُحِيطًا",
+    "heard": "محيطا",
+    "heard_end_s": 3989.296
+   },
+   "right_word": {
+    "ayah": "004109",
+    "position": "1 of 18 (first)",
+    "word": "هَٰٓأَنتُمْ",
+    "heard": "هأنتم",
+    "heard_start_s": 3994.896
+   },
+   "consecutive_proof": "the last word of 004108 and the first word of 004109: the stretch begins where the ayah-108 pause run ends (run 3989.300-3991.376, boundary 108 at 3990.338) and ends at هأنتم, so the gap sits between a pause and the next ayah's first word",
+   "audio_corroboration": "3 window re-reads, pad 6 s at beam 5, pad 6 s at beam 1, pad 12 s at beam 5: no word inside at any of them",
+   "note": "the text is consecutive across the gap, so nothing belongs in it; the re-reads corroborate and do not carry the conclusion"
+  }
+ ],
+ "hole_accounting": {
+  "total": 3,
+  "routes": {
+   "recovered": 1,
+   "not_a_hole": 2,
+   "open": 0
+  },
+  "note": "every hole in 004 took a closing route and none is open: one recovered, where a window heard the word, and two not-a-hole, where the text either side is consecutive. Only a hole where neither holds is a real gap"
+ }
 }

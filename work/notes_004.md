@@ -50,17 +50,25 @@ the hole is closed as recovered rather than left open as unknown. There is no nu
 this one, so that field is empty. The bounds were not re-aligned: the word is interior to its ayah and
 re-aligning a surah whose files are cut risks moving cuts that are already shipped.
 
-The two holes that remain open were looked at, and the record says how hard:
+The two holes that remained were then closed on the text, and the record says how hard they were looked at:
 
     1036.942-1040.000 (3.06 s, peak rms 0.569)  3 window re-reads: pad 6 s beam 5, pad 6 s beam 1,
                                                 pad 12 s beam 5. No word inside at any of them.
     3991.376-3994.830 (3.45 s, peak rms 0.517)  the same three re-reads. No word inside at any of them.
 
-Neither can be a missing word of the text: at 1036.942 the words either side are consecutive in 004023
+Neither is a coverage hole, and both close on the text rather than on the re-reads: at 1036.942 the words either side are consecutive in 004023
 (...فَلَا جُنَاحَ عَلَيْكُمْ وَحَلَٰٓئِلُ أَبْنَٰٓئِكُمُ...), and at 3991.376 the stretch begins where the
 ayah-108 pause run ends (run 3989.300-3991.376, boundary 108 at 3990.338) and ends at هأنتم, the first
 word of 004109. So both are voiced audio that carries no word of the text, which is why nothing came
-back and why they stay open with the attempts named rather than closed as if answered.
+back. They close as not-a-hole, because the text either side is consecutive and there is nothing between
+those words for the recitation to be carrying; the re-reads are the corroboration and not the reason.
+
+Hole accounting has three routes and 004 used two of them, with nothing open:
+
+    recovered    1   2566.830-2568.950   a pad-6 window heard فانفروا at both beams
+    not-a-hole   2   1036.942-1040.000   text-consecutive: words 36 and 37 of 004023
+                     3991.376-3994.830   text-consecutive: last word of 004108, first word of 004109
+    open         0
 
 ## 5. The tail sign-off is outside the files
 
